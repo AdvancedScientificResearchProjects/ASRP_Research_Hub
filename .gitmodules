@@ -1,0 +1,26 @@
+[submodule "studies/hyperbolic-agricultural"]
+	path = studies/hyperbolic-agricultural
+	url = ../Hyperbolic_Field_Agricultural_Study.git
+[submodule "studies/hyperbolic-daat-crystal"]
+	path = studies/hyperbolic-daat-crystal
+	url = ../Hyperbolic_Field_DAAT_Crystal_Study.git
+[submodule "studies/hyperbolic-emitter-programs"]
+	path = studies/hyperbolic-emitter-programs
+	url = ../Hyperbolic_Field_Emitter_Programs.git
+[submodule "studies/uap-reverse-engineering"]
+	path = studies/uap-reverse-engineering
+	url = ../UAP_Reverse_Engineering_Study.git
+[submodule "studies/qtdsa"]
+	path = studies/qtdsa
+	url = ../ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA.git
+[submodule "studies/axionetic-art"]
+	path = studies/axionetic-art
+	url = ../Axionetic_Sensing_Reactions_Platform_in_Art.git
+[submodule "studies/hyperbolic-saccharomyces"]
+	path = studies/hyperbolic-saccharomyces
+	url = ../Hyperbolic_Field_SaccharomycesCerevisiae_Study.git
+	update = none
+[submodule "studies/hyperbolic-blood-plasma"]
+	path = studies/hyperbolic-blood-plasma
+	url = ../Hyperbolic_Field_BloodPlasma_Study.git
+	update = none

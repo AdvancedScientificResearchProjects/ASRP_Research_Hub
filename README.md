@@ -177,3 +177,27 @@ Banchenko — 14 публикаций · 3859 reads · 10 цитирований
   подтверждено: **отдельный репо**, не пересматривать без явного решения.
 - Тяжёлые study-репо (раздел 5) — стаб vs `update=none`, решение не принято.
 - Наполнение БД журнала asrp.science (раздел 6, шаг 0) — проверить перед пайплайном.
+
+---
+
+## 9. Статус: submodules потока 1 подключены (2026-07-09)
+
+Раздел 7, шаг 2 выполнен. Все 8 study-репо из раздела 2/4 подключены как git submodules под
+`studies/` (относительные URL `../<repo>.git`, наследуют auth от `origin`):
+
+- `studies/hyperbolic-agricultural/` → `Hyperbolic_Field_Agricultural_Study`
+- `studies/hyperbolic-blood-plasma/` → `Hyperbolic_Field_BloodPlasma_Study` (948 MB — подключён
+  как gitlink без клонирования байтов, `update = none`)
+- `studies/hyperbolic-saccharomyces/` → `Hyperbolic_Field_SaccharomycesCerevisiae_Study` (2.4 GB —
+  подключён как gitlink без клонирования байтов, `update = none`)
+- `studies/hyperbolic-daat-crystal/` → `Hyperbolic_Field_DAAT_Crystal_Study`
+- `studies/hyperbolic-emitter-programs/` → `Hyperbolic_Field_Emitter_Programs` (private)
+- `studies/uap-reverse-engineering/` → `UAP_Reverse_Engineering_Study`
+- `studies/qtdsa/` → `ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA`
+- `studies/axionetic-art/` → `Axionetic_Sensing_Reactions_Platform_in_Art`
+
+Тем самым решение из раздела 5/8 принято: два тяжёлых репо подключены через gitlink
+(`git update-index --cacheinfo 160000,<SHA>,<path>` + `.gitmodules` без клонирования) с
+`update = none` — байты не скачиваются ни при `git clone`, ни при `git submodule update`
+без явного `--init` этих двух путей. Остальные шаги раздела 7 (реестр, `researchgate/`,
+`journal/documents/`) — по-прежнему не сделаны.
