@@ -60,7 +60,7 @@ asrp.research-hub/
 - «Статус» — свободный текст TODO: `нет репо` / `нет статьи в журнале` / `не выгружено с RG` / `полностью сшито`.
 - Если работы нет ни в одном из потоков — не включать в реестр (это не работа ASRP, а справочный концепт).
 - Глоссарий ключевых концепций/методов (Banchenko-Market, Mental Object, Neurointerface, GMS/GFS и т.д.) —
-  отдельная секция `README.md` после таблицы, seed — раздел 5 этого ТЗ.
+  отдельная секция `README.md` после таблицы, seed — раздел 4d этого ТЗ.
 
 ---
 
@@ -85,10 +85,21 @@ asrp.research-hub/
 | 9 | **Reincarnation as an Object of Interdisciplinary Research…** (Banchenko, Ovseannicova, Kapustin, Zmiienko, Khorev, Savelev, Semiletau) | ASRP Science, **DOI 10.66082/asrp-2026-002** (self-published) | — | 2026 | — |
 | 10 | **Banchenko Business Model** (NFT-funding вариант) | OSF **10.31219/osf.io/3k7tn** | — | Jun 2024 | — |
 
-Плюс два study-репо без публикации в этой таблице — включить как отдельные строки со статусом
-«нет статьи в журнале»:
+Плюс study-репо потока 1 без публикации в таблице выше — включить как отдельные строки со статусом
+«нет статьи в журнале» (полный список 8 репо из раздела 2, не только 2):
 - `Hyperbolic_Field_BloodPlasma_Study` (Blood Plasma coagulation)
+- `Hyperbolic_Field_Agricultural_Study`
+- `Hyperbolic_Field_SaccharomycesCerevisiae_Study`
+- `Hyperbolic_Field_DAAT_Crystal_Study`
+- `Hyperbolic_Field_Emitter_Programs` (private)
 - `UAP_Reverse_Engineering_Study` (UAP reverse engineering)
+- `ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA`
+- `Axionetic_Sensing_Reactions_Platform_in_Art`
+
+Плюс 2 запланированных исследования без репо на дату брифа — включить со статусом «нет репо»
+(pre-registration на OSF заявлена на 2026-04-22):
+- **Hyperbolic Field Plants Study** — germination + growth kinetics.
+- **Hyperbolic Field Fish Caviar Study** — aquaculture embryonic kinetics.
 
 ### 4a. Найденные и исправленные ошибки во внутренних докладах
 - DOI `10.17605/OSF.IO/P9KHU` заявлен внутренними доками как DOI GMS/GFS-статьи — это **OSF-project-DOI**
@@ -102,6 +113,15 @@ Banchenko — 14 публикаций · 3859 reads · 10 цитирований
 Байконур с 12.2023, институт МАИ); Kapustin — 12 публ. · 3321 reads · 6 цит.; Grivtsova — 6 публ. ·
 2297 reads. Lab-страница RG не извлекается автоматически (403, нет архивных снапшотов) — только
 ручной экспорт.
+
+### 4d. Глоссарий ключевых концепций/методов (seed для секции README после реестра)
+- **Banchenko-Market** — глобальный рынок осознанных сновидений и трансцендентальных состояний сознания.
+- **Mental Object** — устойчивый нейронный паттерн, извлечённый из состояния сознания, классифицированный
+  AI и токенизированный на quantum-resistant ledger.
+- **Neurointerface** (намеренно не «BCI») — перенос состояний сознания между биологическими субъектами.
+- **GMS** (Global Mental System) / **GFS** (Global Forecasting System) — мета-кластер экономики сознания.
+- Фундаментальные методы: Banchenko Dream Synchronization Mnemonics; Blokhin Dream Network Concept;
+  Kapustin Dream Match Search AI Model; Grivtsova stress diagnostics; Banchenko-Technology Set.
 
 ---
 
@@ -123,8 +143,9 @@ Banchenko — 14 публикаций · 3859 reads · 10 цитирований
 Статьи хранятся в БД, отдаются через `asrp.science-api` / `asrp.science-api-graphql`. Сайт
 `asrp.science-website` содержит только UI-компоненты (`ArticleCard.vue` и т.п.), не сам контент.
 
-**План:**
-1. Создать репо `asrp.science-documents` по образцу `asrp.media-documents`: на статью —
+**Статус:** репо `asrp.science-documents` уже создан (private) со своим ТЗ — см. его README.
+Что осталось здесь:
+1. ~~Создать репо~~ — сделано. Наполнить по образцу `asrp.media-documents`: на статью —
    `content.en.md` + `content.ru.md` + `metadata.yaml` + изображения.
 2. Извлечь контент из БД журнала через `asrp.science-api`/GraphQL или прямой дамп.
 3. Переиспользовать пайплайн из `asrp.science-llm` (`app/tools/pdf_tools.py`, `TRANSLATE-RESEARCH.md`,
