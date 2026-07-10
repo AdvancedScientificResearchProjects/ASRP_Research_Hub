@@ -1,0 +1,27 @@
+title: >-
+  Research on methods of inducing lucid dreaming in the framework of
+  "Banchenko Algorithm"
+journal: Brain and Nerves
+issn: 2515-012X
+lab: Advanced Scientific Research Projects
+volume: 8
+pages: 1-8
+date: 2023-03
+received: 2023-03-10
+accepted: 2023-03-21
+published: 2023-03-24
+doi: 10.15761/JBN.1000134
+rg_id: 370913525
+corresponding_author: Denis Yurievich Banchenko
+authors:
+  - Denis Yurievich Banchenko
+  - Tatyana Viktorovna Burilova
+  - L.V. Saveliev
+  - Lev Konstantinovich Shishkin
+file: banchenko-lucid-dreaming-induction.pdf
+size_mb: 0.8
+study_repo: lucid-dreams-course
+registry_row: 8
+images:
+  - images/fig-01-testing-state-of-participants/
+  - images/fig-02-dynamics-of-pwb-indicators/
