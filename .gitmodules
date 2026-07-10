@@ -24,3 +24,6 @@
 	path = studies/hyperbolic-blood-plasma
 	url = ../Hyperbolic_Field_BloodPlasma_Study.git
 	update = none
+[submodule "studies/global-forecasting-system"]
+	path = studies/global-forecasting-system
+	url = ../Global_Forecasting_System_Study.git
