@@ -49,7 +49,7 @@ asrp.research-hub/
 │   └── banchenko-lucid-dreaming-induction/            (0.9 MB, курс lucid-dreams-course не подключён)
 │       ├── banchenko-lucid-dreaming-induction.pdf
 │       └── images/                                    # 2 рисунка из статьи, по одному на папку (image + metadata.yaml)
-└── studies/                        # ПОТОК 1 — 11 study-репо как git submodules
+└── studies/                        # ПОТОК 1 — 12 study-репо как git submodules
     ├── hyperbolic-agricultural/    → Hyperbolic_Field_Agricultural_Study
     ├── hyperbolic-blood-plasma/    → Hyperbolic_Field_BloodPlasma_Study        (948 MB, gitlink, update=none)
     ├── hyperbolic-saccharomyces/   → Hyperbolic_Field_SaccharomycesCerevisiae_Study (2.4 GB, gitlink, update=none)
@@ -60,10 +60,11 @@ asrp.research-hub/
     ├── axionetic-art/              → Axionetic_Sensing_Reactions_Platform_in_Art
     ├── global-forecasting-system/  → Global_Forecasting_System_Study            (private)
     ├── gms/                        → Global_Mental_System_Study                 (private, flat study)
-    └── inspira-x/                  → Inspira-X_Study                            (private, 2 трека)
+    ├── inspira-x/                  → Inspira-X_Study                            (private, 2 трека)
+    └── banchenko-dream-research/   → Banchenko_Dream_Research_Study             (private, 3 трека + граф; фундамент GFS/GMS)
 ```
 
-Все 11 подключены (2026-07-09/10), относительные URL `../<repo>.git`. Два тяжёлых — через gitlink-технику
+Все 12 подключены (2026-07-09/10), относительные URL `../<repo>.git`. Два тяжёлых — через gitlink-технику
 (`git update-index --cacheinfo`, без клонирования байтов), байты не скачиваются ни при `git clone`,
 ни при `git submodule update` без явного `--init` конкретного пути.
 
@@ -86,9 +87,9 @@ asrp.research-hub/
 | 3 | GMS/GFS architectural whitepaper | `10.33140/JIBF.03.01.03` · OSF `osf.io/yq5wt` | 388438082 | Jan 2025 | [`studies/global-forecasting-system`](studies/global-forecasting-system/) + [`studies/gms`](studies/gms/) (общий источник, два репо) · PDF: [`reports/gms-gfs-architectural-whitepaper/`](reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf) |
 | 4 | Grivtsova stress diagnostics | `10.58372/2835-6276.1206` · OSF `osf.io/trbq5` | 394039715 | Aug 2024 | PDF: [`reports/grivtsova-stress-diagnostics/`](reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf) |
 | 5 | Forecasting via Banchenko-Technology | `10.33425/2690-8077.1119` | 381995064 | Jul 2024 | [`studies/global-forecasting-system`](studies/global-forecasting-system/) · PDF: [`reports/forecasting-banchenko-technology/`](reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf) |
-| 6 | Dream-synchronisation methodology | `10.33140/iimj.02.01.06` · OSF `osf.io/mgpxn` | 378492219 | Jan 2024 | PDF: [`reports/banchenko-dream-synchronization/`](reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf) |
-| 7 | Banchenko-Market funding (blockchain/NFT) | `10.55186/2413046X_2023_8_8_414` | 378492156 | Aug 2023 | рисунки: [`reports/banchenko-market-nft-funding/images/`](reports/banchenko-market-nft-funding/images/) (без PDF) |
-| 8 | Lucid dreaming induction (Banchenko Algorithm) | `10.15761/JBN.1000134` | 370913525 | Mar 2023 | ↔ `lucid-dreams-course` (не подключён) · PDF: [`reports/banchenko-lucid-dreaming-induction/`](reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf) |
+| 6 | Dream-synchronisation methodology | `10.33140/iimj.02.01.06` · OSF `osf.io/mgpxn` | 378492219 | Jan 2024 | study: [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (трек dream-synchronization) · PDF: [`reports/banchenko-dream-synchronization/`](reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf) |
+| 7 | Banchenko-Market funding (blockchain/NFT) | `10.55186/2413046X_2023_8_8_414` | 378492156 | Aug 2023 | study: [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (трек banchenko-market-economics, PDF всё ещё не сохранён) · рисунки: [`reports/banchenko-market-nft-funding/images/`](reports/banchenko-market-nft-funding/images/) |
+| 8 | Lucid dreaming induction (Banchenko Algorithm) | `10.15761/JBN.1000134` | 370913525 | Mar 2023 | study: [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (трек lucid-dreaming-induction) · ↔ `lucid-dreams-course` (не подключён) · PDF: [`reports/banchenko-lucid-dreaming-induction/`](reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf) |
 | 9 | Reincarnation as an Object of Interdisciplinary Research… | ASRP Science, `10.66082/asrp-2026-002` | — | 2026 | — |
 | 10 | Banchenko Business Model (NFT-funding) | OSF `osf.io/3k7tn` | — | Jun 2024 | — |
 

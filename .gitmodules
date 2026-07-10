@@ -33,3 +33,6 @@
 [submodule "studies/inspira-x"]
 	path = studies/inspira-x
 	url = ../Inspira-X_Study.git
+[submodule "studies/banchenko-dream-research"]
+	path = studies/banchenko-dream-research
+	url = ../Banchenko_Dream_Research_Study.git
