@@ -49,12 +49,13 @@ asrp.research-hub/
 │   └── banchenko-lucid-dreaming-induction/            (0.9 MB, курс lucid-dreams-course не подключён)
 │       ├── banchenko-lucid-dreaming-induction.pdf
 │       └── images/                                    # 2 рисунка из статьи, по одному на папку (image + metadata.yaml)
-└── studies/                        # ПОТОК 1 — 13 study-репо как git submodules
+└── studies/                        # ПОТОК 1 — 14 study-репо как git submodules
     ├── hyperbolic-agricultural/    → Hyperbolic_Field_Agricultural_Study
     ├── hyperbolic-blood-plasma/    → Hyperbolic_Field_BloodPlasma_Study        (948 MB, gitlink, update=none)
     ├── hyperbolic-saccharomyces/   → Hyperbolic_Field_SaccharomycesCerevisiae_Study (2.4 GB, gitlink, update=none)
     ├── hyperbolic-daat-crystal/    → Hyperbolic_Field_DAAT_Crystal_Study
     ├── hyperbolic-emitter-programs/→ Hyperbolic_Field_Emitter_Programs         (private)
+    ├── hyperbolic-platform/        → Hyperbolic_Field_Platform_Study            (private, flat + граф; теор-зонтик над семейством hyperbolic-*, НЕ дублирует реестр/данные под-study)
     ├── uap-reverse-engineering/    → UAP_Reverse_Engineering_Study
     ├── qtdsa/                      → ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
     ├── axionetic-art/              → Axionetic_Sensing_Reactions_Platform_in_Art
@@ -65,7 +66,7 @@ asrp.research-hub/
     └── asrp-drift/                 → ASRP_Drift_Study                           (private, flat + граф; центральная нейроинтеграция)
 ```
 
-Все 13 подключены (2026-07-09/10/11), относительные URL `../<repo>.git`. Два тяжёлых — через gitlink-технику
+Все 14 подключены (2026-07-09/10/11), относительные URL `../<repo>.git`. Два тяжёлых — через gitlink-технику
 (`git update-index --cacheinfo`, без клонирования байтов), байты не скачиваются ни при `git clone`,
 ни при `git submodule update` без явного `--init` конкретного пути.
 

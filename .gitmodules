@@ -39,3 +39,6 @@
 [submodule "studies/asrp-drift"]
 	path = studies/asrp-drift
 	url = ../ASRP_Drift_Study.git
+[submodule "studies/hyperbolic-platform"]
+	path = studies/hyperbolic-platform
+	url = ../Hyperbolic_Field_Platform_Study.git
