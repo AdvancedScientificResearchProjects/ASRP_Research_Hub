@@ -39,8 +39,11 @@ asrp.research-hub/
 │   ├── forecasting-banchenko-technology/              (2.9 MB, без своего study-репо)
 │   │   ├── forecasting-banchenko-technology.pdf
 │   │   └── images/                                    # 3 рисунка из статьи, по одному на папку (image + metadata.yaml)
-│   └── banchenko-dream-synchronization/               (0.9 MB, без своего study-репо)
-│       ├── banchenko-dream-synchronization.pdf
+│   ├── banchenko-dream-synchronization/               (0.9 MB, без своего study-репо)
+│   │   ├── banchenko-dream-synchronization.pdf
+│   │   └── images/                                    # 2 рисунка из статьи, по одному на папку (image + metadata.yaml)
+│   └── banchenko-lucid-dreaming-induction/            (0.8 MB, курс lucid-dreams-course не подключён)
+│       ├── banchenko-lucid-dreaming-induction.pdf
 │       └── images/                                    # 2 рисунка из статьи, по одному на папку (image + metadata.yaml)
 └── studies/                        # ПОТОК 1 — 8 study-репо как git submodules
     ├── hyperbolic-agricultural/    → Hyperbolic_Field_Agricultural_Study
@@ -78,7 +81,7 @@ asrp.research-hub/
 | 5 | Forecasting via Banchenko-Technology | `10.33425/2690-8077.1119` | 381995064 | Jul 2024 | PDF: [`reports/forecasting-banchenko-technology/`](reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf) |
 | 6 | Dream-synchronisation methodology | `10.33140/iimj.02.01.06` · OSF `osf.io/mgpxn` | 378492219 | Jan 2024 | PDF: [`reports/banchenko-dream-synchronization/`](reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf) |
 | 7 | Banchenko-Market funding (blockchain/NFT) | `10.55186/2413046X_2023_8_8_414` | 378492156 | Aug 2023 | — |
-| 8 | Lucid dreaming induction (Banchenko Algorithm) | `10.15761/JBN.1000134` | 370913525 | Mar 2023 | ↔ `lucid-dreams-course` |
+| 8 | Lucid dreaming induction (Banchenko Algorithm) | `10.15761/JBN.1000134` | 370913525 | Mar 2023 | ↔ `lucid-dreams-course` (не подключён) · PDF: [`reports/banchenko-lucid-dreaming-induction/`](reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf) |
 | 9 | Reincarnation as an Object of Interdisciplinary Research… | ASRP Science, `10.66082/asrp-2026-002` | — | 2026 | — |
 | 10 | Banchenko Business Model (NFT-funding) | OSF `osf.io/3k7tn` | — | Jun 2024 | — |
 
@@ -128,6 +131,28 @@ Olena Mutsalkhanova-Yushchenko, Ilya Blokhin, Lev Shishkin.
 - **Вывод:** синхронизация в бодрствовании влияет на содержание снов (мемы/tag-мемы), но не увеличивает
   частоту осознанных сновидений без дополнительных практик их индукции; вычислительная модель хорошо
   справляется с идентификацией объектов, но для эмоций/действий пока нужна ручная проверка.
+
+**Детали строки 8 (Lucid dreaming induction, Banchenko Algorithm):** «Research on methods of inducing
+lucid dreaming in the framework of "Banchenko Algorithm"» — Brain and Nerves (ISSN 2515-012X), Volume 8,
+pp. 1–8. Received 2023-03-10, accepted 2023-03-21, published 2023-03-24, DOI `10.15761/JBN.1000134`.
+Авторы: Denis Yurievich Banchenko (corresponding), Tatyana Viktorovna Burilova, L.V. Saveliev, Lev
+Konstantinovich Shishkin.
+
+- **Тема:** методологический алгоритм индукции осознанных сновидений (фаза REM), разрабатываемый
+  Денисом Банченко на протяжении 20 лет («Banchenko Algorithm»), в сочетании с методиками Льва Шишкина
+  для увеличения субъективной длительности и глубины осознанного сна. Определение осознанного сна — по
+  7 критериям Tholey/Klartraum, без ЭЭГ.
+- **Метод:** дневники сновидений участников на протяжении 2 месяцев, опросник психологического
+  благополучия PWB (34+16+18 вопросов), дыхательные практики, диета (без сахара, спирулина/хлорелла,
+  необработанный шоколад), red light-терапия эпифиза, синхронизация полушарий, техника «субъективной
+  минуты», счёт шагов вперёд/назад.
+- **Результаты:** метод эффективен независимо от географии, здоровья и исходной предрасположенности
+  участников к осознанным снам; 90% отметили улучшение качества сна и более яркие сновидения (10% —
+  рост тревожности из-за внешних факторов); состояния осознанного сна статистически значимо совпадают
+  с самооценкой PWB выше среднего.
+- **Иллюстрации:** Figure 1 (Passing testing to identify the state of participants), Figure 2 (Dynamics
+  of PWB questionnaire indicators) — сохранены в
+  [`reports/banchenko-lucid-dreaming-induction/images/`](reports/banchenko-lucid-dreaming-induction/images/).
 
 ## Глоссарий
 
