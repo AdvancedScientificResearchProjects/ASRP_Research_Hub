@@ -28,7 +28,8 @@ full-stack и embedded-системы, искусственный интелле
 asrp.research-hub/
 ├── README.md
 ├── reports/                         # исключение из правила "хаб не хранит PDF" — см. CLAUDE.md
-│   └── bci-systems-and-neural-interfaces-review.pdf   (8.9 MB, без своего study-репо)
+│   ├── bci-systems-and-neural-interfaces-review.pdf   (8.9 MB, без своего study-репо)
+│   └── gms-gfs-architectural-whitepaper.pdf           (0.7 MB, без своего study-репо)
 └── studies/                        # ПОТОК 1 — 8 study-репо как git submodules
     ├── hyperbolic-agricultural/    → Hyperbolic_Field_Agricultural_Study
     ├── hyperbolic-blood-plasma/    → Hyperbolic_Field_BloodPlasma_Study        (948 MB, gitlink, update=none)
@@ -60,7 +61,7 @@ asrp.research-hub/
 |---|---|---|---|---|---|
 | 1 | Clinical Validation of Inspira-X | ASRP Science, `10.66082/asrp-2026-001` | 404163473 | 2026 | ↔ `breathing-practices-course` |
 | 2 | BCI Systems & Neural Interfaces review | без DOI (Technical Report) | 396126506 | Oct 2025 | [`reports/bci-systems-and-neural-interfaces-review.pdf`](reports/bci-systems-and-neural-interfaces-review.pdf) |
-| 3 | GMS/GFS architectural whitepaper | `10.33140/JIBF.03.01.03` · OSF `osf.io/yq5wt` | 388438082 | Jan 2025 | ↔ `gfs-*` (код, вне памяти) |
+| 3 | GMS/GFS architectural whitepaper | `10.33140/JIBF.03.01.03` · OSF `osf.io/yq5wt` | 388438082 | Jan 2025 | ↔ `gfs-*` (код, вне памяти) · PDF: [`reports/gms-gfs-architectural-whitepaper.pdf`](reports/gms-gfs-architectural-whitepaper.pdf) |
 | 4 | Grivtsova stress diagnostics | `10.58372/2835-6276.1206` · OSF `osf.io/trbq5` | 394039715 | Aug 2024 | — |
 | 5 | Forecasting via Banchenko-Technology | `10.33425/2690-8077.1119` | 381995064 | Jul 2024 | — |
 | 6 | Dream-synchronisation methodology | OSF `osf.io/mgpxn` | 378492219 | Jan 2024 | — |

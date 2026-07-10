@@ -11,16 +11,16 @@ three parallel surfaces ("potoki"):
 2. **Поток 2** — ResearchGate profiles (Banchenko/Kapustin/Grivtsova) — manual snapshot only, RG blocks automated requests (403)
 3. **Поток 3** — articles published in the asrp.science journal (DOI prefix `10.66082`, ASRP is its own Crossref publisher)
 
-The hub does **not** store paper PDFs, full text, or duplicate a study's code. That content lives in
-the study's own repo (Поток 1) or in `Kapustin2000/publications` (Kapustin's personal author copy —
-a different repo, different convention, see its own CLAUDE.md). This hub only holds:
+By default the hub does **not** duplicate a study's code — that lives in the study's own repo (Поток 1).
+This hub holds:
 
 - `README.md` — the registry table + narrative sections (lab overview, glossary, open questions)
 - `studies/<slug>/` — git submodules pointing at `../<RepoName>.git` (relative URL, sibling repo on the same host/org)
-- `reports/` — **explicit exception**, user-requested. Standalone PDFs for works that have no dedicated
-  study repo (Поток 1 = `—`) and no DOI yet. Precedent: `reports/bci-systems-and-neural-interfaces-review.pdf`
-  (registry row 2). Don't add new files here speculatively — this is per-request, not a general pattern;
-  if a study later gets its own repo, prefer that (submodule) over dropping more PDFs here.
+- `reports/` — standalone PDFs for works that have **no dedicated study repo** (Поток 1 = `—` or a repo
+  that exists but isn't connected/is out of scope for this hub). Precedent: `reports/bci-systems-and-neural-interfaces-review.pdf`
+  (row 2) and `reports/gms-gfs-architectural-whitepaper.pdf` (row 3). This is the established place for a
+  work's own paper file when there's nowhere else in this hub for it to live — use it, don't invent a
+  different location or punt the file to an unrelated repo.
 
 **DOI is the primary key**, not RG ID — RG ID is reference-only since ResearchGate can't be queried automatically.
 
@@ -51,7 +51,7 @@ The registry table in `README.md` (`## Реестр публикаций`) has c
 `# | Canonical work | DOI / журнал | RG ID | Дата | Поток 1 (репо)`
 
 - **DOI**: verify it against the actual paper/journal page, not a citation aggregator's guess — this repo has a documented history of misattributed DOIs (see "Исправленные ошибки" note in the README). If two studies could plausibly share a similar DOI or title, double-check you're not duplicating or crossing wires with an existing row.
-- **RG ID**: only fill in if the user gives it to you or it's already documented elsewhere (e.g. in `Kapustin2000/publications`) — don't try to fetch it from ResearchGate (it 403s bots).
+- **RG ID**: only fill in if the user gives it to you or it's already documented elsewhere in this repo — don't try to fetch it from ResearchGate (it 403s bots).
 - **Поток 1 (репо)**: link to the `studies/<slug>` folder name if connected, or the target repo name with a note like "не подключён" if it exists but isn't a submodule yet, or `—` if there's no dedicated repo at all.
 - If the study has no DOI yet (e.g. a technical report), write `без DOI (<type>)` — see row 2 (BCI Systems review) as precedent.
 - Keep the row's `Дата` in the same granularity the source paper uses (year, or year-month if known).
