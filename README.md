@@ -28,13 +28,17 @@ full-stack и embedded-системы, искусственный интелле
 asrp.research-hub/
 ├── README.md
 ├── reports/                         # исключение из правила "хаб не хранит PDF" — см. CLAUDE.md
-│   ├── bci-systems-and-neural-interfaces-review.pdf   (8.9 MB, без своего study-репо)
+│   ├── bci-systems-and-neural-interfaces-review/      (8.9 MB, без своего study-репо)
+│   │   ├── bci-systems-and-neural-interfaces-review.pdf
+│   │   ├── metadata.yaml
+│   │   └── README.md
 │   ├── gms-gfs-architectural-whitepaper.pdf           (0.7 MB, без своего study-репо)
 │   ├── grivtsova-stress-diagnostics/                  (3.2 MB, без своего study-репо)
 │   │   ├── grivtsova-stress-diagnostics.pdf
 │   │   └── images/                                    # 4 рисунка из статьи, по одному на папку (image + metadata.yaml)
-│   ├── forecasting-banchenko-technology/              (без своего study-репо)
-│   │   └── forecasting-banchenko-technology.pdf
+│   ├── forecasting-banchenko-technology/              (2.9 MB, без своего study-репо)
+│   │   ├── forecasting-banchenko-technology.pdf
+│   │   └── images/                                    # 3 рисунка из статьи, по одному на папку (image + metadata.yaml)
 │   └── banchenko-dream-synchronization/               (0.9 MB, без своего study-репо)
 │       ├── banchenko-dream-synchronization.pdf
 │       └── images/                                    # 2 рисунка из статьи, по одному на папку (image + metadata.yaml)
@@ -68,7 +72,7 @@ asrp.research-hub/
 | # | Canonical work | DOI / журнал | RG ID | Дата | Поток 1 (репо) |
 |---|---|---|---|---|---|
 | 1 | Clinical Validation of Inspira-X | ASRP Science, `10.66082/asrp-2026-001` | 404163473 | 2026 | ↔ `breathing-practices-course` |
-| 2 | BCI Systems & Neural Interfaces review | без DOI (Technical Report) | 396126506 | Oct 2025 | [`reports/bci-systems-and-neural-interfaces-review.pdf`](reports/bci-systems-and-neural-interfaces-review.pdf) |
+| 2 | BCI Systems & Neural Interfaces review | без DOI (Technical Report) | 396126506 | Oct 2025 | PDF: [`reports/bci-systems-and-neural-interfaces-review/`](reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf) |
 | 3 | GMS/GFS architectural whitepaper | `10.33140/JIBF.03.01.03` · OSF `osf.io/yq5wt` | 388438082 | Jan 2025 | ↔ `gfs-*` (код, вне памяти) · PDF: [`reports/gms-gfs-architectural-whitepaper.pdf`](reports/gms-gfs-architectural-whitepaper.pdf) |
 | 4 | Grivtsova stress diagnostics | `10.58372/2835-6276.1206` · OSF `osf.io/trbq5` | 394039715 | Aug 2024 | PDF: [`reports/grivtsova-stress-diagnostics/`](reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf) |
 | 5 | Forecasting via Banchenko-Technology | `10.33425/2690-8077.1119` | 381995064 | Jul 2024 | PDF: [`reports/forecasting-banchenko-technology/`](reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf) |
@@ -88,6 +92,42 @@ DOI `10.33425/2690-8077.1119` принадлежит Forecasting-статье, �
 
 **RG-статистика (снапшот, Wayback, 2026-07-07):** Banchenko — 14 публ. · 3859 reads · 10 цит.;
 Kapustin — 12 публ. · 3321 reads · 6 цит.; Grivtsova — 6 публ. · 2297 reads.
+
+**Детали строки 5 (Forecasting via Banchenko-Technology):** «Forecasting Social, Geopolitical, and
+Economic Events Using the 'Banchenko-Technology'» — Japan Journal of Research, июль 2024, DOI
+`10.33425/2690-8077.1119`, 14 авторов (Denis Banchenko, Vlada Bilovodenko, Tatyana Burilova, Olena
+Mutsalkhanova-Yushchenko, Mykhailo Kapustin, Ivan Savelyev, Ilya Blokhin, Igor Nekhaev, Lev Shishkin,
+Vadim Kazakov, Tatiana Krestianinova, Anna Budanova, Irina Grivtsova, Irina Bukach).
+
+- **Тема:** взаимосвязь субъективного опыта осознанных сновидений и объективно наблюдаемых процессов,
+  зависящих от коллективного сознания/бессознательного; концепция структур, использующих такие феномены
+  для экономико-политических решений, управления инвестициями и социальных трансформаций.
+- **Кейс:** цифровая система прогнозирования рыночных трендов BlackRock — переоценённые компании,
+  риски, влияние политических проектов на финансовый мир, потенциальные зоны будущих финансовых кризисов.
+- **Иллюстрации:** Figure 1 (Distribution of Ordinary Dreams, окт–дек 2017), Figure 4 (Beacons of Time,
+  янв–окт 2019), Figure 11 (получение биоданных и прогнозирование событий с помощью ИИ) — сохранены в
+  [`reports/forecasting-banchenko-technology/images/`](reports/forecasting-banchenko-technology/images/).
+
+**Детали строки 6 (Dream-synchronisation methodology):** «The Application of the "Banchenko's Mnemonic
+Dream Synchronization Method" for the Joint Synchronization of Dream Elements (Including Lucid Dreams),
+within the Framework of "Blokhin's Dreaming Cell Concept," and the Analysis of the Obtained Results Using
+the "Kapustin's AI Dream Matching Model"» — International Internal Medicine Journal (Opast Group LLC,
+ISSN 2837-4835), Vol. 2, Issue 1, pp. 1–18. Submitted 2023-12-20, accepted 2024-01-09, published 2024-01-29.
+Авторы: Denis Banchenko (corresponding), Mykhailo Kapustin, Irina Bukach, Anna Budanova, Tatiana Burilova,
+Olena Mutsalkhanova-Yushchenko, Ilya Blokhin, Lev Shishkin.
+
+- **Дизайн:** 8 участников (2 муж./6 жен., 22–56 лет; Россия, Германия, Швейцария, Мексика, Великобритания,
+  Кипр) вели дневники сновидений 30 дней до синхронизации, затем 16 дней синхронного просмотра сериала
+  "The OA" с обсуждением в Telegram, затем 30 дней после начала синхронизации. Всего проанализировано
+  366 снов (5 мая – 30 июля 2023; синхронный просмотр 4–24 июня 2023).
+- **Метод анализа:** ИИ-модель Kapustin ("Arcanum12th" / Kapustin Markers Algorithm) с последующей ручной
+  верификацией специалистами.
+- **Результаты:** общее число снов выросло на 23% (164→202), число осознанных снов (LD) снизилось на 33%
+  (62→48), доля LD от общего числа снов упала на 37% (0.378→0.238); число снов с участием группы/её членов
+  выросло в 2.5 раза (21→55), доля сновидцев, видевших во сне всю группу, выросла с 1/6 до 8/30.
+- **Вывод:** синхронизация в бодрствовании влияет на содержание снов (мемы/tag-мемы), но не увеличивает
+  частоту осознанных сновидений без дополнительных практик их индукции; вычислительная модель хорошо
+  справляется с идентификацией объектов, но для эмоций/действий пока нужна ручная проверка.
 
 ## Глоссарий
 
