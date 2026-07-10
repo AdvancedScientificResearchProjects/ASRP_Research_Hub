@@ -17,6 +17,10 @@ a different repo, different convention, see its own CLAUDE.md). This hub only ho
 
 - `README.md` — the registry table + narrative sections (lab overview, glossary, open questions)
 - `studies/<slug>/` — git submodules pointing at `../<RepoName>.git` (relative URL, sibling repo on the same host/org)
+- `reports/` — **explicit exception**, user-requested. Standalone PDFs for works that have no dedicated
+  study repo (Поток 1 = `—`) and no DOI yet. Precedent: `reports/bci-systems-and-neural-interfaces-review.pdf`
+  (registry row 2). Don't add new files here speculatively — this is per-request, not a general pattern;
+  if a study later gets its own repo, prefer that (submodule) over dropping more PDFs here.
 
 **DOI is the primary key**, not RG ID — RG ID is reference-only since ResearchGate can't be queried automatically.
 
