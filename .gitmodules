@@ -27,3 +27,9 @@
 [submodule "studies/global-forecasting-system"]
 	path = studies/global-forecasting-system
 	url = ../Global_Forecasting_System_Study.git
+[submodule "studies/gms"]
+	path = studies/gms
+	url = ../Global_Mental_System_Study.git
+[submodule "studies/inspira-x"]
+	path = studies/inspira-x
+	url = ../Inspira-X_Study.git
