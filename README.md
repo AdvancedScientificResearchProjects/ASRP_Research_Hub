@@ -28,21 +28,25 @@ full-stack и embedded-системы, искусственный интелле
 asrp.research-hub/
 ├── README.md
 ├── reports/                         # исключение из правила "хаб не хранит PDF" — см. CLAUDE.md
-│   ├── bci-systems-and-neural-interfaces-review/      (8.9 MB, без своего study-репо)
+│   ├── bci-systems-and-neural-interfaces-review/      (8.5 MB, без своего study-репо)
 │   │   ├── bci-systems-and-neural-interfaces-review.pdf
 │   │   ├── metadata.yaml
 │   │   └── README.md
-│   ├── gms-gfs-architectural-whitepaper.pdf           (0.7 MB, без своего study-репо)
-│   ├── grivtsova-stress-diagnostics/                  (3.2 MB, без своего study-репо)
+│   ├── gms-gfs-architectural-whitepaper/              (0.9 MB, без своего study-репо)
+│   │   ├── gms-gfs-architectural-whitepaper.pdf
+│   │   └── images/                                    # 5 рисунков из статьи, по одному на папку (image + meta.yaml)
+│   ├── grivtsova-stress-diagnostics/                  (3.5 MB, без своего study-репо)
 │   │   ├── grivtsova-stress-diagnostics.pdf
 │   │   └── images/                                    # 4 рисунка из статьи, по одному на папку (image + metadata.yaml)
 │   ├── forecasting-banchenko-technology/              (2.9 MB, без своего study-репо)
 │   │   ├── forecasting-banchenko-technology.pdf
-│   │   └── images/                                    # 3 рисунка из статьи, по одному на папку (image + metadata.yaml)
-│   ├── banchenko-dream-synchronization/               (0.9 MB, без своего study-репо)
+│   │   └── images/                                    # 3 рисунка из статьи, по одному на папку (image + meta.yaml)
+│   ├── banchenko-dream-synchronization/               (2.4 MB, без своего study-репо)
 │   │   ├── banchenko-dream-synchronization.pdf
 │   │   └── images/                                    # 2 рисунка из статьи, по одному на папку (image + metadata.yaml)
-│   └── banchenko-lucid-dreaming-induction/            (0.8 MB, курс lucid-dreams-course не подключён)
+│   ├── banchenko-market-nft-funding/                  (0.1 MB, без своего study-репо, PDF пока не сохранён)
+│   │   └── images/                                    # 2 рисунка из статьи, по одному на папку (image + metadata.yaml)
+│   └── banchenko-lucid-dreaming-induction/            (0.9 MB, курс lucid-dreams-course не подключён)
 │       ├── banchenko-lucid-dreaming-induction.pdf
 │       └── images/                                    # 2 рисунка из статьи, по одному на папку (image + metadata.yaml)
 └── studies/                        # ПОТОК 1 — 8 study-репо как git submodules
@@ -76,7 +80,7 @@ asrp.research-hub/
 |---|---|---|---|---|---|
 | 1 | Clinical Validation of Inspira-X | ASRP Science, `10.66082/asrp-2026-001` | 404163473 | 2026 | ↔ `breathing-practices-course` |
 | 2 | BCI Systems & Neural Interfaces review | без DOI (Technical Report) | 396126506 | Oct 2025 | PDF: [`reports/bci-systems-and-neural-interfaces-review/`](reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf) |
-| 3 | GMS/GFS architectural whitepaper | `10.33140/JIBF.03.01.03` · OSF `osf.io/yq5wt` | 388438082 | Jan 2025 | ↔ `gfs-*` (код, вне памяти) · PDF: [`reports/gms-gfs-architectural-whitepaper.pdf`](reports/gms-gfs-architectural-whitepaper.pdf) |
+| 3 | GMS/GFS architectural whitepaper | `10.33140/JIBF.03.01.03` · OSF `osf.io/yq5wt` | 388438082 | Jan 2025 | ↔ `gfs-*` (код, вне памяти) · PDF: [`reports/gms-gfs-architectural-whitepaper/`](reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf) |
 | 4 | Grivtsova stress diagnostics | `10.58372/2835-6276.1206` · OSF `osf.io/trbq5` | 394039715 | Aug 2024 | PDF: [`reports/grivtsova-stress-diagnostics/`](reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf) |
 | 5 | Forecasting via Banchenko-Technology | `10.33425/2690-8077.1119` | 381995064 | Jul 2024 | PDF: [`reports/forecasting-banchenko-technology/`](reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf) |
 | 6 | Dream-synchronisation methodology | `10.33140/iimj.02.01.06` · OSF `osf.io/mgpxn` | 378492219 | Jan 2024 | PDF: [`reports/banchenko-dream-synchronization/`](reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf) |
