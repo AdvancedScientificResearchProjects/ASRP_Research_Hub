@@ -80,7 +80,7 @@ asrp.research-hub/
 | 4 | Grivtsova stress diagnostics | `10.58372/2835-6276.1206` · OSF `osf.io/trbq5` | 394039715 | Aug 2024 | PDF: [`reports/grivtsova-stress-diagnostics/`](reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf) |
 | 5 | Forecasting via Banchenko-Technology | `10.33425/2690-8077.1119` | 381995064 | Jul 2024 | PDF: [`reports/forecasting-banchenko-technology/`](reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf) |
 | 6 | Dream-synchronisation methodology | `10.33140/iimj.02.01.06` · OSF `osf.io/mgpxn` | 378492219 | Jan 2024 | PDF: [`reports/banchenko-dream-synchronization/`](reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf) |
-| 7 | Banchenko-Market funding (blockchain/NFT) | `10.55186/2413046X_2023_8_8_414` | 378492156 | Aug 2023 | — |
+| 7 | Banchenko-Market funding (blockchain/NFT) | `10.55186/2413046X_2023_8_8_414` | 378492156 | Aug 2023 | рисунки: [`reports/banchenko-market-nft-funding/images/`](reports/banchenko-market-nft-funding/images/) (без PDF) |
 | 8 | Lucid dreaming induction (Banchenko Algorithm) | `10.15761/JBN.1000134` | 370913525 | Mar 2023 | ↔ `lucid-dreams-course` (не подключён) · PDF: [`reports/banchenko-lucid-dreaming-induction/`](reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf) |
 | 9 | Reincarnation as an Object of Interdisciplinary Research… | ASRP Science, `10.66082/asrp-2026-002` | — | 2026 | — |
 | 10 | Banchenko Business Model (NFT-funding) | OSF `osf.io/3k7tn` | — | Jun 2024 | — |
@@ -131,6 +131,30 @@ Olena Mutsalkhanova-Yushchenko, Ilya Blokhin, Lev Shishkin.
 - **Вывод:** синхронизация в бодрствовании влияет на содержание снов (мемы/tag-мемы), но не увеличивает
   частоту осознанных сновидений без дополнительных практик их индукции; вычислительная модель хорошо
   справляется с идентификацией объектов, но для эмоций/действий пока нужна ручная проверка.
+
+**Детали строки 7 (Banchenko-Market funding, blockchain/NFT):** «Funding for fundamental science research
+based on blockchain technologies: "Banchenko market" (lucid dreams and other transcendental states of
+consciousness market)» — Moscow Economic Journal, 8(8):599-620, август 2023, DOI
+`10.55186/2413046X_2023_8_8_414`. Авторы: Denis Banchenko, Igor Nikolaevich Siberia Nekhaev, Olena
+Mutsalkhanova-Yushchenko, Tatyana Viktorovna Burilova, Lev Konstantinovich Shishkin, Prokofieva Olga
+Viktorovna.
+
+- **Тема:** бизнес-модель финансирования фундаментальных научных исследований через NFT, криптовалюты и
+  блокчейн-технологии, на примере создания «Banchenko Market» (рынка осознанных сновидений и других
+  трансцендентальных состояний сознания).
+- **Контекст:** рост научного интереса к осознанным сновидениям (+5,6% в год, по данным Daniele Pepe,
+  KU Leuven); приток крупных инвесторов в исследования lucid dreaming. Кейс-пример — совместное
+  исследование Research Institute of Sleep and Dreams (Москва) и Д.Ю. Банченко по техникам индукции
+  осознанных сновидений (частично профинансировано через NFT).
+- **Модель:** выделены 4 бизнес-модели NFT — (1) NFT-creator, (2) NFT-маркетплейс с авторскими токенами,
+  (3) компания с proprietary NFT (fan tokens), (4) компьютерная игра с продажей NFT. В статье используется
+  модель (2) — финансирование через продажу авторских NFT-токенов.
+- **Поток 1:** нет отдельного репозитория/кода для этой работы — Поток 1 остаётся `—` до появления
+  профильного репо (см. также строку 10 — родственная OSF-работа `osf.io/3k7tn` про Banchenko Business
+  Model NFT-funding).
+- **Иллюстрации:** Figure 1 (Value chain of NFT creation), Figure 2 (NFT business model) — сохранены в
+  [`reports/banchenko-market-nft-funding/images/`](reports/banchenko-market-nft-funding/images/); PDF
+  статьи пока не сохранён в этом репозитории.
 
 **Детали строки 8 (Lucid dreaming induction, Banchenko Algorithm):** «Research on methods of inducing
 lucid dreaming in the framework of "Banchenko Algorithm"» — Brain and Nerves (ISSN 2515-012X), Volume 8,
