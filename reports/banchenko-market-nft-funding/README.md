@@ -1,28 +1,49 @@
-# Banchenko-Market funding (blockchain/NFT)
+# Banchenko-Market funding (blockchain/NFT) / Финансирование Banchenko-Market (blockchain/NFT)
 
-«Funding for fundamental science research based on blockchain technologies: "Banchenko market" (lucid
-dreams and other transcendental states of consciousness market)» — Moscow Economic Journal, 8(8):599-620,
-август 2023. DOI `10.55186/2413046X_2023_8_8_414`.
+> «Funding for fundamental science research based on blockchain technologies: "Banchenko market"
+> (lucid dreams and other transcendental states of consciousness market)» — Moscow Economic Journal,
+> 8(8):599-620, August 2023 / август 2023. DOI `10.55186/2413046X_2023_8_8_414`.
 
-Авторы: Denis Banchenko, Igor Nikolaevich Siberia Nekhaev, Olena Mutsalkhanova-Yushchenko, Tatyana
-Viktorovna Burilova, Lev Konstantinovich Shishkin, Prokofieva Olga Viktorovna.
+- **Authors / Авторы:** Denis Banchenko, Igor Nikolaevich Siberia Nekhaev, Olena
+  Mutsalkhanova-Yushchenko, Tatyana Viktorovna Burilova, Lev Konstantinovich Shishkin, Prokofieva
+  Olga Viktorovna.
 
-PDF статьи пока не сохранён в этом репозитории — здесь хранятся только рисунки (см.
+**EN:** The paper's PDF is **not yet stored** in this repository — only its figures are kept here
+(see `metadata.yaml` → `file: null`). Stream 1 for this row is `—` (no dedicated repository/code).
+**RU:** PDF статьи **пока не сохранён** в этом репозитории — здесь хранятся только рисунки (см.
 `metadata.yaml` → `file: null`). Поток 1 для этой строки — `—` (нет отдельного репозитория/кода).
 
-- **Метаданные:** [`metadata.yaml`](metadata.yaml)
-- **Рисунки:** [`images/`](images/) — fig-01 (value chain создания NFT), fig-02 (NFT business model)
-- **Строка в реестре:** `README.md` → «Реестр публикаций», строка 7
+- **Metadata / Метаданные:** [`metadata.yaml`](metadata.yaml)
+- **Figures / Рисунки:** [`images/`](images/) — fig-01 (NFT value chain / цепочка создания стоимости NFT), fig-02 (NFT business model / бизнес-модель NFT)
+- **Registry row / Строка в реестре:** root `README.md` → "Research Registry — Publications & Reports", row 6 / корневой `README.md` → «Реестр публикаций и отчётов», строка 6
 
-## Кратко о работе
+## In brief / Кратко о работе
 
-- **Тема:** бизнес-модель финансирования фундаментальных научных исследований через NFT, криптовалюты и
-  блокчейн-технологии, на примере создания «Banchenko Market» (рынка осознанных сновидений и других
-  трансцендентальных состояний сознания).
-- **Контекст:** рост научного интереса к осознанным сновидениям (+5,6% в год, по данным Daniele Pepe,
-  KU Leuven); приток крупных инвесторов в исследования lucid dreaming. Кейс-пример — совместное
-  исследование Research Institute of Sleep and Dreams (Москва) и Д.Ю. Банченко по техникам индукции
-  осознанных сновидений (частично профинансировано через NFT).
-- **Модель:** выделены 4 бизнес-модели NFT — (1) NFT-creator, (2) NFT-маркетплейс с авторскими токенами,
-  (3) компания с proprietary NFT (fan tokens), (4) компьютерная игра с продажей NFT. В статье используется
-  модель (2) — финансирование через продажу авторских NFT-токенов.
+**EN:**
+- **Topic:** a business model for funding fundamental scientific research through NFT, cryptocurrencies
+  and blockchain, exemplified by the creation of "Banchenko Market" (a market of lucid dreams and other
+  transcendental states of consciousness).
+- **Context:** growth of scientific interest in lucid dreaming (+5.6%/year, per Daniele Pepe, KU
+  Leuven); inflow of large investors into lucid-dreaming research. A case example is joint work by the
+  Research Institute of Sleep and Dreams (Moscow) and D.Yu. Banchenko on lucid-dream induction
+  techniques (partly NFT-funded).
+- **Model:** four NFT business models are distinguished — (1) NFT-creator, (2) NFT marketplace with
+  author tokens, (3) a company with proprietary NFTs (fan tokens), (4) a computer game selling NFTs.
+  The paper uses model (2) — funding via the sale of author NFT tokens.
+
+**RU:**
+- **Тема:** бизнес-модель финансирования фундаментальных научных исследований через NFT,
+  криптовалюты и блокчейн-технологии, на примере создания «Banchenko Market» (рынка осознанных
+  сновидений и других трансцендентальных состояний сознания).
+- **Контекст:** рост научного интереса к осознанным сновидениям (+5,6% в год, по данным Daniele
+  Pepe, KU Leuven); приток крупных инвесторов в исследования lucid dreaming. Кейс-пример —
+  совместное исследование Research Institute of Sleep and Dreams (Москва) и Д.Ю. Банченко по
+  техникам индукции осознанных сновидений (частично профинансировано через NFT).
+- **Модель:** выделены 4 бизнес-модели NFT — (1) NFT-creator, (2) NFT-маркетплейс с авторскими
+  токенами, (3) компания с proprietary NFT (fan tokens), (4) компьютерная игра с продажей NFT. В
+  статье используется модель (2) — финансирование через продажу авторских NFT-токенов.
+
+> ⚠ **Claim caveat / Оговорка к утверждениям (spec B2):** The "Banchenko-Market" is a **proposed**
+> business model described in the cited paper — **founder-disclosed, not a deployed marketplace or a
+> financial product.** / «Banchenko-Market» — **предлагаемая** бизнес-модель, описанная в цитируемой
+> статье; **озвучена основателем, не является развёрнутым рынком или финансовым продуктом.**
