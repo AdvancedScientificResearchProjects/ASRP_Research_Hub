@@ -175,12 +175,13 @@ have **no dedicated study repo** — the established exception to "the hub store
 | 1 | Clinical Validation of Inspira-X / Клиническая валидация Inspira-X | ASRP Science, `10.66082/asrp-2026-001` ⚠ | — | 2026 | ↔ `studies/inspira-x` (private) |
 | 2 | BCI Systems & Neural Interfaces — Technological Review / Обзор BCI и нейроинтерфейсов | без DOI (Technical Report) / no DOI | 396126506 | 2025-10 | [`studies/asrp-drift`](studies/asrp-drift) (private) · PDF: [`reports/bci-systems-and-neural-interfaces-review/`](reports/bci-systems-and-neural-interfaces-review/) |
 | 3 | GMS/GFS architectural whitepaper / Архитектурный_whitepaper GMS/GFS | `10.33140/JIBF.03.01.03` · OSF `osf.io/yq5wt` ⚠ | 388438082 | 2025-01 | [`studies/global-forecasting-system`](studies/global-forecasting-system/) (private) + [`studies/gms`](studies/gms/) (private) · PDF: [`reports/gms-gfs-architectural-whitepaper/`](reports/gms-gfs-architectural-whitepaper/) |
-| 4 | Forecasting via Banchenko-Technology / Прогнозирование по «Banchenko-Technology» | `10.33425/2690-8077.1119` ⚠ | 381995064 | 2024-07 | [`studies/global-forecasting-system`](studies/global-forecasting-system/) (private) · PDF: [`reports/forecasting-banchenko-technology/`](reports/forecasting-banchenko-technology/) |
-| 5 | Dream-synchronisation methodology / Методология синхронизации сновидений | `10.33140/iimj.02.01.06` · OSF `osf.io/mgpxn` | 378492219 | 2024-01 | [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (private) · PDF: [`reports/banchenko-dream-synchronization/`](reports/banchenko-dream-synchronization/) |
-| 6 | Banchenko-Market funding (blockchain/NFT) / Финансирование через NFT | `10.55186/2413046X_2023_8_8_414` ⚠ | 378492156 | 2023-08 | [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (private) · images: [`reports/banchenko-market-nft-funding/`](reports/banchenko-market-nft-funding/) (PDF not stored) |
-| 7 | Lucid dreaming induction (Banchenko Algorithm) / Индукция осознанных сновидений | `10.15761/JBN.1000134` | 370913525 | 2023-03 | [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (private) · PDF: [`reports/banchenko-lucid-dreaming-induction/`](reports/banchenko-lucid-dreaming-induction/) |
-| 8 | Reincarnation as an Object of Interdisciplinary Research / Реинкарнация | ASRP Science, `10.66082/asrp-2026-002` ⚠ | — | 2026 | — |
-| 9 | Banchenko Business Model (NFT-funding) / Бизнес-модель (NFT) | OSF `osf.io/3k7tn` | — | 2024-06 | — |
+| 4 | Grivtsova stress diagnostics / Диагностика стресса по методу Гривцовой | `10.58372/2835-6276.1206` · OSF `osf.io/trbq5` ⚠ | 394039715 | 2024-08 | PDF: [`reports/grivtsova-stress-diagnostics/`](reports/grivtsova-stress-diagnostics/) |
+| 5 | Forecasting via Banchenko-Technology / Прогнозирование по «Banchenko-Technology» | `10.33425/2690-8077.1119` ⚠ | 381995064 | 2024-07 | [`studies/global-forecasting-system`](studies/global-forecasting-system/) (private) · PDF: [`reports/forecasting-banchenko-technology/`](reports/forecasting-banchenko-technology/) |
+| 6 | Dream-synchronisation methodology / Методология синхронизации сновидений | `10.33140/iimj.02.01.06` · OSF `osf.io/mgpxn` | 378492219 | 2024-01 | [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (private) · PDF: [`reports/banchenko-dream-synchronization/`](reports/banchenko-dream-synchronization/) |
+| 7 | Banchenko-Market funding (blockchain/NFT) / Финансирование через NFT | `10.55186/2413046X_2023_8_8_414` ⚠ | 378492156 | 2023-08 | [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (private) · images: [`reports/banchenko-market-nft-funding/`](reports/banchenko-market-nft-funding/) (PDF not stored) |
+| 8 | Lucid dreaming induction (Banchenko Algorithm) / Индукция осознанных сновидений | `10.15761/JBN.1000134` | 370913525 | 2023-03 | [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (private) · PDF: [`reports/banchenko-lucid-dreaming-induction/`](reports/banchenko-lucid-dreaming-induction/) |
+| 9 | Reincarnation as an Object of Interdisciplinary Research / Реинкарнация | ASRP Science, `10.66082/asrp-2026-002` ⚠ | — | 2026 | — |
+| 10 | Banchenko Business Model (NFT-funding) / Бизнес-модель (NFT) | OSF `osf.io/3k7tn` | — | 2024-06 | — |
 
 > **⚠ Caveats / Оговорки (spec B2 — label, don't assert):**
 > **EN:** Rows marked ⚠ are flagged: rows 1, 8 are published via **ASRP's own Crossref imprint** (`10.66082`) — a founder-affiliated publisher, **not independent validation**; row 1's study repo is private. Rows 3, 4, 6 describe **proposed/conceptual** systems (GMS/GFS architecture, the BlackRock-attributed forecasting system, the NFT "Banchenko-Market") — they are as presented in the cited papers and are **not deployed or revenue-generating**. RG IDs are unverified reference. Two further studies are pre-registered but not yet built: Hyperbolic Field Plants Study and Hyperbolic Field Fish Caviar Study (OSF pre-registration declared for 2026-04-22).
@@ -219,7 +220,7 @@ Grivtsova — 6 публ. · 2297 reads.
 **EN:** Lucid-dream induction, mnemonic dream synchronisation, and the economics of transcendental-state markets — the empirical foundation beneath GFS/GMS.
 **RU:** Индукция осознанных сновидений, мнемоническая синхронизация сновидений и экономика рынков трансцендентальных состояний — эмпирический фундамент под GFS/GMS.
 - [`studies/banchenko-dream-research`](studies/banchenko-dream-research) — **Private — not yet published / Приватное**
-- Reports: [`banchenko-dream-synchronization`](reports/banchenko-dream-synchronization/), [`banchenko-lucid-dreaming-induction`](reports/banchenko-lucid-dreaming-induction/), [`banchenko-market-nft-funding`](reports/banchenko-market-nft-funding/)
+- Reports: [`banchenko-dream-synchronization`](reports/banchenko-dream-synchronization/), [`banchenko-lucid-dreaming-induction`](reports/banchenko-lucid-dreaming-induction/), [`banchenko-market-nft-funding`](reports/banchenko-market-nft-funding/), [`grivtsova-stress-diagnostics`](reports/grivtsova-stress-diagnostics/)
 
 ### GMS / GFS / GMS / ГСП
 **EN:** Global Mental System and Global Forecasting System — a proposed architecture for "right-brain technologies" built on biological consciousness carriers, AI, quantum computing and blockchain (see the ⚠ caveat above: conceptual, not deployed).
@@ -312,7 +313,8 @@ asrp.research-hub/
     ├── forecasting-banchenko-technology/           (2.7 MB, PDF + 3 figures)
     ├── banchenko-dream-synchronization/            (0.9 MB, PDF + 2 figures)
     ├── banchenko-market-nft-funding/               (figures only, PDF not stored)
-    └── banchenko-lucid-dreaming-induction/         (0.8 MB, PDF + 2 figures)
+    ├── banchenko-lucid-dreaming-induction/         (0.8 MB, PDF + 2 figures)
+    └── grivtsova-stress-diagnostics/               (3.0 MB, PDF + 4 figures, CC BY 4.0 — see report README)
 ```
 
 **EN:** All 14 submodules use relative URLs `../<repo>.git`. The two heavy studies are registered

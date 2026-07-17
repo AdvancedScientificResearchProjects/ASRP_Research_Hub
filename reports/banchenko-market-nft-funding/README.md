@@ -15,7 +15,7 @@
 
 - **Metadata / Метаданные:** [`metadata.yaml`](metadata.yaml)
 - **Figures / Рисунки:** [`images/`](images/) — fig-01 (NFT value chain / цепочка создания стоимости NFT), fig-02 (NFT business model / бизнес-модель NFT)
-- **Registry row / Строка в реестре:** root `README.md` → "Research Registry — Publications & Reports", row 6 / корневой `README.md` → «Реестр публикаций и отчётов», строка 6
+- **Registry row / Строка в реестре:** root `README.md` → "Research Registry — Publications & Reports", row 7 / корневой `README.md` → «Реестр публикаций и отчётов», строка 7
 
 ## In brief / Кратко о работе
 
