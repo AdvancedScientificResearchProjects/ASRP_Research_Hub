@@ -1,0 +1,229 @@
+# metadata.yaml — asrp.research-hub
+# Machine-readable source of truth / Машиночитаемый источник истины.
+# Keep in sync with README.md. DOI is the PRIMARY key; RG ID is reference-only
+# (ResearchGate blocks automated verification — HTTP 403).
+# Видимость (visibility) управляется владельцем репозитория и не выводится из этого файла.
+
+hub:
+  name: asrp.research-hub
+  title_en: ASRP Research Hub
+  title_ru: Научный хаб ASRP
+  type: registry-hub           # navigation index, not a content store / навигационный индекс, не хранилище
+  status: Active               # hub maintenance status; stream statuses are per-stream below
+  version: 1.0
+  organization: Advanced Scientific Research Projects (ASRP)
+  website: https://asrp.tech
+  email: info@asrp.tech
+  description_en: >
+    A registry hub that cross-references the same body of ASRP scientific work across three
+    parallel surfaces ("streams"): (1) GitHub study repositories, (2) ResearchGate profiles,
+    (3) the peer-reviewed asrp.science journal. The hub is a navigation index — it does NOT
+    duplicate study code, which lives in each study's own repository.
+  description_ru: >
+    Хаб-реестр, сшивающий одну и ту же совокупность научных работ ASRP на трёх параллельных
+    поверхностях («потоках»): (1) GitHub-исследования, (2) профили ResearchGate,
+    (3) рецензируемый журнал asrp.science. Хаб — навигационный индекс; он НЕ дублирует код
+    исследований, тот живёт в репозиториях самих исследований.
+
+# Streams / Потоки — three independent surfaces for the same body of work.
+streams:
+  stream_1_study_repos:
+    name_en: Stream 1 — GitHub study repositories
+    name_ru: Поток 1 — GitHub-исследования
+    status: Active              # material present and navigable
+    note_en: 14 study repositories connected as git submodules under studies/. Two heavy ones (blood-plasma 948 MB, saccharomyces 2.4 GB) are gitlink-only (no bytes cloned).
+    note_ru: 14 репозиториев-исследований подключены как git-субмодули в studies/. Два тяжёлых (blood-plasma 948 МБ, saccharomyces 2.4 ГБ) подключены gitlink-указателем (байты не клонируются).
+  stream_2_researchgate:
+    name_en: Stream 2 — ResearchGate profiles
+    name_ru: Поток 2 — профили ResearchGate
+    status: Planned             # reserved, not yet built
+    note_en: Not implemented. ResearchGate blocks automated requests (HTTP 403); snapshots are manual, by the owner. RG ID is reference-only.
+    note_ru: Не реализовано. ResearchGate блокирует автоматические запросы (HTTP 403); снапшоты ручные, от владельца. RG ID — только справочно.
+  stream_3_journal:
+    name_en: Stream 3 — asrp.science journal
+    name_ru: Поток 3 — журнал asrp.science
+    status: Planned             # reserved, not yet built
+    note_en: Not implemented. The asrp.science documents database is still a stub. ASRP is its own Crossref publisher, DOI prefix 10.66082 ("ASRP Science").
+    note_ru: Не реализовано. База документов asrp.science — пока заглушка. ASRP — собственный Crossref-издатель, DOI-префикс 10.66082 («ASRP Science»).
+
+# Stream 1 — study submodules under studies/. Visibility is the REAL, current GitHub
+# visibility of each study repo (verified 2026-07-17) — private entries are NOT yet published.
+# Поток 1 — исследования в studies/. Видимость — реальная текущая видимость репозитория
+# на GitHub (проверено 2026-07-17); приватные ещё не опубликованы.
+studies:
+  - slug: hyperbolic-agricultural
+    repo: Hyperbolic_Field_Agricultural_Study
+    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study
+    visibility: public
+    status: Available
+    family: Hyperbolic Field
+  - slug: hyperbolic-blood-plasma
+    repo: Hyperbolic_Field_BloodPlasma_Study
+    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study
+    visibility: public
+    status: Available
+    family: Hyperbolic Field
+    note: gitlink-only, ~948 MB, update=none (bytes not cloned)
+  - slug: hyperbolic-saccharomyces
+    repo: Hyperbolic_Field_SaccharomycesCerevisiae_Study
+    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study
+    visibility: public
+    status: Available
+    family: Hyperbolic Field
+    note: gitlink-only, ~2.4 GB, update=none (bytes not cloned)
+  - slug: hyperbolic-daat-crystal
+    repo: Hyperbolic_Field_DAAT_Crystal_Study
+    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study
+    visibility: public
+    status: Available
+    family: Hyperbolic Field
+  - slug: uap-reverse-engineering
+    repo: UAP_Reverse_Engineering_Study
+    url: https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study
+    visibility: public
+    status: Available
+    family: UAP / Cybernetics
+  - slug: qtdsa
+    repo: ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
+    url: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
+    visibility: public
+    status: Available
+    family: Quantum / Sensors
+  - slug: axionetic-art
+    repo: Axionetic_Sensing_Reactions_Platform_in_Art
+    url: https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art
+    visibility: public
+    status: Available
+    family: Art & Consciousness
+    patent: KZ 2025/0592.1 + PCT
+  - slug: hyperbolic-emitter-programs
+    repo: Hyperbolic_Field_Emitter_Programs
+    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs
+    visibility: private   # not yet published / ещё не опубликован
+    status: Planned
+    family: Hyperbolic Field
+  - slug: hyperbolic-platform
+    repo: Hyperbolic_Field_Platform_Study
+    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Platform_Study
+    visibility: private   # not yet published / ещё не опубликован
+    status: Planned
+    family: Hyperbolic Field
+    note: theoretical umbrella over the hyperbolic-* family; does not duplicate sub-study data
+  - slug: global-forecasting-system
+    repo: Global_Forecasting_System_Study
+    url: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study
+    visibility: private   # not yet published / ещё не опубликован
+    status: Planned
+    family: GMS / GFS
+    patent: KZ 2025/1096.1
+  - slug: gms
+    repo: Global_Mental_System_Study
+    url: https://github.com/AdvancedScientificResearchProjects/Global_Mental_System_Study
+    visibility: private   # not yet published / ещё не опубликован
+    status: Planned
+    family: GMS / GFS
+  - slug: inspira-x
+    repo: Inspira-X_Study
+    url: https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study
+    visibility: private   # not yet published / ещё не опубликован
+    status: Planned
+    family: Respiratory / Clinical
+    patent: KZ 2025/0914.1
+  - slug: banchenko-dream-research
+    repo: Banchenko_Dream_Research_Study
+    url: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study
+    visibility: private   # not yet published / ещё не опубликован
+    status: Planned
+    family: Dream research (foundation of GFS/GMS)
+  - slug: asrp-drift
+    repo: ASRP_Drift_Study
+    url: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study
+    visibility: private   # not yet published / ещё не опубликован
+    status: Planned
+    family: Neurointegration core
+    patent: KZ 413554
+
+# Standalone reports under reports/ — PDFs for works that have NO dedicated study repo
+# (Stream 1 = —). These are the established exception to "the hub stores no PDF".
+reports:
+  - slug: bci-systems-and-neural-interfaces-review
+    file: bci-systems-and-neural-interfaces-review.pdf
+    doi: null
+    type: technical-report
+    date: 2025-10
+  - slug: grivtsova-stress-diagnostics
+    file: grivtsova-stress-diagnostics.pdf
+    doi: 10.58372/2835-6276.1206
+    osf: osf.io/trbq5
+    rg_id: 394039715
+    date: 2024-08
+    license: CC BY 4.0
+    caveat: >-
+      Peer-reviewed, CC BY 4.0-licensed paper; Grivtsova is a named co-author. EEG/stress figures
+      are already public via the cited DOI, not internal data. Clinical findings as reported in
+      the paper, not independently re-verified by ASRP.
+  - slug: gms-gfs-architectural-whitepaper
+    file: gms-gfs-architectural-whitepaper.pdf
+    doi: 10.33140/JIBF.03.01.03
+    osf: osf.io/yq5wt
+    rg_id: 388438082
+    date: 2025-01
+    caveat: Proposed/conceptual architecture (founder-disclosed), not deployed.
+  - slug: forecasting-banchenko-technology
+    file: forecasting-banchenko-technology.pdf
+    doi: 10.33425/2690-8077.1119
+    rg_id: 381995064
+    date: 2024-07
+    caveat: BlackRock attribution is as presented in the cited paper; not independently verified.
+  - slug: banchenko-dream-synchronization
+    file: banchenko-dream-synchronization.pdf
+    doi: 10.33140/iimj.02.01.06
+    osf: osf.io/mgpxn
+    rg_id: 378492219
+    date: 2024-01
+  - slug: banchenko-market-nft-funding
+    file: null
+    doi: 10.55186/2413046X_2023_8_8_414
+    rg_id: 378492156
+    date: 2023-08
+    caveat: Proposed NFT-funding business model; PDF not yet stored in this repo.
+  - slug: banchenko-lucid-dreaming-induction
+    file: banchenko-lucid-dreaming-induction.pdf
+    doi: 10.15761/JBN.1000134
+    rg_id: 370913525
+    date: 2023-03
+
+# ASRP Science (self-published) — listed, founder-affiliated publisher; not independent validation.
+asrp_science_papers:
+  - title: Clinical Validation of Inspira-X
+    doi: 10.66082/asrp-2026-001
+    year: 2026
+    caveat: Self-published via ASRP's own Crossref imprint; Inspira-X study repo is private.
+  - title: Reincarnation as an Object of Interdisciplinary Research
+    doi: 10.66082/asrp-2026-002
+    year: 2026
+    caveat: Self-published via ASRP's own Crossref imprint.
+
+# Patents grounding studies in this hub. Application numbers are provisional/pending
+# unless shown as a granted serial; status should be confirmed in the linked Kazpatent repo.
+patents:
+  - name: ASRP.drift (Advanced Synchro-Resonance Platform)
+    application: KZ 413554
+    url: https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent
+    grounds: asrp-drift study
+  - name: GFS (Global Forecasting System)
+    application: KZ 2025/1096.1
+    url: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent
+    grounds: global-forecasting-system study
+  - name: ASRP.art (Axionetic Sensing Reactions Platform in Art)
+    application: KZ 2025/0592.1 + PCT
+    url: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent
+    grounds: axionetic-art study
+  - name: Inspira-X (Respiratory Analysis)
+    application: KZ 2025/0914.1
+    url: https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent
+    grounds: inspira-x study
+  - name: Biophotonic Neurodiagnostic System
+    application: KZ 2025/1097.1
+    url: https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent
+    grounds: BCI / neural-interface and EEG diagnostics line

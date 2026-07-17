@@ -1,36 +1,62 @@
-# Lucid dreaming induction (Banchenko Algorithm)
+# Lucid dreaming induction (Banchenko Algorithm) / Индукция осознанных сновидений (алгоритм Банченко)
 
-«Research on methods of inducing lucid dreaming in the framework of "Banchenko Algorithm"» —
-Brain and Nerves (ISSN 2515-012X), Volume 8, pp. 1–8. Received 2023-03-10, accepted 2023-03-21,
-published 2023-03-24. DOI `10.15761/JBN.1000134`.
+> «Research on methods of inducing lucid dreaming in the framework of "Banchenko Algorithm"» —
+> Brain and Nerves (ISSN 2515-012X), Volume 8, pp. 1–8. Received 2023-03-10, accepted 2023-03-21,
+> published 2023-03-24. DOI `10.15761/JBN.1000134`.
 
-Corresponding author: Denis Yurievich Banchenko. Соавторы: Tatyana Viktorovna Burilova, L.V. Saveliev,
-Lev Konstantinovich Shishkin.
+- **Corresponding author / Автор для связи:** Denis Yurievich Banchenko. **Co-authors / Соавторы:**
+  Tatyana Viktorovna Burilova, L.V. Saveliev, Lev Konstantinovich Shishkin.
 
-Поток 1 для этой строки — курс `lucid-dreams-course` (не подключён как submodule, не исследовательский
-код/данные), поэтому PDF статьи хранится здесь как исключение из правила "хаб не хранит PDF" (см.
-`CLAUDE.md`), аналогично строкам 3, 5, 6.
+**EN:** Stream 1 for this row is the `lucid-dreams-course` (not connected as a submodule; not
+research code/data), so the paper PDF is stored here as the established exception to "the hub stores
+no PDF" (see `CLAUDE.md`), as for the other paper-only rows.
+**RU:** Поток 1 для этой строки — курс `lucid-dreams-course` (не подключён как submodule, не
+исследовательский код/данные), поэтому PDF статьи хранится здесь как установленное исключение из
+правила «хаб не хранит PDF» (см. `CLAUDE.md`), аналогично другим строкам только-статья.
 
-- **Файл:** [`banchenko-lucid-dreaming-induction.pdf`](banchenko-lucid-dreaming-induction.pdf)
-- **Метаданные:** [`metadata.yaml`](metadata.yaml)
-- **Рисунки:** [`images/`](images/) — fig-01 (тестирование состояния участников), fig-02 (динамика
-  показателей опросника PWB)
-- **Строка в реестре:** `README.md` → «Реестр публикаций», строка 8
+- **File / Файл:** [`banchenko-lucid-dreaming-induction.pdf`](banchenko-lucid-dreaming-induction.pdf)
+- **Metadata / Метаданные:** [`metadata.yaml`](metadata.yaml)
+- **Figures / Рисунки:** [`images/`](images/) — fig-01 (testing the participants' state / тестирование состояния участников), fig-02 (dynamics of PWB questionnaire indicators / динамика показателей опросника PWB)
+- **Registry row / Строка в реестре:** root `README.md` → "Research Registry — Publications & Reports", row 8 / корневой `README.md` → «Реестр публикаций и отчётов», строка 8
 
-## Кратко о работе
+## In brief / Кратко о работе
 
+**EN:**
+- **Topic:** a methodological algorithm for inducing lucid dreams (REM / paradoxical sleep phase)
+  developed by Denis Yurievich Banchenko over a twenty-year period ("Banchenko Algorithm"); it also
+  applies Lev Konstantinovich Shishkin's techniques for increasing the subjective duration and depth
+  of the lucid dream.
+- **Lucid-dream criteria:** 7 Tholey (Klartraum) criteria of lucidity, without EEG.
+- **Method:** daily participant diaries for 2 months, a well-being questionnaire (PWB: 34
+  "Psychological Well-being" items, 16 "Life Satisfaction" items, 18 "Meaning and Purpose" items);
+  breathing techniques, diet (no sugar, spirulina/chlorella, raw chocolate), light therapy to
+  restore pineal function, hemisphere-synchronisation exercises, the "subjective minute" technique,
+  forward/backward step counting.
+- **Results (as reported in the paper):** the method is effective regardless of geography, health
+  status or participants' baseline predisposition to lucid dreams; 90% of participants reported
+  better sleep quality and more vivid dreams, 10% reported increased anxiety (linked to external
+  factors). Peak practice activity was in December, when participants recognised the techniques'
+  importance. Lucid-dream states coincide statistically significantly with above-average PWB
+  self-ratings.
+
+**RU:**
 - **Тема:** методологический алгоритм индукции осознанных сновидений (фаза REM/парадоксальный сон),
   разработанный Денисом Юрьевичем Банченко за двадцатилетний период («Banchenko Algorithm»); также
   применены методики Льва Константиновича Шишкина для увеличения субъективной длительности и глубины
   осознанного сна.
 - **Критерии определения осознанного сна:** 7 критериев осознанности по Tholey (Klartraum), без ЭЭГ.
-- **Метод:** ежедневные дневники участников на протяжении 2 месяцев, личностный опросник благополучия
-  (PWB: 34 вопроса «Психологическое благополучие», 16 вопросов «Удовлетворённость жизнью», 18 вопросов
-  «Смысл и цели»); дыхательные техники, диета (отказ от сахара, спирулина/хлорелла, необработанный
-  шоколад), light-терапия для восстановления функции эпифиза, упражнения на синхронизацию полушарий,
-  техника «субъективной минуты», подсчёт шагов вперёд/назад.
-- **Результаты:** метод эффективен независимо от географии, состояния здоровья и наличия склонности
-  к осознанным снам у участников; 90% участников отметили улучшение качества сна и более яркие
-  сновидения, у 10% — рост тревожности (связан с внешними факторами). Пик активности практик — декабрь,
-  когда участники осознали значимость техник. Состояния осознанного сна статистически значимо совпадают
-  с моментами самооценки PWB выше среднего.
+- **Метод:** ежедневные дневники участников на протяжении 2 месяцев, личностный опросник
+  благополучия (PWB: 34 вопроса «Психологическое благополучие», 16 вопросов «Удовлетворённость
+  жизнью», 18 вопросов «Смысл и цели»); дыхательные техники, диета (отказ от сахара,
+  спирулина/хлорелла, необработанный шоколад), light-терапия для восстановления функции эпифиза,
+  упражнения на синхронизацию полушарий, техника «субъективной минуты», подсчёт шагов вперёд/назад.
+- **Результаты (как сообщается в статье):** метод эффективен независимо от географии, состояния
+  здоровья и наличия склонности к осознанным снам у участников; 90% участников отметили улучшение
+  качества сна и более яркие сновидения, у 10% — рост тревожности (связан с внешними факторами).
+  Пик активности практик — декабрь, когда участники осознали значимость техник. Состояния
+  осознанного сна статистически значимо совпадают с моментами самооценки PWB выше среднего.
+
+> ⚠ **Claim caveat / Оговорка к утверждениям (spec B2):** Results are **as reported in the cited
+> paper**, not independently re-verified by ASRP; no EEG was used to confirm lucid-dream states. /
+> Результаты — **как сообщается в цитируемой статье**, а не независимо перепроверенные ASRP;
+> подтверждения осознанных снов по ЭЭГ не проводилось.

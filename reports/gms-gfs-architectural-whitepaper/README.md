@@ -1,32 +1,51 @@
-# GMS/GFS architectural whitepaper
+# GMS/GFS architectural whitepaper / Архитектурный whitepaper GMS/GFS
 
-«Technological Transformations, Formation of GMS (Global Mental System) and GFS (Global Forecasting
-System) — "Right-Brain Technologies" Based on Biological Entities with Consciousness, Artificial
-Intelligence, Quantum Computing, and Blockchain: "Banchenko-Market" (Global Market of Lucid Dreams and
-Other Transcendental States of Consciousness)» — Journal of Investment Banking and Finance, Vol. 3,
-Issue 1, pp. 1–20, январь 2025.
+> «Technological Transformations, Formation of GMS (Global Mental System) and GFS (Global Forecasting
+> System) — "Right-Brain Technologies" Based on Biological Entities with Consciousness, Artificial
+> Intelligence, Quantum Computing, and Blockchain: "Banchenko-Market" (Global Market of Lucid Dreams and
+> Other Transcendental States of Consciousness)» — Journal of Investment Banking and Finance, Vol. 3,
+> Issue 1, pp. 1–20, January 2025 / январь 2025.
 
-Corresponding author: Denis Banchenko. Соавторы: Valeria Ovseannicova, Mykhailo Kapustin,
-Vlada Bilovodenko, Ivan Savelyev, Alireza Sepehri, Irina Grivtsova.
+- **Corresponding author / Автор для связи:** Denis Banchenko. **Co-authors / Соавторы:** Valeria
+  Ovseannicova, Mykhailo Kapustin, Vlada Bilovodenko, Ivan Savelyev, Alireza Sepehri, Irina Grivtsova.
 
-Без своего study-репо в этом хабе (код GFS вне этой памяти) — PDF хранится здесь как исключение из
-правила "хаб не хранит PDF" (см. `CLAUDE.md`).
+**EN:** No dedicated study repository in this hub (the GFS code lives outside this registry) — the PDF
+is stored here as the established exception to "the hub stores no PDF" (see `CLAUDE.md`).
+**RU:** Отдельного репозитория-исследования в этом хабе нет (код GFS вне этого реестра) — PDF хранится
+здесь как установленное исключение из правила «хаб не хранит PDF» (см. `CLAUDE.md`).
 
-- **Файл:** [`gms-gfs-architectural-whitepaper.pdf`](gms-gfs-architectural-whitepaper.pdf)
-- **Метаданные:** [`metadata.yaml`](metadata.yaml)
-- **Рисунки:** [`images/`](images/) — figure-1 (market cap), figure-3 (symbol), figure-4 (state exchange
-  block diagram), figure-5 (search/purchase/transfer diagram), figure-6 (four regions)
-- **Строка в реестре:** `README.md` → «Реестр публикаций», строка 3
+- **File / Файл:** [`gms-gfs-architectural-whitepaper.pdf`](gms-gfs-architectural-whitepaper.pdf)
+- **Metadata / Метаданные:** [`metadata.yaml`](metadata.yaml)
+- **Figures / Рисунки:** [`images/`](images/) — figure-1 (market cap / рыночная капитализация), figure-3
+  (symbol / символ), figure-4 (state-exchange block diagram / блок-схема обмена состояниями),
+  figure-5 (search/purchase/transfer diagram / диаграмма поиска/покупки/передачи), figure-6 (four regions / четыре региона)
+- **Registry row / Строка в реестре:** root `README.md` → "Research Registry — Publications & Reports", row 3 / корневой `README.md` → «Реестр публикаций и отчётов», строка 3
 
-## Кратко о работе
+## In brief / Кратко о работе
 
-Статья описывает архитектуру двух связанных систем — **GMS (Global Mental System)** и **GFS (Global
-Forecasting System)** — как "право-полушарных технологий", построенных на биологических носителях
-сознания, ИИ, квантовых вычислениях и блокчейне. Вводится концепция **Banchenko-Market** — глобального
-рынка осознанных сновидений и других трансцендентных состояний сознания, с описанием рыночной
-капитализации, символа/тикера, блок-схемы обмена состояниями и механики поиска/покупки/передачи таких
-состояний между участниками рынка, разбитого на четыре региона.
+**EN:** The paper describes the architecture of two linked systems — **GMS (Global Mental System)** and
+**GFS (Global Forecasting System)** — as "right-brain technologies" built on biological consciousness
+carriers, AI, quantum computing and blockchain. It introduces the concept of **Banchenko-Market**, a
+global market of lucid dreams and other transcendental states of consciousness, describing market
+capitalisation, a symbol/ticker, a state-exchange block diagram and the search/purchase/transfer
+mechanics for such states between market participants split across four regions.
 
-**Примечание (Conflict Rule):** DOI `10.17605/OSF.IO/P9KHU` ошибочно приписывался этой статье во
-внутренних докладах ASRP — это OSF-project-DOI, а не DOI статьи; реальный DOI статьи —
-`10.33140/JIBF.03.01.03` (см. корневой README, раздел «Исправленные ошибки»).
+**RU:** Статья описывает архитектуру двух связанных систем — **GMS (Global Mental System)** и **GFS
+(Global Forecasting System)** — как «право-полушарных технологий», построенных на биологических
+носителях сознания, ИИ, квантовых вычислениях и блокчейне. Вводится концепция **Banchenko-Market** —
+глобального рынка осознанных сновидений и других трансцендентальных состояний сознания, с описанием
+рыночной капитализации, символа/тикера, блок-схемы обмена состояниями и механики
+поиска/покупки/передачи таких состояний между участниками рынка, разбитого на четыре региона.
+
+> ⚠ **Claim caveat / Оговорка к утверждениям (spec B2):** GMS, GFS and Banchenko-Market are
+> **proposed/conceptual** systems described in the cited paper — they are **founder-disclosed, not
+> deployed and not revenue-generating**. Market-capitalisation figures refer to the paper's
+> conceptual model, not a realised market. / GMS, GFS и Banchenko-Market — **предлагаемые/концептуальные**
+> системы, описанные в цитируемой статье; они **озвучены основателем, не развёрнуты и не приносят
+> дохода**. Цифры рыночной капитализации относятся к концептуальной модели статьи, а не к реальному рынку.
+
+> **DOI provenance note / О происхождении DOI:** DOI `10.17605/OSF.IO/P9KHU` was wrongly attached to
+> this paper — it is an OSF *project* DOI, not the paper DOI; the real paper DOI is
+> `10.33140/JIBF.03.01.03` (see the root README "DOI provenance note" / см. корневой README,
+> «О происхождении DOI»). / DOI `10.17605/OSF.IO/P9KHU` ошибочно приписывался этой статье — это OSF-*проект*-DOI,
+> а не DOI статьи; реальный DOI статьи — `10.33140/JIBF.03.01.03`.
