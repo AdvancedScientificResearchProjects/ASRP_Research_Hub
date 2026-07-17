@@ -1,13 +1,20 @@
-# BCI Systems & Neural Interfaces review
+# BCI Systems & Neural Interfaces review / Обзор систем BCI и нейроинтерфейсов
 
-Технологический обзор систем BCI и нейроинтерфейсов — отчёт научно-исследовательской группы Advanced
-Scientific Research Projects (октябрь 2025, report #1). Обзор охватывает достижения, анализ экспериментов
-и перспективы развития BCI/нейроинтерфейсов с применением в медицине, образовании, гейминге и научных
-исследованиях.
+**EN:** A technological review of BCI (brain–computer interface) systems and neural interfaces — a
+report by the Advanced Scientific Research Projects research group (October 2025, report #1). It
+covers achievements, experimental analysis and the outlook for BCI/neural-interface applications in
+medicine, education, gaming and scientific research.
 
-Без своего study-репо в этом хабе — PDF хранится здесь как исключение из правила "хаб не хранит PDF"
-(см. `CLAUDE.md`). Без DOI (technical report).
+**RU:** Технологический обзор систем BCI (нейроинтерфейсов) — отчёт научно-исследовательской группы
+Advanced Scientific Research Projects (октябрь 2025, отчёт №1). Охватывает достижения, анализ
+экспериментов и перспективы развития BCI/нейроинтерфейсов с применением в медицине, образовании,
+гейминге и научных исследованиях.
 
-- **Файл:** [`bci-systems-and-neural-interfaces-review.pdf`](bci-systems-and-neural-interfaces-review.pdf)
-- **Метаданные:** [`metadata.yaml`](metadata.yaml)
-- **Строка в реестре:** `README.md` → «Реестр публикаций», строка 2
+**EN:** No dedicated study repository in this hub — the PDF is stored here as the established
+exception to "the hub stores no PDF" (see `CLAUDE.md`). No DOI (technical report).
+**RU:** Отдельного репозитория-исследования в этом хабе нет — PDF хранится здесь как установленное
+исключение из правила «хаб не хранит PDF» (см. `CLAUDE.md`). Без DOI (технический отчёт).
+
+- **File / Файл:** [`bci-systems-and-neural-interfaces-review.pdf`](bci-systems-and-neural-interfaces-review.pdf)
+- **Metadata / Метаданные:** [`metadata.yaml`](metadata.yaml)
+- **Registry row / Строка в реестре:** root `README.md` → "Research Registry — Publications & Reports", row 2 / корневой `README.md` → «Реестр публикаций и отчётов», строка 2
