@@ -145,14 +145,23 @@ studies:
 
 # Standalone reports under reports/ — PDFs for works that have NO dedicated study repo
 # (Stream 1 = —). These are the established exception to "the hub stores no PDF".
-# grivtsova-stress-diagnostics was REMOVED from the public tree on this branch
-# (named individual's health/EEG data) — see PR BLOCKERS; it requires owner sign-off.
 reports:
   - slug: bci-systems-and-neural-interfaces-review
     file: bci-systems-and-neural-interfaces-review.pdf
     doi: null
     type: technical-report
     date: 2025-10
+  - slug: grivtsova-stress-diagnostics
+    file: grivtsova-stress-diagnostics.pdf
+    doi: 10.58372/2835-6276.1206
+    osf: osf.io/trbq5
+    rg_id: 394039715
+    date: 2024-08
+    license: CC BY 4.0
+    caveat: >-
+      Peer-reviewed, CC BY 4.0-licensed paper; Grivtsova is a named co-author. EEG/stress figures
+      are already public via the cited DOI, not internal data. Clinical findings as reported in
+      the paper, not independently re-verified by ASRP.
   - slug: gms-gfs-architectural-whitepaper
     file: gms-gfs-architectural-whitepaper.pdf
     doi: 10.33140/JIBF.03.01.03

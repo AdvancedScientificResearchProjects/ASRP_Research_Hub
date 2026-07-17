@@ -17,7 +17,7 @@ no PDF" (see `CLAUDE.md`), as for the other paper-only rows.
 - **File / Файл:** [`banchenko-lucid-dreaming-induction.pdf`](banchenko-lucid-dreaming-induction.pdf)
 - **Metadata / Метаданные:** [`metadata.yaml`](metadata.yaml)
 - **Figures / Рисунки:** [`images/`](images/) — fig-01 (testing the participants' state / тестирование состояния участников), fig-02 (dynamics of PWB questionnaire indicators / динамика показателей опросника PWB)
-- **Registry row / Строка в реестре:** root `README.md` → "Research Registry — Publications & Reports", row 7 / корневой `README.md` → «Реестр публикаций и отчётов», строка 7
+- **Registry row / Строка в реестре:** root `README.md` → "Research Registry — Publications & Reports", row 8 / корневой `README.md` → «Реестр публикаций и отчётов», строка 8
 
 ## In brief / Кратко о работе
 

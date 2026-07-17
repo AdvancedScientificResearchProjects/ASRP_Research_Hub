@@ -28,4 +28,4 @@ exception to "the hub stores no PDF" (see `CLAUDE.md`).
 - **File / Файл:** [`forecasting-banchenko-technology.pdf`](forecasting-banchenko-technology.pdf)
 - **Metadata / Метаданные:** [`metadata.yaml`](metadata.yaml)
 - **Figures / Рисунки:** [`images/`](images/) — Figure 1 (Distribution of Ordinary Dreams / Распределение обычных снов), Figure 4 (Beacons of Time / Маяки времени), Figure 11 (biological data / AI forecasting / биоданные / ИИ-прогнозирование)
-- **Registry row / Строка в реестре:** root `README.md` → "Research Registry — Publications & Reports", row 4 / корневой `README.md` → «Реестр публикаций и отчётов», строка 4
+- **Registry row / Строка в реестре:** root `README.md` → "Research Registry — Publications & Reports", row 5 / корневой `README.md` → «Реестр публикаций и отчётов», строка 5
