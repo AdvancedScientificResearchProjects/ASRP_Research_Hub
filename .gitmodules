@@ -42,3 +42,6 @@
 [submodule "studies/hyperbolic-platform"]
 	path = studies/hyperbolic-platform
 	url = ../Hyperbolic_Field_Platform_Study.git
+[submodule "journal/documents"]
+	path = journal/documents
+	url = ../asrp.science-documents.git

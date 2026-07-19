@@ -78,8 +78,10 @@ Reports) are the central entry points; each study links to its own repository fo
 
 **What is honest about the current state.** Of the 14 registered study repositories, **7 are public
 and 7 are private (not yet published)** — the registry marks each one's real visibility, so a private
-entry is never presented as available. Streams 2 and 3 are **planned, not built**. The publications
-table is a verified seed, not a complete list.
+entry is never presented as available. **Stream 3 is now connected** (`journal/documents` submodule,
+2026-07-19) — the journal DB was confirmed genuinely thin (9 rows, 2 active/published/DOI-bearing) via
+three independent cross-checks (direct DB export, the live site, and the public GraphQL API). Stream 2
+remains **planned, not built**. The publications table is a verified seed, not a complete list.
 
 ### РУССКИЙ
 
@@ -102,7 +104,10 @@ README ниже — **навигационный хаб**: две таблицы
 
 **Честно о текущем состоянии.** Из 14 зарегистрированных репозиториев-исследований **7 публичные и 7
 приватные (ещё не опубликованы)** — реестр отмечает реальную видимость каждого, поэтому приватная
-запись никогда не подаётся как доступная. Потоки 2 и 3 — **запланированы, не построены**. Таблица
+запись никогда не подаётся как доступная. **Поток 3 теперь подключён** (субмодуль `journal/documents`,
+2026-07-19) — БД журнала подтверждена действительно тонкой (9 строк, 2 активные/опубликованные, с DOI),
+сверено тремя независимыми способами (прямой экспорт БД, живой сайт, публичный GraphQL API). Поток 2
+остаётся **запланированным, не построенным**. Таблица
 публикаций — верифицированный сид, а не полный список.
 
 ---
@@ -114,7 +119,7 @@ README ниже — **навигационный хаб**: две таблицы
 | [Research Registry — Studies / Реестр исследований](#research-registry--studies--реестр-исследований) | 14 study repos: 7 public, 7 private / 14 репо-исследований: 7 публичных, 7 приватных | Available / Доступно |
 | [Research Registry — Publications & Reports / Реестр публикаций и отчётов](#research-registry--publications--reports--реестр-публикаций-и-отчётов) | DOI-keyed seed of papers + standalone PDF reports / DOI-сид статей + отдельные PDF-отчёты | In progress / В работе |
 | [Study Families / Семейства исследований](#study-families--семейства-исследований) | Per-family sections linking each study / Секции по семействам со ссылками | Available / Доступно |
-| [Streams / Потоки](#streams--потоки--1--2--3) | Stream 1 active; Streams 2 & 3 planned / Поток 1 активен; Потоки 2 и 3 запланированы | Mixed / Смешанный |
+| [Streams / Потоки](#streams--потоки--1--2--3) | Streams 1 & 3 active; Stream 2 planned / Потоки 1 и 3 активны; Поток 2 запланирован | Mixed / Смешанный |
 | [Structure / Структура](#structure--структура) | Folder tree / Дерево папок | Available / Доступно |
 | [Security / Безопасность](#security--безопасность) | 4-tier data classification / 4-уровневая классификация данных | Defined / Определено |
 | [ASRP Ecosystem / Экосистема ASRP](#asrp-ecosystem--экосистема-asrp) | Related repos + patent portfolio / Связанные репо + патентный портфель | Defined / Определено |
@@ -172,7 +177,7 @@ have **no dedicated study repo** — the established exception to "the hub store
 
 | # | Canonical work / Каноническая работа | DOI / журнал | RG ID (ref.) | Date / Дата | Stream 1 / Поток 1 · Report / Отчёт |
 |---|---|---|---|---|---|
-| 1 | Clinical Validation of Inspira-X / Клиническая валидация Inspira-X | ASRP Science, `10.66082/asrp-2026-001` ⚠ | — | 2026 | ↔ `studies/inspira-x` (private) |
+| 1 | Clinical Validation of Inspira-X / Клиническая валидация Inspira-X | ASRP Science, `10.66082/asrp-2026-001` ⚠ | — | 2026 | ↔ `studies/inspira-x` (private) · Stream 3: [`journal/documents/inspira-x`](journal/documents/inspira-x) (private) |
 | 2 | BCI Systems & Neural Interfaces — Technological Review / Обзор BCI и нейроинтерфейсов | без DOI (Technical Report) / no DOI | 396126506 | 2025-10 | [`studies/asrp-drift`](studies/asrp-drift) (private) · PDF: [`reports/bci-systems-and-neural-interfaces-review/`](reports/bci-systems-and-neural-interfaces-review/) |
 | 3 | GMS/GFS architectural whitepaper / Архитектурный_whitepaper GMS/GFS | `10.33140/JIBF.03.01.03` · OSF `osf.io/yq5wt` ⚠ | 388438082 | 2025-01 | [`studies/global-forecasting-system`](studies/global-forecasting-system/) (private) + [`studies/gms`](studies/gms/) (private) · PDF: [`reports/gms-gfs-architectural-whitepaper/`](reports/gms-gfs-architectural-whitepaper/) |
 | 4 | Grivtsova stress diagnostics / Диагностика стресса по методу Гривцовой | `10.58372/2835-6276.1206` · OSF `osf.io/trbq5` ⚠ | 394039715 | 2024-08 | PDF: [`reports/grivtsova-stress-diagnostics/`](reports/grivtsova-stress-diagnostics/) |
@@ -180,7 +185,7 @@ have **no dedicated study repo** — the established exception to "the hub store
 | 6 | Dream-synchronisation methodology / Методология синхронизации сновидений | `10.33140/iimj.02.01.06` · OSF `osf.io/mgpxn` | 378492219 | 2024-01 | [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (private) · PDF: [`reports/banchenko-dream-synchronization/`](reports/banchenko-dream-synchronization/) |
 | 7 | Banchenko-Market funding (blockchain/NFT) / Финансирование через NFT | `10.55186/2413046X_2023_8_8_414` ⚠ | 378492156 | 2023-08 | [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (private) · images: [`reports/banchenko-market-nft-funding/`](reports/banchenko-market-nft-funding/) (PDF not stored) |
 | 8 | Lucid dreaming induction (Banchenko Algorithm) / Индукция осознанных сновидений | `10.15761/JBN.1000134` | 370913525 | 2023-03 | [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (private) · PDF: [`reports/banchenko-lucid-dreaming-induction/`](reports/banchenko-lucid-dreaming-induction/) |
-| 9 | Reincarnation as an Object of Interdisciplinary Research / Реинкарнация | ASRP Science, `10.66082/asrp-2026-002` ⚠ | — | 2026 | — |
+| 9 | Reincarnation as an Object of Interdisciplinary Research / Реинкарнация | ASRP Science, `10.66082/asrp-2026-002` ⚠ | — | 2026 | Stream 3: [`journal/documents/reincarnation-interdisciplinary-research`](journal/documents/reincarnation-interdisciplinary-research) (private) |
 | 10 | Banchenko Business Model (NFT-funding) / Бизнес-модель (NFT) | OSF `osf.io/3k7tn` | — | 2024-06 | — |
 
 > **⚠ Caveats / Оговорки (spec B2 — label, don't assert):**
@@ -258,13 +263,20 @@ Grivtsova — 6 публ. · 2297 reads.
 |---|---|---|
 | **Stream 1 / Поток 1** | GitHub study repositories (`studies/` submodules) / GitHub-исследования (субмодули `studies/`) | **Active / Активен** — 7 public, 7 private |
 | **Stream 2 / Поток 2** | ResearchGate profiles — manual snapshot, RG blocks bots (403) / Профили ResearchGate — ручной снапшот, RG блокирует ботов (403) | **Planned — not built / Запланирован — не построен** |
-| **Stream 3 / Поток 3** | `asrp.science` journal (DOI prefix `10.66082`) / Журнал `asrp.science` | **Planned — not built / Запланирован — не построен** (documents DB is a stub / база документов — заглушка) |
+| **Stream 3 / Поток 3** | `asrp.science` journal (DOI prefix `10.66082`) / Журнал `asrp.science` | **Active — connected / Активен — подключён** (`journal/documents` submodule, 2 active DOI-bearing articles / субмодуль `journal/documents`, 2 активные статьи с DOI) |
 
-**EN:** Streams 2 and 3 are presented honestly as **not-yet-built**. They are referenced in the
-publications registry via DOI / RG ID, but no `researchgate/` or `journal/` infrastructure exists in
-this repository yet.
-**RU:** Потоки 2 и 3 честно показаны как **ещё не построенные**. Они referenced в реестре публикаций
-через DOI / RG ID, но инфраструктуры `researchgate/` или `journal/` в этом репозитории пока нет.
+**EN:** Stream 3 is connected as of 2026-07-19: `journal/documents` is a submodule pointing at
+`asrp.science-documents`. The journal DB was confirmed genuinely thin (9 rows, only 2
+published/active/DOI-bearing) before building any extraction pipeline, then cross-checked twice more
+(the live site, and the public GraphQL API at `asrp.science/public-graphql`) — all three sources
+agree. Stream 2 remains **not-yet-built**; it is referenced in the publications registry via RG ID
+only, and no `researchgate/` infrastructure exists in this repository yet.
+**RU:** Поток 3 подключён по состоянию на 2026-07-19: `journal/documents` — субмодуль на
+`asrp.science-documents`. БД журнала подтверждена действительно тонкой (9 строк, только 2
+опубликованные/активные, с DOI) ещё до построения пайплайна извлечения, затем дважды дополнительно
+сверена (живой сайт и публичный GraphQL API `asrp.science/public-graphql`) — все три источника
+сходятся. Поток 2 остаётся **ещё не построенным**; он referenced в реестре публикаций только через
+RG ID, инфраструктуры `researchgate/` в этом репозитории пока нет.
 
 ---
 
@@ -289,7 +301,10 @@ asrp.research-hub/
 ├── README.md                         # Hub entry point / Точка входа в хаб
 ├── CLAUDE.md                         # Maintainer guidance (registry mechanics) / Руководство для мейнтейнеров
 ├── metadata.yaml                     # Machine-readable source of truth / Машиночитаемый источник истины
-├── .gitmodules                       # Stream-1 submodule pointers / Указатели субмодулей Потока 1
+├── .gitmodules                       # Stream 1 & 3 submodule pointers / Указатели субмодулей Потоков 1 и 3
+│
+├── journal/
+│   └── documents/                    → asrp.science-documents (STREAM 3 / ПОТОК 3, PRIVATE; 2 active DOI-bearing articles)
 │
 ├── studies/                          # STREAM 1 / ПОТОК 1 — 14 study repos as git submodules (gitlink pointers only)
 │   ├── hyperbolic-agricultural/      → Hyperbolic_Field_Agricultural_Study            (PUBLIC)
@@ -317,10 +332,12 @@ asrp.research-hub/
     └── grivtsova-stress-diagnostics/               (3.0 MB, PDF + 4 figures, CC BY 4.0 — see report README)
 ```
 
-**EN:** All 14 submodules use relative URLs `../<repo>.git`. The two heavy studies are registered
-gitlink-only (`git update-index --cacheinfo`, with `update = none`) so their bytes are never fetched
-on `git clone` or `git submodule update` without an explicit per-path `--init`.
-**RU:** Все 14 субмодулей используют относительные URL `../<repo>.git`. Два тяжёлых исследования
+**EN:** All 15 submodules (14 Stream-1 studies + 1 Stream-3 journal mirror) use relative URLs
+`../<repo>.git`. The two heavy studies are registered gitlink-only (`git update-index --cacheinfo`,
+with `update = none`) so their bytes are never fetched on `git clone` or `git submodule update`
+without an explicit per-path `--init`.
+**RU:** Все 15 субмодулей (14 исследований Потока 1 + 1 зеркало журнала Потока 3) используют
+относительные URL `../<repo>.git`. Два тяжёлых исследования
 зарегистрированы gitlink-указателем (`git update-index --cacheinfo`, с `update = none`), поэтому их
 байты не скачиваются ни при `git clone`, ни при `git submodule update` без явного `--init` конкретного пути.
 
@@ -435,7 +452,7 @@ independently verified or realised**.
 
 **Version / Версия:** 1.0 (Registry-hub structure / Структура хаба-реестра)
 **Last Updated / Последнее обновление:** July 2026 / Июль 2026
-**Status / Статус:** The hub indexes 14 studies (7 public, 7 private) and a verified publications seed; Streams 2 and 3 are planned, not built. / Хаб индексирует 14 исследований (7 публичных, 7 приватных) и верифицированный сид публикаций; Потоки 2 и 3 запланированы, не построены.
+**Status / Статус:** The hub indexes 14 studies (7 public, 7 private), a verified publications seed, and the journal/documents Stream-3 mirror (2 active DOI-bearing articles); Stream 2 remains planned, not built. / Хаб индексирует 14 исследований (7 публичных, 7 приватных), верифицированный сид публикаций и зеркало Потока 3 journal/documents (2 активные статьи с DOI); Поток 2 остаётся запланированным, не построенным.
 
 ---
 
