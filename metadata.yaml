@@ -42,9 +42,24 @@ streams:
   stream_3_journal:
     name_en: Stream 3 — asrp.science journal
     name_ru: Поток 3 — журнал asrp.science
-    status: Planned             # reserved, not yet built
-    note_en: Not implemented. The asrp.science documents database is still a stub. ASRP is its own Crossref publisher, DOI prefix 10.66082 ("ASRP Science").
-    note_ru: Не реализовано. База документов asrp.science — пока заглушка. ASRP — собственный Crossref-издатель, DOI-префикс 10.66082 («ASRP Science»).
+    status: Active               # connected 2026-07-19
+    submodule: journal/documents
+    repo: asrp.science-documents
+    url: https://github.com/AdvancedScientificResearchProjects/asrp.science-documents
+    visibility: private
+    note_en: >
+      Connected 2026-07-19 as the journal/documents submodule. The asrp.science documents
+      database was confirmed genuinely thin (9 rows, only 2 active/published/DOI-bearing
+      articles) before any extraction pipeline was built, then cross-checked twice more —
+      the live site and the public GraphQL API (asrp.science/public-graphql) both
+      independently agree. ASRP is its own Crossref publisher, DOI prefix 10.66082 ("ASRP Science").
+    note_ru: >
+      Подключено 2026-07-19 как субмодуль journal/documents. БД документов asrp.science
+      подтверждена действительно тонкой (9 строк, только 2 активные/опубликованные статьи
+      с DOI) ещё до построения пайплайна извлечения, затем дважды дополнительно сверена —
+      живой сайт и публичный GraphQL API (asrp.science/public-graphql) независимо
+      подтверждают то же самое. ASRP — собственный Crossref-издатель, DOI-префикс 10.66082
+      («ASRP Science»).
 
 # Stream 1 — study submodules under studies/. Visibility is the REAL, current GitHub
 # visibility of each study repo (verified 2026-07-17) — private entries are NOT yet published.
@@ -199,10 +214,12 @@ asrp_science_papers:
     doi: 10.66082/asrp-2026-001
     year: 2026
     caveat: Self-published via ASRP's own Crossref imprint; Inspira-X study repo is private.
+    journal_document_slug: journal/documents/inspira-x
   - title: Reincarnation as an Object of Interdisciplinary Research
     doi: 10.66082/asrp-2026-002
     year: 2026
     caveat: Self-published via ASRP's own Crossref imprint.
+    journal_document_slug: journal/documents/reincarnation-interdisciplinary-research
 
 # Patents grounding studies in this hub. Application numbers are provisional/pending
 # unless shown as a granted serial; status should be confirmed in the linked Kazpatent repo.
