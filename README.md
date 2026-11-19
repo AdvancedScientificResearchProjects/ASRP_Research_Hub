@@ -396,9 +396,9 @@ without explicit owner sign-off and subject consent.
 | **Biophotonic Neurodiagnostic System / Биофотонная нейродиагностическая система** | KZ 2025/1097.1 | BCI / EEG diagnostics line / Линия BCI / ЭЭГ-диагностики | [View / Просмотр](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
 
 > **EN:** Application numbers with a `/.` suffix (e.g. `KZ 2025/1096.1`) are **provisional/pending**;
-`KZ 413554` is also an application, not a granted patent; its examination status is not confirmed (`studies/asrp-drift`: `metadata.yaml` `exam_status: TO VERIFY`, `analysis/patent-kz-413554.md`). Confirm current status in each linked Kazpatent repository. Studies not listed above are **not yet connected to a patent**.
+for `KZ 413554` the grounding study says: "KZ 413554 is an application, not a granted patent; its examination status is **not confirmed**" (`studies/asrp-drift/README.md`; `metadata.yaml` `exam_status: TO VERIFY`). Confirm current status in each linked Kazpatent repository. Studies not listed above are **not yet connected to a patent**.
 > **RU:** Номера заявок с суффиксом `/.` (напр. `KZ 2025/1096.1`) — **предварительные/на рассмотрении**;
-`KZ 413554` — тоже заявка, а не выданный патент; статус экспертизы не подтверждён (`studies/asrp-drift`: `metadata.yaml` `exam_status: TO VERIFY`, `analysis/patent-kz-413554.md`). Текущий статус уточняйте в соответствующем репозитории Kazpatent. Исследования, не перечисленные выше, **пока не связаны с патентом**.
+про `KZ 413554` исследование-основание пишет: «KZ 413554 is an application, not a granted patent; its examination status is **not confirmed**» — это заявка, а не выданный патент, статус экспертизы не подтверждён (`studies/asrp-drift/README.md`; `metadata.yaml` `exam_status: TO VERIFY`). Текущий статус уточняйте в соответствующем репозитории Kazpatent. Исследования, не перечисленные выше, **пока не связаны с патентом**.
 
 ---
 
