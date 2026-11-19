@@ -244,3 +244,17 @@ patents:
     application: KZ 2025/1097.1
     url: https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent
     grounds: BCI / neural-interface and EEG diagnostics line
+
+# --- asrp.memory uniform passport (common keys; see asrp.memory index.md § Источники) ---
+id: asrp.research-hub
+title: "ASRP Research Hub"
+title_ru: "Исследовательский хаб ASRP"
+organization: AdvancedScientificResearchProjects
+type: hub
+status: active
+data_classification: INTERNAL
+description: "Publication registry keyed by DOI, 14 study repositories (studies/), standalone PDF reports (reports/), journal."
+description_ru: "Реестр публикаций по DOI, 14 study-репозиториев (studies/), отдельные PDF-отчёты (reports/), журнал."
+language: [en, ru]
+memory_path: sources/research-hub
+last_updated: "2026-11-19"

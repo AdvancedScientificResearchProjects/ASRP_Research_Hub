@@ -1,4 +1,7 @@
 # ASRP RESEARCH HUB
+
+<!-- asrp.memory:passport -->
+> **Passport / Паспорт:** `asrp.research-hub` · status `active` · classification `INTERNAL` · mounted in [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) at `sources/research-hub` · machine-readable: [`metadata.yaml`](./metadata.yaml)
 # НАУЧНЫЙ ХАБ ASRP
 
 **A registry hub that cross-references one body of ASRP scientific work across three parallel surfaces — Multi-stream research registry**
