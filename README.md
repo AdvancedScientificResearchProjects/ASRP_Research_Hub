@@ -68,7 +68,7 @@ lives on three parallel surfaces, and this hub cross-references them in one navi
 
 1. **Stream 1 — GitHub study repositories** (code and data), connected as git submodules under `studies/`.
 2. **Stream 2 — ResearchGate profiles** — manual snapshot only; ResearchGate blocks automated requests (HTTP 403).
-3. **Stream 3 — the peer-reviewed `asrp.science` journal** (DOI prefix `10.66082`; ASRP is its own Crossref publisher).
+3. **Stream 3 — the self-published `asrp.science` journal** (DOI prefix `10.66082`; ASRP is its own Crossref publisher; peer review is not documented in its repository — `asrp.science-documents` README, line 9).
 
 **Why a hub.** A flat single study cannot hold a topic this broad — the work spans field studies
 (Hyperbolic Field family), dream research and its forecasting systems (GMS/GFS), respiratory clinical
@@ -93,7 +93,7 @@ ASRP живёт на трёх параллельных поверхностях,
 
 1. **Поток 1 — GitHub-исследования** (код и данные), подключены как git-субмодули в `studies/`.
 2. **Поток 2 — профили ResearchGate** — только ручной снапшот; ResearchGate блокирует автоматические запросы (HTTP 403).
-3. **Поток 3 — рецензируемый журнал `asrp.science`** (DOI-префикс `10.66082`; ASRP — собственный Crossref-издатель).
+3. **Поток 3 — самоизданный журнал `asrp.science`** (DOI-префикс `10.66082`; ASRP — собственный Crossref-издатель; рецензирование в репозитории журнала не документировано — README `asrp.science-documents`, строка 9).
 
 **Почему хаб.** Одно плоское исследование не удерживает столь широкую тему — работа охватывает
 полевые исследования (семейство Hyperbolic Field), исследования сновидений и их системы
@@ -396,9 +396,9 @@ without explicit owner sign-off and subject consent.
 | **Biophotonic Neurodiagnostic System / Биофотонная нейродиагностическая система** | KZ 2025/1097.1 | BCI / EEG diagnostics line / Линия BCI / ЭЭГ-диагностики | [View / Просмотр](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
 
 > **EN:** Application numbers with a `/.` suffix (e.g. `KZ 2025/1096.1`) are **provisional/pending**;
-for `KZ 413554` the grounding study says: "KZ 413554 is an application, not a granted patent; its examination status is **not confirmed**" (`studies/asrp-drift/README.md`; `metadata.yaml` `exam_status: TO VERIFY`). Confirm current status in each linked Kazpatent repository. Studies not listed above are **not yet connected to a patent**.
+for `KZ 413554` the grounding study says: "KZ 413554 is an application, not a granted patent; its examination status is **not confirmed**" (`studies/asrp-drift/README.md`; `studies/asrp-drift/metadata.yaml`, line 37, `exam_status: TO VERIFY`). Confirm current status in each linked Kazpatent repository. Studies not listed above are **not yet connected to a patent**.
 > **RU:** Номера заявок с суффиксом `/.` (напр. `KZ 2025/1096.1`) — **предварительные/на рассмотрении**;
-про `KZ 413554` исследование-основание пишет: «KZ 413554 is an application, not a granted patent; its examination status is **not confirmed**» — это заявка, а не выданный патент, статус экспертизы не подтверждён (`studies/asrp-drift/README.md`; `metadata.yaml` `exam_status: TO VERIFY`). Текущий статус уточняйте в соответствующем репозитории Kazpatent. Исследования, не перечисленные выше, **пока не связаны с патентом**.
+про `KZ 413554` исследование-основание пишет: «KZ 413554 is an application, not a granted patent; its examination status is **not confirmed**» — это заявка, а не выданный патент, статус экспертизы не подтверждён (`studies/asrp-drift/README.md`; `studies/asrp-drift/metadata.yaml`, строка 37, `exam_status: TO VERIFY`). Текущий статус уточняйте в соответствующем репозитории Kazpatent. Исследования, не перечисленные выше, **пока не связаны с патентом**.
 
 ---
 
