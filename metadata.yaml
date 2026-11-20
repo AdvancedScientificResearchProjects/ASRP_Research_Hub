@@ -17,12 +17,12 @@ hub:
   description_en: >
     A registry hub that cross-references the same body of ASRP scientific work across three
     parallel surfaces ("streams"): (1) GitHub study repositories, (2) ResearchGate profiles,
-    (3) the peer-reviewed asrp.science journal. The hub is a navigation index — it does NOT
+    (3) the self-published asrp.science journal (peer review not documented in its repository). The hub is a navigation index — it does NOT
     duplicate study code, which lives in each study's own repository.
   description_ru: >
     Хаб-реестр, сшивающий одну и ту же совокупность научных работ ASRP на трёх параллельных
     поверхностях («потоках»): (1) GitHub-исследования, (2) профили ResearchGate,
-    (3) рецензируемый журнал asrp.science. Хаб — навигационный индекс; он НЕ дублирует код
+    (3) самоизданный журнал asrp.science (рецензирование в его репозитории не документировано). Хаб — навигационный индекс; он НЕ дублирует код
     исследований, тот живёт в репозиториях самих исследований.
 
 # Streams / Потоки — three independent surfaces for the same body of work.
