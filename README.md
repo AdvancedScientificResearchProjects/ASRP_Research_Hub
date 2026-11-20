@@ -68,7 +68,7 @@ lives on three parallel surfaces, and this hub cross-references them in one navi
 
 1. **Stream 1 — GitHub study repositories** (code and data), connected as git submodules under `studies/`.
 2. **Stream 2 — ResearchGate profiles** — manual snapshot only; ResearchGate blocks automated requests (HTTP 403).
-3. **Stream 3 — the peer-reviewed `asrp.science` journal** (DOI prefix `10.66082`; ASRP is its own Crossref publisher).
+3. **Stream 3 — the self-published `asrp.science` journal** (DOI prefix `10.66082`; ASRP is its own Crossref publisher; peer review is not documented in its repository — `asrp.science-documents` README, line 9).
 
 **Why a hub.** A flat single study cannot hold a topic this broad — the work spans field studies
 (Hyperbolic Field family), dream research and its forecasting systems (GMS/GFS), respiratory clinical
@@ -93,7 +93,7 @@ ASRP живёт на трёх параллельных поверхностях,
 
 1. **Поток 1 — GitHub-исследования** (код и данные), подключены как git-субмодули в `studies/`.
 2. **Поток 2 — профили ResearchGate** — только ручной снапшот; ResearchGate блокирует автоматические запросы (HTTP 403).
-3. **Поток 3 — рецензируемый журнал `asrp.science`** (DOI-префикс `10.66082`; ASRP — собственный Crossref-издатель).
+3. **Поток 3 — самоизданный журнал `asrp.science`** (DOI-префикс `10.66082`; ASRP — собственный Crossref-издатель; рецензирование в репозитории журнала не документировано — README `asrp.science-documents`, строка 9).
 
 **Почему хаб.** Одно плоское исследование не удерживает столь широкую тему — работа охватывает
 полевые исследования (семейство Hyperbolic Field), исследования сновидений и их системы
