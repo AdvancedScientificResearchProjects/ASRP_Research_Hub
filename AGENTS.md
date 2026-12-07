@@ -121,5 +121,7 @@ Russian part followed by a full English part. Reference:
   study's `knowledge/` changed (submodule bump) or the hub's own `knowledge/` changed, run
   `python3 tools/build_knowledge_views.py`, then `--check` must pass. Never edit `docs/knowledge/` by hand.
   Visibility is one flag, `.asrp/knowledge-views.yaml` → `hub_public`; set it to `true` before the hub goes public.
+  Local query index (ADR-0007 D5): `python3 tools/build_knowledge_index.py` → `build/knowledge.sqlite` (git-ignored);
+  search with `--q "<words>"`. Never commit the index.
 - Commit messages follow Conventional Commits (`feat|fix|docs|chore|refactor|…(scope): subject`).
 - Only commit when explicitly asked to.
