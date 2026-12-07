@@ -125,7 +125,9 @@ Russian part followed by a full English part. Reference:
   search with `--q "<words>"`. Never commit the index.
   Knowledge graph: `python3 tools/build_knowledge_graph.py` → `docs/knowledge/graph/knowledge-graph.html` (one file,
   libraries and data inlined) + `knowledge_kumu.json`; run it with the views, then `--check` must pass. Edit the
-  viewer only in `docs/knowledge/graph/viewer_template.html`. Do not publish the HTML on an open host (Surge, Pages)
-  while `hub_public` is `false`: it contains the findings of private studies.
+  viewer only in `docs/knowledge/graph/viewer_template.html`. Owner decision 2026-12-07: the graph is published with
+  all studies, private ones included, at https://asrp-knowledge.surge.sh. After a rebuild, before you redeploy, check it
+  for personal data of private individuals (names of participants, donors, percipients or private contacts must not
+  appear). The deploy needs the owner's Surge login; agents prepare the folder and do not hold the credentials.
 - Commit messages follow Conventional Commits (`feat|fix|docs|chore|refactor|…(scope): subject`).
 - Only commit when explicitly asked to.

@@ -48,8 +48,20 @@ record, and a link to that line in the study repository at the pinned commit. Us
 and click a group to open it. `#all` at the end of the URL opens everything (about 2000 nodes). `#open=<group id>`
 opens one group.
 
-## Visibility
+## Visibility and live URL
 
-The graph follows `.asrp/knowledge-views.yaml` exactly like the views. While `hub_public: false`, the graph shows
-the findings of private studies. Do not put it on an open host (Surge, GitHub Pages) until the owner decides.
-With `hub_public: true`, findings of non-public studies show only their id.
+🌐 **Live URL:** <https://asrp-knowledge.surge.sh>. Open it on any device; no signup.
+
+- **Owner decision (2026-12-07):** the published graph includes all studies, the private ones too.
+- **Links:** links to private study repositories still need GitHub access.
+- **Personal data:** the graph holds no personal data of private individuals. Participants, donors and percipients appear only as numbers.
+  Check this again before every redeploy.
+- **Redeploy:**
+
+  ```
+  python3 tools/build_knowledge_graph.py
+  mkdir -p /tmp/kg && cp docs/knowledge/graph/knowledge-graph.html /tmp/kg/index.html
+  npx surge /tmp/kg asrp-knowledge.surge.sh
+  ```
+
+  `.asrp/knowledge-views.yaml` → `hub_public: true` hides the text of non-public studies in both the views and the graph.
