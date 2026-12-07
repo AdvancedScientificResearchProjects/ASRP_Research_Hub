@@ -341,11 +341,56 @@ def streams(lang: str) -> str:
     return "".join(o)
 
 
+
+# ------------------------------------------------------------------ navigation icons (64x64, no text inside)
+def _icon(body: str, stroke: str) -> str:
+    return (f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-hidden="true">'
+            f'<rect x="2" y="2" width="60" height="60" rx="12" fill="{C["panel"]}" stroke="{stroke}" stroke-width="3"/>'
+            f'{body}</svg>')
+
+
+def icons() -> dict[str, str]:
+    a, a2, v, im, mu, tx = C["accent"], C["accent2"], C["verified"], C["implemented"], C["muted"], C["text"]
+    sw = 'fill="none" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"'
+    return {
+        "overview": _icon(f'<circle cx="32" cy="32" r="17" stroke="{a}" {sw}/><path d="M32 18 L36 32 L32 46 L28 32 Z" fill="{im}"/>'
+                          f'<circle cx="32" cy="32" r="3" fill="{tx}"/>', a),
+        "studies": _icon(f'<path d="M26 14 H38 M28 14 V28 L17 47 Q15 51 20 51 H44 Q49 51 47 47 L36 28 V14" stroke="{v}" {sw}/>'
+                         f'<path d="M21 42 H43" stroke="{v}" stroke-width="2" stroke-dasharray="3 3"/>'
+                         f'<circle cx="29" cy="46" r="2.4" fill="{v}"/><circle cx="36" cy="44" r="1.8" fill="{v}"/>', v),
+        "publications": _icon(f'<path d="M19 12 H38 L46 20 V52 H19 Z" stroke="{a2}" {sw}/><path d="M38 12 V20 H46" stroke="{a2}" {sw}/>'
+                              f'<path d="M25 28 H40 M25 35 H40 M25 42 H34" stroke="{mu}" stroke-width="2.4" stroke-linecap="round"/>', a2),
+        "families": _icon(f'<path d="M32 22 V30 M32 30 L18 42 M32 30 V42 M32 30 L46 42" stroke="{mu}" {sw}/>'
+                          f'<circle cx="32" cy="17" r="6" fill="{a}"/><circle cx="18" cy="46" r="5" fill="{v}"/>'
+                          f'<circle cx="32" cy="46" r="5" fill="{im}"/><circle cx="46" cy="46" r="5" fill="{a2}"/>', a),
+        "streams": _icon(f'<path d="M12 18 C30 18 30 32 44 32 M12 32 H44 M12 46 C30 46 30 32 44 32" stroke="{mu}" {sw}/>'
+                         f'<circle cx="12" cy="18" r="3.5" fill="{v}"/><circle cx="12" cy="32" r="3.5" fill="none" stroke="{mu}" stroke-width="2" stroke-dasharray="2 2"/>'
+                         f'<circle cx="12" cy="46" r="3.5" fill="{a2}"/><circle cx="48" cy="32" r="7" fill="{a}"/>', a),
+        "team": _icon(f'<circle cx="24" cy="24" r="6" stroke="{a2}" {sw}/><path d="M13 47 Q13 34 24 34 Q35 34 35 47" stroke="{a2}" {sw}/>'
+                      f'<circle cx="41" cy="26" r="5" stroke="{a}" {sw}/><path d="M33 47 Q34 36 41 36 Q51 36 51 47" stroke="{a}" {sw}/>', a2),
+        "structure": _icon(f'<path d="M14 18 H25 L28 22 H40 V30 H14 Z" stroke="{im}" {sw}/>'
+                           f'<path d="M20 30 V48 M20 38 H30 M20 48 H30" stroke="{mu}" {sw}/>'
+                           f'<rect x="31" y="34" width="16" height="8" rx="2" stroke="{a}" {sw}/><rect x="31" y="44" width="16" height="8" rx="2" stroke="{a}" {sw}/>', im),
+        "security": _icon(f'<path d="M32 12 L48 18 V31 Q48 45 32 52 Q16 45 16 31 V18 Z" stroke="{v}" {sw}/>'
+                          f'<path d="M25 32 L30 37 L40 26" stroke="{v}" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>', v),
+        "ecosystem": _icon(f'<path d="M32 32 L17 19 M32 32 L47 19 M32 32 L17 45 M32 32 L47 45 M17 19 L47 19 M17 45 L47 45" stroke="{mu}" stroke-width="2"/>'
+                           f'<circle cx="32" cy="32" r="7" fill="{a}"/><circle cx="17" cy="19" r="4.5" fill="{v}"/><circle cx="47" cy="19" r="4.5" fill="{a2}"/>'
+                           f'<circle cx="17" cy="45" r="4.5" fill="{im}"/><circle cx="47" cy="45" r="4.5" fill="{v}"/>', a),
+        "patent": _icon(f'<circle cx="32" cy="27" r="13" stroke="{im}" {sw}/><circle cx="32" cy="27" r="6" fill="{im}"/>'
+                        f'<path d="M24 37 L20 52 L27 48 L31 53 M40 37 L44 52 L37 48 L33 53" stroke="{im}" {sw}/>', im),
+        "contact": _icon(f'<rect x="13" y="19" width="38" height="26" rx="4" stroke="{a}" {sw}/>'
+                         f'<path d="M14 21 L32 35 L50 21" stroke="{a}" {sw}/>', a),
+        "disclaimer": _icon(f'<path d="M32 13 L52 49 H12 Z" stroke="{im}" {sw}/><path d="M32 26 V38" stroke="{im}" stroke-width="3.4" stroke-linecap="round"/>'
+                            f'<circle cx="32" cy="44" r="2.4" fill="{im}"/>', im),
+    }
+
 BUILDERS = {"hero-banner": hero, "study-map": study_map, "streams": streams}
 
 
 def render() -> dict[Path, str]:
-    return {OUT / f"{name}.{lang}.svg": fn(lang) + "\n" for name, fn in BUILDERS.items() for lang in ("en", "ru")}
+    files = {OUT / f"{name}.{lang}.svg": fn(lang) + "\n" for name, fn in BUILDERS.items() for lang in ("en", "ru")}
+    files.update({OUT / "icons" / f"{name}.svg": svg + "\n" for name, svg in icons().items()})
+    return files
 
 
 def main() -> int:
@@ -360,8 +405,8 @@ def main() -> int:
             return 1
         print(f"visuals up to date ({len(files)} files)")
         return 0
-    OUT.mkdir(parents=True, exist_ok=True)
     for p, s in files.items():
+        p.parent.mkdir(parents=True, exist_ok=True)
         p.write_text(s, encoding="utf-8")
         print("wrote", p.relative_to(ROOT))
     return 0
