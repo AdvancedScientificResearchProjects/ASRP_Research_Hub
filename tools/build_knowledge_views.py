@@ -60,8 +60,9 @@ def read_yaml(p: Path):
 # ---------------------------------------------------------------- model
 
 class Corner:
-    def __init__(self, slug: str, visibility: str, sources=None, findings=None, argument=None, started=True):
+    def __init__(self, slug: str, visibility: str, sources=None, findings=None, argument=None, started=True, claims=None):
         self.slug, self.visibility, self.started = slug, visibility, started
+        self.claims = claims or []
         self.sources = {s["id"]: s for s in (sources or [])}
         self.findings = {f["id"]: f for f in (findings or [])}
         self.argument = argument or {}
@@ -70,12 +71,13 @@ class Corner:
     @classmethod
     def load(cls, slug: str, repo: Path, visibility: str) -> "Corner":
         k = repo / "knowledge"
-        if not (k / "findings.yaml").exists():
+        files = ([k / "findings.yaml"] if (k / "findings.yaml").exists() else []) + \
+            (sorted((k / "findings").glob("*.yaml")) if (k / "findings").is_dir() else [])   # ADR-0007 D4
+        if not files:
             return cls(slug, visibility, started=False)
-        return cls(slug, visibility,
-                   (read_yaml(k / "sources.yaml") or {}).get("sources"),
-                   (read_yaml(k / "findings.yaml") or {}).get("findings"),
-                   read_yaml(k / "argument.yaml"))
+        findings = [f for fp in files for f in (read_yaml(fp) or {}).get("findings") or []]
+        return cls(slug, visibility, (read_yaml(k / "sources.yaml") or {}).get("sources"), findings,
+                   read_yaml(k / "argument.yaml"), claims=(read_yaml(k / "claims.yaml") or {}).get("claims"))
 
 
 def gid(corner: str, ref: str) -> str:
@@ -89,6 +91,7 @@ class Hub:
         self.findings = {gid(c.slug, fid): (c, f) for c in corners for fid, f in c.findings.items()}
         # who rests on what: finding gid → [(corner, premise, relation)]
         self.users = collections.defaultdict(list)
+        self.claims = [cl for c in corners for cl in c.claims]   # ADR-0007 D3: hub claim registry
         for c in corners:
             for p in c.premises:
                 for r in p.get("rests_on", []) or []:
@@ -120,6 +123,40 @@ def esc(s) -> str:
 
 # ---------------------------------------------------------------- views (each returns rows of plain data)
 
+def failed(f: dict) -> bool:
+    return (f.get("verification") or {}).get("semantic") == "fail"
+
+
+def v_claims(h: Hub):
+    rows = []
+    for cl in h.claims:
+        rel = collections.defaultdict(set)
+        lv, bad = [], []
+        for m in cl.get("members") or []:
+            g = m["finding"]
+            rel[m.get("relation", "same")].add(g.split(":", 1)[0])
+            cf = h.findings.get(g)
+            if cf:
+                lv.append(cf[1].get("evidence_level", "E0"))
+                if failed(cf[1]) or cf[1].get("record_status") == "refuted":
+                    bad.append(g)
+        corners = sorted({m["finding"].split(":", 1)[0] for m in cl.get("members") or []})
+        rows.append({"id": cl["id"], "en": cl.get("claim_en"), "ru": cl.get("claim_ru"), "corners": corners,
+                     "rel": {k: sorted(v) for k, v in rel.items()},
+                     "best": max(lv, key=LEVELS.index) if lv else "—", "bad": bad})
+    return sorted(rows, key=lambda r: (-len(r["corners"]), r["id"]))
+
+
+def v_claim_graph(h: Hub):
+    edges = collections.Counter()
+    for r in v_claims(h):
+        cs = r["corners"]
+        for i in range(len(cs)):
+            for j in range(i + 1, len(cs)):
+                edges[(cs[i], cs[j])] += 1
+    return sorted(edges.items())
+
+
 def v_graph(h: Hub):
     edges = collections.Counter()
     for g, uses in h.users.items():
@@ -150,6 +187,11 @@ def v_contradictions(h: Hub):
         und = sorted({c for c, r in rels if r == "undermines"})
         if sup and und:
             rows.append(("premise", g, sup, und))
+    for r in v_claims(h):
+        pro = sorted(set(r["rel"].get("same", [])) | set(r["rel"].get("supports", [])) | set(r["rel"].get("replicates", [])))
+        con = r["rel"].get("undermines", [])
+        if pro and con:
+            rows.append(("claim", r["id"], pro, con))
     by_doi = collections.defaultdict(lambda: collections.defaultdict(set))
     for g, (c, f) in h.findings.items():
         for ev in f.get("evidence", []) or []:
@@ -167,12 +209,12 @@ def v_blast(h: Hub):
     rows = []
     for g, uses in sorted(h.users.items(), key=lambda kv: (-len(kv[1]), kv[0])):
         cf = h.findings.get(g)
-        status = cf[1].get("record_status") if cf else "missing"
+        status = ("failed-check" if failed(cf[1]) else cf[1].get("record_status")) if cf else "missing"
         crit = sorted({f"{c.slug}:{p['id']}" for c, p, rel in uses if p.get("critical") and rel == "supports"})
         other = sorted({f"{c.slug}:{p['id']}" for c, p, _ in uses} - set(crit))
         theses = sorted({c.slug for c, p, rel in uses if p.get("critical") and rel == "supports"})
         rows.append((g, status, crit, other, theses))
-    refuted = [r for r in rows if r[1] in ("refuted", "missing")]
+    refuted = [r for r in rows if r[1] in ("refuted", "missing", "failed-check")]
     return refuted, rows[:25]
 
 
@@ -192,7 +234,9 @@ def v_evidence_map(h: Hub):
         cnt = collections.Counter(f.get("evidence_level", "E0") for f in c.findings.values())
         st = collections.Counter(f.get("record_status", "open") for f in c.findings.values())
         rows.append((slug, c.started, [cnt[l] for l in LEVELS], len(c.findings), st["refuted"],
-                     sum(1 for f in c.findings.values() if f.get("polarity") == "negative")))
+                     sum(1 for f in c.findings.values() if f.get("polarity") == "negative"),
+                     sum(1 for f in c.findings.values() if f.get("tier") == "core"),
+                     sum(1 for f in c.findings.values() if failed(f))))
     return rows
 
 
@@ -276,6 +320,9 @@ T = {
     "vis_pub": ("Visibility: hub **public** — findings of non-public studies shown as links only.",
                 "Видимость: хаб **публичный** — выводы непубличных исследований показаны только как связь."),
     "none": ("None.", "Нет."),
+    "claims": ("0. Claim registry — one claim, several studies", "0. Реестр утверждений — одно утверждение, несколько исследований"),
+    "claims_t": ("From `knowledge/claims.yaml` of the hub (ADR-0007 D3).", "Из `knowledge/claims.yaml` хаба (ADR-0007 D3)."),
+    "claims_g": ("Studies linked through shared claims (number of claims):", "Исследования, связанные общими утверждениями (число утверждений):"),
     "graph": ("1. Graph of studies through shared findings", "1. Граф исследований через общие выводы"),
     "graph_f": ("Premises in one corner that rest on findings of another.", "Посылки одного уголка, которые опираются на выводы другого."),
     "graph_s": ("Corners citing the same source (DOI).", "Уголки, которые ссылаются на один источник (DOI)."),
@@ -318,6 +365,20 @@ def render(h: Hub, lang: str) -> str:
          f"{sum(c.started for c in h.corners.values())} / {len(h.corners)} · " +
          ("findings " if not ru else "выводов ") + f"{len(h.findings)}", "",
          "[English](README.md) · [Русский](README.ru.md)", ""]
+    cr = v_claims(h)
+    L += [f"## {t('claims', lang)}", "", t("claims_t", lang), "",
+          table(["claim", "statement", "corners", "same/supports", "undermines", "qualifies", "best level", "failed members"]
+                if not ru else ["утверждение", "формулировка", "уголки", "то же/поддерживают", "подрывают", "уточняют",
+                                "лучший уровень", "не прошли проверку"],
+                [[r["id"], esc(r["ru"] if ru else r["en"]), len(r["corners"]),
+                  ", ".join(sorted(set(r["rel"].get("same", [])) | set(r["rel"].get("supports", [])))),
+                  ", ".join(r["rel"].get("undermines", [])), ", ".join(r["rel"].get("qualifies", [])),
+                  r["best"], len(r["bad"])] for r in cr], no)]
+    cg = v_claim_graph(h)
+    if cg:
+        L += [t("claims_g", lang), "", "```mermaid", "graph LR"]
+        L += [f"  {a.replace('-', '_')}[{a}] ---|{n}| {b.replace('-', '_')}[{b}]" for (a, b), n in cg]
+        L += ["```", ""]
     fe, sh = v_graph(h)
     L += [f"## {t('graph', lang)}", "", t("graph_f", lang), ""]
     if fe:
@@ -343,10 +404,10 @@ def render(h: Hub, lang: str) -> str:
           table(["finding", "claim", "used by", "semantic check"] if not ru else ["вывод", "формулировка", "опор", "смысловая проверка"],
                 [[g, h.text(g, lang), n, s] for g, n, s in v_gaps(h)], no)]
     L += [f"## {t('map', lang)}", "",
-          table(["corner"] + LEVELS + ["total", "refuted", "negative"] if not ru else
-                ["уголок"] + LEVELS + ["всего", "опровергнуто", "отрицательных"],
-                [[s] + ([*lv, tot, rf, ng] if st else [t("not_started", lang)] + [""] * 7)
-                 for s, st, lv, tot, rf, ng in v_evidence_map(h)], no)]
+          table(["corner"] + LEVELS + ["total", "refuted", "negative", "core", "failed check"] if not ru else
+                ["уголок"] + LEVELS + ["всего", "опровергнуто", "отрицательных", "ядро", "не прошли проверку"],
+                [[s] + ([*lv, tot, rf, ng, co, fl] if st else [t("not_started", lang)] + [""] * 9)
+                 for s, st, lv, tot, rf, ng, co, fl in v_evidence_map(h)], no)]
     L += [f"## {t('weak', lang)}", "",
           table(["corner", "premise", "finding", "level", "claim"] if not ru else ["уголок", "посылка", "вывод", "уровень", "формулировка"],
                 [[c, p, g, l, h.text(g, lang)] for c, p, g, l in v_weak_critical(h)], no)]
@@ -416,7 +477,7 @@ def outputs(h: Hub, prev_state: dict, old_feed: str) -> dict[str, str]:
 def views_data(h: Hub) -> dict:
     fe, sh = v_graph(h)
     refuted, top = v_blast(h)
-    return {"hub_public": h.hub_public,
+    return {"hub_public": h.hub_public, "claims": v_claims(h), "claim_graph": [[a, b, n] for (a, b), n in v_claim_graph(h)],
             "graph_findings": [[a, b, r, n] for (a, b, r), n in fe], "graph_dois": [[a, b, n] for (a, b), n in sh],
             "contradictions": v_contradictions(h), "blast_refuted": refuted, "blast_top": top, "gaps": v_gaps(h),
             "evidence_map": v_evidence_map(h), "weak_critical": v_weak_critical(h),
@@ -439,13 +500,16 @@ def selftest() -> int:
                              {"id": "p2", "critical": False, "rests_on": [{"finding": "fr", "relation": "supports"}]}]})
     b = Corner("study-b", "private", [{"id": "s1", "ids": {"doi": "10.1/X"}}], [f("fb", lvl="E0", sem="pending")],
                {"premises": [{"id": "q1", "critical": True, "rests_on": [{"finding": "fb", "relation": "undermines"}]}]})
-    c = Corner("study-c", "public", started=False)
+    c = Corner("study-c", "public", started=False,
+               claims=[{"id": "c-x", "claim_en": "x", "claim_ru": "х",
+                        "members": [{"finding": "study-a:fa", "relation": "supports"},
+                                    {"finding": "study-b:fb", "relation": "undermines"}]}])
     today = dt.date(2026, 12, 7)
     h = Hub([a, b, c], False, today)
     fe, sh = v_graph(h)
     checks = {
         "graph": fe == [(("study-a", "study-b", "supports"), 1)] and sh == [(("study-a", "study-b"), 1)],
-        "contradictions": [r[1] for r in v_contradictions(h)] == ["study-b:fb"],
+        "contradictions": [r[1] for r in v_contradictions(h) if r[0] == "premise"] == ["study-b:fb"],
         "blast": [r[0] for r in v_blast(h)[0]] == ["study-a:fr"],
         "gaps": [r[0] for r in v_gaps(h)] == ["study-b:fb"],
         "map": [r[2] for r in v_evidence_map(h) if r[0] == "study-a"] == [[0, 2, 1, 0, 0]],
@@ -458,6 +522,8 @@ def selftest() -> int:
         "public-hides": "claim fb" not in render(Hub([a, b, c], True, today), "en")
                         and "claim fa" in render(Hub([a, b, c], True, today), "en"),
         "ru": "вывод fb" in render(h, "ru"),
+        "claims": [r["id"] for r in v_claims(h)] == ["c-x"] and v_claim_graph(h) == [(("study-a", "study-b"), 1)]
+                  and any(r[0] == "claim" for r in v_contradictions(h)),
     }
     for k, ok in checks.items():
         print(f"{'PASS' if ok else 'FAIL'} {k}")
