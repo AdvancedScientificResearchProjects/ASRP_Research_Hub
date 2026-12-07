@@ -1,0 +1,31 @@
+standard: asrp-knowledge/1.0
+run_id: run-research-hub-0101
+date: '2026-12-07'
+corner: research-hub
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: knowledge/files/banchenko-dream-synchronization/paper.txt
+  sha256: 6f6fb0c87729c930e93fb6a3ee9b665f90300db2fab66c1fab4f99380d4bf1ab
+- path: reports/banchenko-dream-synchronization/README.md
+  sha256: fb0f01f88078c143fd9df4e0311b2359bf253cd2630e410e0953d5b7e855f083
+- path: reports/banchenko-dream-synchronization/metadata.yaml
+  sha256: 5343665a5b47b9d91b5ab4d51b79c710a682256e4167510eaa4920c6dc2eeca9
+- path: reports/banchenko-market-nft-funding/README.md
+  sha256: cb52edfff66d2c6da25dc47bdc400618a49f31dc8eedd45c36b04822045d2770
+- path: reports/banchenko-market-nft-funding/metadata.yaml
+  sha256: 86422514dc09c1d53c9edcf27950cb244945ffe6572a833c66ef54ab2825b66f
+- path: knowledge/sources.yaml
+  sha256: 90ed86c9583b3d274647b19f0193273a27b3212f6782125045787fde68970cac
+outputs:
+- path: knowledge/_parts/p1-dream-sync-nft.yaml
+  sha256: b87972d13c798cab6bcf5943e41e0fc9dfbd791b55acd9cc8e8e973c74ddba83
+counts:
+  sources: 0
+  findings: 66
+notes: 'Part p1-dream-sync-nft: Dream-synchronisation paper (IIMJ 2024, stored text) and the NFT-funding report (hub README
+  summary only, no paper text). 66 findings, all record_status stated, E0/E1. Quotes self-checked by script (whitespace-normalised,
+  window line-1..line+3): 0 failures. Cross-links to corner banchenko-dream-research are in verification.notes. Money and
+  legal items listed for the PR body: nft-* findings, no-funding-statement.'
