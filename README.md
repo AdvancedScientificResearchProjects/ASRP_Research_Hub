@@ -45,20 +45,22 @@
 
 ---
 
-## Table of contents
+## Navigation
 
-1. [Overview](#overview)
-2. [Quick navigation](#quick-navigation)
-3. [Research registry — studies](#research-registry--studies)
-4. [Research registry — publications and reports](#research-registry--publications-and-reports)
-5. [Study families](#study-families)
-6. [Streams (1 · 2 · 3)](#streams-1--2--3)
-7. [Research team](#research-team)
-8. [Structure](#structure)
-9. [Security](#security)
-10. [ASRP ecosystem](#asrp-ecosystem)
-11. [Contact information](#contact-information)
-12. [Disclaimer](#disclaimer)
+|   | Section | What is inside | Status |
+|:-:|---|---|---|
+| <img src="docs/assets/visuals/icons/overview.svg" width="28" alt=""> | **[Overview](#overview)** | What the hub is; the three streams; honest current state | Available |
+| <img src="docs/assets/visuals/icons/studies.svg" width="28" alt=""> | **[Research registry — studies](#research-registry--studies)** | 14 study repos: 7 public, 7 private | Available |
+| <img src="docs/assets/visuals/icons/publications.svg" width="28" alt=""> | **[Research registry — publications and reports](#research-registry--publications-and-reports)** | DOI-keyed seed of papers + standalone PDF reports | In progress |
+| <img src="docs/assets/visuals/icons/families.svg" width="28" alt=""> | **[Study families](#study-families)** | Per-family sections linking each study | Available |
+| <img src="docs/assets/visuals/icons/streams.svg" width="28" alt=""> | **[Streams (1 · 2 · 3)](#streams-1--2--3)** | Streams 1 & 3 active; Stream 2 planned | Mixed |
+| <img src="docs/assets/visuals/icons/team.svg" width="28" alt=""> | **[Research team](#research-team)** | Program, science and technology leads | Available |
+| <img src="docs/assets/visuals/icons/structure.svg" width="28" alt=""> | **[Structure](#structure)** | Folder tree, submodules, generated visuals | Available |
+| <img src="docs/assets/visuals/icons/security.svg" width="28" alt=""> | **[Security](#security)** | 4-tier data classification; how to report a problem | Defined |
+| <img src="docs/assets/visuals/icons/ecosystem.svg" width="28" alt=""> | **[ASRP ecosystem](#asrp-ecosystem)** | Related research repositories | Defined |
+| <img src="docs/assets/visuals/icons/patent.svg" width="28" alt=""> | **[Patent connection](#patent-connection--patent-portfolio)** | Patent applications and the studies they rest on | Defined |
+| <img src="docs/assets/visuals/icons/contact.svg" width="28" alt=""> | **[Contact information](#contact-information)** | Organization, website, e-mail | Available |
+| <img src="docs/assets/visuals/icons/disclaimer.svg" width="28" alt=""> | **[Disclaimer](#disclaimer)** | What the hub is not; how to read ⚠ | Defined |
 
 ---
 
@@ -86,20 +88,6 @@ entry is never presented as available. **Stream 3 is connected** (`journal/docum
 2026-07-19) — the journal DB was confirmed genuinely thin (9 rows, 2 active/published/DOI-bearing) via
 three independent cross-checks (direct DB export, the live site, and the public GraphQL API). Stream 2
 remains **planned, not built**. The publications table is a verified seed, not a complete list.
-
----
-
-## Quick navigation
-
-| Section | Description | Status |
-|---|---|---|
-| [Research registry — studies](#research-registry--studies) | 14 study repos: 7 public, 7 private | Available |
-| [Research registry — publications and reports](#research-registry--publications-and-reports) | DOI-keyed seed of papers + standalone PDF reports | In progress |
-| [Study families](#study-families) | Per-family sections linking each study | Available |
-| [Streams](#streams-1--2--3) | Streams 1 & 3 active; Stream 2 planned | Mixed |
-| [Structure](#structure) | Folder tree | Available |
-| [Security](#security) | 4-tier data classification | Defined |
-| [ASRP ecosystem](#asrp-ecosystem) | Related repos + patent portfolio | Defined |
 
 ---
 
