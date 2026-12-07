@@ -97,7 +97,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0201
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -153,7 +153,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0201
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -216,7 +216,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0201
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -670,7 +670,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0201
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -724,7 +724,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0201
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -743,7 +743,7 @@ findings:
   scope_en: One pilot study, 8 participants, 6 countries, no control group, dream-diary self-report, 2023.
   scope_ru: Одно пилотное исследование, 8 участников, 6 стран, без контрольной группы, самоотчёты в дневниках сновидений,
     2023 год.
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: n/a
   evidence:
@@ -779,14 +779,12 @@ findings:
   - В прочитанных экстрактором строках соответствие не указано.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0201
+    semantic: fail
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:f-p1-dream-sync-hive-seven-minimum, banchenko-dream-research:f-p1-dream-sync-dreaming-cell-concept.
-      Also banchenko-dream-research:f-p3-readme-guide-t2-cell-seven-vs-eight. Absence of mapping is a negative-existence claim;
-      verifier found no mapping in the Methods text (paper.txt:492-500).'
+    notes: "Cross-link: corner banchenko-dream-research, banchenko-dream-research:f-p1-dream-sync-hive-seven-minimum, banchenko-dream-research:f-p1-dream-sync-dreaming-cell-concept. Also banchenko-dream-research:f-p3-readme-guide-t2-cell-seven-vs-eight. Absence of mapping is a negative-existence claim; verifier found no mapping in the Methods text (paper.txt:492-500). Run 0901 fail: the claim that the paper does not explain how 8 participants map to 7-member cells is an absence claim that no quote shows; the quoted text says a hive needs 7 or more people, so a conflict with 8 participants is not shown."
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -836,7 +834,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0201
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -894,7 +892,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0201
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1060,7 +1058,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0201
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1634,7 +1632,7 @@ findings:
   polarity: negative
   scope_en: Whole paper; the check compares in-text numbers to the numbered list at the end of paper.txt.
   scope_ru: Вся статья; проверка сравнивает номера в тексте с нумерованным списком в конце paper.txt.
-  record_status: stated
+  record_status: open
   evidence_level: E1
   design: n/a
   evidence:
@@ -1682,12 +1680,12 @@ findings:
   - Список литературы в paper.txt полон (36 записей).
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0201
+    semantic: fail
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: Stored extraction of the PDF; see also banchenko-dream-research:f-p5-notes-a-m-dorokhov2021-verdict-citation-mismatch.
+    notes: "Stored extraction of the PDF; see also banchenko-dream-research:f-p5-notes-a-m-dorokhov2021-verdict-citation-mismatch. Run 0901 fail: the quotes do not show the three mismatches. The line 1043 quote shows Kox's study cited as [23], which matches the reference list, and no quote shows the [26] flight-crew sentence (line 340)."
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -1912,7 +1910,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0201
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -1969,7 +1967,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0201
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -2645,7 +2643,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0201
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3307,7 +3305,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0201
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3416,7 +3414,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0201
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3625,7 +3623,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0201
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -3989,7 +3987,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4225,7 +4223,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4743,7 +4741,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -4861,7 +4859,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -5758,7 +5756,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -5777,7 +5775,7 @@ findings:
   polarity: positive
   scope_en: Hypothesis II and VIII; cited [13-16], not stored
   scope_ru: Гипотезы II и VIII; цитируемые [13-16] не сохранены
-  record_status: stated
+  record_status: open
   evidence_level: E0
   design: literature-review
   evidence:
@@ -5823,11 +5821,12 @@ findings:
   - Вечерний красный свет не подавляет мелатонин у человека.
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    semantic: fail
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
+    notes: "Run 0901 fail: the text says red light therapy 'was carried out to restore' pineal function (an aim, not a result); the claim states as the paper's finding that it restores pineal function."
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -5878,7 +5877,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6106,7 +6105,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -6726,7 +6725,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7074,7 +7073,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -7611,7 +7610,7 @@ findings:
   scope_en: 'AJMCRR 2024: 25 patients of one clinical centre, ages 7-60, mixed diagnoses, EEG at 3 visits over about 2 months'
   scope_ru: 'AJMCRR 2024: 25 пациентов одного клинического центра, возраст 7-60 лет, разные диагнозы, ЭЭГ на 3 визитах за
     около 2 месяцев'
-  record_status: proven
+  record_status: open
   evidence_level: E1
   design: case-series
   evidence:
@@ -7646,14 +7645,12 @@ findings:
   assumptions_ru: []
   verification:
     mechanical: pass
-    semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    semantic: fail
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: The abstract also lists gastritis, allergies, migraine and trigeminal pain, which are not in the Methods subgroup
-      list. A 7-year-old participant is included; the paper gives no consent or ethics statement in the text read. For owner
-      review.
+    notes: "The abstract also lists gastritis, allergies, migraine and trigeminal pain, which are not in the Methods subgroup list. A 7-year-old participant is included; the paper gives no consent or ethics statement in the text read. For owner review. Run 0901 fail: the phrase 'rather than a trial' is not in the text; the paper calls the work a 'controlled study' and an 'experiment', and says only that the group data correspond to the real activity of the centre."
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -8263,7 +8260,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8656,7 +8653,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8821,7 +8818,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8930,7 +8927,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -8991,7 +8988,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9043,7 +9040,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9153,7 +9150,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0202
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9454,7 +9451,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0203
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9808,7 +9805,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0203
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9857,7 +9854,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0203
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -9913,7 +9910,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0203
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -10710,7 +10707,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0203
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11183,7 +11180,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-research-hub-0004
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11240,7 +11237,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0204
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11292,7 +11289,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0204
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11404,7 +11401,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-research-hub-0004
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11705,7 +11702,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0204
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11767,7 +11764,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-research-hub-0004
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11820,7 +11817,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0204
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -11873,7 +11870,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0204
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -12572,7 +12569,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0204
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14599,7 +14596,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0205
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -14905,7 +14902,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0205
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -15401,7 +15398,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0205
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -15502,7 +15499,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0205
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -15665,7 +15662,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0205
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -15865,7 +15862,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0205
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -15927,7 +15924,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:opus:run-research-hub-0004
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -16873,7 +16870,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0205
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -17196,7 +17193,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0205
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -17518,7 +17515,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0205
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -17627,7 +17624,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0205
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -17787,7 +17784,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0205
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -18013,7 +18010,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0205
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -18120,7 +18117,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0205
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -18292,7 +18289,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0205
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -18453,7 +18450,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0205
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
@@ -18613,7 +18610,7 @@ findings:
   verification:
     mechanical: pass
     semantic: pass
-    verified_by: agent:sonnet:run-research-hub-0205
+    verified_by: agent:sonnet:run-research-hub-0901
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
