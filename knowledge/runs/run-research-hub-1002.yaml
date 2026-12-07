@@ -6,6 +6,16 @@ step: semantic
 models:
   main: claude-sonnet-5-5
 prompt_version: knowledge-semantic/1.1
+inputs:
+- path: knowledge/sources.yaml
+  sha256: bcb9b2f3a10b7456423e73b8b8a35bf300d6ebad14dc2485c9f28fb80086d988
+- path: knowledge/findings.yaml
+  sha256: bdd41c6f2145fc55972b1bd2dfc9c16ae5d5a1d1c6feb4765dd14db02b64f56b
+outputs:
+- path: knowledge/sources.yaml
+  sha256: 825761fd68330200e17bad97b04d0e007c90427ed4d7c7cbb3afaae59b6b4499
+- path: knowledge/findings.yaml
+  sha256: bdd41c6f2145fc55972b1bd2dfc9c16ae5d5a1d1c6feb4765dd14db02b64f56b
 counts:
   checked_appraisals: 2
   checked_evidence_items: 2
