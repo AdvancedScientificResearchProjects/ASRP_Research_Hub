@@ -955,6 +955,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-no-field-measurement
+  tier: core
+  basis: source-text
   claim_en: The study measured no electromagnetic, optical or EEG signal; its data are counts of dream-diary elements, so
     its results do not test the field or optical mechanisms discussed.
   claim_ru: Исследование не измеряло электромагнитных, оптических или ЭЭГ-сигналов; его данные - подсчёты элементов в дневниках
@@ -1125,6 +1127,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-dna-holographic-plate
+  tier: core
+  basis: source-text
   claim_en: The paper presents as an "interesting hypothesis" that condensed DNA (heterochromatin) resembles a holographic
     plate that coherent emission from active DNA can reveal.
   claim_ru: Статья приводит как «интересную гипотезу» то, что конденсированная ДНК (гетерохроматин) напоминает голографическую
@@ -1175,6 +1179,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-voss-gamma-stimulation
+  tier: core
+  basis: source-text
   claim_en: The paper states that, per Voss (2014), frontal-temporal gamma EEG activity is linked to lucid dreaming without
     established causality, and that stimulation of the lower gamma range in REM sleep induces self-reflective awareness in
     dreams, while other frequencies were ineffective.
@@ -1238,6 +1244,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-kox-sympathetic-immune
+  tier: core
+  basis: source-text
   claim_en: The paper states that Kox et al. (2014) analyse voluntary activation of the sympathetic nervous system and attenuation
     of the innate immune response in humans, and that Wim Hof's results confirm that specific methods can stimulate the parasympathetic
     nervous system.
@@ -1397,6 +1405,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-laberge-nagel-occipital
+  tier: core
+  basis: source-text
   claim_en: The paper states that LaBerge and Nagel demonstrated increased occipital cortex activation during dream visualisation
     which promoted self-awareness in dreams.
   claim_ru: Статья утверждает, что ЛаБерж и Нагель показали повышенную активацию затылочной коры при визуализации сна, способствовавшую
@@ -1447,6 +1457,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-banchenko-algorithm-effective
+  tier: core
+  basis: source-text
   claim_en: The paper states that the Banchenko algorithm has been shown effective in inducing lucid dreaming while promoting
     health, and can quickly prepare small and large groups of people with no tendency to lucid dreams.
   claim_ru: Статья утверждает, что алгоритм Банченко показал эффективность в индукции осознанных снов при пользе для здоровья
@@ -1507,6 +1519,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-literature-pilots-synchrony
+  tier: core
+  basis: source-text
   claim_en: The paper states that inter-brain synchronisation measures among flight-crew pilots are more informative for evaluating
     cooperation than individual EEG characteristics.
   claim_ru: Статья утверждает, что меры межмозговой синхронизации у пилотов лётных экипажей информативнее для оценки сотрудничества,
@@ -1557,6 +1571,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-literature-teacher-student
+  tier: core
+  basis: source-text
   claim_en: The paper states that alpha EEG synchronisation between a teacher and students allows prediction of students'
     memorisation success.
   claim_ru: Статья утверждает, что синхронизация альфа-ЭЭГ между учителем и учениками позволяет предсказывать успешность запоминания
@@ -1677,6 +1693,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-literature-gap-co-presence
+  tier: core
+  basis: source-text
   claim_en: The paper states that no study had examined phase synchronisation of oscillatory activity among interacting people
     in separate rooms, so it is unclear whether inter-brain phase synchronisation depends on physical co-presence; it also
     cites Wikstrom (2022) on inter-brain synchronisation without physical co-presence.
@@ -1739,6 +1757,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-duane-first-eeg
+  tier: core
+  basis: source-text
   claim_en: The paper states that Duane and Behrendt were the first to record EEGs of two people simultaneously and found
     correlations in EEG characteristics of two individuals during sleep in joint activity.
   claim_ru: Статья утверждает, что Дуэйн и Бехрендт первыми одновременно записали ЭЭГ двух человек и нашли корреляции характеристик
@@ -1792,6 +1812,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-result-dream-count
+  tier: core
+  basis: source-text
   claim_en: The paper reports 164 recorded dreams in Period 1 and 202 in Period 2, an increase of 23%.
   claim_ru: Статья сообщает о 164 записанных снах в периоде 1 и 202 в периоде 2, рост на 23%.
   type: observation
@@ -2014,6 +2036,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-result-group-dreams
+  tier: core
+  basis: source-text
   claim_en: 'The paper reports dreams featuring the study group as a whole or its members: 21 (20 lucid) in Period 1 and 55
     (10 lucid) in Period 2, a 2.5-fold increase.'
   claim_ru: 'Статья сообщает о снах с участием исследовательской группы целиком или её членов: 21 (20 осознанных) в периоде
@@ -2077,6 +2101,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-group-dreams-lucid-share-fell
+  tier: core
+  basis: source-text
   claim_en: Among the dreams with the group or its members, the lucid share fell from 20 of 21 in Period 1 to 10 of 55 in
     Period 2, and the paper concludes that synchronisation does not increase lucid dreams.
   claim_ru: Среди снов с участием группы или её членов доля осознанных упала с 20 из 21 в периоде 1 до 10 из 55 в периоде
@@ -2135,6 +2161,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-result-whole-group-ratio
+  tier: core
+  basis: source-text
   claim_en: The paper reports the ratio of dreamers in whose dreams the entire research group appeared to total dreams as
     1/6 in Period 1 and 8/30 in Period 2, and unchanged 1/5 for lucid dreams with the whole group in both periods.
   claim_ru: 'Статья приводит отношение числа сновидцев, которым приснилась вся группа, к общему числу снов: 1/6 в периоде
@@ -2194,6 +2222,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-claim-whole-group-100pct
+  tier: core
+  basis: source-text
   claim_en: The paper states that the number of dreamers who dream about the entire team has risen to 100%, while its own
     ratios (1/6 to 8/30, about 17% to 27%) do not show a 100% rise.
   claim_ru: Статья утверждает, что число сновидцев, видящих во сне всю команду, выросло до 100%, тогда как её собственные
@@ -2249,6 +2279,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-ld-not-increased-vs-abstract
+  tier: core
+  basis: source-text
   claim_en: The paper states that the number of lucid dreams did not increase and the abstract says the frequency of lucid
     dreams "remained stable", while its own counts show a fall from 62 to 48 and from 0.378 to 0.238 per dream.
   claim_ru: Статья утверждает, что число осознанных снов не выросло, а в аннотации частота осознанных снов «осталась стабильной»,
@@ -2309,6 +2341,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-conclusion-sync-affects-content
+  tier: core
+  basis: source-text
   claim_en: The paper concludes that the analysis of dream quantity and content over the two periods confirms that synchronisation
     in wakefulness influences dreams, and that memes and tag-memes formed during synchronisation appeared in the dreams.
   claim_ru: Статья делает вывод, что анализ количества и содержания снов за два периода подтверждает влияние синхронизации
@@ -2377,6 +2411,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-caveat-recall-training
+  tier: core
+  basis: source-text
   claim_en: The paper itself says that the potential impact of dream-recall training and growing discipline of dream journaling
     over time should not be ruled out as an explanation for the increase in dream content.
   claim_ru: Сама статья говорит, что потенциальное влияние тренировки запоминания снов и роста дисциплины ведения дневника
@@ -3390,6 +3426,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0101
 - id: f-p1-dream-sync-nft-limitation-subjects
+  tier: core
+  basis: source-text
   claim_en: 'The paper states a single limitation: the number of subjects.'
   claim_ru: 'Статья указывает единственное ограничение: число испытуемых.'
   type: observation
@@ -3960,6 +3998,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0102
 - id: f-p2-lucid-stress-lucid-no-eeg-limitation
+  tier: core
+  basis: source-text
   claim_en: The authors state that REM sleep is registered only by EEG, that no EEG was used, and that EEG-based work is needed
     to confirm and fix the results.
   claim_ru: Авторы заявляют, что фазу парадоксального сна регистрирует только ЭЭГ, что ЭЭГ не использовалась и что для подтверждения
@@ -4073,6 +4113,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0102
 - id: f-p2-lucid-stress-lucid-dropout-11-of-18
+  tier: core
+  basis: source-text
   claim_en: The study reports that 11 participants dropped out before the midpoint (lack of required tests, missing control
     measures, refusal to follow practices and diet, unfinished tasks, empty diaries), and the authors themselves note that
     the description of the dropout reasons contains inaccuracies.
@@ -4193,6 +4235,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0102
 - id: f-p2-lucid-stress-lucid-seven-of-eleven-completed-positive
+  tier: core
+  basis: source-text
   claim_en: 'The study reports that 7 of the remaining participants completed the project with positive results: higher self-confidence,
     lucid dreams, and longer lucid dreams.'
   claim_ru: 'Исследование сообщает, что 7 из оставшихся участников завершили проект с положительными результатами: выросла
@@ -4354,6 +4398,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0102
 - id: f-p2-lucid-stress-lucid-pwb-coincidence-claim
+  tier: core
+  basis: source-text
   claim_en: The study claims that lucid dream states "statistically significantly" coincide with above-average self-assessed
     psychological well-being (PWB) in most cases, inferred from graphs of five participants.
   claim_ru: Исследование утверждает, что осознанные сны «статистически значимо» совпадают с моментами самооценки психологического
@@ -4424,6 +4470,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0102
 - id: f-p2-lucid-stress-lucid-pwb-questionnaire-unreported
+  tier: core
+  basis: source-text
   claim_en: The authors state that the questionnaire contents are not described and that how the data were processed is not
     provided.
   claim_ru: Авторы указывают, что содержание опросника не описано и способ обработки данных не приведён.
@@ -4583,6 +4631,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0102
 - id: f-p2-lucid-stress-lucid-universal-effectiveness-claim
+  tier: core
+  basis: source-text
   claim_en: The abstract claims the Banchenko algorithm is effective for people from all walks of life, across geographies
     and regardless of health condition.
   claim_ru: В аннотации утверждается, что алгоритм Банченко эффективен для людей любых профессий, из любых мест и независимо
@@ -4702,6 +4752,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0102
 - id: f-p2-lucid-stress-lucid-hypothesis-xii-algorithm-induces-ld
+  tier: core
+  basis: source-text
   claim_en: Hypothesis XII states that systematic performance of all described practices (the "Algorithm-Banchenko") induces
     lucid dreams "with a very high degree of probability" and that the cumulative effect is a significant increase in lucid-dream
     frequency in the sample.
@@ -4819,6 +4871,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0102
 - id: f-p2-lucid-stress-lucid-blood-tests-did-not-reflect-results
+  tier: core
+  basis: source-text
   claim_en: The study reports that blood tests for hormone levels and general analysis did not reflect subsequent research
     results.
   claim_ru: Исследование сообщает, что анализы крови на гормоны и общий анализ не отразили последующие результаты исследования.
@@ -7261,6 +7315,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0102
 - id: f-p2-lucid-stress-griv-algorithm-validated-claim
+  tier: core
+  basis: source-text
   claim_en: The study states that the existing Banchenko algorithm has received validation and dissemination among specialists
     at home and abroad, citing the 2023 lucid-dream paper, which itself says its results can also be considered subjective
     and calls for EEG-based confirmation.
@@ -7816,6 +7872,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0102
 - id: f-p2-lucid-stress-griv-effect-normalised-after-one-month
+  tier: core
+  basis: source-text
   claim_en: The study reports that after listening to the recording for one month, the indicators normalised, with significant
     shifts toward stabilising neural activity, and that a clear positive trend in stress reduction is visible in Figure 8;
     it also notes that not all participants returned for the final phase.
@@ -8216,6 +8274,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0102
 - id: f-p2-lucid-stress-griv-universality-of-method
+  tier: core
+  basis: source-text
   claim_en: The study claims that the shown data indicate the proposed technique can be applied to people of different ages
     and medical histories.
   claim_ru: Исследование утверждает, что показанные данные говорят о применимости предложенной методики к людям разного возраста
@@ -8274,6 +8334,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0102
 - id: f-p2-lucid-stress-griv-alternative-to-medication-claim
+  tier: core
+  basis: source-text
   claim_en: The study states that the results of using the created recordings show the significance of the method as an alternative
     to medication and other therapeutic procedures, and that the system improves self-organisation, stress resilience and
     resistance to irritants.
@@ -9297,6 +9359,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0103
 - id: f-p3-forecasting-gfs-dominance
+  tier: core
+  basis: source-text
   claim_en: The study predicts that the Global Forecasting System (GFS), based on biological data including dream analysis,
     has the potential to dominate BlackRock's Aladdin platform and to change dramatically the ability to predict market, social
     and political events.
@@ -9858,6 +9922,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0103
 - id: f-p3-forecasting-interval-counts
+  tier: core
+  basis: source-text
   claim_en: The study reports that events recorded after a dream occurred on day 1 in 3 cases, on day 3 in 5 cases, on day
     7 in 1 case and on day 21 in 3 cases.
   claim_ru: Исследование сообщает, что события после записанного сна произошли в 1-й день в 3 случаях, в 3-й день в 5 случаях,
@@ -9954,6 +10020,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0103
 - id: f-p3-forecasting-table1-n10
+  tier: core
+  basis: source-text
   claim_en: Table 1 of the study, captioned "Data to build a regression model", lists 10 stock events dated from 21.12.2022
     to 14.08.2023, each with a dream "Potential" of 1 or 0 and a percentage change.
   claim_ru: Таблица 1 исследования с подписью «Data to build a regression model» содержит 10 событий по акциям с датами от
@@ -10020,6 +10088,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0103
 - id: f-p3-forecasting-reg1-null
+  tier: core
+  basis: source-text
   claim_en: 'In the first regression (Table 2) no coefficient is significant at the 0.05 level: the "Price at the moment"
     coefficient has p = 0.323, the exporter/domestic-market coefficient has p = 0.527 and the intercept p = 0.097.'
   claim_ru: 'В первой регрессии (таблица 2) ни один коэффициент не значим на уровне 0,05: у «Price at the moment» p = 0,323,
@@ -10072,6 +10142,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0103
 - id: f-p3-forecasting-reg-claim-direct-impact
+  tier: core
+  basis: source-text
   claim_en: The study states that, according to the resulting model, the potential for stock-market changes according to the
     dream has a direct impact on the percentage of actual changes (R² = 0.111).
   claim_ru: Исследование утверждает, что по полученной модели потенциал изменений фондового рынка по сну напрямую влияет на
@@ -10136,6 +10208,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0103
 - id: f-p3-forecasting-reg2-null
+  tier: core
+  basis: source-text
   claim_en: 'In the second regression (Table 3) none of the five predictors is significant for the dream potential: stock
     exchange index p = 0.788, inflation rate p = 0.230, key rate p = 0.339, political events p = 0.906, Black Swans p = 0.928.'
   claim_ru: 'Во второй регрессии (таблица 3) ни один из пяти предикторов не значим для «потенциала» из сна: индекс биржи p
@@ -10239,6 +10313,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0103
 - id: f-p3-forecasting-discussion-correlation-demonstrated
+  tier: core
+  basis: source-text
   claim_en: The Discussion states that the presence of correlations between dreams and the behavior of complex systems, such
     as stock markets and socio-political processes, has been demonstrated, and that the automatic analytics with AI integration
     has shown great promise.
@@ -10309,6 +10385,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0103
 - id: f-p3-forecasting-own-admit-coincidence
+  tier: core
+  basis: source-text
   claim_en: The study itself states that, as for dreams and their role in prediction, coincidences are most likely the result
     of extremely unlikely coincidences, which attract attention mainly because many other predictions do not come true and
     are forgotten.
@@ -10366,6 +10444,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0103
 - id: f-p3-forecasting-cardena-report
+  tier: core
+  basis: source-text
   claim_en: The study reports that Cardeña (2018) concludes the evidence for psi is comparable to that of established phenomena
     in psychology and other disciplines, although there is no consensus on it.
   claim_ru: 'Исследование сообщает, что Cardeña (2018) делает вывод: свидетельства существования psi сопоставимы со свидетельствами
@@ -10376,7 +10456,7 @@ findings:
     for "event predictability".
   scope_ru: Пересказ одной обзорной статьи авторами исследования; полный текст источника в уголке не хранится. Исследование
     использует его как основу «предсказуемости событий».
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: literature-review
   evidence:
@@ -10384,6 +10464,11 @@ findings:
     locator: knowledge/files/forecasting-banchenko-technology/paper.txt:302
     quote: The evidence for the existence of psi is comparable to that of established phenomena in psychology and other disciplines,
       although there is no con -
+    relation: supports
+  - source: cardena-2018-experimental-evidence-parapsychological
+    locator: doi:10.1037/amp0000236 (abstract, via OpenAlex)
+    quote: The evidence for psi is comparable to that for established phenomena in psychology and other disciplines, although there is no consensual understanding of them.
+    quote_lang: en
     relation: supports
   independence:
     independent_sources: 1
@@ -10415,6 +10500,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0103
 - id: f-p3-forecasting-bem-meta-report
+  tier: core
+  basis: source-text
   claim_en: The study reports that a meta-analysis of 90 experiments from 33 laboratories in 14 countries gave an overall
     effect of z = 6.40, p = 1.2 x 10^-10, Hedges g = 0.09 (Bayes ratio 1.4 x 10^9), and 0.06 with z = 4.16 when the original
     Bem experiments are excluded.
@@ -10425,7 +10512,7 @@ findings:
   scope_en: Study quotes the abstract of Bem et al. 2015 (F1000Research); pre-registered replications are not separated in
     the quote.
   scope_ru: Исследование цитирует аннотацию Bem et al. 2015 (F1000Research); предрегистрированные репликации в цитате не выделены.
-  record_status: stated
+  record_status: proven
   evidence_level: E1
   design: literature-review
   evidence:
@@ -10437,6 +10524,11 @@ findings:
   - source: bem-2015-feeling-future-meta
     locator: knowledge/files/forecasting-banchenko-technology/paper.txt:345
     quote: the cumulative effect size for the repetitions of independent investigators would be 0.06, z = 4.16, p = 1.1 ×
+    relation: supports
+  - source: bem-2015-feeling-future-meta
+    locator: doi:10.12688/f1000research.7177.1 (abstract, version 1, Crossref record)
+    quote: A Bayesian analysis yielded a Bayes Factor of 1.4 x 10 9 , greatly exceeding the criterion value of 100 for "decisive evidence" in support of the experimental hypothesis. When DJB's original experiments are excluded, the combined effect size for replications by independent investigators is 0.06, z = 4.16
+    quote_lang: en
     relation: supports
   independence:
     independent_sources: 1
@@ -10474,6 +10566,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0103
 - id: f-p3-forecasting-mossbridge-report
+  tier: core
+  basis: source-text
   claim_en: The study reports that Mossbridge and Radin present several classes of empirical evidence challenging the assumption
     that influences from the future are impossible, and say that if the evidence is replicated independently with pre-recorded
     designs the implications would be profound.
@@ -10725,6 +10819,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0103
 - id: f-p3-forecasting-hyp-multidimensional-brain
+  tier: core
+  basis: source-text
   claim_en: The study states that the brain has structures capable of processing up to 11+1 dimensions, citing Reimann et
     al. 2017; the cited paper reports directed simplices of dimensions up to 6 or 7 in a reconstruction of rat neocortical
     microcircuitry.
@@ -10781,6 +10877,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0103
 - id: f-p3-forecasting-vopson-infodynamics
+  tier: core
+  basis: source-text
   claim_en: The study reports that Vopson (2023) proposes a new law of physics in which informational entropy in a system
     remains constant or decreases over time, and calls it an important peer-reviewed article that gathers evidence for the
     simulation hypothesis.
@@ -10877,6 +10975,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0103
 - id: f-p3-forecasting-claim-needs-verification
+  tier: core
+  basis: source-text
   claim_en: The study states that the concept that dreams and altered states are an intermediate stage of brain information
     processing, useful for AI in asset management, requires further research and verification.
   claim_ru: Исследование признаёт, что концепция о снах и изменённых состояниях как промежуточной стадии обработки информации
@@ -10923,6 +11023,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0103
 - id: f-p3-forecasting-asrp-self-citation-16-of-57
+  tier: core
+  basis: source-text
   claim_en: 'Of the 57 references in the study, 16 are ASRP-affiliated or authored by Banchenko: the 10 ASRP.media interviews
     (refs 20-29), 4 Banchenko works (refs 30-33), the Banchenko press piece (ref 41) and the Arcanum 12th course fragment
     (ref 56). This count is the corner''s, from the reference list.'
@@ -10987,6 +11089,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0103
 - id: f-p3-forecasting-purpose-hypothetical-asrp-basis
+  tier: core
+  basis: source-text
   claim_en: The study cites prior ASRP work (the Banchenko Algorithm, Mnemonic Synchronization, the Global Event Forecasting
     System concept, Dream Honeycombs, Kapustin Markers) as the basis for its purpose of determining the hypothetical possibility
     of predicting events.
@@ -11197,6 +11301,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0104
 - id: f-p4-gms-gfs-feasibility-demonstrated
+  tier: core
+  basis: source-text
   claim_en: The whitepaper states that the developed modules "demonstrate the technical feasibility of the concept".
   claim_ru: Whitepaper утверждает, что разработанные модули «демонстрируют техническую осуществимость концепции».
   type: review-statement
@@ -11311,6 +11417,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0104
 - id: f-p4-gms-gfs-existing-dream-exchanges
+  tier: core
+  basis: source-text
   claim_en: The whitepaper states that systems for exchanging and selling dreams already exist, and cites its own preprint
     [20] for this.
   claim_ru: Whitepaper утверждает, что системы обмена и продажи сновидений уже существуют, и ссылается на собственный препринт
@@ -11774,6 +11882,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0104
 - id: f-p4-gms-gfs-results-possibility-demonstrated
+  tier: core
+  basis: source-text
   claim_en: The whitepaper states that its research "demonstrated and justified" the possibility of a system for exchanging
     states of consciousness and defined how to assess the material value of non-material states.
   claim_ru: Whitepaper утверждает, что исследование «продемонстрировало и обосновало» возможность системы обмена состояниями
@@ -11882,6 +11992,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0104
 - id: f-p4-gms-gfs-no-theory-of-consciousness
+  tier: core
+  basis: source-text
   claim_en: The whitepaper states that there is no clearly formulated understanding of the nature of consciousness or of its
     relation to the human body.
   claim_ru: Whitepaper признаёт, что нет чётко сформулированного понимания природы сознания и его связи с человеческим телом.
@@ -11931,6 +12043,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0104
 - id: f-p4-gms-gfs-no-objective-mapping
+  tier: core
+  basis: source-text
   claim_en: The whitepaper states that it is currently impossible to precisely match any objective process to the workings
     of consciousness, so researchers must appeal to the subject's own report.
   claim_ru: Whitepaper признаёт, что сейчас невозможно точно сопоставить какой-либо объективный процесс работе сознания, поэтому
@@ -11985,6 +12099,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0104
 - id: f-p4-gms-gfs-raw-data-not-state
+  tier: core
+  basis: source-text
   claim_en: The whitepaper states that raw data collected from the human body alone cannot be considered equivalent to a state
     of consciousness.
   claim_ru: Whitepaper утверждает, что одни лишь сырые данные, собранные с тела человека, нельзя считать эквивалентом состояния
@@ -12094,6 +12210,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0104
 - id: f-p4-gms-gfs-orch-or-premise
+  tier: core
+  basis: source-text
   claim_en: The whitepaper relies on the Penrose-Hameroff Orch-OR hypothesis that consciousness arises from quantum processes
     in neuron microtubules, and itself calls this theory "highly controversial".
   claim_ru: Whitepaper опирается на гипотезу Пенроуза-Хамероффа Orch-OR о том, что сознание возникает из квантовых процессов
@@ -12563,6 +12681,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0104
 - id: f-p4-gms-gfs-autoencoders-gans-reconstruct
+  tier: core
+  basis: source-text
   claim_en: The whitepaper states that autoencoders and GANs can reconstruct and model states of consciousness from neural
     patterns, citing a narrative review of GANs in brain imaging [45].
   claim_ru: Whitepaper утверждает, что автокодировщики и GAN способны реконструировать и моделировать состояния сознания по
@@ -12613,6 +12733,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0104
 - id: f-p4-gms-gfs-rnn-lucid-onset-prediction
+  tier: core
+  basis: source-text
   claim_en: The whitepaper reports that researchers used deep recurrent neural networks on EEG-recorded dream data, found
     distinct patterns of neural activity during lucid dreams and built models that predict their onset "with high accuracy"
     [46].
@@ -14369,6 +14491,8 @@ findings:
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0104
 - id: f-p5-bci-review-self-independent-group
+  tier: core
+  basis: source-text
   claim_en: The review presents itself as the work of an independent research group, Advanced Scientific Research Projects,
     together with Association Sleep Research Projects, and names the three project leaders as CEO, CBO and CSO.
   claim_ru: Обзор представляет себя как работу независимой научной группы Advanced Scientific Research Projects совместно
