@@ -67,34 +67,34 @@ streams:
 # на GitHub (проверено 2026-07-17); приватные ещё не опубликованы.
 studies:
   - slug: hyperbolic-agricultural
-    repo: Hyperbolic_Field_Agricultural_Study
-    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study
+    repo: ASRP_Hyperbolic_Field_Agricultural_Study
+    url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
     visibility: public
     status: Available
     family: Hyperbolic Field
   - slug: hyperbolic-blood-plasma
-    repo: Hyperbolic_Field_BloodPlasma_Study
-    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study
+    repo: ASRP_Hyperbolic_Field_BloodPlasma_Study
+    url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
     visibility: public
     status: Available
     family: Hyperbolic Field
     note: gitlink-only, ~948 MB, update=none (bytes not cloned)
   - slug: hyperbolic-saccharomyces
-    repo: Hyperbolic_Field_SaccharomycesCerevisiae_Study
-    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study
+    repo: ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
+    url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
     visibility: public
     status: Available
     family: Hyperbolic Field
     note: gitlink-only, ~2.4 GB, update=none (bytes not cloned)
   - slug: hyperbolic-daat-crystal
-    repo: Hyperbolic_Field_DAAT_Crystal_Study
-    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study
+    repo: ASRP_Hyperbolic_Field_DAAT_Crystal_Study
+    url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study
     visibility: public
     status: Available
     family: Hyperbolic Field
   - slug: uap-reverse-engineering
-    repo: UAP_Reverse_Engineering_Study
-    url: https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study
+    repo: ASRP_UAP_Reverse_Engineering_Study
+    url: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
     visibility: public
     status: Available
     family: UAP / Cybernetics
@@ -105,21 +105,21 @@ studies:
     status: Available
     family: Quantum / Sensors
   - slug: axionetic-art
-    repo: Axionetic_Sensing_Reactions_Platform_in_Art
-    url: https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art
+    repo: ASRP_Axionetic_Sensing_Reactions_Platform_in_Art
+    url: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art
     visibility: public
     status: Available
     family: Art & Consciousness
     patent: KZ 2025/0592.1 + PCT
   - slug: hyperbolic-emitter-programs
-    repo: Hyperbolic_Field_Emitter_Programs
-    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs
+    repo: ASRP_Hyperbolic_Field_Emitter_Programs
+    url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs
     visibility: private   # not yet published / ещё не опубликован
     status: Planned
     family: Hyperbolic Field
   - slug: hyperbolic-platform
-    repo: Hyperbolic_Field_Platform_Study
-    url: https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Platform_Study
+    repo: ASRP_Hyperbolic_Field_Platform_Study
+    url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study
     visibility: private   # not yet published / ещё не опубликован
     status: Planned
     family: Hyperbolic Field
