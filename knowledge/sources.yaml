@@ -55,7 +55,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/banchenko-lucid-dreaming-induction/paper.txt
-  sha256: 752cb23c93b2d8057d5707bf8e9d424c627d7863b1b71b4259e2e201bc4e54f0
+  sha256: 3dc33262f286fba55da67a402be5484cb370dfdcdd0c43697b5914295ed6574d
   cited_in:
   - knowledge/files/banchenko-dream-synchronization/paper.txt:1158
   - knowledge/files/forecasting-banchenko-technology/paper.txt:1179
@@ -96,7 +96,7 @@ sources:
   access: open
   license: CC-BY-4.0
   file: knowledge/files/forecasting-banchenko-technology/paper.txt
-  sha256: 14465c5cf565ac2dcc2e5980dcf0db153164167d3d98b7561009a4cf68165d5d
+  sha256: 748530abe2009e352d01c3dab0243860e3199a676a1163e59f915b4afcea0cc1
   cited_in:
   - knowledge/files/gms-gfs-architectural-whitepaper/paper.txt:1627
   - knowledge/files/grivtsova-stress-diagnostics/paper.txt:839
@@ -322,7 +322,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/banchenko-2020-neural-networks-their/paper.txt
-  sha256: f26609cdeacc8fa968013ddd59a4aaefff6af9340d89bc4577d84160b11980ee
+  sha256: b6179fa2bcaeaf3db8b2029529aa98f0698fb1c9564e88db157d5c06a64dd780
   cited_in:
   - knowledge/files/banchenko-dream-synchronization/paper.txt:1161
   as_of: '2026-12-07'
@@ -514,7 +514,7 @@ sources:
   access: open
   license: CC-BY-NC
   file: knowledge/files/dmochowski-2012-correlated-components-ongoing/paper.txt
-  sha256: 4b204aa81513f5991cfc3bd6a61c22036e5665879a48c3d07f104a861fae8b94
+  sha256: 99d9b62cb6e8eebbe06508227d451a9ab66cdbf715a31d56ea644fdf088fa0b5
   cited_in:
   - knowledge/files/banchenko-dream-synchronization/paper.txt:1194
   as_of: '2026-12-07'
@@ -633,7 +633,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/liu-2018-interactive-brain-activity/paper.txt
-  sha256: 587281b04bce25f9da70195c5d2ec18993faa756e5e54f09faa8a0309c5e83de
+  sha256: 041c7a03abc933c6ba692d578f6d69ce27d813d527d8517b40146452d01fbd72
   cited_in:
   - knowledge/files/banchenko-dream-synchronization/paper.txt:1216
   as_of: '2026-12-07'
@@ -766,7 +766,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/mueller-2013-intra-inter-brain/paper.txt
-  sha256: d785b677d03ed582a0fdb37418fec3eb54b45a47ceb835c16d5404a91edade95
+  sha256: 66b480119fcf104144fd23492b2dab189165801a6ea7d15b712db8edea05a303
   cited_in:
   - knowledge/files/banchenko-dream-synchronization/paper.txt:1234
   as_of: '2026-12-07'
@@ -1266,7 +1266,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/holzinger-2020-lucid-dreaming-brain/paper.txt
-  sha256: af881817ef9eeb13eba74b34d839fe2e6a43f49474e1f3f75bfef1994827b191
+  sha256: 33d6783982dd321954721b71763d56dd25a95983d0ee0e11c4bfe7c3d4c9d263
   cited_in:
   - knowledge/files/banchenko-lucid-dreaming-induction/paper.txt:692
   as_of: '2026-12-07'
@@ -1326,7 +1326,7 @@ sources:
   access: open
   license: CC-BY-NC
   file: knowledge/files/jennings-2020-can-nutrition-support/paper.txt
-  sha256: cbe6ba844f2338e37e78dace905609bc464f94d243e88fb25dc504ae6bd589df
+  sha256: c6c4b50bc8f697f3befdf76b74dcd677e855101d8561e0763f516b93bfde3e02
   cited_in:
   - knowledge/files/banchenko-lucid-dreaming-induction/paper.txt:702
   as_of: '2026-12-07'
@@ -1792,7 +1792,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/panaro-2022-bioactive-natural-compounds/paper.txt
-  sha256: 17d25a1f2f7e9c3f34ed8b08c1dd8661f820cf14899752256d30aed0e79f7d12
+  sha256: 2f89c3f44e81e43364983de94264db2f717719557ca7938575ab0d31690c0513
   cited_in:
   - knowledge/files/banchenko-lucid-dreaming-induction/paper.txt:745
   as_of: '2026-12-07'
@@ -1876,7 +1876,7 @@ sources:
   access: open
   license: CC-BY-NC-ND
   file: knowledge/files/vigh-1998-comparative-histology-pineal/paper.txt
-  sha256: 309a1e8397d083203804207c208c2cc23e6e49b208bb52c45caa9a4d240d14ac
+  sha256: 3c4a32172bd3339396cd57d47298ab0e9d934ffcbeaa7033a24b129a720eee0d
   cited_in:
   - knowledge/files/banchenko-lucid-dreaming-induction/paper.txt:752
   as_of: '2026-12-07'
@@ -2273,7 +2273,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/solomonova-2014-methodological-considerations-neurophenomenology/paper.txt
-  sha256: e50ce1c041df9b84776ed0366f96d03482b7701d8fc443e882bb343aafa9d4ca
+  sha256: 445b1143932dd920a818ff9e20fc25a541bdb693e9d0cffb28ddf99dc6b31345
   cited_in:
   - knowledge/files/forecasting-banchenko-technology/paper.txt:1113
   as_of: '2026-12-07'
@@ -3513,7 +3513,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/hameroff-2022-consciousness-cognition-neuronal/paper.txt
-  sha256: 6adb4e0b66fbb941118ca83d329a3ed0e844f9ce123dd336f10945e762ab66fc
+  sha256: cf7e4618a091cd87ea7d73963f592459a9897f05aaf1acd5c25f97c8094acdcc
   cited_in:
   - knowledge/files/gms-gfs-architectural-whitepaper/paper.txt:1591
   as_of: '2026-12-07'
@@ -3542,7 +3542,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/naumov-2020-impact-high-frequency/paper.txt
-  sha256: 4cc1fc6fd7b1b4aeb0a3269d432cf72d1e699f76a11b605f797662af91715941
+  sha256: 03288ccebd01f3de6fac8e218dc03294fbddfc3015500c83d29dc3fc653e53d2
   cited_in:
   - knowledge/files/gms-gfs-architectural-whitepaper/paper.txt:1595
   as_of: '2026-12-07'
@@ -4003,7 +4003,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/vorontsova-2021-silent-eeg-speech/paper.txt
-  sha256: a7e82b283d749fdc166a8af8fd22c93e0bfa75a9d6211eb9f621e11586352bd8
+  sha256: f9c11ff05c8416b148f52168df7716bf2817bd8324b6dfd0510e16b072a6d0b7
   cited_in:
   - knowledge/files/gms-gfs-architectural-whitepaper/paper.txt:1680
   - knowledge/files/grivtsova-stress-diagnostics/paper.txt:914
@@ -4184,7 +4184,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/luo-2020-higher-sensitivity-reproducibility/paper.txt
-  sha256: 5735eedf397bf3315a5051f6ac4c561cfd73c5f30cc31218a4146315f2ef74ed
+  sha256: fc4f67fc35de45f3021bf48770c9d11f05bce38d558a471ba6f74a51a9436d2a
   cited_in:
   - knowledge/files/gms-gfs-architectural-whitepaper/paper.txt:1712
   as_of: '2026-12-07'
@@ -4273,7 +4273,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/tarailis-2022-data-driven-eeg/paper.txt
-  sha256: 5caa84c83430546d0a7e5613c6035a6f16ed0ef01085414d1e000023a91eec0d
+  sha256: 1c4157775dee35a3304f0d73ee7d194f873213338ba0b7aaed2016211d4c8384
   cited_in:
   - knowledge/files/gms-gfs-architectural-whitepaper/paper.txt:1725
   as_of: '2026-12-07'
@@ -4331,7 +4331,7 @@ sources:
   access: open
   license: CC-BY-NC
   file: knowledge/files/yoo-2023-motion-prediction-using/paper.txt
-  sha256: b4ff156c4111f12e64494a3a6df0f6e584e3ccc58acff2a6425fb79a5465062d
+  sha256: 1514371eba48704dd4128d417670bce796658d382d7cf02131bea9ec67967a3a
   cited_in:
   - knowledge/files/gms-gfs-architectural-whitepaper/paper.txt:1734
   as_of: '2026-12-07'
@@ -4365,7 +4365,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/laino-2022-generative-adversarial-networks/paper.txt
-  sha256: 35377dc5ff13c3c3705e3adb96131c7532b8165be10c2f64afbda12e07d2f206
+  sha256: 91ffb3a1edc79f7ebe2cd56f2235c5c1112d5ae0536e70ecb759f2d6263674eb
   cited_in:
   - knowledge/files/gms-gfs-architectural-whitepaper/paper.txt:1737
   as_of: '2026-12-07'
@@ -4532,7 +4532,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/scarpelli-2021-investigation-neurobiological-mechanisms/paper.txt
-  sha256: df9e3707d65f6f4f95e9b33b168c95358035db5ff6d4b6b66a461d93e8286ba0
+  sha256: b74824e85c4b5336699fc2e616f11ed83f3430824e85f47e8b5c30d0031f851b
   cited_in:
   - knowledge/files/gms-gfs-architectural-whitepaper/paper.txt:1760
   as_of: '2026-12-07'
@@ -4673,7 +4673,7 @@ sources:
   access: open
   license: CC-BY-NC
   file: knowledge/files/d-agostino-2012-dreaming-brain-mind/paper.txt
-  sha256: 521ae8ad94ac9d3bea7b72dfd5dacac53b3dd6c44020f90084bf664c69374f69
+  sha256: 8413993e6e60b53748b247f8cfa2f8b59f191e3b086d1efb74410405840e8e30
   cited_in:
   - knowledge/files/gms-gfs-architectural-whitepaper/paper.txt:1779
   as_of: '2026-12-07'
@@ -4706,7 +4706,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/scarpelli-2019-functional-role-dreaming/paper.txt
-  sha256: 38c77d7bfa89e3888dd352576b3cc4a2c6a84cb6c502bab7c69dcc5b4bead9f6
+  sha256: 04dd15f99020ba43a56029dbefa099cdbfd60694cb55336b3375561303778b18
   cited_in:
   - knowledge/files/gms-gfs-architectural-whitepaper/paper.txt:1782
   as_of: '2026-12-07'
@@ -4989,7 +4989,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/baird-2018-frequent-lucid-dreaming/paper.txt
-  sha256: 0f807841509d86858450c2e215a64b5f1b051917cbae353216db7d353fc90c3f
+  sha256: 69f6c8719b1afd6f8790cb626e41ef45be900270fd99fdc254650f27548d76b7
   cited_in:
   - knowledge/files/gms-gfs-architectural-whitepaper/paper.txt:1819
   as_of: '2026-12-07'
@@ -5365,7 +5365,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/maciejewicz-2022-impact-sleep-brain/paper.txt
-  sha256: 8353f8880566d376b06c9c973c397db62070878c424e3ea5e33b189921440b29
+  sha256: cd51d4c1aa90b3aa36f276456b0c16058110bbb0bbf5bbfc64001b021c853a90
   cited_in:
   - knowledge/files/gms-gfs-architectural-whitepaper/paper.txt:1863
   as_of: '2026-12-07'
@@ -5518,7 +5518,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/clemente-suarez-2022-editorial-psychophysiology-stress/paper.txt
-  sha256: 2835af802720dae6e860f844e94ad3ca91f14d0977bcf6546f563bc15de1e12e
+  sha256: cc601f909354529d5da7b8cc0df1aa188a68c02a41982526067b04fb580d7ac7
   cited_in:
   - knowledge/files/grivtsova-stress-diagnostics/paper.txt:817
   as_of: '2026-12-07'
@@ -5598,7 +5598,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/escola-gascon-2023-follow-up-u/paper.txt
-  sha256: 72a196b867b240dfa246a895a26ff87c9b5ae300f7a364590fe344a50050abc5
+  sha256: e268a07428a5ca0c5c60a3100d718b1dc572229a20ef1dc1538091218f8d2133
   cited_in:
   - knowledge/files/grivtsova-stress-diagnostics/paper.txt:834
   as_of: '2026-12-07'
@@ -5804,7 +5804,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/tressoldi-2022-it-like-be/paper.txt
-  sha256: 0d8221323d44960efff6a3f5c14ac3c642a34fba167128ca23d51755bef81309
+  sha256: da1e8d319da626addc0c7e0bafe66dd1936c957bde914e30c7b21aa6030909ee
   cited_in:
   - knowledge/files/grivtsova-stress-diagnostics/paper.txt:935
   as_of: '2026-12-07'
@@ -5836,7 +5836,7 @@ sources:
   access: open
   license: CC-BY
   file: knowledge/files/wahbeh-2023-rating-persuasiveness-empirical/paper.txt
-  sha256: a3875fbdc8903704a2b95d7b9212b1e7091537fd0dc477bb1ce14e11c7780290
+  sha256: 912e99aeb25a58e3fb61efd9b202e97b5df87843ca81db2e0e043fe8d8a0162d
   cited_in:
   - knowledge/files/grivtsova-stress-diagnostics/paper.txt:939
   as_of: '2026-12-07'

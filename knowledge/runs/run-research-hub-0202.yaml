@@ -1,0 +1,20 @@
+standard: asrp-knowledge/1.0
+run_id: run-research-hub-0202
+date: '2026-12-07'
+corner: research-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/files/banchenko-lucid-dreaming-induction/paper.txt
+  sha256: 752cb23c93b2d8057d5707bf8e9d424c627d7863b1b71b4259e2e201bc4e54f0
+- path: knowledge/files/grivtsova-stress-diagnostics/paper.txt
+  sha256: b4019c79b0b3d5f585c56e591371740d7e1a082792f176c2fd0877c2813b63eb
+outputs:
+- path: knowledge/_parts/p2-lucid-stress.yaml
+  sha256: 35c5b77c31fd678e61d995dfd1a18425f308533084aaecdbcea2001a75bdde93
+counts:
+  sources: 0
+  findings: 94
+notes: 'Part p2-lucid-stress. Mechanical 94/94 pass. Semantic 92 pass, 1 fail (lucid-definition-and-ps-equation: compound claim, contradictory sentences), 1 pending/contested (lucid-blood-tests-did-not-reflect-results: null-result type doubtful). Two trivial fixes: fluoride-calcification-ubiquitous ("is caused" to "can be caused"), sandyk-pineal-calcification-hallucinations (polarity negative to positive). Proven for 44 own-text statements of method, data, own conclusions and hypotheses; review statements, mechanisms and claims that report cited literature stay stated. No finding raised above E1.'

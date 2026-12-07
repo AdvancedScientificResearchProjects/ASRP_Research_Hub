@@ -1,0 +1,33 @@
+standard: asrp-knowledge/1.0
+run_id: run-research-hub-0102
+date: '2026-12-07'
+corner: research-hub
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: knowledge/files/banchenko-lucid-dreaming-induction/paper.txt
+  sha256: 752cb23c93b2d8057d5707bf8e9d424c627d7863b1b71b4259e2e201bc4e54f0
+- path: reports/banchenko-lucid-dreaming-induction/README.md
+  sha256: 4929215e6270e53c5d1c2fa01d056761f1443ee00ac7994976fb7d42a6354307
+- path: reports/banchenko-lucid-dreaming-induction/metadata.yaml
+  sha256: 3afffe7c12335df7f0b43f0a057d32d574d83cc191210033f604b2fe103737c9
+- path: knowledge/files/grivtsova-stress-diagnostics/paper.txt
+  sha256: b4019c79b0b3d5f585c56e591371740d7e1a082792f176c2fd0877c2813b63eb
+- path: reports/grivtsova-stress-diagnostics/README.md
+  sha256: a2f242bf7643dd4474e635d3a4a9d0dc4762f0f04c4fe2ea850a2a7e8b49d1db
+- path: reports/grivtsova-stress-diagnostics/metadata.yaml
+  sha256: 4065488b7162f9fd54473d97c630ab7180d60aba328090d815bd737a68c1b48e
+- path: knowledge/sources.yaml
+  sha256: 90ed86c9583b3d274647b19f0193273a27b3212f6782125045787fde68970cac
+outputs:
+- path: knowledge/_parts/p2-lucid-stress.yaml
+  sha256: 994ee1aadf2f02acfe7ebe6a5ac66c33f4c088eee8dbadbf12a351ae3c847e6c
+counts:
+  sources: 0
+  findings: 94
+notes: 'Part p2-lucid-stress: Banchenko lucid-dream induction (Brain and Nerves 2023)
+  and Grivtsova stress diagnostics (AJMCRR 2024). Quotes self-checked by script (whitespace-normalised,
+  lines line-1..line+3). All findings stated/open, E0/E1, verification pending. Participant
+  and patient names in the source tables not copied.'
