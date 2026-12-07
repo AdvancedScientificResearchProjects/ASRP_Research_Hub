@@ -1,6 +1,6 @@
 # metadata.yaml — asrp.research-hub
 # Machine-readable source of truth / Машиночитаемый источник истины.
-# Keep in sync with README.md. DOI is the PRIMARY key; RG ID is reference-only
+# Keep in sync with README.md (EN) and README.ru.md (RU). DOI is the PRIMARY key; RG ID is reference-only
 # (ResearchGate blocks automated verification — HTTP 403).
 # Видимость (visibility) управляется владельцем репозитория и не выводится из этого файла.
 
@@ -214,12 +214,12 @@ asrp_science_papers:
     doi: 10.66082/asrp-2026-001
     year: 2026
     caveat: Self-published via ASRP's own Crossref imprint; Inspira-X study repo is private.
-    journal_document_slug: journal/documents/inspira-x
+    journal_document_slug: journal/documents/documents/inspira-x
   - title: Reincarnation as an Object of Interdisciplinary Research
     doi: 10.66082/asrp-2026-002
     year: 2026
     caveat: Self-published via ASRP's own Crossref imprint.
-    journal_document_slug: journal/documents/reincarnation-interdisciplinary-research
+    journal_document_slug: journal/documents/documents/reincarnation-interdisciplinary-research
 
 # Patents grounding studies in this hub. Application numbers are provisional/pending
 # unless shown as a granted serial; status should be confirmed in the linked Kazpatent repo.
