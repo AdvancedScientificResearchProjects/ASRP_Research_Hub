@@ -75,7 +75,7 @@
   "evidence_level": "E0",
   "external": "no",
   "record_status": "open",
-  "semantic": "pass"
+  "semantic": "fail"
  },
  "asrp-drift:f-p1-master-cards-hardware-eeg-models-unpublished": {
   "evidence_level": "E0",
@@ -98,7 +98,7 @@
  "asrp-drift:f-p1-master-cards-identity-eeg-ai-purpose": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "asrp-drift:f-p1-master-cards-identity-playone-alias": {
@@ -122,8 +122,8 @@
  "asrp-drift:f-p1-master-cards-layer1-grivtsova-alpha": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "asrp-drift:f-p1-master-cards-layer2-dream-sync-method": {
   "evidence_level": "E0",
@@ -284,14 +284,14 @@
  "asrp-drift:f-p2-ecosystem-relations-graph-three-node-ids": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "asrp-drift:f-p2-ecosystem-relations-inspira-x-handoff-undocumented": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "asrp-drift:f-p2-ecosystem-relations-inspira-x-module-of": {
   "evidence_level": "E0",
@@ -326,8 +326,8 @@
  "asrp-drift:f-p2-ecosystem-relations-kma-three-way-drift-only": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "asrp-drift:f-p2-ecosystem-relations-metadata-visibility-stale": {
   "evidence_level": "E0",
@@ -530,8 +530,8 @@
  "asrp-drift:f-p5-intake-guide-relations-checked-five": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "asrp-drift:f-p5-intake-guide-team-roles": {
   "evidence_level": "E0",
@@ -650,8 +650,8 @@
  "asrp-drift:f-p6-grivtsova-paper-claim-inflammation-link-hypothesis": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "proven",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "asrp-drift:f-p6-grivtsova-paper-claim-no-contraindications": {
   "evidence_level": "E0",
@@ -770,8 +770,8 @@
  "asrp-drift:f-p6-grivtsova-paper-method-neural-network-audio": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "proven",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "asrp-drift:f-p6-grivtsova-paper-premise-alpha-correction-aligns-norm": {
   "evidence_level": "E0",
@@ -3291,7 +3291,7 @@
   "evidence_level": "E1",
   "external": "no",
   "record_status": "open",
-  "semantic": "pass"
+  "semantic": "fail"
  },
  "axionetic-art:f-platform-oq024-association-content-confounded": {
   "evidence_level": "E1",
@@ -3998,8 +3998,8 @@
  "axionetic-art:f-science-similarity-not-reproduction": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "axionetic-art:f-science-sothebys-7-1b-secondary": {
   "evidence_level": "E1",
@@ -4107,18 +4107,18 @@
   "evidence_level": "E0",
   "external": "no",
   "record_status": "open",
-  "semantic": "pass"
+  "semantic": "fail"
  },
  "banchenko-dream-research:f-p1-dream-sync-attendance-diary-regularity": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "banchenko-dream-research:f-p1-dream-sync-caveat-recall-training": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "banchenko-dream-research:f-p1-dream-sync-claim-journaling-affects-dreams": {
@@ -4136,7 +4136,7 @@
  "banchenko-dream-research:f-p1-dream-sync-conclusion-sync-affects-dream-content": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "banchenko-dream-research:f-p1-dream-sync-corpus-366": {
@@ -4250,7 +4250,7 @@
  "banchenko-dream-research:f-p1-dream-sync-ld-conclusion-induction-needed": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "banchenko-dream-research:f-p1-dream-sync-ld-operational-definition": {
@@ -4262,13 +4262,13 @@
  "banchenko-dream-research:f-p1-dream-sync-limitation-subjects": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "banchenko-dream-research:f-p1-dream-sync-model-detects-objects": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "banchenko-dream-research:f-p1-dream-sync-optical-intercellular": {
@@ -4286,7 +4286,7 @@
  "banchenko-dream-research:f-p1-dream-sync-participants": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "banchenko-dream-research:f-p1-dream-sync-periods": {
@@ -4310,13 +4310,13 @@
  "banchenko-dream-research:f-p1-dream-sync-result-dream-count": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "banchenko-dream-research:f-p1-dream-sync-result-group-dreams": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "banchenko-dream-research:f-p1-dream-sync-result-group-dreams-lucid-drop": {
@@ -4328,7 +4328,7 @@
  "banchenko-dream-research:f-p1-dream-sync-result-ld-count": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "banchenko-dream-research:f-p1-dream-sync-result-ld-count-percent-mismatch": {
@@ -4340,7 +4340,7 @@
  "banchenko-dream-research:f-p1-dream-sync-result-ld-not-increased": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "banchenko-dream-research:f-p1-dream-sync-result-ld-share": {
@@ -4424,8 +4424,8 @@
  "banchenko-dream-research:f-p1-dream-sync-table-people-children": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "banchenko-dream-research:f-p1-dream-sync-table-sea-not-discussed": {
   "evidence_level": "E1",
@@ -5312,8 +5312,8 @@
  "banchenko-dream-research:f-p5-notes-a-m-fogli2020-verdict-benchmark": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "banchenko-dream-research:f-p5-notes-a-m-holzinger2020-adapted-criteria": {
   "evidence_level": "E1",
@@ -5666,8 +5666,8 @@
  "banchenko-dream-research:f-p6-notes-m-z-wikstrom2022-verdict-matches": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "banchenko-dream-research:f-p6-notes-m-z-zhao2012-red-light-sleep": {
   "evidence_level": "E1",
@@ -5876,8 +5876,8 @@
  "global-forecasting-system:f-p1-hub-guide-tracks-paper1-doi-and-dates": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "global-forecasting-system:f-p1-hub-guide-tracks-paper2-158-dreams-split": {
   "evidence_level": "E1",
@@ -6080,7 +6080,7 @@
  "global-forecasting-system:f-p2-literature-notes-and-bem-precognition-bem2015-independent-replications-006": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "global-forecasting-system:f-p2-literature-notes-and-bem-precognition-bem2015-meta-90-experiments": {
@@ -6830,7 +6830,7 @@
  "global-forecasting-system:f-p4-theory-and-sensor-papers-hameroff-article-type": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "global-forecasting-system:f-p4-theory-and-sensor-papers-hameroff-brain-capacity-estimate": {
@@ -6896,7 +6896,7 @@
  "global-forecasting-system:f-p4-theory-and-sensor-papers-hameroff-orch-or-proposal": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "global-forecasting-system:f-p4-theory-and-sensor-papers-hameroff-singh-2021-axon-branch-firing": {
@@ -6926,8 +6926,8 @@
  "global-forecasting-system:f-p4-theory-and-sensor-papers-hameroff-xenon-only-example": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "global-forecasting-system:f-p4-theory-and-sensor-papers-segman-complementary-matter-faster-than-light": {
   "evidence_level": "E1",
@@ -6956,7 +6956,7 @@
  "global-forecasting-system:f-p4-theory-and-sensor-papers-segman-dna-frequency-match": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "global-forecasting-system:f-p4-theory-and-sensor-papers-segman-einstein-incomplete": {
@@ -7076,7 +7076,7 @@
  "global-forecasting-system:f-p4-theory-and-sensor-papers-vorontsova-movement-words-overlap": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "global-forecasting-system:f-p4-theory-and-sensor-papers-vorontsova-no-feedback-needed": {
@@ -8840,8 +8840,8 @@
  "global-forecasting-system:f-p6-track4-raw-design-adv1-live-openapi-33-operations": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "global-forecasting-system:f-p6-track4-raw-design-adv1-nginx-310s-timeout-no-route": {
   "evidence_level": "E1",
@@ -9914,8 +9914,8 @@
  "gms:f-p1-whitepaper-card-authors-asrp-founders": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "gms:f-p1-whitepaper-data-pack-status-vs-later-correction": {
   "evidence_level": "E1",
@@ -10053,18 +10053,18 @@
   "evidence_level": "E0",
   "external": "no",
   "record_status": "open",
-  "semantic": "pass"
+  "semantic": "fail"
  },
  "gms:f-p1-whitepaper-gms-code-api-not-published": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "gms:f-p1-whitepaper-gms-substrate-gfs-analytics": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "gms:f-p1-whitepaper-inputs-from-arcanum-and-asrp-art": {
@@ -10088,7 +10088,7 @@
  "gms:f-p1-whitepaper-product-page-gms-active-children": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "gms:f-p1-whitepaper-qrl-tokenization-ledger": {
@@ -10166,7 +10166,7 @@
  "gms:f-p1-whitepaper-whitepaper-covers-both-gms-and-gfs": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "gms:f-p1-whitepaper-whitepaper-pdf-held-in-other-repo": {
@@ -10226,7 +10226,7 @@
  "gms:f-p2-ecosystem-exchange-product-face": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "gms:f-p2-ecosystem-exchange-settlement-kapusta": {
@@ -10286,7 +10286,7 @@
  "gms:f-p2-ecosystem-gms-no-patent-number": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "gms:f-p2-ecosystem-gms-page-quote": {
@@ -10382,14 +10382,14 @@
  "gms:f-p3-front-guide-en-gfs-live-api-claim-unchecked": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "gms:f-p3-front-guide-en-gms-and-gfs-share-one-whitepaper": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "gms:f-p3-front-guide-en-kapusta-rating-substrate-claim-unproven": {
   "evidence_level": "E1",
@@ -10430,8 +10430,8 @@
  "gms:f-p3-front-guide-en-no-gms-only-publication": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "gms:f-p3-front-guide-en-no-participant-data-held": {
   "evidence_level": "E1",
@@ -10442,8 +10442,8 @@
  "gms:f-p3-front-guide-en-product-status-label-conflict": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "gms:f-p3-front-guide-en-whitepaper-doi-verification-conflict": {
   "evidence_level": "E1",
@@ -11264,7 +11264,7 @@
  "hyperbolic-agricultural:f-microscopy-exp29-microscopy-prelim-status": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-agricultural:f-microscopy-exp29-sample-size-8": {
@@ -11324,7 +11324,7 @@
  "hyperbolic-agricultural:f-pattern-embedding-conclusion-distinguishable-not-causal": {
   "evidence_level": "E1",
   "external": "caveat",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-agricultural:f-pattern-embedding-convergence-excludes-single-method-only": {
@@ -11336,8 +11336,8 @@
  "hyperbolic-agricultural:f-pattern-embedding-dinov2-classifier-balanced-accuracy": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-agricultural:f-pattern-embedding-dinov2-frozen-features-method": {
   "evidence_level": "E1",
@@ -11366,7 +11366,7 @@
  "hyperbolic-agricultural:f-pattern-embedding-frame-level-leakage-inflates-92pct": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-agricultural:f-pattern-embedding-greener-lean-small-set-not-replicated": {
@@ -11390,8 +11390,8 @@
  "hyperbolic-agricultural:f-pattern-embedding-llm-panel-chance-classification": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-agricultural:f-pattern-embedding-llm-panel-score-lean": {
   "evidence_level": "E1",
@@ -11408,7 +11408,7 @@
  "hyperbolic-agricultural:f-pattern-embedding-no-causal-claim-no-randomization": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-agricultural:f-pattern-embedding-nuclear-area-fraction-fails-bonferroni": {
@@ -11456,7 +11456,7 @@
  "hyperbolic-agricultural:f-pattern-embedding-pseudoreplication-first-order-limit": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-agricultural:f-pattern-embedding-skimage-nuclei-texture-methods": {
@@ -11540,7 +11540,7 @@
  "hyperbolic-agricultural:f-radish-blind-llm-single-frame-no-replication": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-agricultural:f-radish-blind-llm-single-model-family": {
@@ -11570,7 +11570,7 @@
  "hyperbolic-agricultural:f-radish-blind-llm-verdict-preliminary-not-effect": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-agricultural:f-readme-plan-evidence-channel14-mutagenesis-hypothesis": {
@@ -11600,8 +11600,8 @@
  "hyperbolic-agricultural:f-readme-plan-evidence-emitter-not-described": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-agricultural:f-readme-plan-evidence-frames-separable-not-effect": {
   "evidence_level": "E1",
@@ -11768,13 +11768,13 @@
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-batch-amplifies-signal": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-batch-blinded-gpt5-perplexity": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-batch-qualitative-b-opaque": {
@@ -11786,14 +11786,14 @@
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-blind-mapping-fixed": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-blinded-above-chance-claim": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-cv-consistent-with-llm-claim": {
   "evidence_level": "E1",
@@ -11810,8 +11810,8 @@
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-cv-p05-anomaly": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-cv-two-protocols-47-4-vs-47-8": {
   "evidence_level": "E1",
@@ -11822,49 +11822,49 @@
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-dino-leave-patient-out-9-of-19": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-dino-probe-9-of-19": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-dino-probe-not-significant": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-dino-signal-maybe-confound": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gemini-comp-blinded-57-9": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gemini-model-split": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gemini-p-0027-reported": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gpt5-comp-blinded-ch21-bias": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gpt5-multitube-better-than-comp": {
@@ -11876,7 +11876,7 @@
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-groq-comp-blinded-chance": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-hsv-sam2-coverage": {
@@ -11888,7 +11888,7 @@
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-llm-no-human-ground-truth": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-llm-outperforms-cv": {
@@ -11900,7 +11900,7 @@
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-llm-small-sample-no-test": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-medsiglip-excluded-ood": {
@@ -11918,14 +11918,14 @@
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-mistral-comp-blinded-44-4": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-mistral-multitube-blinded-54-5": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-mistral-per-patient-ch19-6-of-7": {
   "evidence_level": "E1",
@@ -11936,13 +11936,13 @@
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-mistral-stays-512px": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-multichain-sam2-degrades": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-multichain-tube-context-mechanism": {
@@ -11954,7 +11954,7 @@
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-multitube-others-near-chance": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-ordering-ch19-ch21-control": {
@@ -11966,13 +11966,13 @@
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-per-run-spread": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-perplexity-comp-blinded-36-4": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-perplexity-parse-rate": {
@@ -11984,13 +11984,13 @@
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-position-confounded-with-channel": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-previous-readme-reproducible-signal": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-priming-batch-perplexity-0-vs-53": {
@@ -12026,19 +12026,19 @@
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-providers-count-overstated": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-resize-bug-512px": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-resolution-changes-results": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-resolution-critical-variable": {
@@ -12056,8 +12056,8 @@
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-tier-1-gemini-mistral": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-zero-shot-label-sensitivity": {
   "evidence_level": "E1",
@@ -12068,19 +12068,19 @@
  "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-zero-shot-models-at-chance": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-biochem-panel-not-done": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-blinding-labels-fixed-order": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-consent-screening-not-in-repo": {
@@ -12092,37 +12092,37 @@
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-cv-clot-detector-rejected": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-dataset-is-101-stills": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-dino-signal-is-tube-context": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-fibrinogen-r072-no-data": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-11-of-19-position": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-p-exact-0024": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-issue-docs-only-6-of-9": {
@@ -12134,25 +12134,25 @@
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-issue1-hypothesis-supported-no-test": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-issue8-significant-no-test": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-no-cv-model-significant": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-one-lysis-photo-n1": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-paper-planned-no-manuscript": {
@@ -12266,13 +12266,13 @@
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-clot-area-minus-42": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-clot-count-minus-37": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-dataset-7-donors-101-photos": {
@@ -12326,7 +12326,7 @@
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-p-0027-significant": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-patent-protected-technology": {
@@ -12350,8 +12350,8 @@
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-preregistered-before-data": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-reports-5-complete-vs-4": {
   "evidence_level": "E1",
@@ -12362,8 +12362,8 @@
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-reproducible-signal": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-timelapse-5min-24-48h": {
   "evidence_level": "E0",
@@ -12428,7 +12428,7 @@
  "hyperbolic-blood-plasma:f-design-protocol-prereg-null-no-coagulation-measurement": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-design-protocol-prereg-null-no-consent-artefact": {
@@ -12470,7 +12470,7 @@
  "hyperbolic-blood-plasma:f-design-protocol-prereg-obs-blind-map-fixed-letter-b-is-ch19": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-design-protocol-prereg-obs-ch19-fast-clot-lysis": {
@@ -12512,7 +12512,7 @@
  "hyperbolic-blood-plasma:f-design-protocol-prereg-obs-independent-unit-is-donor": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-design-protocol-prereg-obs-issue5-status-contradictions": {
@@ -12536,7 +12536,7 @@
  "hyperbolic-blood-plasma:f-design-protocol-prereg-obs-p-value-0027-vs-exact-0024": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-design-protocol-prereg-obs-photo-categories-40-15-34-12": {
@@ -12638,8 +12638,8 @@
  "hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-date-2026-01-25": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-design-protocol-prereg-prereg-design-mixed-5-10-donors": {
   "evidence_level": "E1",
@@ -12674,14 +12674,14 @@
  "hyperbolic-blood-plasma:f-design-protocol-prereg-review-best-cv-result-inconclusive": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-design-protocol-prereg-review-issue8-significance-unsupported": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-design-protocol-prereg-review-prereg-title-general-theme": {
   "evidence_level": "E1",
@@ -12728,8 +12728,8 @@
  "hyperbolic-blood-plasma:f-donor-sessions-d02-ch21-film-and-clots": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-donor-sessions-d02-clot-retraction-control-and-ch19": {
   "evidence_level": "E1",
@@ -12848,8 +12848,8 @@
  "hyperbolic-blood-plasma:f-donor-sessions-d07-clear-no-clot-tubes": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-donor-sessions-d07-photos-count-30": {
   "evidence_level": "E1",
@@ -12878,20 +12878,20 @@
  "hyperbolic-blood-plasma:f-donor-sessions-hub-ch19-clot-count": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-donor-sessions-hub-ch21-clot-count-null": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-donor-sessions-hub-clot-area": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-donor-sessions-hub-dataset-totals": {
   "evidence_level": "E1",
@@ -12920,7 +12920,7 @@
  "hyperbolic-blood-plasma:f-donor-sessions-hub-gemini-ch19-significant": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-donor-sessions-hub-glcm-texture": {
@@ -12980,8 +12980,8 @@
  "hyperbolic-blood-plasma:f-donor-sessions-i3-coagulation-assays-planned": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-donor-sessions-i3-control-distance": {
   "evidence_level": "E0",
@@ -13040,7 +13040,7 @@
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-antibiotics-patients-artifact": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-ch19-advanced-stage-share-22": {
@@ -13070,7 +13070,7 @@
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-claim-statistically-distinguishable": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-control-covers-five-patients": {
@@ -13088,13 +13088,13 @@
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-cv-clot-count-ch19-minus-37": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-cv-segment-analysis-rejected-95-false-positive": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-dataset-40-single-channel": {
@@ -13124,19 +13124,19 @@
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-interp-fewer-clots-means-faster-lysis": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-issue5-ddimer-only-ch19-elevated": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-issue5-fibrinogen-clot-area-r-072": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-issue5-fibrinogen-dimer-in-progress": {
@@ -13202,19 +13202,19 @@
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-llm-not-blinded-context-given": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-llm-single-model-no-interrater": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-llm-small-sample-no-significance-test": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-llm-vision-clot-frequency-combined-78-65-41": {
@@ -13232,8 +13232,8 @@
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-llm-vision-validated-primary-tool": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-lysis-only-one-photo-img3284": {
   "evidence_level": "E0",
@@ -13256,7 +13256,7 @@
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-no-biochemical-data-in-early-report": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-early-reports-and-planned-work-patient02-ch19-lifecycle-composite": {
@@ -13334,13 +13334,13 @@
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-ch19-clot-area-minus-42": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-ch19-clot-count-minus-37": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-ch19-glcm-contrast-plus-28": {
@@ -13358,7 +13358,7 @@
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-ch19-only-lysis-one-case": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-ch21-clot-area-minus-35": {
@@ -13370,7 +13370,7 @@
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-ch21-clot-count-unchanged": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-ch21-clot-rate-41-vs-65": {
@@ -13400,13 +13400,13 @@
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-dinov2-linear-probe-47-4-not-significant": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-gemini-25-flash-accuracy-57-9": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-gpt5-perplexity-batch-accuracy": {
@@ -13418,43 +13418,43 @@
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-hypothesis-supported": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-limitation-antibiotics-two-patients": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-limitation-photo-angles-noise": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-limitation-small-sample-significance": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-limitation-visual-only-no-biochem": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-llm-signal-not-proof-of-effect": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-medical-models-at-chance": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-method-blinding-sample-abc": {
@@ -13496,8 +13496,8 @@
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-publication-claims-significant-findings-ready": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-blood-plasma:f-issues-protocol-and-publication-publication-plan-internal-peer-review": {
   "evidence_level": "E0",
@@ -13706,8 +13706,8 @@
  "hyperbolic-daat-crystal:f-p1-core-theory-ev-no-study-tested-crystal-changes-body-fields": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-daat-crystal:f-p1-core-theory-ev-orch-or-not-support": {
   "evidence_level": "E1",
@@ -14634,10 +14634,10 @@
   "semantic": "pass"
  },
  "hyperbolic-daat-crystal:f-p2-design-protocols-power-at-sesoi-inconclusive": {
-  "evidence_level": "E2",
+  "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-daat-crystal:f-p2-design-protocols-power-crossover-dz05-n34": {
   "evidence_level": "E2",
@@ -15332,8 +15332,8 @@
  "hyperbolic-daat-crystal:f-p3-model-catalog-literature-no-crystal-effect-on-channels-shown": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-daat-crystal:f-p3-model-catalog-literature-no-inhouse-support-l3-l2": {
   "evidence_level": "E1",
@@ -15992,7 +15992,7 @@
  "hyperbolic-daat-crystal:f-p4-assembly-chakra-penrose-escola2025-rose-quartz-null": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-daat-crystal:f-p4-assembly-chakra-penrose-farb2013-insula": {
@@ -16322,8 +16322,8 @@
  "hyperbolic-daat-crystal:f-p4-assembly-chakra-penrose-lenggenhager2007-drift-inconsistent": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-daat-crystal:f-p4-assembly-chakra-penrose-lenggenhager2007-fbi-drift": {
   "evidence_level": "E1",
@@ -16520,8 +16520,8 @@
  "hyperbolic-daat-crystal:f-p4-assembly-chakra-penrose-orch-or-no-measured-superposition": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-daat-crystal:f-p4-assembly-chakra-penrose-park2014-hep-detection": {
   "evidence_level": "E1",
@@ -17984,8 +17984,8 @@
  "hyperbolic-daat-crystal:f-p5-crystals-biofield-water-study-evidence-biofield-water": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-daat-crystal:f-p5-crystals-biofield-water-study-evidence-biofield-water-2": {
   "evidence_level": "E1",
@@ -19040,13 +19040,13 @@
  "hyperbolic-emitter-programs:f-part-1-overview-ip-catalogue-not-experiment": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-1-overview-ip-counts-measured-not-listened": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-1-overview-ip-dated-history-daat": {
@@ -19082,7 +19082,7 @@
  "hyperbolic-emitter-programs:f-part-1-overview-ip-filing-not-evidence-of-function": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-1-overview-ip-input-for-pending-step": {
@@ -19094,7 +19094,7 @@
  "hyperbolic-emitter-programs:f-part-1-overview-ip-inventory-138-files": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-1-overview-ip-licence-no-patent-grant": {
@@ -19124,19 +19124,19 @@
  "hyperbolic-emitter-programs:f-part-1-overview-ip-no-protocol-no-results": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-1-overview-ip-no-result-behind-active-research": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-1-overview-ip-no-run-records": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-1-overview-ip-no-therapeutic-claim": {
@@ -19148,13 +19148,13 @@
  "hyperbolic-emitter-programs:f-part-1-overview-ip-patent-wording-protected": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-1-overview-ip-programs-intended-for-emitters": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-1-overview-ip-raw-step3-intention": {
@@ -19178,7 +19178,7 @@
  "hyperbolic-emitter-programs:f-part-2-evidence-open-catalog-rows-sum-139-total-says-138": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-2-evidence-open-channel-17-88-files-14-19-one-file": {
@@ -19208,7 +19208,7 @@
  "hyperbolic-emitter-programs:f-part-2-evidence-open-emitter-not-described-no-hardware-interface-firmware": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-2-evidence-open-empty-objects-mercury-venus-no-authentic-measurement": {
@@ -19226,7 +19226,7 @@
  "hyperbolic-emitter-programs:f-part-2-evidence-open-inventory-138-files-8-of-43-slots": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-2-evidence-open-last-updated-date-stale-vs-commits-2026-11-13": {
@@ -19262,7 +19262,7 @@
  "hyperbolic-emitter-programs:f-part-2-evidence-open-no-result-of-use-shown-nothing-about-effect": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-2-evidence-open-numbers-computed-by-script-from-snapshot": {
@@ -19280,7 +19280,7 @@
  "hyperbolic-emitter-programs:f-part-2-evidence-open-patent-reference-is-application-not-granted": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-2-evidence-open-path-number-is-naming-scheme": {
@@ -19316,7 +19316,7 @@
  "hyperbolic-emitter-programs:f-part-2-evidence-open-prior-readme-declares-transform-pipeline": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-2-evidence-open-prior-readme-emitter-device-is-end-of-pipeline": {
@@ -19346,7 +19346,7 @@
  "hyperbolic-emitter-programs:f-part-2-evidence-open-program-origin-undocumented": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-2-evidence-open-programs-first-described-as-healing-now-research-artifacts": {
@@ -19418,7 +19418,7 @@
  "hyperbolic-emitter-programs:f-part-2-evidence-open-session-protocol-log-not-in-repository": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-2-evidence-open-single-file-numbered-3-in-channel-14-and-systems": {
@@ -19442,7 +19442,7 @@
  "hyperbolic-emitter-programs:f-part-2-evidence-open-solar-pmode-band-solar-genius-channel-not-shown": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-2-evidence-open-sun-sonification-sha256-matches-catalog": {
@@ -19460,13 +19460,13 @@
  "hyperbolic-emitter-programs:f-part-2-evidence-open-transform-not-shown-no-code-parameters-output": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-2-evidence-open-transform-pending-yet-programs-exist": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-2-evidence-open-ux-review-verification-section-empty": {
@@ -19502,7 +19502,7 @@
  "hyperbolic-emitter-programs:f-part-3-raw-data-sun-raw-data-no-transform-pipeline-yet": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-3-raw-data-sun-raw-data-purpose-input-for-genius-channels": {
@@ -19766,8 +19766,8 @@
  "hyperbolic-emitter-programs:f-part-4-raw-data-missions-mars-measured-not-composed": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-emitter-programs:f-part-4-raw-data-missions-mars-no-archival-copy": {
   "evidence_level": "E1",
@@ -19886,8 +19886,8 @@
  "hyperbolic-emitter-programs:f-part-4-raw-data-missions-pyramid-danley-infrasound-tests": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-emitter-programs:f-part-4-raw-data-missions-pyramid-no-verifiable-open-recording": {
   "evidence_level": "E1",
@@ -20120,8 +20120,8 @@
  "hyperbolic-emitter-programs:f-part-5-docs-reference-playback-raw-data-pipeline": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-emitter-programs:f-part-5-docs-reference-playback-session-rules": {
   "evidence_level": "E0",
@@ -20132,14 +20132,14 @@
  "hyperbolic-emitter-programs:f-part-5-docs-reference-playback-signal-chain": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-emitter-programs:f-part-5-docs-reference-rf-baseline-category": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-emitter-programs:f-part-5-docs-reference-str-authenticity-rule": {
   "evidence_level": "E0",
@@ -20258,8 +20258,8 @@
  "hyperbolic-emitter-programs:f-part-6-program-folders-channels-closed-22-paths": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-emitter-programs:f-part-6-program-folders-channels-index-matches-pages": {
   "evidence_level": "E1",
@@ -20366,14 +20366,14 @@
  "hyperbolic-platform:f-core-thesis-convergence-hard-to-explain-by-artefacts": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-platform:f-core-thesis-convergence-is-claim-not-meta-analysis": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-platform:f-core-thesis-daat-crystal-eeg-hrv-gsr-protocol": {
   "evidence_level": "E0",
@@ -20438,7 +20438,7 @@
  "hyperbolic-platform:f-core-thesis-platform-hypothesis-hfield-shifts-kinetics": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-platform:f-core-thesis-related-family-patents-named": {
@@ -20450,25 +20450,25 @@
  "hyperbolic-platform:f-core-thesis-repo-has-no-own-dataset-theory-synthetic": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-platform:f-core-thesis-single-mechanism-covers-unrelated-domains": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-platform:f-core-thesis-sub-studies-target-cross-substrate-kinetic-shift": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-platform:f-core-thesis-substudies-are-independent-tests-of-one-mechanism": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-platform:f-core-thesis-temporal-desync-cancer-hypothesis": {
@@ -20738,7 +20738,7 @@
  "hyperbolic-platform:f-guide-evidence-all-findings-preliminary": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-platform:f-guide-evidence-channel-19-21-no-data": {
@@ -20750,7 +20750,7 @@
  "hyperbolic-platform:f-guide-evidence-convergence-central-argument-theory": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-platform:f-guide-evidence-daat-protocol-no-result": {
@@ -20810,7 +20810,7 @@
  "hyperbolic-platform:f-guide-evidence-no-raw-data": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-platform:f-guide-evidence-no-submodules": {
@@ -21020,7 +21020,7 @@
  "hyperbolic-platform:f-readme-spec-plan-is-not-a-result": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-platform:f-readme-spec-previous-front-page-gfs-patent": {
@@ -21050,20 +21050,20 @@
  "hyperbolic-saccharomyces:f-p1-thesis-readme-analysed-data-single-batch": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p1-thesis-readme-blinding-at-scoring-only": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p1-thesis-readme-caveat-two-of-three-cycles": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p1-thesis-readme-cell-shape-ch17-ch21-ns": {
   "evidence_level": "E1",
@@ -21098,8 +21098,8 @@
  "hyperbolic-saccharomyces:f-p1-thesis-readme-channel-label-from-journal": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p1-thesis-readme-channel-numbers-not-frequencies": {
   "evidence_level": "E1",
@@ -21122,14 +21122,14 @@
  "hyperbolic-saccharomyces:f-p1-thesis-readme-fermentation-viability-untested": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p1-thesis-readme-first-batch-no-viability-stain": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p1-thesis-readme-no-published-article-cited": {
   "evidence_level": "E1",
@@ -21140,8 +21140,8 @@
  "hyperbolic-saccharomyces:f-p1-thesis-readme-numbers-reproduce-report": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p1-thesis-readme-occupancy-rank-cycles-2-3": {
   "evidence_level": "E1",
@@ -21152,8 +21152,8 @@
  "hyperbolic-saccharomyces:f-p1-thesis-readme-only-density-signal-shown": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p1-thesis-readme-osf-registration-status": {
   "evidence_level": "E0",
@@ -21164,8 +21164,8 @@
  "hyperbolic-saccharomyces:f-p1-thesis-readme-p-values-descriptive": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p1-thesis-readme-patent-application-not-validation": {
   "evidence_level": "E1",
@@ -21206,8 +21206,8 @@
  "hyperbolic-saccharomyces:f-p1-thesis-readme-readme-reproducible-vs-report": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p1-thesis-readme-registered-design-rct": {
   "evidence_level": "E0",
@@ -21218,8 +21218,8 @@
  "hyperbolic-saccharomyces:f-p1-thesis-readme-registered-programme-fermentation": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p1-thesis-readme-repo-dates-record": {
   "evidence_level": "E1",
@@ -21230,8 +21230,8 @@
  "hyperbolic-saccharomyces:f-p1-thesis-readme-results-do-not-establish-effect": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p1-thesis-readme-stain-strength-inconsistent": {
   "evidence_level": "E1",
@@ -21261,25 +21261,25 @@
   "evidence_level": "E1",
   "external": "no",
   "record_status": "stated",
-  "semantic": "pending"
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-agreement-10x": {
   "evidence_level": "E1",
   "external": "no",
   "record_status": "stated",
-  "semantic": "pending"
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-area-all-channels-smaller": {
   "evidence_level": "E1",
   "external": "no",
   "record_status": "stated",
-  "semantic": "pending"
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-area-not-diagnostic": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-ch17-growth-enhancer": {
   "evidence_level": "E1",
@@ -21302,14 +21302,14 @@
  "hyperbolic-saccharomyces:f-p2-density-results-ch19-count-expected": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-ch19-kinetic-untestable": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-ch19-not-elongated": {
   "evidence_level": "E1",
@@ -21332,20 +21332,20 @@
  "hyperbolic-saccharomyces:f-p2-density-results-combined-evidence-verdict": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-confirmation-needs-5": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-confound-not-excluded": {
   "evidence_level": "E1",
   "external": "no",
   "record_status": "stated",
-  "semantic": "pending"
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-count-100x-only": {
   "evidence_level": "E0",
@@ -21375,13 +21375,13 @@
   "evidence_level": "E1",
   "external": "no",
   "record_status": "stated",
-  "semantic": "pending"
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-count-order": {
   "evidence_level": "E1",
   "external": "no",
   "record_status": "stated",
-  "semantic": "pending"
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-count-relative-valid": {
   "evidence_level": "E0",
@@ -21392,14 +21392,14 @@
  "hyperbolic-saccharomyces:f-p2-density-results-count-undercount": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-cycle1-protocol": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-cycle1-reversal": {
   "evidence_level": "E1",
@@ -21411,7 +21411,7 @@
   "evidence_level": "E1",
   "external": "no",
   "record_status": "stated",
-  "semantic": "pending"
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-dataset-size": {
   "evidence_level": "E1",
@@ -21447,7 +21447,7 @@
   "evidence_level": "E1",
   "external": "no",
   "record_status": "stated",
-  "semantic": "pending"
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-kato-area-loss": {
   "evidence_level": "E1",
@@ -21458,8 +21458,8 @@
  "hyperbolic-saccharomyces:f-p2-density-results-llm-order": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-lme-not-run": {
   "evidence_level": "E1",
@@ -21470,8 +21470,8 @@
  "hyperbolic-saccharomyces:f-p2-density-results-methods-not-independent": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-no-fermentation-data": {
   "evidence_level": "E1",
@@ -21483,13 +21483,13 @@
   "evidence_level": "E1",
   "external": "no",
   "record_status": "stated",
-  "semantic": "pending"
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-no-viability": {
   "evidence_level": "E1",
   "external": "no",
   "record_status": "stated",
-  "semantic": "pending"
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-occupancy-robust": {
   "evidence_level": "E0",
@@ -21506,8 +21506,8 @@
  "hyperbolic-saccharomyces:f-p2-density-results-order-all-methods": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-osf-registration-readme-only": {
   "evidence_level": "E1",
@@ -21536,8 +21536,8 @@
  "hyperbolic-saccharomyces:f-p2-density-results-pseudoreplication": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pending"
+  "record_status": "proven",
+  "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p2-density-results-two-of-three": {
   "evidence_level": "E1",
@@ -21548,7 +21548,7 @@
  "hyperbolic-saccharomyces:f-p2-density-results-whi5-sizer-context": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p3-design-prereg-analysed-field-counts": {
@@ -21668,8 +21668,8 @@
  "hyperbolic-saccharomyces:f-p3-design-prereg-prereg-ch19-prediction": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-saccharomyces:f-p3-design-prereg-prereg-ch21-prediction": {
   "evidence_level": "E0",
@@ -21788,8 +21788,8 @@
  "hyperbolic-saccharomyces:f-p4-archive-fieldlit-ch17-no-a-priori-prediction": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-saccharomyces:f-p4-archive-fieldlit-ch17-plus-83-percent": {
   "evidence_level": "E1",
@@ -21878,7 +21878,7 @@
  "hyperbolic-saccharomyces:f-p4-archive-fieldlit-reproducible-directional-effect": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "hyperbolic-saccharomyces:f-p4-archive-fieldlit-sladicekova-lf-emf-inhibits-growth": {
@@ -22202,8 +22202,8 @@
  "hyperbolic-saccharomyces:f-p5-notes-pseudorep-study-pilot-not-blind": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "hyperbolic-saccharomyces:f-p5-notes-pseudorep-study-verdict-tally": {
   "evidence_level": "E1",
@@ -22622,8 +22622,8 @@
  "inspira-x:f-p2-product-data-pack-sole-provenance": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "inspira-x:f-p2-product-device-concept": {
   "evidence_level": "E0",
@@ -22688,8 +22688,8 @@
  "inspira-x:f-p2-product-patents-not-granted": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "inspira-x:f-p2-product-product-page-snapshot-no-checksum": {
   "evidence_level": "E0",
@@ -22880,8 +22880,8 @@
  "inspira-x:f-p4-overview-references-device-no-airflow-literature-not-applicable": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "inspira-x:f-p4-overview-references-known-gaps-11-unverified-4-unread": {
   "evidence_level": "E1",
@@ -23012,8 +23012,8 @@
  "inspira-x:f-p5-regulation-evidence-borge-guided-breathing-rct": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "inspira-x:f-p5-regulation-evidence-borge-patent-overstated": {
   "evidence_level": "E1",
@@ -23678,8 +23678,8 @@
  "inspira-x:f-p6-literature-notes-zaccaro2018-no-control-group": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "proven",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "qtdsa:f-guides-delay-model-unvalidated": {
   "evidence_level": "E0",
@@ -23720,8 +23720,8 @@
  "qtdsa:f-guides-no-binary-files-in-history": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "qtdsa:f-guides-no-downstream-consumer": {
   "evidence_level": "E1",
@@ -23768,8 +23768,8 @@
  "qtdsa:f-guides-purpose-no-hypothesis": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "qtdsa:f-guides-quantum-grade-undefined": {
   "evidence_level": "E1",
@@ -23805,30 +23805,30 @@
   "evidence_level": "E0",
   "external": "no",
   "record_status": "open",
-  "semantic": "pass"
+  "semantic": "fail"
  },
  "qtdsa:f-spec-channels-min8-target16-64": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "qtdsa:f-spec-concept-stage-no-hardware": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "qtdsa:f-spec-delay-comp-phase2": {
   "evidence_level": "E1",
   "external": "no",
   "record_status": "open",
-  "semantic": "pass"
+  "semantic": "fail"
  },
  "qtdsa:f-spec-delay-model": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "qtdsa:f-spec-ecosystem-patents-not-basis": {
@@ -23846,20 +23846,20 @@
  "qtdsa:f-spec-fpga-tdc-core": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "qtdsa:f-spec-heterogeneous-array": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "qtdsa:f-spec-inconsistency-delay-sources-vs-terms": {
   "evidence_level": "E1",
   "external": "no",
   "record_status": "open",
-  "semantic": "pass"
+  "semantic": "fail"
  },
  "qtdsa:f-spec-inconsistency-phase1-vs-min8": {
   "evidence_level": "E1",
@@ -23871,7 +23871,7 @@
   "evidence_level": "E1",
   "external": "no",
   "record_status": "open",
-  "semantic": "pass"
+  "semantic": "fail"
  },
  "qtdsa:f-spec-inconsistency-rubidium-vs-phase4": {
   "evidence_level": "E1",
@@ -23888,13 +23888,13 @@
  "qtdsa:f-spec-mcu-auxiliary": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "qtdsa:f-spec-metrics-allan": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "qtdsa:f-spec-no-qtdsa-patent": {
@@ -23906,31 +23906,31 @@
  "qtdsa:f-spec-no-validated-result": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "qtdsa:f-spec-not-a-clock": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "qtdsa:f-spec-principle-indirect": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "qtdsa:f-spec-quartz-range": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "qtdsa:f-spec-quartz-wireless-limits": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "qtdsa:f-spec-reference-system": {
@@ -23942,7 +23942,7 @@
  "qtdsa:f-spec-resolution-10-50ps": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "qtdsa:f-spec-roadmap-four-phases": {
@@ -23954,7 +23954,7 @@
  "qtdsa:f-spec-roadmap-none-started": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "qtdsa:f-spec-status-line-last-updated": {
@@ -23966,7 +23966,7 @@
  "qtdsa:f-spec-structure-only-readme": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "qtdsa:f-spec-ui-scale-nanoseconds": {
@@ -24980,7 +24980,7 @@
  "research-hub:f-p3-forecasting-bem-meta-report": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "research-hub:f-p3-forecasting-blackrock-attribution": {
@@ -24992,7 +24992,7 @@
  "research-hub:f-p3-forecasting-cardena-report": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "research-hub:f-p3-forecasting-claim-brain-processes-day-info": {
@@ -26882,8 +26882,8 @@
  "uap-reverse-engineering:f-dubna-element115-refs-shef-nov2020-corroboration": {
   "evidence_level": "E0",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "uap-reverse-engineering:f-dubna-element115-refs-soviet-access-blocker": {
   "evidence_level": "E0",
@@ -27722,8 +27722,8 @@
  "uap-reverse-engineering:f-lazar-chernobrov-core-chernobrov-ufo-latency-2002-medveditskaya": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "uap-reverse-engineering:f-lazar-chernobrov-core-chernobrov-zig17-no-identity-claim": {
   "evidence_level": "E1",
@@ -28142,8 +28142,8 @@
  "uap-reverse-engineering:f-pursue-archive-r01-no-sensor-data-no-hardware": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "uap-reverse-engineering:f-pursue-archive-r01-r02-decomposed-cuts-hypothesis": {
   "evidence_level": "E0",
@@ -28346,8 +28346,8 @@
  "uap-reverse-engineering:f-pursue-archive-western-us-2023-aaro-compelling": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
-  "semantic": "pass"
+  "record_status": "open",
+  "semantic": "fail"
  },
  "uap-reverse-engineering:f-pursue-archive-western-us-2023-four-phenomena": {
   "evidence_level": "E1",
@@ -28850,13 +28850,13 @@
  "uap-reverse-engineering:f-uap-publications-corpus-bruehl-transients-nuclear": {
   "evidence_level": "E2",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "uap-reverse-engineering:f-uap-publications-corpus-bruehl-transients-uap-count": {
   "evidence_level": "E2",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "uap-reverse-engineering:f-uap-publications-corpus-condon-59-cases-with-consultants": {
@@ -29060,7 +29060,7 @@
  "uap-reverse-engineering:f-uap-publications-corpus-medina-opportunity-null-model": {
   "evidence_level": "E1",
   "external": "no",
-  "record_status": "stated",
+  "record_status": "proven",
   "semantic": "pass"
  },
  "uap-reverse-engineering:f-uap-publications-corpus-meija-2016-excludes-extraterrestrial-materials": {
