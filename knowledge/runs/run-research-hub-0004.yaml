@@ -1,0 +1,46 @@
+standard: asrp-knowledge/1.0
+run_id: run-research-hub-0004
+date: '2026-12-07'
+corner: research-hub
+step: adversarial
+models:
+  main: claude-opus-5-5
+prompt_version: knowledge-adversarial/1.0
+inputs:
+- path: knowledge/findings.yaml
+  sha256: 47894cc19878cae91e4a4a4c415804d649691ef07e0eef11de66e2821bc5177f
+- path: knowledge/argument.yaml
+  sha256: 3b96545c7da197122d5dc1bd170bae97c134f91e24f7934dd9906942c08bcbc4
+- path: knowledge/files/banchenko-dream-synchronization/paper.txt
+  sha256: 6f6fb0c87729c930e93fb6a3ee9b665f90300db2fab66c1fab4f99380d4bf1ab
+- path: knowledge/files/banchenko-lucid-dreaming-induction/paper.txt
+  sha256: 752cb23c93b2d8057d5707bf8e9d424c627d7863b1b71b4259e2e201bc4e54f0
+- path: knowledge/files/holzinger-2020-lucid-dreaming-brain/paper.txt
+  sha256: af881817ef9eeb13eba74b34d839fe2e6a43f49474e1f3f75bfef1994827b191
+- path: knowledge/files/forecasting-banchenko-technology/paper.txt
+  sha256: 14465c5cf565ac2dcc2e5980dcf0db153164167d3d98b7561009a4cf68165d5d
+- path: knowledge/files/gms-gfs-architectural-whitepaper/paper.txt
+  sha256: c116a4a4d30277d8a6a5ec913e82a366c80ed6894e12dec06afcd30e415028f5
+- path: knowledge/files/bci-systems-and-neural-interfaces-review/paper.txt
+  sha256: 760d6ac870c667d7143d664c62f9702a71e8daac8febdfea64702765dcd9c46d
+outputs:
+- path: knowledge/findings.yaml
+  sha256: a5bd8213d3fecd31a9a9291c477d724f95824be592683f244b26aec6111aaf31
+counts:
+  sources: 0
+  findings: 344
+  contested_in: 14
+  semantic_pass: 14
+  semantic_fail: 0
+  new_findings_pending: 3
+notes: 'Adversarial pass (Opus) on the 14 contested findings (11 semantic fail, 3 pending). Each quote was read in context
+  in the stored paper.txt. All 14 now pass after repair: missing quotes added (group-composition, seven-parameters, sea, table
+  rows, self-independent-group titles, correlation sentence); inferences removed from claims (dream-exchange "not operating",
+  intuitive-insights "not from new data", sea "explains it by", Kernel "conflicting", dream-value "proposes" -> "reports");
+  bundled claims cut to one statement (lucid-definition, own-admit-coincidence, table-locations-spaces-interior, table1-n10).
+  Three statements split out as new findings with origin run-research-hub-0004 and semantic pending (they need another verifier):
+  f-p1-dream-sync-nft-table-locations-two-times, f-p1-dream-sync-nft-table-interior-all-dreamers, f-p2-lucid-stress-lucid-definition-aware-asleep.
+  record_status proven for 13 (quote is the source''s own text in knowledge/files); dream-value-predictive-power stays stated
+  (the paper reports what its cited ASRP work [20] says). No evidence_level raised; all remain E0/E1. No external: ok, no
+  signed_by. Ids kept although some id slugs no longer match the narrowed claims (table-locations-spaces-interior, definition-and-ps-equation,
+  dream-exchange-not-yet-operating). argument.yaml not changed. Checker K1-K11: 0 errors, 0 warnings.'
