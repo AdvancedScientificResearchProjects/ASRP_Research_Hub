@@ -1,0 +1,5 @@
+# Knowledge views visibility (ADR-0006 D13). Read by tools/build_knowledge_views.py.
+# false: hub is private — views show findings of all studies.
+# true:  hub is public  — findings of studies whose metadata.yaml visibility is not "public"
+#        are shown only as the fact of a link, without their text.
+hub_public: false
