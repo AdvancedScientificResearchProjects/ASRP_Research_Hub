@@ -60,6 +60,13 @@ sources:
       соответствует тексту обложки.
     appraised_by: agent:sonnet:run-research-hub-0801
     appraised_at: '2026-12-07'
+  followup:
+    status: unknown
+    items: []
+    notes_en: 'OpenAlex answered 429 (daily budget used up), so the cited-by list could not be read. The report has no DOI, so Crossref and Europe PMC citation lists cannot be used. A Europe PMC title search and a Crossref bibliographic search found no record of the report and no replication, meta-analysis, critique or retraction notice. Absence of results here does not show absence of follow-up work; the status is unknown, not not-tested. The report is a technical overview of commercial devices, not an experiment.'
+    notes_ru: 'OpenAlex ответил 429 (дневной лимит исчерпан), поэтому список цитирующих работ прочитать не удалось. У отчёта нет DOI, поэтому списки цитирований Crossref и Europe PMC недоступны. Поиск по названию в Europe PMC и библиографический поиск в Crossref не нашли записи об отчёте, а также репликаций, метаанализов, критики или уведомлений об отзыве. Отсутствие результатов не означает отсутствия последующих работ; статус unknown, а не not-tested. Отчёт - технический обзор коммерческих устройств, а не эксперимент.'
+    checked_by: agent:sonnet:run-research-hub-1001
+    checked_at: '2026-12-07'
 - id: banchenko-lucid-dreaming-induction
   kind: own-publication
   title: Research on methods of inducing lucid dreaming in the framework of "Banchenko Algorithm"
@@ -1441,6 +1448,24 @@ sources:
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0001
+  appraisal:
+    basis: full-text
+    design: theoretical
+    n: null
+    control: n/a
+    blinding: n/a
+    preregistered: n/a
+    coi: unknown
+    effect:
+      size: null
+      ci: null
+      p: null
+    level: E1
+    citation_fidelity: matches
+    notes_en: Full text read (Frontiers in Psychology, Perspective article, open access). It is a theoretical model built from literature the authors selected, with no data of its own and no systematic search method. The authors state they do not claim the theory is proven and that cited studies have small samples, low power and discrepant results; part of the observed activation may come from the signalling task. No conflict-of-interest statement was found in the stored text. The first author proposed the seven criteria earlier, so the paper partly supports her own framework. Citation check against the two findings that cite it - the quote about frontal activation in lucid versus non-lucid REM sleep (qualifies) and the list of seven awareness criteria (supports) match the text.
+    notes_ru: Прочитан полный текст (Frontiers in Psychology, статья-перспектива, открытый доступ). Это теоретическая модель на основе отобранной авторами литературы, без собственных данных и без систематического метода поиска. Авторы прямо пишут, что не считают теорию доказанной, а цитируемые исследования имеют малые выборки, низкую мощность и расходящиеся результаты; часть наблюдаемой активации может быть связана с сигнальной задачей. Заявления о конфликте интересов в сохранённом тексте не найдено. Первый автор ранее предложила семь критериев, поэтому статья частично поддерживает её собственную концепцию. Проверка цитирования двумя находками - цитата об активации лобных областей при осознанном и неосознанном REM-сне (qualifies) и перечень семи критериев осознанности (supports) соответствуют тексту.
+    appraised_by: agent:sonnet:run-research-hub-1001
+    appraised_at: '2026-12-07'
   notes_en: Full text stored as extracted text only (paper.txt); the PDF is not committed because the hub rules
     keep PDFs only in reports/.
   notes_ru: Полный текст хранится только как извлечённый текст (paper.txt); PDF не коммитится, так как по правилам
@@ -3044,40 +3069,32 @@ sources:
   peer_review: unknown
   publisher_affiliation: independent
   retracted: unknown
-  access: unknown
-  license: unknown
-  file: null
-  sha256: null
+  access: open
+  license: CC-BY
+  file: knowledge/files/bem-2015-feeling-future-meta/paper.txt
+  sha256: 66fbf2263281b88c6970747a507752bbd2572aca2e5dd2242d3b0dd5c69df43f
   cited_in:
   - knowledge/files/forecasting-banchenko-technology/paper.txt:1220
   as_of: '2026-12-07'
   checked: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0001
   appraisal:
-    basis: abstract
+    basis: full-text
     design: meta-analysis
     n: 90
     control: n/a
     blinding: n/a
-    preregistered: unknown
+    preregistered: 'no'
     coi: 'yes'
     effect:
       size: Hedges g = 0.09 (0.06 without the original Bem experiments)
       ci: null
       p: '1.2e-10'
-    level: E1
-    citation_fidelity: matches
-    notes_en: Abstract read (Crossref record of version 1 and Europe PMC); the full text was not read. n = 90 is the number
-      of experiments, not participants. A meta-analysis of 90 experiments from 33 laboratories; the pooled effect is very small,
-      the first author ran the original experiments, and the abstract itself calls the status of precognition controversial.
-      The study's figures (z = 6.40, p = 1.2e-10, g = 0.09, Bayes factor 1.4e9, 0.06 and z = 4.16 without the original experiments)
-      match version 1 of the abstract (version 2 gives 5.1e9), so the citation matches; the study leaves out the abstract's controversy note and its selection-bias analyses.
-    notes_ru: Прочитана аннотация (запись Crossref первой версии и Europe PMC); полный текст не читался. n = 90 - число экспериментов,
-      а не участников. Метаанализ 90 экспериментов из 33 лабораторий; суммарный эффект очень мал, первый автор проводил исходные
-      эксперименты, а сама аннотация называет статус предвидения спорным. Числа исследования (z = 6,40, p = 1,2e-10, g = 0,09,
-      байесовский фактор 1,4e9, 0,06 и z = 4,16 без исходных экспериментов) совпадают с первой версией аннотации (во второй
-      версии 5,1e9), поэтому цитата соответствует; исследование опускает пометку аннотации о спорности и её анализы смещения отбора.
-    appraised_by: agent:sonnet:run-research-hub-0801
+    level: E2
+    citation_fidelity: misreported
+    notes_en: Full text read (version 2, open access, 35 pages with referee reports and author replies). n = 90 is the number of experiments (12,406 participants in 33 laboratories), not people. The meta-analysis is not preregistered; the authors argue that exact replications with Bem's public protocol act as a pre-specified protocol. Data are CC0, so the analysis can be reproduced (E2). The first author ran the original experiments, which is an intellectual interest although no competing interests were declared. The pooled effect is very small (g = 0.09; 0.06 for independent replications) and the authors state that the status of psi is controversial; their own Bayesian argument says the evidence falls 11 orders of magnitude short for a strong sceptic prior. One of nine selection-bias tests (PET, per the authors' reply) includes zero in its interval; a referee first stressed that test and later called it possibly too conservative. Citation check - the study reports the Bayes factor as 1.4 x 10^9 (the figure in version 1 of the abstract). The authors state in their reply that this was an error in the abstract and give 5.1 x 10^9 in version 2. The other figures in the finding (z = 6.40, p = 1.2e-10, g = 0.09, 0.06, z = 4.16) match the full text. The study cites the superseded version and leaves out the abstract's controversy note and selection-bias analyses.
+    notes_ru: Прочитан полный текст (версия 2, открытый доступ, 35 страниц с рецензиями и ответами авторов). n = 90 - число экспериментов (12 406 участников в 33 лабораториях), а не людей. Метаанализ не предрегистрирован; авторы считают, что точные репликации по открытому протоколу Бема играют роль заранее заданного протокола. Данные открыты (CC0), анализ воспроизводим (E2). Первый автор проводил исходные эксперименты, что является интеллектуальной заинтересованностью, хотя конфликт интересов не заявлен. Суммарный эффект очень мал (g = 0,09; 0,06 для независимых репликаций), авторы сами называют статус psi спорным; по их байесовскому расчёту для убеждённого скептика доказательств не хватает на 11 порядков. В одном из девяти тестов смещения отбора (PET, по ответу авторов) интервал включает ноль; рецензент сначала выделял этот тест, а позже назвал его возможно слишком консервативным. Проверка цитаты - исследование приводит байесовский фактор 1,4 x 10^9 (число из первой версии аннотации). В ответе авторы признают это ошибкой аннотации и во второй версии дают 5,1 x 10^9. Остальные числа находки (z = 6,40, p = 1,2e-10, g = 0,09, 0,06, z = 4,16) совпадают с полным текстом. Исследование цитирует устаревшую версию и опускает пометку о спорности и анализы смещения отбора.
+    appraised_by: agent:sonnet:run-research-hub-1001
     appraised_at: '2026-12-07'
   followup:
     status: contested
