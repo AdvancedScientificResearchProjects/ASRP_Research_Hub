@@ -287,6 +287,8 @@ T = {
     "map": ("5. Evidence-strength map", "5. Карта силы доказательств"),
     "weak": ("6. Weak critical supports — thesis rests on E0–E1", "6. Слабые критичные опоры — тезис держится на E0–E1"),
     "circ": ("7. Circular citations — our findings on our own works", "7. Круговые цитирования — наши выводы на наших работах"),
+    "circ_used": ("Of {all} such findings, {n} hold up a CRITICAL premise (full list: [views.json](views.json)):",
+                  "Из {all} таких выводов {n} держат КРИТИЧНУЮ посылку (полный список: [views.json](views.json)):"),
     "feed": ("8. Change feed", "8. Лента изменений"),
     "feed_t": ("Status changes since the previous build: [changes.md](changes.md).", "Изменения статусов с прошлой сборки: [changes.md](changes.md)."),
     "stale": (f"9. Stale — not re-checked for more than {STALE_DAYS} days", f"9. Устаревшее — не перепроверено больше {STALE_DAYS} дней"),
@@ -348,10 +350,19 @@ def render(h: Hub, lang: str) -> str:
     L += [f"## {t('weak', lang)}", "",
           table(["corner", "premise", "finding", "level", "claim"] if not ru else ["уголок", "посылка", "вывод", "уровень", "формулировка"],
                 [[c, p, g, l, h.text(g, lang)] for c, p, g, l in v_weak_critical(h)], no)]
+    circ = v_circular(h)
+    per = collections.Counter(g.split(":", 1)[0] for g, *_ in circ)
+    tot = collections.Counter(g.split(":", 1)[0] for g in h.findings)
+    crit = {g for g, us in h.users.items() if any(pp.get('critical') for _c, pp, _r in us)}
+    used = [r for r in circ if r[0] in crit]
     L += [f"## {t('circ', lang)}", "",
+          table(["corner", "ASRP-affiliated or circular", "of findings"] if not ru else
+                ["уголок", "аффилировано с ASRP или круговое", "из выводов"],
+                [[c, per[c], tot[c]] for c in sorted(per)], no),
+          t("circ_used", lang).format(n=len(used), all=len(circ)), "",
           table(["finding", "ASRP-affiliated", "circular", "independent sources", "used by"] if not ru else
                 ["вывод", "аффилировано с ASRP", "круговое", "независимых источников", "опираются"],
-                [[g, a, c, n, ", ".join(u)] for g, a, c, n, u in v_circular(h)], no)]
+                [[g, a, c, n, ", ".join(u)] for g, a, c, n, u in used], no)]
     L += [f"## {t('feed', lang)}", "", t("feed_t", lang), ""]
     L += [f"## {t('stale', lang)}", "",
           table(["finding", "checked", "days"] if not ru else ["вывод", "проверено", "дней"],
@@ -374,6 +385,10 @@ def render_feed(old_feed: str, changes: list[tuple], today: dt.date) -> str:
     body = old_feed[len(head):] if old_feed.startswith(head) else ""
     if not changes:
         return head + body
+    if not body and all(k == "added" for _g, k, _a, _b in changes):
+        corners = len({g.split(":", 1)[0] for g, *_ in changes})
+        return head + f"## {today.isoformat()}\n\nInitial snapshot: {len(changes)} findings in {corners} corners " \
+                      f"(see state.json). / Первый снимок: {len(changes)} выводов в {corners} уголках.\n\n"
     block = [f"## {today.isoformat()}", "", "| finding | change | from | to |", "|---|---|---|---|"]
     block += [f"| {esc(g)} | {k} | {esc(a)} | {esc(b)} |" for g, k, a, b in changes]
     return head + "\n".join(block) + "\n\n" + body
@@ -394,7 +409,20 @@ def outputs(h: Hub, prev_state: dict, old_feed: str) -> dict[str, str]:
     snap = snapshot(h)
     return {"README.md": render(h, "en"), "README.ru.md": render(h, "ru"),
             "state.json": json.dumps(snap, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
-            "changes.md": render_feed(old_feed, diff(prev_state, snap), h.today)}
+            "changes.md": render_feed(old_feed, diff(prev_state, snap), h.today),
+            "views.json": json.dumps(views_data(h), ensure_ascii=False, indent=1) + "\n"}
+
+
+def views_data(h: Hub) -> dict:
+    fe, sh = v_graph(h)
+    refuted, top = v_blast(h)
+    return {"hub_public": h.hub_public,
+            "graph_findings": [[a, b, r, n] for (a, b, r), n in fe], "graph_dois": [[a, b, n] for (a, b), n in sh],
+            "contradictions": v_contradictions(h), "blast_refuted": refuted, "blast_top": top, "gaps": v_gaps(h),
+            "evidence_map": v_evidence_map(h), "weak_critical": v_weak_critical(h),
+            "circular": v_circular(h) if not h.hub_public else
+            [r for r in v_circular(h) if not h.hidden(r[0].split(":", 1)[0])],
+            "public_brief": v_brief(h)}
 
 
 def selftest() -> int:
@@ -451,7 +479,7 @@ def main() -> int:
     outs = outputs(h, prev, old_feed)
     if a.check:
         # The "stale" view depends on the date; --check compares against the snapshot, not the calendar.
-        stale = [n for n in ("README.md", "README.ru.md", "state.json")
+        stale = [n for n in ("README.md", "README.ru.md", "state.json", "views.json")
                  if not (OUT / n).exists() or _strip_stale((OUT / n).read_text(encoding="utf-8")) != _strip_stale(outs[n])]
         if stale:
             print("stale knowledge views:", ", ".join(stale), "— run python3 tools/build_knowledge_views.py")
