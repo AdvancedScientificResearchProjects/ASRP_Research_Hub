@@ -1,0 +1,23 @@
+standard: asrp-knowledge/1.1
+run_id: run-research-hub-0901
+date: '2026-12-07'
+corner: research-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-strict/1.0
+inputs:
+- path: knowledge/findings.yaml
+  sha256: 30fc4e2cc19ec8f08a43d0174b840c3104325887576918c2fa464b7eaab086ce
+- path: knowledge/argument.yaml
+  sha256: 70c22d1abab5a1c8d47e2736a4235901bc0dae026345bbd94b430297a4efc8a5
+- path: knowledge/claims.yaml
+  sha256: aeb0a74b9bad00283bae390b007f26a5810642bf17f80b8f023eed6c14cb054e
+outputs:
+- path: knowledge/findings.yaml
+  sha256: 0a51911a2f328fbe395d346a8550774ad35e53fd3ac04b0c9c7ed742d563a1e5
+counts:
+  findings_checked: 65
+  findings_passed: 61
+  findings_failed: 4
+notes: 'Default-reject check of non-core findings that sit under a premise (rests_on in argument.yaml) or are members of a hub claim (claims.yaml). Each quote was found verbatim at its locator and read in the stored paper text around it. Failed (set to semantic fail, record_status open, external no): f-p1-dream-sync-nft-cell-seven-vs-eight (absence claim, no quote shows it; quoted theory says 7 or more); f-p1-dream-sync-nft-citation-number-mismatch (quotes do not show the three mismatches; Kox [23] matches the list; no quote for [26]); f-p2-lucid-stress-griv-sample-25-patients ("rather than a trial" not in text; paper says controlled study); f-p2-lucid-stress-lucid-red-light-melatonin-pineal (text gives an aim, "was carried out to restore", claim states a result). Passed findings: verified_by and verified_at updated; record_status unchanged. Several quotes are cut mid-sentence but the next words in the stored text support the claim; not changed.'
