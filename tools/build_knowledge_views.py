@@ -364,7 +364,11 @@ def render(h: Hub, lang: str) -> str:
          ("**Corners:** " if not ru else "**Уголки:** ") +
          f"{sum(c.started for c in h.corners.values())} / {len(h.corners)} · " +
          ("findings " if not ru else "выводов ") + f"{len(h.findings)}", "",
-         "[English](README.md) · [Русский](README.ru.md)", ""]
+         "[English](README.md) · [Русский](README.ru.md)", "",
+         ("**Interactive graph:** [graph/knowledge-graph.html](graph/knowledge-graph.html) — studies, claims, premises, "
+          "findings and sources in one browser view (download and open; see [graph/README.md](graph/README.md))." if not ru else
+          "**Интерактивный граф:** [graph/knowledge-graph.html](graph/knowledge-graph.html) — исследования, утверждения, "
+          "посылки, выводы и источники в одном окне браузера (скачайте и откройте; см. [graph/README.ru.md](graph/README.ru.md))."), ""]
     cr = v_claims(h)
     L += [f"## {t('claims', lang)}", "", t("claims_t", lang), "",
           table(["claim", "statement", "corners", "same/supports", "undermines", "qualifies", "best level", "failed members"]

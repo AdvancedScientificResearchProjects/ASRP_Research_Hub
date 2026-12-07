@@ -123,5 +123,9 @@ Russian part followed by a full English part. Reference:
   Visibility is one flag, `.asrp/knowledge-views.yaml` → `hub_public`; set it to `true` before the hub goes public.
   Local query index (ADR-0007 D5): `python3 tools/build_knowledge_index.py` → `build/knowledge.sqlite` (git-ignored);
   search with `--q "<words>"`. Never commit the index.
+  Knowledge graph: `python3 tools/build_knowledge_graph.py` → `docs/knowledge/graph/knowledge-graph.html` (one file,
+  libraries and data inlined) + `knowledge_kumu.json`; run it with the views, then `--check` must pass. Edit the
+  viewer only in `docs/knowledge/graph/viewer_template.html`. Do not publish the HTML on an open host (Surge, Pages)
+  while `hub_public` is `false`: it contains the findings of private studies.
 - Commit messages follow Conventional Commits (`feat|fix|docs|chore|refactor|…(scope): subject`).
 - Only commit when explicitly asked to.
