@@ -1,0 +1,19 @@
+standard: asrp-knowledge/1.1
+run_id: run-research-hub-0701
+date: '2026-12-07'
+corner: research-hub
+step: argument
+models:
+  main: claude-opus-5-5
+prompt_version: knowledge-claims/1.1
+inputs:
+- path: knowledge/findings.yaml
+  sha256: null
+outputs:
+- path: knowledge/claims.yaml
+  sha256: null
+counts:
+  claims_proposed: 103
+  claims_merged_same_id: 99
+  claims_kept: 99
+notes: 'Hub claim registry (ADR-0007 D3). Proposed claims came from theme passes; 4 repeated ids were merged with union of members. Per-theme proposed/kept breakdown is not available: theme labels were not passed to this step. K14 check: 0 errors, no member or claim dropped.'

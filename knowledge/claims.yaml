@@ -1,0 +1,3055 @@
+standard: asrp-knowledge/1.1
+corner: research-hub
+claims:
+- id: c-hfield-shifts-kinetics-across-substrates
+  claim_en: One H-field (hyperbolic emitter) mechanism shifts the kinetics of unrelated biological systems (seeds, blood plasma,
+    yeast, human autonomic state), and this convergence is hard to explain by substrate-specific artefacts.
+  claim_ru: Одно и то же H-поле (гиперболический эмиттер) смещает кинетику несвязанных биологических систем (семена, плазма
+    крови, дрожжи, вегетативное состояние человека), и такую сходимость трудно объяснить артефактами конкретного субстрата.
+  members:
+  - finding: hyperbolic-platform:f-core-thesis-platform-hypothesis-hfield-shifts-kinetics
+    relation: same
+  - finding: hyperbolic-platform:f-core-thesis-convergence-hard-to-explain-by-artefacts
+    relation: same
+  - finding: hyperbolic-platform:f-core-thesis-single-mechanism-covers-unrelated-domains
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-count-ch17-plus83
+    relation: supports
+    note_en: 'Yeast: CH17 +83% in 2 of 3 cycles'
+    note_ru: 'Дрожжи: CH17 +83% в 2 из 3 циклов'
+  - finding: hyperbolic-platform:f-core-thesis-repo-has-no-own-dataset-theory-synthetic
+    relation: undermines
+    note_en: The platform study holds no data of its own
+    note_ru: В платформенном исследовании нет собственных данных
+  - finding: hyperbolic-platform:f-guide-evidence-no-raw-data
+    relation: undermines
+  - finding: hyperbolic-agricultural:f-readme-plan-evidence-no-rct-results
+    relation: undermines
+    note_en: 'Seeds: no trial data exist'
+    note_ru: 'Семена: данных испытания нет'
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-status-no-human-data
+    relation: undermines
+    note_en: 'Human autonomic arm: no data yet'
+    note_ru: 'Вегетативный контур человека: данных пока нет'
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-verdict-pilot-weak-analysis
+    relation: undermines
+  - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-results-do-not-establish-effect
+    relation: undermines
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-channel19-accelerates-channel21-decelerates
+  claim_en: Emitter channel 19 accelerates and channel 21 decelerates biological process time (earlier or faster change under
+    CH19, delayed or slower under CH21).
+  claim_ru: Канал 19 эмиттера ускоряет, а канал 21 замедляет время биологических процессов (быстрее при CH19, медленнее при
+    CH21).
+  members:
+  - finding: hyperbolic-blood-plasma:f-early-reports-and-planned-work-prediction-ch19-older-ch21-younger
+    relation: same
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-hypothesis-temporal-modulation
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-model-sigma-sign-from-tier-c
+    relation: same
+    note_en: Sign sigma CH19=+1, CH21=-1 is a tier-C hypothesis
+    note_ru: Знак sigma CH19=+1, CH21=-1 - гипотеза уровня C
+  - finding: hyperbolic-saccharomyces:f-p3-design-prereg-h3-directional-from-plasma
+    relation: same
+    note_en: Yeast hypothesis copied from plasma
+    note_ru: Гипотеза для дрожжей перенесена из плазмы
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-count-ch21-minus21
+    relation: supports
+    note_en: Yeast CH21 -21% count vs control
+    note_ru: 'Дрожжи: CH21 -21% клеток против контроля'
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-ch19-verdict-unsupported
+    relation: undermines
+    note_en: Yeast CH19 faster-division hypothesis not supported
+    note_ru: Гипотеза быстрого деления CH19 у дрожжей не подтверждена
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-11-of-19-position
+    relation: qualifies
+    note_en: Plasma best run 11/19 is not separable from letter B
+    note_ru: Лучший прогон по плазме 11/19 неотделим от буквы B
+  - finding: hyperbolic-blood-plasma:f-early-reports-and-planned-work-issue6-ch19-acceleration-confirmed
+    relation: qualifies
+    note_en: Report calls CH19 acceleration confirmed; study audit denies
+    note_ru: Отчёт называет ускорение CH19 подтверждённым; аудит исследования это отвергает
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-channel-meaning-undefined
+  claim_en: 'The channel numbers (17, 19, 21) have no stated physical specification: they are labels whose direction of effect
+    comes from one internal source, not from a documented physical parameter.'
+  claim_ru: 'У номеров каналов (17, 19, 21) нет заявленной физической спецификации: это метки, направление эффекта которых
+    взято из одного внутреннего источника, а не из документированного физического параметра.'
+  members:
+  - finding: hyperbolic-blood-plasma:f-early-reports-and-planned-work-channel-meaning-definition
+    relation: supports
+  - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-channels-19-21-depend-on-plasma
+    relation: supports
+  - finding: hyperbolic-platform:f-guide-evidence-channel-19-21-no-data
+    relation: supports
+  - finding: hyperbolic-agricultural:f-channel17-series-article-ch17-software-id
+    relation: same
+    note_en: CH17 is a software mode identifier
+    note_ru: CH17 - программный идентификатор режима
+  - finding: hyperbolic-emitter-programs:f-part-2-evidence-open-emitter-not-described-no-hardware-interface-firmware
+    relation: supports
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-model-sigma-sign-from-tier-c
+    relation: supports
+    note_en: CH21 audio file absent
+    note_ru: Аудиофайл CH21 отсутствует
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-yeast-ch17-more-cells
+  claim_en: Under emitter channel 17, S. cerevisiae shows about 83% more cells than control (205 against 112 per field) in
+    cycles 2-3, and channel 21 about 21% fewer.
+  claim_ru: При канале 17 эмиттера у S. cerevisiae примерно на 83% больше клеток, чем в контроле (205 против 112 на поле)
+    в циклах 2-3, а при канале 21 - примерно на 21% меньше.
+  members:
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-count-ch17-plus83
+    relation: same
+  - finding: hyperbolic-agricultural:f-channel17-series-article-yeast-cycles
+    relation: same
+    note_en: Article reports it; cycle 1 direction contradictory
+    note_ru: Статья сообщает то же; в цикле 1 направление противоположное
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-prior-yeast-density-ch17-ch21
+    relation: same
+  - finding: hyperbolic-platform:f-core-thesis-yeast-ch17-plus-83-percent-preliminary
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-percycle-rank
+    relation: supports
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-audit-yeast-not-confirmed
+    relation: undermines
+    note_en: Not confirmed at independent-dish level; one cycle opposite
+    note_ru: Не подтверждено на уровне независимых чашек; один цикл противоположен
+  - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-caveat-two-of-three-cycles
+    relation: qualifies
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-confound-not-excluded
+    relation: qualifies
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-pseudoreplication
+    relation: qualifies
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-plasma-ch19-more-clotting
+  claim_en: Blood plasma exposed to emitter channel 19 clots more or faster than control (78% against 65%), and channel 21
+    less (41%), as detected by blinded image classification.
+  claim_ru: Плазма крови при канале 19 эмиттера сворачивается больше или быстрее контроля (78% против 65%), а при канале 21
+    - меньше (41%), что выявлено слепой классификацией изображений.
+  members:
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-prior-plasma-clotting-ch19-ch21
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p2-design-protocols-plasma-prior-clotting
+    relation: same
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gemini-comp-blinded-57-9
+    relation: supports
+    note_en: Gemini 11/19 sets pick CH19, p=0.027
+    note_ru: Gemini выбирает CH19 в 11 из 19 наборов, p=0.027
+  - finding: hyperbolic-platform:f-core-thesis-blood-plasma-effect-reproduced-single-operator
+    relation: supports
+    note_en: Reproduced by one operator only
+    note_ru: Воспроизведено только одним оператором
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-11-of-19-position
+    relation: undermines
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-obs-blind-map-fixed-letter-b-is-ch19
+    relation: undermines
+    note_en: 'Fixed letter map: B is always CH19'
+    note_ru: 'Фиксированная карта букв: B всегда CH19'
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gpt5-comp-blinded-ch21-bias
+    relation: undermines
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-groq-comp-blinded-chance
+    relation: undermines
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-dino-probe-not-significant
+    relation: undermines
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-audit-plasma-chance-55-164
+    relation: undermines
+    note_en: All blinded verdicts at chance, 55/164, p=0.51
+    note_ru: Все слепые вердикты на уровне случая, 55/164, p=0.51
+  - finding: hyperbolic-agricultural:f-channel17-series-critique-plasma-p-multiple
+    relation: undermines
+    note_en: p=0.027 not significant after multiple-comparison correction
+    note_ru: p=0.027 не значимо после поправки на множественные сравнения
+  - finding: hyperbolic-platform:f-guide-evidence-no-independent-replication-plasma
+    relation: undermines
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-ch17-raises-plant-growth
+  claim_en: Emitter channel 17 (with CH19) raises plant growth or tissue-structure measures in treated seedlings and leaves
+    against control.
+  claim_ru: Канал 17 (вместе с CH19) повышает показатели роста или структуры тканей у обработанных проростков и листьев по
+    сравнению с контролем.
+  members:
+  - finding: hyperbolic-agricultural:f-channel17-series-article-dinov2-metrics
+    relation: same
+    note_en: DINOv2 92% accuracy, p=0.001
+    note_ru: DINOv2 92% точности, p=0.001
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-prior-plants-classifier-92
+    relation: same
+  - finding: hyperbolic-agricultural:f-pattern-embedding-coherence-density-survive-bonferroni
+    relation: supports
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-ten-of-ten
+    relation: supports
+    note_en: 10/10 runs on one radish frame, one model
+    note_ru: 10/10 прогонов на одном кадре редиса, одна модель
+  - finding: hyperbolic-agricultural:f-channel17-series-article-biomass-kale-radish
+    relation: qualifies
+    note_en: 'Kale +34% but radish -21%: sign depends on data'
+    note_ru: 'Кейл +34%, но редис -21%: знак зависит от данных'
+  - finding: hyperbolic-agricultural:f-pattern-embedding-frame-level-leakage-inflates-92pct
+    relation: undermines
+  - finding: hyperbolic-agricultural:f-pattern-embedding-llm-panel-chance-classification
+    relation: undermines
+    note_en: Blind LLM panel at chance (51%)
+    note_ru: Слепая панель LLM на уровне случая (51%)
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-single-frame-no-replication
+    relation: undermines
+  - finding: hyperbolic-daat-crystal:f-p2-design-protocols-broccoli-prior-pseudoreplication
+    relation: qualifies
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-no-direct-primary-endpoint-measured
+  claim_en: None of the hyperbolic-field studies has measured its direct primary endpoint under the emitter (clotting time
+    and fibrinogen, fermentation and viability, growth and yield in the trial, HRV in humans); only proxy or image-based signals
+    exist.
+  claim_ru: Ни в одном из исследований гиперболического поля не измерена прямая первичная конечная точка под эмиттером (время
+    свёртывания и фибриноген, брожение и жизнеспособность, рост и урожай в испытании, ВСР у людей); есть лишь косвенные сигналы
+    по изображениям.
+  members:
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-null-no-coagulation-measurement
+    relation: same
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-null-registered-outcomes-not-measured
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-no-fermentation-data
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-fermentation-viability-untested
+    relation: same
+  - finding: hyperbolic-agricultural:f-readme-plan-evidence-measures-none-done
+    relation: same
+  - finding: hyperbolic-agricultural:f-readme-plan-evidence-no-rct-results
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-status-no-human-data
+    relation: same
+  - finding: hyperbolic-platform:f-guide-evidence-daat-protocol-no-result
+    relation: same
+  - finding: hyperbolic-emitter-programs:f-part-1-overview-ip-no-protocol-no-results
+    relation: supports
+    note_en: 'Emitter programs repo: no result of use at all'
+    note_ru: 'Репозиторий программ: нет ни одного результата применения'
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-all-asrp-results-preliminary-not-confirmatory
+  claim_en: All ASRP hyperbolic-field results (plasma, yeast, plants, human) are preliminary or exploratory (tier C); none
+    is confirmatory.
+  claim_ru: Все результаты ASRP по гиперболическому полю (плазма, дрожжи, растения, человек) предварительные или поисковые
+    (уровень C); подтверждающих нет.
+  members:
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-audit-tier-c-classification
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-prior-signal-asrp-results-preliminary
+    relation: same
+  - finding: hyperbolic-platform:f-guide-evidence-all-findings-preliminary
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-results-do-not-establish-effect
+    relation: same
+  - finding: hyperbolic-agricultural:f-readme-plan-evidence-no-confirmatory-claim
+    relation: same
+  - finding: hyperbolic-agricultural:f-channel17-series-article-plant-conclusions-preliminary
+    relation: same
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-verdict-pilot-weak-analysis
+    relation: same
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-pseudoreplication-inflates-hyperbolic-signals
+  claim_en: The positive signals in the hyperbolic-field studies rest on non-independent units (frames, microscope fields,
+    photographs) treated as independent, so p-values are inflated; the true independent unit (plant, dish, donor) gives far
+    lower power.
+  claim_ru: Положительные сигналы в исследованиях гиперболического поля опираются на зависимые единицы (кадры, поля зрения,
+    фотографии), принятые за независимые, поэтому p-значения завышены; настоящая независимая единица (растение, чашка, донор)
+    даёт намного меньшую мощность.
+  members:
+  - finding: hyperbolic-agricultural:f-pattern-embedding-pseudoreplication-first-order-limit
+    relation: same
+  - finding: hyperbolic-agricultural:f-channel17-series-frames-not-independent
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-pseudoreplication
+    relation: same
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-obs-independent-unit-is-donor
+    relation: supports
+    note_en: Independent unit is donor (7), not photo or triplet
+    note_ru: Независимая единица - донор (7), а не фото или триплет
+  - finding: hyperbolic-daat-crystal:f-p2-design-protocols-broccoli-prior-pseudoreplication
+    relation: same
+  - finding: hyperbolic-agricultural:f-readme-plan-evidence-frames-separable-not-effect
+    relation: supports
+  - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-caveat-two-of-three-cycles
+    relation: supports
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-preregistration-before-data-not-established
+  claim_en: The hyperbolic-field studies were preregistered on OSF before data collection and their registered primary outcomes
+    were then tested.
+  claim_ru: Исследования гиперболического поля были предварительно зарегистрированы на OSF до сбора данных, и затем проверялись
+    зарегистрированные первичные исходы.
+  members:
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-preregistered-before-data
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p4-archive-fieldlit-all-hypotheses-prereg
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p3-design-prereg-osf-registered-2026-04-04
+    relation: same
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-refuted-prereg-before-data-collection
+    relation: undermines
+    note_en: Donor 01 session one day before registration
+    note_ru: Сессия донора 01 за день до регистрации
+  - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-prereg-file-after-data
+    relation: undermines
+    note_en: Prereg file first committed after the data
+    note_ru: Файл пререгистрации закоммичен после данных
+  - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-prereg-primary-outcomes-differ
+    relation: undermines
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-prereg-timing-unsettled
+    relation: qualifies
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-null-registered-outcomes-not-measured
+    relation: undermines
+  - finding: hyperbolic-agricultural:f-channel17-series-critique-preregistration
+    relation: qualifies
+  - finding: hyperbolic-platform:f-core-thesis-planned-studies-osf-preregistration-unverified
+    relation: qualifies
+  - finding: hyperbolic-daat-crystal:f-p2-design-protocols-status-no-human-data
+    relation: qualifies
+    note_en: 'DAAT: v1.3 registered, v2.0 amendment unregistered'
+    note_ru: 'DAAT: v1.3 зарегистрирован, поправка v2.0 нет'
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-patent-kz-2025-1095-is-application-not-validation
+  claim_en: Patent application KZ 2025/1095.1 (the family patent for the emitters) is only a filed application, not a granted
+    patent, and neither protects the technology nor validates the field effect.
+  claim_ru: Заявка KZ 2025/1095.1 (семейная заявка на эмиттеры) - лишь поданная заявка, а не выданный патент; она не защищает
+    технологию и не подтверждает эффект поля.
+  members:
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-patent-is-application-not-granted
+    relation: same
+  - finding: hyperbolic-agricultural:f-ecosystem-open-photos-percipient-patent-application-not-granted
+    relation: same
+  - finding: hyperbolic-emitter-programs:f-part-2-evidence-open-patent-reference-is-application-not-granted
+    relation: same
+  - finding: hyperbolic-platform:f-guide-rest-fbhfs-is-application-not-grant
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-patent-application-not-validation
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-status-patent-application
+    relation: same
+  - finding: hyperbolic-emitter-programs:f-part-1-overview-ip-filing-not-evidence-of-function
+    relation: supports
+  - finding: hyperbolic-agricultural:f-channel17-series-critique-patent-wording
+    relation: supports
+    note_en: Article says protected by a patent; contradicted on p. 10
+    note_ru: Статья пишет, что защищено патентом; на с. 10 это опровергается
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-all-repos-use-patented-emitters
+    relation: undermines
+    note_en: README says all repos use patented emitters
+    note_ru: 'README: во всех репозиториях патентованные эмиттеры'
+  - finding: hyperbolic-emitter-programs:f-part-1-overview-ip-patent-wording-protected
+    relation: supports
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-patent-exam-stage-substantive-examination
+  claim_en: Patent application KZ 2025/1095.1 is in substantive examination.
+  claim_ru: Заявка KZ 2025/1095.1 находится на стадии экспертизы по существу.
+  members:
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-status-patent-application
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-patent-application-not-validation
+    relation: same
+  - finding: hyperbolic-platform:f-ecosystem-conflict-exam-status-unresolved
+    relation: qualifies
+    note_en: Hub says TO VERIFY; agricultural says Substantive Exam
+    note_ru: 'Хаб: TO VERIFY; agricultural: Substantive Exam'
+  - finding: hyperbolic-platform:f-ecosystem-sibling-no-citation-for-stage
+    relation: undermines
+  - finding: hyperbolic-platform:f-ecosystem-canon-source-not-checked
+    relation: undermines
+  - finding: hyperbolic-agricultural:f-ecosystem-open-photos-percipient-patent-status-unconfirmed
+    relation: undermines
+    note_en: Repository holds no independent confirmation
+    note_ru: В репозитории нет независимого подтверждения
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-open-patent-status-beyond-filed
+    relation: qualifies
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-no-independent-replication-all-in-house
+  claim_en: All evidence for the hyperbolic emitter effects comes from one ASRP group chain (overlapping authors, self-registered
+    DOI); no independent laboratory has replicated any effect.
+  claim_ru: Все свидетельства эффектов гиперболического эмиттера происходят из одной цепочки группы ASRP (пересекающиеся авторы,
+    собственные DOI); ни одна независимая лаборатория не воспроизвела эффект.
+  members:
+  - finding: hyperbolic-daat-crystal:f-p3-model-catalog-literature-asrp-chrono-report-only-inhouse-data
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c1-asrp-chain-single-origin
+    relation: same
+  - finding: hyperbolic-platform:f-guide-evidence-no-independent-replication-plasma
+    relation: same
+  - finding: hyperbolic-agricultural:f-channel17-series-article-methods-agree-not-replication
+    relation: supports
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-hyperbolic-field-theory-supports-biological-effect
+  claim_en: The Pavlov-Kokarev hyperbolic-field theory gives an independent physical basis for the emitter's effect on living
+    systems.
+  claim_ru: Теория гиперболических полей Павлова-Кокарева даёт независимую физическую основу для действия эмиттера на живые
+    системы.
+  members:
+  - finding: hyperbolic-platform:f-core-thesis-platform-hfield-theory-pavlov-kokarev
+    relation: supports
+  - finding: hyperbolic-platform:f-core-thesis-hfield-physics-externally-owned-in-gfs-whitepaper
+    relation: supports
+  - finding: hyperbolic-daat-crystal:f-p3-model-catalog-literature-kokarev-pavlov-book-theory-only
+    relation: undermines
+    note_en: Book is maths only, no biological prediction
+    note_ru: Книга - только математика, без биологических предсказаний
+  - finding: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c2-hyperbolic-physics-single-origin
+    relation: undermines
+    note_en: All physics sources from one Pavlov/Kokarev group
+    note_ru: Все физические источники из одной группы Павлова-Кокарева
+  - finding: hyperbolic-daat-crystal:f-p3-model-catalog-literature-pavlov2020-vacuum-diode-unreplicated
+    relation: qualifies
+    note_en: Nearest experiment is a vacuum diode, unreplicated
+    note_ru: Ближайший эксперимент - вакуумный диод, не воспроизведён
+  - finding: hyperbolic-daat-crystal:f-p4-assembly-chakra-penrose-math-penrose-reserved-physics
+    relation: qualifies
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-dream-sync-changes-dream-content
+  claim_en: In the 8-person pilot, waking-state group synchronisation (co-viewing a series) was followed by more group-featuring
+    dreams (21 to 55) and more recorded dreams (164 to 202).
+  claim_ru: В пилоте на 8 участников после синхронизации в бодрствовании (совместный просмотр сериала) выросло число снов
+    с участием группы (с 21 до 55) и общее число записанных снов (со 164 до 202).
+  members:
+  - finding: banchenko-dream-research:f-p1-dream-sync-result-group-dreams
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-result-dream-count
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-result-group-dreams
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-result-dream-count
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-conclusion-sync-affects-dream-content
+    relation: supports
+  - finding: research-hub:f-p1-dream-sync-nft-conclusion-sync-affects-content
+    relation: supports
+  - finding: banchenko-dream-research:f-p1-dream-sync-caveat-recall-training
+    relation: qualifies
+  - finding: research-hub:f-p1-dream-sync-nft-caveat-recall-training
+    relation: qualifies
+  - finding: banchenko-dream-research:f-p3-readme-guide-t2-causal-not-shown
+    relation: undermines
+  - finding: banchenko-dream-research:f-p6-notes-m-z-schredl2003-verdict-context
+    relation: qualifies
+  - finding: research-hub:f-p1-dream-sync-nft-claim-whole-group-100pct
+    relation: qualifies
+    note_en: Paper says 100 percent; its own ratios are 1/6 to 8/30.
+    note_ru: Статья говорит о 100 процентах; её собственные доли - от 1/6 до 8/30.
+  - finding: banchenko-dream-research:f-p1-dream-sync-attendance-diary-regularity
+    relation: qualifies
+  notes_en: Central programme result; reported in the study and again in the hub reports, drift only borrows it.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-dream-sync-pilot-confounded-no-control
+  claim_en: The dream-synchronisation pilot has no control group, and diary training, growing journaling discipline and partial
+    attendance (5 of 8 attended, 4 kept diaries regularly) could explain the rise in dream counts and content, so causation
+    by synchronisation is not shown.
+  claim_ru: В пилоте синхронизации снов нет контрольной группы; тренировка запоминания снов, растущая дисциплина дневника
+    и неполная посещаемость (5 из 8 ходили на просмотры, 4 регулярно вели дневник) могут объяснить рост числа и содержания
+    снов, так что причинность синхронизации не показана.
+  members:
+  - finding: banchenko-dream-research:f-p3-readme-guide-t2-no-control-limit
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-caveat-recall-training
+    relation: same
+  - finding: banchenko-dream-research:f-p3-readme-guide-t2-causal-not-shown
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-caveat-recall-training
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-limitation-subjects
+    relation: qualifies
+  - finding: banchenko-dream-research:f-p1-dream-sync-attendance-diary-regularity
+    relation: qualifies
+  - finding: banchenko-dream-research:f-p1-dream-sync-limitation-subjects
+    relation: qualifies
+  - finding: research-hub:f-p1-dream-sync-nft-group-adherence
+    relation: qualifies
+  notes_en: Undermines the previous claim from inside the same papers; both corners state it.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-sync-did-not-raise-lucid-dreams
+  claim_en: 'In the same pilot, synchronisation did not raise lucid dreaming: lucid dreams fell from 62 to 48 and the lucid
+    share of group-featuring dreams fell from 20 of 21 to 10 of 55, although the abstract says lucid frequency "remained stable".'
+  claim_ru: 'В том же пилоте синхронизация не повысила число осознанных снов: они упали с 62 до 48, а доля осознанных среди
+    снов о группе — с 20 из 21 до 10 из 55, хотя в аннотации сказано, что частота осознанных снов «осталась стабильной».'
+  members:
+  - finding: banchenko-dream-research:f-p1-dream-sync-result-ld-count
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-result-ld-not-increased
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-result-group-dreams-lucid-drop
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-abstract-ld-stable-vs-data
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-result-ld-count
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-ld-not-increased-vs-abstract
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-group-dreams-lucid-share-fell
+    relation: same
+  notes_en: Negative result that the abstract blurs; contradicts the lucid-induction programme claim.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-sync-pilot-measured-no-brain-signal
+  claim_en: The dream-sync pilot measured no brain, EM or physiological signal; "synchronisation" means doing the same activity
+    at the same time and results are diary counts, so it does not show inter-brain synchrony, and inter-person synchrony in
+    general does not prove a shared subjective state.
+  claim_ru: В пилоте синхронизации снов не измерялся ни мозговой, ни ЭМ, ни физиологический сигнал; «синхронизация» — это
+    одновременное одинаковое действие, а результаты — подсчёты по дневникам, так что межмозговая синхронность не показана;
+    и вообще синхронность между людьми не доказывает общего субъективного состояния.
+  members:
+  - finding: banchenko-dream-research:f-p1-dream-sync-definition-synchronization
+    relation: supports
+  - finding: research-hub:f-p1-dream-sync-nft-no-field-measurement
+    relation: same
+  - finding: axionetic-art:f-science-stress-isc-not-shared-subjective-state
+    relation: supports
+  - finding: axionetic-art:f-science-hasson-shared-input-core-alternative
+    relation: supports
+  - finding: axionetic-art:f-fulltext-b-kon-brain-coupling-unclear
+    relation: supports
+  notes_en: The word synchronisation is behavioural in the pilot; the art study's literature audit warns against the neural
+    reading.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-em-schumann-mechanism-is-hypothesis
+  claim_en: The proposed mechanism of dream synchronisation (shared electromagnetic or Schumann-resonance channel, optical
+    signalling, dreaming cells) is a hypothesis taken from outside literature; no study here tests it, and the whitepaper
+    theory built on it (quantum intelligences) is also untested.
+  claim_ru: Предложенный механизм синхронизации снов (общий электромагнитный канал или резонанс Шумана, оптическая сигнализация,
+    «клетки сновидцев») — гипотеза из внешней литературы; ни одно исследование здесь его не проверяет, а построенная на нём
+    теория белой книги (квантовые интеллекты) тоже не проверена.
+  members:
+  - finding: banchenko-dream-research:f-p3-readme-guide-t2-mechanism-untested
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-schumann-channel
+    relation: supports
+  - finding: banchenko-dream-research:f-p1-dream-sync-em-hypothesis-lucid
+    relation: supports
+  - finding: banchenko-dream-research:f-p1-dream-sync-optical-intercellular
+    relation: supports
+  - finding: research-hub:f-p1-dream-sync-nft-schumann-resonance
+    relation: supports
+  - finding: research-hub:f-p1-dream-sync-nft-em-hypothesis-lucid
+    relation: supports
+  - finding: research-hub:f-p1-dream-sync-nft-biological-medium-claim
+    relation: qualifies
+  - finding: gms:f-p3-front-guide-en-figure6-theory-not-tested
+    relation: supports
+  - finding: gms:f-p1-whitepaper-s15-em-medium-modulates-signals
+    relation: supports
+  - finding: gms:f-p1-whitepaper-s15-qi-exchange-coding-information
+    relation: supports
+  notes_en: Shared untested foundation across the dream study, the hub reports and the GMS whitepaper.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-banchenko-algorithm-induces-lucid-dreams
+  claim_en: 'The Banchenko algorithm induces lucid dreams with high probability and works for anyone: reported from 18 volunteers,
+    of whom 11 dropped out and 7 completed, with success judged by self-report.'
+  claim_ru: 'Алгоритм Банченко с высокой вероятностью вызывает осознанные сны и работает для всех: заявлено по 18 добровольцам,
+    из которых 11 выбыли и 7 завершили, а успех оценён по самоотчётам.'
+  members:
+  - finding: banchenko-dream-research:f-p2-lucid-market-t1-hyp12-high-probability
+    relation: same
+  - finding: banchenko-dream-research:f-p2-lucid-market-t1-efficacy-all-walks
+    relation: same
+  - finding: research-hub:f-p2-lucid-stress-lucid-hypothesis-xii-algorithm-induces-ld
+    relation: same
+  - finding: research-hub:f-p2-lucid-stress-lucid-universal-effectiveness-claim
+    relation: same
+  - finding: axionetic-art:f-fulltext-b-db-banchenko-algorithm-7of18
+    relation: supports
+  - finding: asrp-drift:f-p6-grivtsova-paper-claim-bancheko-validated-disseminated
+    relation: supports
+  - finding: research-hub:f-p1-dream-sync-nft-banchenko-algorithm-effective
+    relation: supports
+  - finding: banchenko-dream-research:f-p2-lucid-market-t1-dropout-11
+    relation: qualifies
+  - finding: banchenko-dream-research:f-p2-lucid-market-t1-control-is-dropouts
+    relation: qualifies
+  - finding: banchenko-dream-research:f-p3-readme-guide-t1-universal-effect-not-shown
+    relation: qualifies
+  - finding: banchenko-dream-research:f-p2-lucid-market-t1-conclusion-subjective
+    relation: qualifies
+  - finding: research-hub:f-p2-lucid-stress-lucid-dropout-11-of-18
+    relation: qualifies
+  - finding: research-hub:f-p2-lucid-stress-lucid-main-group-completers-control-dropouts
+    relation: qualifies
+  - finding: research-hub:f-p2-lucid-stress-lucid-conclusion-high-efficiency-subjective
+    relation: qualifies
+  - finding: research-hub:f-p2-lucid-stress-lucid-rapid-preparation-no-training-claim
+    relation: supports
+  - finding: banchenko-dream-research:f-p2-lucid-market-t1-no-prior-ld-needed
+    relation: supports
+  - finding: global-forecasting-system:f-p6-track4-raw-design-e-homepage-claims-r2-111-and-39pct-lucid
+    relation: supports
+    note_en: Homepage claim, not verified by the study.
+    note_ru: Утверждение с главной страницы; исследование его не проверяло.
+  - finding: research-hub:f-p2-lucid-stress-lucid-no-eeg-limitation
+    relation: qualifies
+  notes_en: Foundation of Track 2 and of the drift/GMS stack; the pilot's own lucid result does not support it.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-lucid-dreams-judged-without-eeg
+  claim_en: Lucid dreams in the ASRP studies are judged by self-report (Tholey criteria, diaries) without EEG or other physiological
+    confirmation; the authors themselves say EEG is needed to confirm.
+  claim_ru: Осознанные сны в исследованиях ASRP определяются по самоотчёту (критерии Толея, дневники) без ЭЭГ и иного физиологического
+    подтверждения; сами авторы говорят, что для подтверждения нужна ЭЭГ.
+  members:
+  - finding: banchenko-dream-research:f-p2-lucid-market-t1-no-eeg-tholey
+    relation: same
+  - finding: banchenko-dream-research:f-p2-lucid-market-t1-needs-eeg
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-ld-operational-definition
+    relation: supports
+  - finding: research-hub:f-p2-lucid-stress-lucid-tholey-criteria-no-eeg
+    relation: same
+  - finding: research-hub:f-p2-lucid-stress-lucid-no-eeg-limitation
+    relation: same
+  notes_en: Same method weakness in both lucid-dream papers; the whitepaper still claims lucid states are objectifiable.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-eeg-states-of-consciousness-measurable
+  claim_en: EEG features can characterise and objectify states of consciousness (lucid dream, meditation, "spiritual state")
+    so that they can be tokenised and transferred; the EEG-methods literature says EEG alone does not directly measure consciousness.
+  claim_ru: Признаки ЭЭГ позволяют характеризовать и объективировать состояния сознания (осознанный сон, медитация, «духовное
+    состояние»), так что их можно токенизировать и передавать; методическая литература говорит, что ЭЭГ сама по себе напрямую
+    сознание не измеряет.
+  members:
+  - finding: gms:f-p1-whitepaper-s15-states-can-be-market-subject
+    relation: supports
+  - finding: gms:f-p3-front-guide-en-banchenko-market-definition
+    relation: supports
+  - finding: research-hub:f-p4-gms-gfs-lucid-dream-objectifiable
+    relation: supports
+  - finding: research-hub:f-p4-gms-gfs-eeg-bands-characterise-states
+    relation: supports
+  - finding: research-hub:f-p5-bci-review-measure-spiritual-state
+    relation: supports
+  - finding: research-hub:f-p2-lucid-stress-griv-transfer-of-states-via-eeg-audio
+    relation: supports
+  - finding: axionetic-art:f-science-eeg-not-consciousness
+    relation: undermines
+  - finding: axionetic-art:f-science-neural-feature-not-state
+    relation: undermines
+  - finding: axionetic-art:f-science-eeg-interpretation-depends-on-pipeline
+    relation: undermines
+  - finding: axionetic-art:f-science-stress-cross-person-eeg-reliability
+    relation: undermines
+  - finding: gms:f-p3-front-guide-en-no-dataset-or-measurement
+    relation: qualifies
+  notes_en: Contradiction between the GMS/hub reports and the art study's measurement audit.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-grivtsova-alpha-method-weak-design
+  claim_en: The Grivtsova EEG-to-audio alpha-correction method rests on one single-centre, uncontrolled study of 25 mixed
+    patients with showcased subsets and attrition; the paper itself says a larger group and rigorous lab studies are needed.
+  claim_ru: Метод коррекции альфа-ритма Гривцовой (ЭЭГ в аудио) опирается на одно одноцентровое неконтролируемое исследование
+    25 разнородных пациентов с показанными подгруппами и выбыванием; сама статья говорит, что нужны большая группа и строгие
+    лабораторные исследования.
+  members:
+  - finding: asrp-drift:f-p6-grivtsova-paper-sample-25-uncontrolled-single-center
+    relation: same
+  - finding: asrp-drift:f-p6-grivtsova-paper-selection-showcased-participants-by-data-clarity
+    relation: same
+  - finding: asrp-drift:f-p6-grivtsova-paper-result-attrition-not-all-returned
+    relation: same
+  - finding: asrp-drift:f-p6-grivtsova-paper-claim-hypotheses-confirmed-larger-sample-needed
+    relation: same
+  - finding: research-hub:f-p2-lucid-stress-griv-sample-25-patients
+    relation: same
+  - finding: research-hub:f-p2-lucid-stress-griv-selected-cases-alpha-deviation
+    relation: same
+  - finding: research-hub:f-p2-lucid-stress-griv-hypotheses-confirmed-more-participants-needed
+    relation: same
+  - finding: research-hub:f-p2-lucid-stress-griv-universality-of-method
+    relation: undermines
+  notes_en: Layer 1 of drift and the stress part of the hub rest on this one paper.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-alpha-eeg-audio-normalises-stress
+  claim_en: Listening for one month to audio generated from the patient's own EEG normalises EEG indicators, lowers stress
+    and improves clinical state (including blood pressure and dream content), as reported by Grivtsova.
+  claim_ru: Месячное прослушивание аудио, созданного из собственной ЭЭГ пациента, нормализует показатели ЭЭГ, снижает стресс
+    и улучшает клиническое состояние (включая давление и содержание снов) — по данным Гривцовой.
+  members:
+  - finding: asrp-drift:f-p6-grivtsova-paper-result-indicators-normalised-one-month
+    relation: same
+  - finding: asrp-drift:f-p6-grivtsova-paper-result-clear-positive-trend-stress-fig8
+    relation: same
+  - finding: asrp-drift:f-p6-grivtsova-paper-result-bp-drop-10-units-ah
+    relation: same
+  - finding: research-hub:f-p2-lucid-stress-griv-effect-normalised-after-one-month
+    relation: same
+  - finding: research-hub:f-p2-lucid-stress-griv-clinical-improvement-one-month
+    relation: same
+  - finding: research-hub:f-p2-lucid-stress-griv-bp-drop-10-units-no-data
+    relation: qualifies
+  - finding: asrp-drift:f-p3-readme-layers-capabilities-not-evidenced
+    relation: qualifies
+  notes_en: The reported effect that drift's stress-reduction capability rests on; no numbers for blood pressure are given.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-alpha-mechanism-no-unified-theory
+  claim_en: Alpha-rhythm mechanisms and functions do not converge into one theory, and hypotheses that alpha replays visual
+    images are unproven, so the theoretical basis of alpha-based correction is open.
+  claim_ru: Механизмы и функции альфа-ритма не сходятся в единую теорию, а гипотезы о «проигрывании» зрительных образов альфа-ритмом
+    не доказаны, поэтому теоретическая база альфа-коррекции остаётся открытой.
+  members:
+  - finding: asrp-drift:f-p6-grivtsova-paper-alpha-mechanism-no-unified-theory
+    relation: same
+  - finding: asrp-drift:f-p6-grivtsova-paper-alpha-visual-replay-hypotheses-unproven
+    relation: same
+  - finding: research-hub:f-p2-lucid-stress-griv-alpha-mechanisms-no-unified-theory
+    relation: same
+  - finding: axionetic-art:f-science-alpha-conflict-direct
+    relation: supports
+  - finding: axionetic-art:f-science-dietrich-kanso-2010-self-contradictory
+    relation: supports
+  notes_en: Independent literature audit in the art study shows the same alpha conflict.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-stress-correction-prerequisite-for-lucid-dreaming
+  claim_en: Stress under high-beta activity impedes lucid-dream induction, so alpha/stress correction must precede it and
+    alpha balance raises the likelihood of lucid dreams.
+  claim_ru: Стресс с высокобета-активностью мешает индукции осознанных снов, поэтому коррекция стресса и альфа-ритма должна
+    ей предшествовать, а баланс альфа повышает вероятность осознанных снов.
+  members:
+  - finding: asrp-drift:f-p6-grivtsova-paper-stress-high-beta-impedes-lucid-dreams
+    relation: same
+  - finding: asrp-drift:f-p6-grivtsova-paper-claim-alpha-balance-lucid-dream-likelihood
+    relation: same
+  - finding: asrp-drift:f-p6-grivtsova-paper-claim-stress-correction-prerequisite
+    relation: same
+  - finding: research-hub:f-p2-lucid-stress-griv-stress-high-beta-impedes-ld
+    relation: same
+  - finding: research-hub:f-p2-lucid-stress-griv-alpha-balance-raises-ld-likelihood
+    relation: same
+  - finding: research-hub:f-p2-lucid-stress-griv-stress-correction-precedes-lucid-dream-research
+    relation: same
+  notes_en: Links the stress layer to the dream tracks; the paper itself admits the evidence is insufficient.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-ai-dream-matching-unpublished
+  claim_en: The AI model (Kapustin markers / Arcanum12th) that matches dream elements is reported to work well, but its code,
+    training data and hold-out check are unpublished, so the accuracy is not shown.
+  claim_ru: ИИ-модель (маркеры Капустина / Arcanum12th), сопоставляющая элементы снов, по заявлениям работает хорошо, но её
+    код, обучающие данные и проверка на отложенной выборке не опубликованы, поэтому точность не показана.
+  members:
+  - finding: banchenko-dream-research:f-p3-readme-guide-t2-ai-matching-not-shown
+    relation: same
+  - finding: banchenko-dream-research:f-p3-readme-guide-t2-model-code-unpublished
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-hub-code-unpublished
+    relation: same
+  - finding: banchenko-dream-research:f-p3-readme-guide-t2-model-training-no-holdout
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-model-detects-objects
+    relation: supports
+  - finding: research-hub:f-p1-dream-sync-nft-kapustin-quality-control-claim
+    relation: supports
+  notes_en: Same missing-evidence gap in the study, the paper and drift's third layer.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-ecosystem-dataflows-asserted-not-documented
+  claim_en: Data flows between ASRP ecosystem parts (Arcanum12th to GMS, drift to GFS, dream study to GFS) are asserted from
+    one side only; the receiving studies document neither content nor existence.
+  claim_ru: Потоки данных между частями экосистемы ASRP (Arcanum12th в GMS, drift в GFS, исследование снов в GFS) заявлены
+    только с одной стороны; принимающие исследования не документируют ни содержание, ни сам факт.
+  members:
+  - finding: asrp-drift:f-p2-ecosystem-relations-feed-content-undocumented
+    relation: same
+  - finding: asrp-drift:f-p1-master-cards-shared-layer-gfs-banchenko-two-way-only
+    relation: supports
+  - finding: gms:f-p3-front-guide-en-ecosystem-data-flows-claimed-only
+    relation: same
+  - finding: gms:f-p2-ecosystem-arcanum-data-composition-undocumented
+    relation: same
+  - finding: banchenko-dream-research:f-p3-readme-guide-arcanum-data-input-not-shown
+    relation: same
+  - finding: banchenko-dream-research:f-p3-readme-guide-arcanum-biosensor-not-shown
+    relation: supports
+  - finding: banchenko-dream-research:f-p3-readme-guide-siblings-stand-on-foundation
+    relation: same
+  - finding: banchenko-dream-research:f-p3-readme-guide-chain-first-hop-only
+    relation: supports
+  - finding: gms:f-p1-whitepaper-inputs-from-arcanum-and-asrp-art
+    relation: supports
+  - finding: gms:f-p2-ecosystem-gms-inbound-flows
+    relation: supports
+  notes_en: Same pattern found independently in three corners.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-dreams-forecast-events-unproven
+  claim_en: Dreams carry usable information about future events and markets (forecasting); the only data shown are tiny, a
+    null second regression and the authors' own admission of coincidence, and the forecast function is off.
+  claim_ru: Сны несут пригодную для прогноза информацию о будущих событиях и рынках; показанные данные ничтожны, вторая регрессия
+    нулевая, авторы сами допускают совпадения, а функция прогноза отключена.
+  members:
+  - finding: research-hub:f-p3-forecasting-reg-claim-direct-impact
+    relation: supports
+  - finding: research-hub:f-p3-forecasting-discussion-correlation-demonstrated
+    relation: supports
+  - finding: research-hub:f-p4-gms-gfs-dream-prophetic-force
+    relation: supports
+  - finding: research-hub:f-p4-gms-gfs-dream-value-predictive-power
+    relation: supports
+  - finding: asrp-drift:f-p1-master-cards-capability-dream-pattern-recognition
+    relation: supports
+  - finding: research-hub:f-p3-forecasting-reg2-null
+    relation: undermines
+  - finding: research-hub:f-p3-forecasting-own-admit-coincidence
+    relation: undermines
+  - finding: research-hub:f-p3-forecasting-table1-n10
+    relation: undermines
+  - finding: banchenko-dream-research:f-p3-readme-guide-forecasts-from-dreams-claimed-only
+    relation: undermines
+  - finding: banchenko-dream-research:f-p3-readme-guide-gfs-forecast-off-api-down
+    relation: qualifies
+  - finding: asrp-drift:f-p3-readme-layers-capabilities-not-evidenced
+    relation: qualifies
+  notes_en: Basis of GFS and of the dream-exchange value claim; claimed in several places, shown nowhere.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-dream-market-not-deployed
+  claim_en: The dream and consciousness-state exchange (Banchenko-Market, ASRP.exchange, GMS) is a conceptual proposal, not
+    an operating market, although the whitepaper says such exchanges already exist.
+  claim_ru: Биржа снов и состояний сознания (Banchenko-Market, ASRP.exchange, GMS) — концептуальное предложение, а не работающий
+    рынок, хотя белая книга утверждает, что такие биржи уже существуют.
+  members:
+  - finding: gms:f-p3-front-guide-en-marketplace-not-deployed
+    relation: same
+  - finding: gms:f-p3-front-guide-en-market-figures-conceptual
+    relation: same
+  - finding: gms:f-p2-ecosystem-exchange-no-api-pricing
+    relation: same
+  - finding: research-hub:f-p4-gms-gfs-dream-exchange-not-yet-operating
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-nft-proposal-not-deployed
+    relation: same
+  - finding: banchenko-dream-research:f-p3-readme-guide-t3-model-no-operation
+    relation: same
+  - finding: research-hub:f-p4-gms-gfs-existing-dream-exchanges
+    relation: undermines
+  notes_en: Three corners agree it is a design; one whitepaper sentence says otherwise.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-patent-application-is-not-validation
+  claim_en: A patent application or filing is an intellectual-property claim, not a granted patent and not scientific validation
+    of the described effect.
+  claim_ru: Патентная заявка — это заявление прав, а не выданный патент и не научное подтверждение описанного эффекта.
+  members:
+  - finding: banchenko-dream-research:f-p3-readme-guide-patent-application-not-validation
+    relation: same
+  - finding: asrp-drift:f-p6-grivtsova-paper-guide-patent-application-not-validation
+    relation: same
+  - finding: asrp-drift:f-p3-readme-layers-patent-application-not-confirmed
+    relation: same
+  - finding: gms:f-p3-front-guide-en-application-not-granted-patent
+    relation: same
+  - finding: axionetic-art:f-science-patent-filing-not-evidence
+    relation: same
+  - finding: axionetic-art:f-platform-patent-ru2848137-not-validation
+    relation: same
+  - finding: axionetic-art:f-patents-ru-not-validation
+    relation: same
+  - finding: hyperbolic-platform:f-guide-rest-findings-preliminary-ip-claim
+    relation: same
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-patent-is-application-not-granted
+    relation: same
+  - finding: hyperbolic-agricultural:f-ecosystem-open-photos-percipient-patent-application-not-granted
+    relation: supports
+  - finding: axionetic-art:f-patents-kz413554-not-granted
+    relation: supports
+  - finding: inspira-x:f-p2-product-patents-not-granted
+    relation: supports
+  - finding: hyperbolic-platform:f-guide-evidence-all-findings-preliminary
+    relation: same
+  - finding: hyperbolic-platform:f-guide-rest-fbhfs-is-application-not-grant
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-patent-application-not-validation
+    relation: same
+  - finding: hyperbolic-emitter-programs:f-part-1-overview-ip-filing-not-evidence-of-function
+    relation: same
+  - finding: qtdsa:f-guides-patent-applications-not-granted
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-status-patent-application
+    relation: same
+  - finding: hyperbolic-platform:f-readme-spec-fbhfs-scientific-spine
+    relation: qualifies
+    note_en: An earlier front page called the application the scientific spine.
+    note_ru: Прежняя титульная страница называла заявку научным стержнем.
+  - finding: inspira-x:f-p3-ecosystem-guide-patent-0914-formal-exam-claimed
+    relation: qualifies
+  notes_en: Same rule stated in five corners.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-asrp-publications-self-published-not-independent
+  claim_en: The programme's key papers and reviews are ASRP-authored or self-published in ASRP's own or pay-to-publish venues
+    with shared authors and self-citation, so none counts as independent evidence.
+  claim_ru: Ключевые статьи и обзоры программы написаны авторами ASRP или опубликованы самими ASRP либо в платных журналах,
+    с общими авторами и самоцитированием, поэтому ни одна не считается независимым доказательством.
+  members:
+  - finding: banchenko-dream-research:f-p3-readme-guide-venues-pay-to-publish
+    relation: same
+  - finding: banchenko-dream-research:f-p4-analysis-intake-coauthor-overlap-three-papers
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-hub-venue-pay-to-publish
+    relation: same
+  - finding: research-hub:f-p3-forecasting-asrp-self-citation-16-of-57
+    relation: same
+  - finding: research-hub:f-p5-bci-review-self-independent-group
+    relation: same
+  - finding: inspira-x:f-p1-clinical-article-identifiers-self-published
+    relation: same
+  - finding: asrp-drift:f-p1-master-cards-bci-review-self-published-no-doi
+    relation: same
+  - finding: gms:f-p1-whitepaper-card-authors-asrp-founders
+    relation: same
+  - finding: uap-reverse-engineering:f-uap-publications-corpus-banchenko-author-validation-contour-differs
+    relation: same
+  - finding: uap-reverse-engineering:f-uap-publications-corpus-banchenko-arcanum-not-peer-reviewed-content-not-stored
+    relation: same
+  - finding: axionetic-art:f-patents-ber-sci-001-not-independent
+    relation: same
+  notes_en: Repeated source-independence weakness across seven corners; caps all evidence levels.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-uncontrolled-pilots-cannot-attribute-effect
+  claim_en: Before/after pilots without control group, randomisation or blinding (dream-sync, 77-person breathing pilot, 25-patient
+    alpha study, ECP session) cannot attribute the observed change to the intervention.
+  claim_ru: Пилоты «до/после» без контрольной группы, рандомизации и ослепления (синхронизация снов, пилот дыхания на 77 человек,
+    исследование альфа на 25 пациентах, сессия ECP) не позволяют приписать наблюдаемое изменение вмешательству.
+  members:
+  - finding: banchenko-dream-research:f-p3-readme-guide-t2-no-control-limit
+    relation: same
+  - finding: inspira-x:f-p1-clinical-no-control-no-randomisation-no-blinding
+    relation: same
+  - finding: inspira-x:f-p5-regulation-evidence-borge-uncontrolled-before-after-cannot-separate
+    relation: supports
+  - finding: inspira-x:f-p1-clinical-comparison-claim-without-comparison-arm
+    relation: same
+  - finding: asrp-drift:f-p6-grivtsova-paper-sample-25-uncontrolled-single-center
+    relation: same
+  - finding: uap-reverse-engineering:f-track1-experiment-ecp-no-control-object
+    relation: supports
+  - finding: research-hub:f-p2-lucid-stress-lucid-main-group-completers-control-dropouts
+    relation: qualifies
+  notes_en: Same method weakness repeated in four studies.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-no-preregistration-or-ethics
+  claim_en: The programme's experiments are not preregistered and have no confirmed ethics approval or raw data, so confirmatory
+    status is not available.
+  claim_ru: Эксперименты программы не предзарегистрированы, подтверждённого одобрения этики и сырых данных нет, поэтому статус
+    подтверждающих им недоступен.
+  members:
+  - finding: uap-reverse-engineering:f-track1-experiment-prereg-none
+    relation: same
+  - finding: axionetic-art:f-science-exp001-draft-not-prereg
+    relation: same
+  - finding: axionetic-art:f-science-no-data-no-ethics-no-prereg
+    relation: same
+  - finding: axionetic-art:f-platform-exp001-not-preregistered
+    relation: same
+  - finding: inspira-x:f-p1-clinical-ethics-consent-raw-data-not-found
+    relation: same
+  - finding: inspira-x:f-p5-regulation-evidence-pilot-ethics-docs-not-found
+    relation: same
+  - finding: banchenko-dream-research:f-p3-readme-guide-no-dream-corpus-in-repo
+    relation: qualifies
+  - finding: asrp-drift:f-p6-grivtsova-paper-guide-no-participant-data-repo
+    relation: qualifies
+  notes_en: Another repeated method gap, seen in the UAP, art and breathing studies.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-bci-review-vendor-specs-not-measured
+  claim_en: The ASRP BCI technical review compiles vendor-stated specifications (with internal conflicts), not author measurements,
+    and the drift study has not read its content.
+  claim_ru: Технический обзор BCI от ASRP — это сводка заявленных производителями характеристик (с внутренними противоречиями),
+    а не собственные измерения авторов; исследование drift его содержание не читало.
+  members:
+  - finding: research-hub:f-p5-bci-review-neuroplay6c-channels
+    relation: same
+  - finding: research-hub:f-p5-bci-review-neuroplay6c-bandwidth-conflict
+    relation: supports
+  - finding: research-hub:f-p5-bci-review-kernel-flow2-eeg-channels-conflict
+    relation: supports
+  - finding: research-hub:f-p5-bci-review-bitbrain-ikon-trial-claim
+    relation: supports
+  - finding: axionetic-art:f-platform-bci-report-vendor-level
+    relation: same
+  - finding: axionetic-art:f-platform-bci-nir004-kernel-hermes
+    relation: supports
+  - finding: asrp-drift:f-p1-master-cards-bci-review-content-not-summarized
+    relation: same
+  - finding: asrp-drift:f-p5-intake-guide-bci-reviews-drift
+    relation: same
+  - finding: asrp-drift:f-p1-master-cards-drift-bci-integration-no-evidence-in-corpus
+    relation: qualifies
+  notes_en: Hub and art study read the review independently and agree; drift's BCI-integration claim has no content behind
+    it.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-asrp-citations-misreport-sources
+  claim_en: 'References in ASRP papers do not match the sources: reference lists copied from other reviews and mostly uncited,
+    mismatched citation numbers, and sources overstated (red light, chlorella).'
+  claim_ru: 'Ссылки в статьях ASRP не соответствуют источникам: списки литературы скопированы из других обзоров и в основном
+    не цитируются, номера ссылок не совпадают, источники преувеличены (красный свет, хлорелла).'
+  members:
+  - finding: inspira-x:f-p1-clinical-reference-list-identical-to-mitsea2024
+    relation: same
+  - finding: inspira-x:f-p1-clinical-article-cites-only-5-of-29
+    relation: same
+  - finding: inspira-x:f-p1-clinical-uncited-references-off-topic
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-citation-number-mismatch
+    relation: same
+  - finding: banchenko-dream-research:f-p6-notes-m-z-murphy2019-verdict-overstated
+    relation: same
+  - finding: banchenko-dream-research:f-p6-notes-m-z-nakashima2009-verdict-overstated
+    relation: same
+  notes_en: Same weakness in the breathing article, the dream-sync paper and the lucid-induction paper.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-percipient-and-psi-style-reports-unestablished
+  claim_en: 'Percipient/remote-viewing-style reports (ECP sessions, ESP neuroimaging, ganzfeld, state transfer) are hypothesis
+    generation only: blinding was compromised in the ECP session, and the outside literature is mixed or contested.'
+  claim_ru: 'Отчёты перципиентов в духе удалённого наблюдения (сессии ECP, нейровизуализация ESP, ганцфельд, передача состояний)
+    пригодны только для порождения гипотез: ослепление в сессии ECP нарушено, а внешняя литература неоднозначна или спорна.'
+  members:
+  - finding: uap-reverse-engineering:f-track1-experiment-ecp-hypothesis-generation-only
+    relation: same
+  - finding: uap-reverse-engineering:f-track1-experiment-ecp-blinding-compromised
+    relation: same
+  - finding: uap-reverse-engineering:f-track1-experiment-hsp-scan-not-verifiable
+    relation: same
+  - finding: axionetic-art:f-science-ac-esp-neuroimaging-mixed
+    relation: supports
+  - finding: axionetic-art:f-science-ac-ganzfeld-contested
+    relation: supports
+  - finding: research-hub:f-p2-lucid-stress-griv-transfer-of-states-via-eeg-audio
+    relation: undermines
+  notes_en: Links the UAP percipient sessions to the outside psi literature audited in the art study and to the remote-viewing
+    citation in the stress paper.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-gfs-no-forecast-accuracy-shown
+  claim_en: 'No aggregate forecast accuracy (hit rate, Brier score, calibration) exists for dream-based forecasting by GFS:
+    the ability to forecast events from dreams is claimed, not shown.'
+  claim_ru: 'Для прогнозирования событий по снам в GFS нет ни одной итоговой метрики точности (доля попаданий, Brier, калибровка):
+    способность прогнозировать по снам заявлена, но не показана.'
+  members:
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-no-aggregate-accuracy
+    relation: same
+  - finding: global-forecasting-system:f-p5-track4-analysis-gt-accuracy-scoring-never-specified
+    relation: supports
+    note_en: No scoring function or grading horizon is specified in any source.
+    note_ru: Ни в одном источнике не задана функция оценки и горизонт проверки.
+  - finding: banchenko-dream-research:f-p3-readme-guide-forecasts-from-dreams-claimed-only
+    relation: supports
+  - finding: banchenko-dream-research:f-p3-readme-guide-gfs-forecast-off-api-down
+    relation: supports
+    note_en: Forecast action switched off in bot code; GFS API reported down.
+    note_ru: В коде бота прогноз выключен, API GFS недоступен.
+  - finding: research-hub:f-p3-forecasting-own-admit-coincidence
+    relation: supports
+    note_en: The paper itself says coincidences are most likely chance.
+    note_ru: Сама статья признаёт, что совпадения скорее всего случайны.
+  - finding: global-forecasting-system:f-p6-track4-raw-design-e-homepage-claims-r2-111-and-39pct-lucid
+    relation: qualifies
+    note_en: Homepage advertises 'verified predictions with 11.1% R2', which is not an accuracy figure.
+    note_ru: Сайт заявляет «проверенные прогнозы с R2 11,1%», но это не метрика точности.
+  notes_en: Foundation of the whole forecasting line; GFS, the dream hub and the research hub reports all fail to show it.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-forecasting-paper-regression-null
+  claim_en: The only empirical test in the 2024 forecasting paper is a ten-row regression (R2 = 0.111) in which no predictor
+    is significant at 0.05.
+  claim_ru: Единственная эмпирическая проверка в статье о прогнозировании 2024 года — регрессия на десяти строках (R2 = 0,111),
+    где ни один предиктор не значим на уровне 0,05.
+  members:
+  - finding: research-hub:f-p3-forecasting-table1-n10
+    relation: same
+  - finding: research-hub:f-p3-forecasting-reg1-null
+    relation: same
+  - finding: research-hub:f-p3-forecasting-reg2-null
+    relation: same
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper2-ten-row-regression
+    relation: same
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper2-all-p-nonsignificant
+    relation: same
+  - finding: global-forecasting-system:f-p6-track4-raw-design-sn-reported-r2-0111-on-n10
+    relation: same
+  notes_en: Same paper read independently in two corners; the numbers agree.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-forecasting-paper-conclusion-overstated
+  claim_en: The forecasting paper concludes that dream-event correlation 'has been demonstrated' although its own regression
+    tables show no significant predictor; ASRP materials then cite the paper as evidence.
+  claim_ru: Статья о прогнозировании заключает, что корреляция снов и событий «продемонстрирована», хотя её собственные таблицы
+    не показывают значимых предикторов; затем материалы ASRP ссылаются на неё как на доказательство.
+  members:
+  - finding: research-hub:f-p3-forecasting-discussion-correlation-demonstrated
+    relation: same
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper2-states-demonstrated-despite-null
+    relation: same
+  - finding: global-forecasting-system:f-p6-track4-raw-design-sn-paper-cited-as-evidence-contradicted-by-own-tables
+    relation: supports
+  - finding: global-forecasting-system:f-p6-track4-raw-design-e-homepage-claims-r2-111-and-39pct-lucid
+    relation: supports
+  - finding: research-hub:f-p3-forecasting-reg1-null
+    relation: supports
+    note_en: Evidence against the 'demonstrated' conclusion.
+    note_ru: Данные против вывода о «доказанности».
+  - finding: research-hub:f-p3-forecasting-reg2-null
+    relation: supports
+  notes_en: Conclusion contradicts data, repeated in two studies and reused on the live site.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-dream-event-intervals-few-cases
+  claim_en: The 1, 3, 7, 21 and 35 day 'Fibonacci-like' dream-to-event intervals rest on about a dozen cases and are not independently
+    replicated, yet GFS verification windows are built on them.
+  claim_ru: «Фибоначчиевые» интервалы между сном и событием (1, 3, 7, 21, 35 дней) опираются примерно на дюжину случаев и
+    независимо не воспроизведены, но окна проверки в GFS построены на них.
+  members:
+  - finding: research-hub:f-p3-forecasting-interval-counts
+    relation: same
+    note_en: Counts 3, 5, 1, 3 cases.
+    note_ru: Счётчики 3, 5, 1, 3 случая.
+  - finding: global-forecasting-system:f-p6-track4-raw-design-sn-temporal-windows-from-twelve-cases
+    relation: same
+  - finding: research-hub:f-p3-forecasting-event-intervals-fibonacci
+    relation: supports
+    note_en: Authors say 'very close but not identical' to Fibonacci.
+    note_ru: Авторы пишут «очень близко, но не тождественно» числам Фибоначчи.
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper2-fibonacci-intervals
+    relation: supports
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper-claims-not-independently-replicated
+    relation: supports
+  notes_en: Shows a design parameter of the product derived from a tiny sample.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-asrp-papers-number-mismatches
+  claim_en: Several ASRP papers contain figures that do not match their own counts, tables or abstracts (158 dreams split
+    as 136; lucid-dream drop called 33% but 22.6%; 'stable' lucid frequency while counts fell; '100%' while ratios rose from
+    1/6 to 8/30; percent cells that do not recompute).
+  claim_ru: В нескольких работах ASRP цифры не сходятся с собственными подсчётами, таблицами или аннотацией (158 снов делятся
+    как 136; падение осознанных снов названо 33%, а на деле 22,6%; частота осознанных «осталась стабильной», хотя число упало;
+    «100%» при росте доли с 1/6 до 8/30; проценты в таблицах не пересчитываются).
+  members:
+  - finding: research-hub:f-p3-forecasting-dream-sample-158
+    relation: same
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper2-158-dreams-split
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-ld-percent-mismatch
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-result-ld-count-percent-mismatch
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-claim-whole-group-100pct
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-claim-whole-group-100-percent
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-ld-not-increased-vs-abstract
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-abstract-ld-stable-vs-data
+    relation: same
+  - finding: inspira-x:f-p1-clinical-table-internal-inconsistencies
+    relation: supports
+    note_en: Different paper, same weakness.
+    note_ru: Другая статья, та же слабость.
+  notes_en: A method weakness repeated across studies; the dream-sync items are the same paper read twice.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-dream-sync-lucid-not-raised
+  claim_en: 'In the dream-synchronisation pilot, synchronisation did not raise lucid dreaming: the lucid count fell from 62
+    to 48 and lucid dreams among group-featuring dreams fell from 20 of 21 to 10 of 55.'
+  claim_ru: 'В пилоте по синхронизации снов синхронизация не повысила осознанность: число осознанных снов упало с 62 до 48,
+    а среди снов о группе — с 20 из 21 до 10 из 55.'
+  members:
+  - finding: banchenko-dream-research:f-p1-dream-sync-result-ld-count
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-result-group-dreams-lucid-drop
+    relation: same
+  - finding: banchenko-dream-research:f-p3-readme-guide-t2-content-vs-lucid-summary
+    relation: supports
+  - finding: research-hub:f-p1-dream-sync-nft-group-dreams-lucid-share-fell
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-ld-not-increased-vs-abstract
+    relation: supports
+  notes_en: Same paper reported in two corners; counts agree, abstract wording does not.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-uncontrolled-pilots-cannot-separate-effect
+  claim_en: The pilots behind ASRP product and programme claims (dream synchronisation, Inspira-X breathing article, Grivtsova
+    alpha method) are uncontrolled before/after designs that cannot separate the intervention from practice, expectation or
+    natural change.
+  claim_ru: Пилоты, на которых держатся заявления ASRP (синхронизация снов, статья об Inspira-X, метод Гривцовой), — это неконтролируемые
+    схемы «до/после», которые не позволяют отделить эффект вмешательства от тренировки, ожиданий и естественных изменений.
+  members:
+  - finding: banchenko-dream-research:f-p3-readme-guide-t2-no-control-limit
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-design-two-periods
+    relation: supports
+  - finding: research-hub:f-p1-dream-sync-nft-caveat-recall-training
+    relation: supports
+  - finding: inspira-x:f-p1-clinical-no-control-no-randomisation-no-blinding
+    relation: same
+  - finding: inspira-x:f-p5-regulation-evidence-borge-uncontrolled-before-after-cannot-separate
+    relation: supports
+  - finding: asrp-drift:f-p6-grivtsova-paper-sample-25-uncontrolled-single-center
+    relation: same
+  notes_en: Same method weakness repeated across four corners; the DAAT corner states it about its own planned design.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-gms-design-only-no-code
+  claim_en: 'GMS (the marketplace of tokenised consciousness states, Mental Objects, QRL ledger) exists only as a design:
+    no code, API, dataset, live marketplace or operating funding mechanism has been found.'
+  claim_ru: 'GMS (рынок токенизированных состояний сознания, Mental Objects, реестр QRL) существует только как проект: кода,
+    API, данных, работающего рынка и работающего механизма финансирования не найдено.'
+  members:
+  - finding: gms:f-p3-front-guide-en-no-code-or-api
+    relation: same
+  - finding: gms:f-p3-front-guide-en-marketplace-not-deployed
+    relation: same
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-no-code-implements-gms-design
+    relation: same
+  - finding: global-forecasting-system:f-p5-track4-analysis-gms-mental-object-nothing
+    relation: same
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-exchange-and-kapusta-domains-not-live
+    relation: supports
+  - finding: research-hub:f-p4-gms-gfs-dream-exchange-not-yet-operating
+    relation: supports
+    note_en: The whitepaper itself says the exchange 'is being formed'.
+    note_ru: Сама белая книга говорит, что биржа «формируется».
+  - finding: global-forecasting-system:f-p5-track4-analysis-gms-axionetic-design-only
+    relation: supports
+  - finding: global-forecasting-system:f-p5-track4-analysis-gms-betting-narrower-working-version-of-thesis
+    relation: qualifies
+    note_en: A real Polymarket betting module exists, but it is a narrower thing branded under GFS, not GMS.
+    note_ru: Реальный модуль ставок на Polymarket есть, но это более узкая вещь под брендом GFS, а не GMS.
+  notes_en: Four studies reach the same negative result by different routes (repository read, 220-repo code sweep, live domain
+    probes).
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-whitepaper-implementation-claims-vs-no-code
+  claim_en: The GMS/GFS whitepaper says its modules are 'already partially implemented' and demonstrate technical feasibility,
+    but audits find no code implementing the GMS part; only the GFS text-analysis engine exists.
+  claim_ru: 'Белая книга GMS/GFS утверждает, что её модули «уже частично реализованы» и доказывают техническую осуществимость,
+    но аудиты не находят кода GMS-части: существует лишь движок анализа текста GFS.'
+  members:
+  - finding: research-hub:f-p4-gms-gfs-results-modules-developed-tested
+    relation: supports
+    note_en: States the claim (whitepaper, E0).
+    note_ru: Формулирует заявление (белая книга, E0).
+  - finding: research-hub:f-p4-gms-gfs-feasibility-demonstrated
+    relation: supports
+  - finding: research-hub:f-p4-gms-gfs-results-possibility-demonstrated
+    relation: supports
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-no-code-implements-gms-design
+    relation: supports
+  - finding: gms:f-p1-whitepaper-gms-code-api-not-published
+    relation: supports
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-gfs-engine-real-four-stage-core
+    relation: qualifies
+    note_en: A real four-stage GFS engine does exist in code.
+    note_ru: Реальный четырёхэтапный движок GFS в коде есть.
+  notes_en: Direct contradiction between a source's claim and two audits.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-gms-gfs-single-shared-whitepaper
+  claim_en: GMS and GFS rest on one shared whitepaper (DOI 10.33140/JIBF.03.01.03) written by ASRP founders and affiliates;
+    no GMS-only or independent publication supports GMS.
+  claim_ru: GMS и GFS опираются на одну общую белую книгу (DOI 10.33140/JIBF.03.01.03), написанную основателями и аффилированными
+    лицами ASRP; ни одной отдельной или независимой публикации по GMS нет.
+  members:
+  - finding: gms:f-p3-front-guide-en-gms-and-gfs-share-one-whitepaper
+    relation: same
+  - finding: global-forecasting-system:f-p5-track4-analysis-gms-gfs-and-gms-share-one-whitepaper
+    relation: same
+  - finding: gms:f-p3-front-guide-en-no-gms-only-publication
+    relation: supports
+  - finding: global-forecasting-system:f-p5-track4-analysis-canon-gms-no-publication-code-api
+    relation: supports
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper1-doi-and-dates
+    relation: supports
+  - finding: gms:f-p1-whitepaper-card-authors-asrp-founders
+    relation: supports
+  notes_en: Shared foundation of the architecture; two corners confirm it independently.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-precognition-literature-contested
+  claim_en: 'The anticipation/precognition literature that ASRP forecasting papers lean on is contested: positive meta-analyses
+    coexist with large pre-registered replications at chance level, which the ASRP papers do not cite.'
+  claim_ru: 'Литература по антиципации и предвидению, на которую опираются работы ASRP о прогнозировании, спорна: положительные
+    метаанализы соседствуют с крупными предрегистрированными репликациями на уровне случайности, и работы ASRP их не цитируют.'
+  members:
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-kekecs2023-chance-guess-rate
+    relation: supports
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-ritchie2012-three-failed-replications
+    relation: supports
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-pa-cites-no-failed-replications
+    relation: same
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-bem2015-independent-replications-006
+    relation: qualifies
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-bem2015-meta-90-experiments
+    relation: supports
+  - finding: research-hub:f-p3-forecasting-bem-meta-report
+    relation: supports
+    note_en: The paper cites the Bem meta-analysis (g = 0.09) as support.
+    note_ru: Статья цитирует метаанализ Бема (g = 0,09) как поддержку.
+  - finding: research-hub:f-p3-forecasting-mossbridge-report
+    relation: supports
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-mossbridge2012-replication-needed
+    relation: qualifies
+  notes_en: Literature check in GFS corner versus the paper's own citations read in the research hub.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-gfs-patent-applicants-individuals-not-llp
+  claim_en: Patent application KZ 2025/1096.1 (GFS) names three individuals as applicants, not ASRP LLP; ASRP wording that
+    the LLP holds it, and holder statements for other ASRP applications, are unverified.
+  claim_ru: В заявке KZ 2025/1096.1 (GFS) заявителями названы три физических лица, а не ТОО ASRP; утверждения ASRP, что патентом
+    владеет ТОО, и указания правообладателя по другим заявкам ASRP не проверены.
+  members:
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-patent-applicants-are-three-individuals
+    relation: same
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-patent-held-by-asrp-llp-claim-refuted
+    relation: same
+  - finding: gms:f-p4-ru-archive-shared-patent-holder
+    relation: undermines
+    note_en: States the LLP as holder of both GMS and GFS.
+    note_ru: Называет ТОО правообладателем и GMS, и GFS.
+  - finding: gms:f-p1-whitepaper-gfs-kazpatent-application-number
+    relation: undermines
+  - finding: gms:f-p3-front-guide-en-application-not-granted-patent
+    relation: qualifies
+  - finding: axionetic-art:f-patents-kz327274-applicants
+    relation: supports
+    note_en: ASRP.art application KZ 327274 also lists three individuals.
+    note_ru: В заявке ASRP.art KZ 327274 тоже указаны три физических лица.
+  - finding: asrp-drift:f-p1-master-cards-patent-holder-and-licensing
+    relation: undermines
+  - finding: asrp-drift:f-p5-intake-guide-patent-holder-asrp
+    relation: qualifies
+  - finding: inspira-x:f-p2-product-patent-holder
+    relation: undermines
+  - finding: inspira-x:f-p3-ecosystem-guide-patent-holder-unverified
+    relation: qualifies
+  - finding: hyperbolic-platform:f-core-thesis-fbhfs-patent-held-by-asrp-too-pnir
+    relation: undermines
+  - finding: hyperbolic-platform:f-guide-rest-applicants-not-named
+    relation: qualifies
+  - finding: hyperbolic-agricultural:f-ecosystem-open-photos-percipient-applicants-not-named
+    relation: qualifies
+  - finding: qtdsa:f-guides-organization-not-stated-as-holder
+    relation: qualifies
+  notes_en: Contradiction between data-pack wording and the filing; the same pattern is recorded in five other corners.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-ecosystem-patents-applications-not-granted
+  claim_en: Every ASRP ecosystem patent item recorded in these studies (GFS, drift, Inspira-X, ASRP.art, biophotonic) is a
+    pending or lapsed application, not a granted patent, so none counts as validation.
+  claim_ru: Все патентные позиции ASRP, учтённые в этих исследованиях (GFS, drift, Inspira-X, ASRP.art, биофотоника), — поданные
+    или утратившие силу заявки, а не выданные патенты, поэтому ни одна не служит валидацией.
+  members:
+  - finding: global-forecasting-system:f-p6-track4-raw-design-d-patent-kz-history-not-granted
+    relation: same
+  - finding: gms:f-p3-front-guide-en-application-not-granted-patent
+    relation: same
+  - finding: asrp-drift:f-p3-readme-layers-patent-application-not-confirmed
+    relation: same
+  - finding: inspira-x:f-p2-product-patents-not-granted
+    relation: same
+  - finding: qtdsa:f-guides-patent-applications-not-granted
+    relation: same
+  - finding: axionetic-art:f-patents-none-granted
+    relation: same
+  - finding: axionetic-art:f-patents-kz413554-not-granted
+    relation: same
+  - finding: hyperbolic-agricultural:f-ecosystem-open-photos-percipient-patent-portfolio-statuses-unverified
+    relation: qualifies
+  - finding: banchenko-dream-research:f-p3-readme-guide-patent-no-confirmed-filing
+    relation: qualifies
+  - finding: axionetic-art:f-patents-kz327274-withdrawn
+    relation: qualifies
+    note_en: KZ 327274 was deemed withdrawn on 2025-03-14.
+    note_ru: KZ 327274 признана отозванной 14.03.2025.
+  - finding: global-forecasting-system:f-p5-track4-analysis-patent-kz-filing-history
+    relation: qualifies
+    note_en: First GFS filing was withdrawn and re-filed.
+    note_ru: Первая заявка GFS была отозвана и подана заново.
+  notes_en: Seven corners agree; one (ASRP.art KZ 327274) was even deemed withdrawn.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-gfs-patent-depends-on-gms-without-gms-patent
+  claim_en: The GFS patent claims an accuracy-to-credit mechanism that depends on the GMS substrate, yet GMS has no confirmed
+    Kazpatent number and the GFS patent is not shown to cover GMS.
+  claim_ru: Патент GFS защищает механизм «точность прогноза — кредит», зависящий от подложки GMS, но у GMS нет подтверждённого
+    номера Казпатента, и не показано, что патент GFS покрывает GMS.
+  members:
+  - finding: gms:f-p2-ecosystem-gms-no-patent-number
+    relation: same
+  - finding: gms:f-p2-ecosystem-gfs-patent-not-gms
+    relation: same
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-patent-depends-on-gms-without-confirmed-gms-patent
+    relation: same
+  - finding: global-forecasting-system:f-p5-track4-analysis-gms-no-kazpatent-number
+    relation: same
+  - finding: global-forecasting-system:f-p6-track4-raw-design-g-canon-gms-patent-number-unconfirmed
+    relation: supports
+  - finding: gms:f-p4-ru-archive-gms-kz-number-absent-from-registry
+    relation: supports
+  - finding: global-forecasting-system:f-p6-track4-raw-design-h-gms-gfs-substrate-layer-relation-and-patent-gap
+    relation: supports
+  - finding: banchenko-dream-research:f-p3-readme-guide-patent-no-confirmed-filing
+    relation: qualifies
+    note_en: The dream bundle patent number is not recorded either.
+    note_ru: Номер заявки на «пакет снов» тоже не записан.
+  notes_en: Two corners flag the same uncovered dependency and neither resolves it.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-gfs-patent-row-is-template-boilerplate
+  claim_en: The GFS patent row (and the four-item ecosystem patent table) in other studies' READMEs is copied template text,
+    so it is not independent evidence of a relation to GFS or of the study's own IP.
+  claim_ru: Строка о патенте GFS (и таблица из четырёх патентных позиций) в README других исследований — скопированный шаблон,
+    а не независимое свидетельство связи с GFS или собственной интеллектуальной собственности исследования.
+  members:
+  - finding: global-forecasting-system:f-p6-track4-raw-design-h-patent-row-is-template-boilerplate
+    relation: same
+  - finding: global-forecasting-system:f-p5-track4-analysis-rp-nine-repos-patent-row-template-boilerplate
+    relation: same
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-gfs-gms-narratively-central-by-template
+    relation: supports
+  - finding: asrp-drift:f-p2-ecosystem-relations-gfs-no-drift-mention-except-patent-row
+    relation: supports
+    note_en: The only drift mention in the GFS corpus is the table row.
+    note_ru: Единственное упоминание drift в корпусе GFS — строка таблицы.
+  - finding: asrp-drift:f-p2-ecosystem-relations-bdr-drift-only-patent-row
+    relation: supports
+  - finding: qtdsa:f-spec-ecosystem-patents-not-basis
+    relation: supports
+  - finding: hyperbolic-platform:f-readme-spec-previous-front-page-gfs-patent
+    relation: supports
+  - finding: hyperbolic-agricultural:f-ecosystem-open-photos-percipient-patent-portfolio-statuses-unverified
+    relation: supports
+  notes_en: 'Explains why GFS and GMS look central: copied rows, not research contact.'
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-biosensor-input-to-gfs-not-implemented
+  claim_en: 'The narrative that biosensor data (EEG, GSR, ANS, genetics) from drift or Arcanum12th feeds GFS has no implementation:
+    GFS accepts free text only, the bot sends dream text only, and no study documents the data flow from its own side.'
+  claim_ru: 'Рассказ о том, что биосенсорные данные (ЭЭГ, КГР, ВНС, генетика) из drift или Arcanum12th питают GFS, ничем не
+    реализован: GFS принимает только свободный текст, бот шлёт только текст снов, ни одно исследование не документирует поток
+    данных со своей стороны.'
+  members:
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-gfs-input-is-text-only-no-biosensor-path
+    relation: same
+  - finding: banchenko-dream-research:f-p3-readme-guide-bot-code-read-text-only
+    relation: same
+  - finding: global-forecasting-system:f-p5-track4-analysis-canon-biosensor-self-flagged
+    relation: supports
+  - finding: global-forecasting-system:f-p6-track4-raw-design-a3-site-claims-biosensor-pipeline-has-none
+    relation: supports
+  - finding: global-forecasting-system:f-p6-track4-raw-design-f-education-component-no-corpus-vs-feeds-claim
+    relation: supports
+  - finding: global-forecasting-system:f-p5-track4-analysis-rp-dream-research-link-no-code
+    relation: supports
+  - finding: banchenko-dream-research:f-p3-readme-guide-arcanum-biosensor-not-shown
+    relation: supports
+  - finding: asrp-drift:f-p2-ecosystem-relations-gfs-no-fed-by-drift
+    relation: supports
+  - finding: asrp-drift:f-p2-ecosystem-relations-feed-content-undocumented
+    relation: supports
+  - finding: asrp-drift:f-p2-ecosystem-relations-drift-claims-feeds-gfs
+    relation: qualifies
+    note_en: States the claim, from drift's side only.
+    note_ru: Формулирует заявление, но только со стороны drift.
+  - finding: banchenko-dream-research:f-p4-analysis-intake-arc-education-biodata
+    relation: qualifies
+    note_en: States the claim; described, not evidenced.
+    note_ru: Формулирует заявление; описано, но не подтверждено.
+  - finding: banchenko-dream-research:f-p4-analysis-intake-arc-data-flow
+    relation: qualifies
+  notes_en: Product and marketing claim contradicted by code in two corners and by the counterpart study in a third.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-kapusta-rating-substrate-not-implemented
+  claim_en: 'Kapusta as a rating substrate (forecast accuracy raises or lowers credit, protected by the GFS patent) is only
+    described: in code Kapusta is a 2021 integer points balance unrelated to accuracy, and the sources give three unreconciled
+    specifications.'
+  claim_ru: 'Kapusta как рейтинговая подложка (точность прогноза повышает или снижает кредит, защищено патентом GFS) только
+    описана: в коде Kapusta — целочисленный баланс баллов 2021 года, не связанный с точностью, а источники дают три несогласованные
+    спецификации.'
+  members:
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-kapusta-in-code-is-2021-points-balance
+    relation: same
+  - finding: global-forecasting-system:f-p5-track4-analysis-gms-feedback-loop-nothing
+    relation: same
+  - finding: gms:f-p3-front-guide-en-kapusta-rating-substrate-claim-unproven
+    relation: same
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-kapusta-three-specifications-never-reconciled
+    relation: supports
+  - finding: gms:f-p2-ecosystem-kapusta-on-qrl-unsupported
+    relation: supports
+  - finding: axionetic-art:f-platform-legacy-spec-superseded
+    relation: qualifies
+    note_en: The art spec's token section (1e9 supply, QRL-only) is marked legacy and superseded.
+    note_ru: Раздел о токене в спецификации арт-платформы (эмиссия 1e9, только QRL) помечен как устаревший.
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-kapusta-rating-substrate-design
+    relation: qualifies
+    note_en: States the design claim.
+    note_ru: Формулирует проектное заявление.
+  - finding: gms:f-p2-ecosystem-kapusta-rating-substrate
+    relation: qualifies
+  notes_en: Central mechanism of the GMS/GFS design; only its description exists.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-asrp-names-reused-for-different-things
+  claim_en: ASRP studies use the same names for different things (Banchenko-Market for an NFT research-funding model and for
+    a consciousness-state marketplace; Banchenko-Technology for the dream bundle and for the forecasting method; Foresight
+    vs Forecasting System), so cross-study references are ambiguous.
+  claim_ru: В исследованиях ASRP одни и те же названия обозначают разные вещи (Banchenko-Market — модель NFT-финансирования
+    науки и рынок состояний сознания; Banchenko-Technology — пакет снов и метод прогнозирования; Foresight и Forecasting System),
+    поэтому перекрёстные ссылки неоднозначны.
+  members:
+  - finding: banchenko-dream-research:f-p2-lucid-market-t3-label-collision
+    relation: same
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-banchenko-market-naming-collision
+    relation: same
+  - finding: gms:f-p2-ecosystem-banchenko-market-collision
+    relation: same
+  - finding: banchenko-dream-research:f-p4-analysis-intake-name-collision-banchenko-technology
+    relation: same
+  - finding: global-forecasting-system:f-p5-track4-analysis-nr-banchenko-technology-three-senses
+    relation: same
+  - finding: global-forecasting-system:f-p5-track4-analysis-nr-foresight-forecasting-noaa-three-names
+    relation: qualifies
+  notes_en: Raises false-link risk across the registry.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-asrp-doi-misattribution-recurring
+  claim_en: ASRP materials repeatedly attach the wrong DOI or leave DOI verification inconsistent (IIMJ DOI belongs to the
+    dream paper, not GFS or drift; OSF project DOI cited as the whitepaper DOI; Inspira-X and GFS DOIs confused).
+  claim_ru: В материалах ASRP неоднократно указан не тот DOI или проверка DOI ведётся непоследовательно (DOI IIMJ принадлежит
+    статье о снах, а не GFS и не drift; DOI проекта OSF выдан за DOI белой книги; DOI Inspira-X и GFS перепутаны).
+  members:
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-doi-iimj-belongs-to-sibling-dream-study
+    relation: same
+  - finding: asrp-drift:f-p1-master-cards-iimj-citation-is-dream-paper
+    relation: same
+  - finding: global-forecasting-system:f-p6-track4-raw-design-c-whitepaper-doi-inconsistent-across-repos
+    relation: same
+  - finding: gms:f-p1-whitepaper-osf-doi-different-from-whitepaper-doi
+    relation: supports
+  - finding: inspira-x:f-p1-clinical-doi-anti-collision-gfs
+    relation: supports
+  - finding: hyperbolic-platform:f-readme-spec-doi-misattribution-history
+    relation: supports
+  - finding: gms:f-p3-front-guide-en-whitepaper-doi-verification-conflict
+    relation: supports
+  - finding: banchenko-dream-research:f-p4-analysis-intake-gms-doi-verification-inconsistent
+    relation: supports
+  notes_en: Same error class found in six corners; citation checks need a DOI-by-DOI audit.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-asrp-bci-review-vendor-specs-self-published
+  claim_en: The ASRP BCI technical review is a self-published compilation of vendor-stated device specifications without a
+    DOI; its figures are not measurements, and it gives no evidence for BCI integration in ASRP.drift.
+  claim_ru: Технический обзор ASRP по BCI — самиздатная компиляция заявленных производителями характеристик устройств, без
+    DOI; его цифры не являются измерениями, и он не даёт доказательств BCI-интеграции в ASRP.drift.
+  members:
+  - finding: research-hub:f-p5-bci-review-self-independent-group
+    relation: supports
+  - finding: research-hub:f-p5-bci-review-oura-ring4-ppg
+    relation: supports
+    note_en: Vendor-stated accuracy copied, not measured.
+    note_ru: Точность взята у производителя, не измерена.
+  - finding: research-hub:f-p5-bci-review-thirty-devices-claim
+    relation: supports
+  - finding: asrp-drift:f-p1-master-cards-bci-review-self-published-no-doi
+    relation: same
+  - finding: asrp-drift:f-p1-master-cards-bci-review-content-not-summarized
+    relation: qualifies
+  - finding: asrp-drift:f-p1-master-cards-drift-bci-integration-no-evidence-in-corpus
+    relation: supports
+  notes_en: Same 184-page document read in two corners.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-grivtsova-alpha-method-weak-evidence
+  claim_en: The Grivtsova alpha-rhythm correction paper rests on about 25 patients in one centre without a control group,
+    a showcased subgroup chosen for clear data and attrition; its normalisation and blood-pressure claims are given without
+    tables.
+  claim_ru: Работа Гривцовой по коррекции альфа-ритма опирается примерно на 25 пациентов одного центра без контрольной группы,
+    на показанную подгруппу, отобранную по чёткости данных, и на отсев; выводы о нормализации и давлении даны без таблиц.
+  members:
+  - finding: asrp-drift:f-p6-grivtsova-paper-sample-25-uncontrolled-single-center
+    relation: same
+  - finding: asrp-drift:f-p6-grivtsova-paper-selection-showcased-participants-by-data-clarity
+    relation: same
+  - finding: research-hub:f-p2-lucid-stress-griv-selected-cases-alpha-deviation
+    relation: same
+  - finding: asrp-drift:f-p6-grivtsova-paper-result-attrition-not-all-returned
+    relation: supports
+  - finding: asrp-drift:f-p6-grivtsova-paper-result-bp-drop-10-units-ah
+    relation: same
+  - finding: research-hub:f-p2-lucid-stress-griv-bp-drop-10-units-no-data
+    relation: same
+  - finding: asrp-drift:f-p6-grivtsova-paper-result-indicators-normalised-one-month
+    relation: qualifies
+    note_en: States the reported effect.
+    note_ru: Формулирует заявленный эффект.
+  - finding: research-hub:f-p2-lucid-stress-griv-effect-normalised-after-one-month
+    relation: qualifies
+  - finding: research-hub:f-p2-lucid-stress-griv-universality-of-method
+    relation: qualifies
+  notes_en: The same paper is read in two corners and the study leaned on by drift as its first layer.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-kapustin-matching-algorithm-unverifiable
+  claim_en: 'The performance of the Kapustin Markers / Arcanum12th dream-matching model is claimed (detects objects well,
+    ''ensures accuracy'', forecasting algorithm ''has been created'') but cannot be checked: code, corpus and hold-out evaluation
+    are unpublished, and its reuse in GFS is not shown.'
+  claim_ru: 'Качество модели сопоставления снов Kapustin Markers / Arcanum12th заявлено (хорошо находит объекты, «обеспечивает
+    точность», алгоритм прогнозирования «создан»), но проверить его нельзя: код, корпус и проверка на отложенной выборке не
+    опубликованы, а повторное использование в GFS не показано.'
+  members:
+  - finding: banchenko-dream-research:f-p3-readme-guide-t2-ai-matching-not-shown
+    relation: same
+  - finding: banchenko-dream-research:f-p3-readme-guide-t2-model-code-unpublished
+    relation: supports
+  - finding: banchenko-dream-research:f-p3-readme-guide-t2-model-training-no-holdout
+    relation: supports
+  - finding: banchenko-dream-research:f-p3-readme-guide-kapustin-markers-gfs-reuse
+    relation: supports
+  - finding: banchenko-dream-research:f-p1-dream-sync-model-detects-objects
+    relation: qualifies
+    note_en: States the performance claim.
+    note_ru: Формулирует заявление о качестве.
+  - finding: research-hub:f-p1-dream-sync-nft-kapustin-quality-control-claim
+    relation: qualifies
+  - finding: research-hub:f-p4-gms-gfs-dream-event-matching-algorithm
+    relation: qualifies
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper2-stage4-kapustin-markers-method
+    relation: qualifies
+    note_en: Describes the method in the paper; no accuracy shown.
+    note_ru: Описывает метод в статье; точность не показана.
+  notes_en: A key method claim, reported by three studies and verified by none.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-blind-llm-pick-above-chance-not-evidence-without-randomised-cues
+  claim_en: A blinded LLM run that picks the treated condition above chance is not evidence of a field effect while label
+    position, image orientation or prompt content can carry the answer.
+  claim_ru: Слепой прогон LLM, выбравший обработанный вариант чаще случайного, не доказывает эффект поля, пока позиция метки,
+    ориентация кадра или текст промпта могут подсказывать ответ.
+  members:
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-position-confounded-with-channel
+    relation: same
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-blind-mapping-fixed
+    relation: supports
+    note_en: Letter map fixed, never shuffled.
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-p-exact-0024
+    relation: qualifies
+    note_en: p=0.024 is one run, one-sided, uncorrected.
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-flip-verdict-mirrors
+    relation: qualifies
+    note_en: Verdict mirrors with the image, so it tracks side, not necessarily plants.
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-mirror-invariant-confound-open
+    relation: supports
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-descriptive-binomial-p
+    relation: qualifies
+    note_en: 10 runs on one frame are not independent.
+  notes_en: Same weakness in three corners, each found by the study's own audit.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-blind-llm-panels-near-chance-on-field-images
+  claim_en: Blinded LLM panels asked to tell hyperbolic-field-treated images from control perform at or near chance; the few
+    above-chance results are single runs or single frames.
+  claim_ru: Слепые панели LLM, различающие изображения под гиперболическим полем и контроль, дают результат на уровне случая;
+    редкие результаты выше случая - единичные прогоны или один кадр.
+  members:
+  - finding: hyperbolic-agricultural:f-pattern-embedding-llm-panel-chance-classification
+    relation: same
+    note_en: 51% over 6 passes, 16 frames.
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-groq-comp-blinded-chance
+    relation: supports
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gpt5-comp-blinded-ch21-bias
+    relation: supports
+    note_en: Below chance for ch19.
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-perplexity-comp-blinded-36-4
+    relation: supports
+  - finding: hyperbolic-agricultural:f-microscopy-exp29-llm-panel-no-structure-difference
+    relation: supports
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-ten-of-ten
+    relation: qualifies
+    note_en: 10 of 10 on one frame.
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-11-of-19-position
+    relation: qualifies
+    note_en: 11 of 19 for ch19, confounded with letter B.
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-llm-order
+    relation: undermines
+    note_en: Blind LLM ranks CH17 highest, CH21 lowest.
+  notes_en: 'Contradiction between corners and inside the agricultural corner: chance-level panels against 10/10 and the yeast
+    ordering.'
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-unblinded-llm-image-analysis-label-primed
+  claim_en: LLM image analysis done with labels or the hypothesis visible is biased by that information, in an unpredictable
+    direction, so only blinded runs carry any weight.
+  claim_ru: Анализ изображений LLM при видимых метках или гипотезе смещается этой информацией в непредсказуемую сторону, поэтому
+    вес имеют только слепые прогоны.
+  members:
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-priming-unpredictable-blinding-needed
+    relation: same
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-priming-batch-perplexity-0-vs-53
+    relation: supports
+    note_en: 'Same images: 53% blinded, 0% unblinded.'
+  - finding: hyperbolic-agricultural:f-channel17-series-not-blind-no-accuracy
+    relation: supports
+    note_en: Assistant knew the hypothesis, so no accuracy is computed.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-ch17-raises-yeast-cell-count-83-percent
+  claim_en: In yeast cycles 2-3, CH17 exposure gave about 83% more cells per field than control (CH21 about 21% fewer); the
+    same one batch is quoted in four corners as preliminary support.
+  claim_ru: В циклах 2-3 дрожжей CH17 дал примерно на 83% больше клеток на поле, чем контроль (CH21 примерно на 21% меньше);
+    эта одна партия цитируется в четырёх корнерах как предварительная опора.
+  members:
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-count-ch17-plus83
+    relation: same
+  - finding: hyperbolic-agricultural:f-channel17-series-article-yeast-cycles
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p2-design-protocols-yeast-prior-density
+    relation: same
+  - finding: hyperbolic-platform:f-core-thesis-yeast-ch17-plus-83-percent-preliminary
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-cycle1-reversal
+    relation: undermines
+    note_en: Cycle 1 inverts both headline claims.
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-count-n2-cycles
+    relation: qualifies
+    note_en: Counts exist for N=2 cycles only.
+  - finding: hyperbolic-saccharomyces:f-p4-archive-fieldlit-ch17-no-a-priori-prediction
+    relation: qualifies
+    note_en: No prediction was registered for CH17.
+  notes_en: One data source repeated across corners; the repeats are not independent replications.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-plasma-channel-precedent-carried-to-other-systems
+  claim_en: The blood-plasma pilot is used as the precedent for channel direction (CH19 faster, CH21 slower) in yeast and
+    the crystal model, although the plasma study itself does not show an effect.
+  claim_ru: Пилот по плазме крови используется как прецедент направления каналов (CH19 быстрее, CH21 медленнее) для дрожжей
+    и модели кристалла, хотя само исследование плазмы эффект не показывает.
+  members:
+  - finding: hyperbolic-saccharomyces:f-p4-archive-fieldlit-plasma-precedent-for-channel-predictions
+    relation: supports
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-prior-plasma-clotting-ch19-ch21
+    relation: supports
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-null-registered-outcomes-not-measured
+    relation: supports
+    note_en: Registered outcomes never measured.
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-dino-probe-not-significant
+    relation: supports
+    note_en: Best CV result p=0.1462.
+  notes_en: Circular hypothesis sourcing across corners.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-one-hfield-mechanism-acts-across-substrates
+  claim_en: One hyperbolic-field mechanism shifts process kinetics across seeds, blood plasma, yeast and human autonomic state,
+    and this convergence is hard to explain by substrate-specific artefacts.
+  claim_ru: Один механизм гиперболического поля сдвигает кинетику процессов в семенах, плазме крови, дрожжах и вегетативном
+    состоянии человека, и эту сходимость трудно объяснить артефактами конкретных субстратов.
+  members:
+  - finding: hyperbolic-platform:f-core-thesis-convergence-hard-to-explain-by-artefacts
+    relation: same
+  - finding: hyperbolic-platform:f-core-thesis-substudies-are-independent-tests-of-one-mechanism
+    relation: same
+  - finding: hyperbolic-platform:f-core-thesis-convergence-is-claim-not-meta-analysis
+    relation: qualifies
+    note_en: A claim, not a meta-analysed result; no raw data in the hub.
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-combined-evidence-verdict
+    relation: undermines
+    note_en: Directional signal, not a reproducible effect.
+  - finding: hyperbolic-agricultural:f-readme-plan-evidence-no-rct-results
+    relation: undermines
+    note_en: No trial data exist.
+  - finding: hyperbolic-daat-crystal:f-p2-design-protocols-status-no-human-data
+    relation: undermines
+    note_en: No human data collected.
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-p-exact-0024
+    relation: undermines
+    note_en: Only above-chance result is one confounded run.
+  - finding: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c1-asrp-chain-single-origin
+    relation: undermines
+    note_en: The ASRP chain has one origin, so substudies are not independent.
+  notes_en: Central platform argument against what the sub-study corners show.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-pseudoreplication-inflates-pilot-statistics
+  claim_en: Frames, fields or triplets from the same sample or donor are pseudoreplicates, so per-frame statistics in the
+    ASRP pilots overstate evidence; the independent unit is the plant, cycle or donor.
+  claim_ru: Кадры, поля или триплеты одного образца или донора - псевдореплики, поэтому статистика по кадрам в пилотах ASRP
+    завышает доказательность; независимая единица - растение, цикл или донор.
+  members:
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-pseudoreplication
+    relation: same
+  - finding: hyperbolic-agricultural:f-pattern-embedding-pseudoreplication-first-order-limit
+    relation: same
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-single-frame-no-replication
+    relation: supports
+  - finding: hyperbolic-agricultural:f-pattern-embedding-frame-level-leakage-inflates-92pct
+    relation: supports
+  - finding: hyperbolic-daat-crystal:f-p2-design-protocols-broccoli-prior-pseudoreplication
+    relation: supports
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-obs-independent-unit-is-donor
+    relation: supports
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-preregistration-did-not-fix-analysis-before-data
+  claim_en: 'Where ASRP studies cite preregistration, the registration does not show that outcomes and analysis were fixed
+    before the data: dates follow data, registered outcomes were not measured or differ from those analysed, or no registration
+    exists.'
+  claim_ru: 'Там, где исследования ASRP ссылаются на пререгистрацию, она не показывает, что исходы и анализ были заданы до
+    данных: даты позже данных, зарегистрированные исходы не измерены или отличаются от анализируемых, либо регистрации нет.'
+  members:
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-refuted-prereg-before-data-collection
+    relation: same
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-null-registered-outcomes-not-measured
+    relation: supports
+  - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-prereg-primary-outcomes-differ
+    relation: supports
+  - finding: hyperbolic-agricultural:f-channel17-series-critique-preregistration
+    relation: supports
+  - finding: uap-reverse-engineering:f-track1-experiment-prereg-none
+    relation: supports
+    note_en: No registration ID.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-small-uncontrolled-pilots-cannot-show-causation
+  claim_en: Small before/after or single-group pilots without a control group or randomisation cannot show that the intervention
+    caused the change; the studies concede this themselves.
+  claim_ru: Небольшие пилоты до/после или с одной группой, без контроля и рандомизации, не могут показать, что вмешательство
+    вызвало изменение; сами исследования это признают.
+  members:
+  - finding: inspira-x:f-p1-clinical-no-control-no-randomisation-no-blinding
+    relation: same
+  - finding: banchenko-dream-research:f-p3-readme-guide-t2-no-control-limit
+    relation: same
+  - finding: asrp-drift:f-p6-grivtsova-paper-sample-25-uncontrolled-single-center
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p2-design-protocols-v13-design-cannot-separate
+    relation: same
+  - finding: hyperbolic-agricultural:f-pattern-embedding-no-causal-claim-no-randomization
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-caveat-recall-training
+    relation: supports
+    note_en: Recall training may explain the change.
+  - finding: hyperbolic-agricultural:f-microscopy-exp29-treated-group-pooled
+    relation: supports
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-pilot-sample-sizes-too-small-to-detect-hypothesised-effects
+  claim_en: Sample sizes in the ASRP pilots and registered plans are too small to detect or exclude the hypothesised effects.
+  claim_ru: Размеры выборок в пилотах и зарегистрированных планах ASRP слишком малы, чтобы обнаружить или исключить предполагаемые
+    эффекты.
+  members:
+  - finding: hyperbolic-daat-crystal:f-p2-design-protocols-power-v13-underpowered
+    relation: same
+    note_en: Power 0.56 at d_z 0.5 with N=20.
+  - finding: hyperbolic-daat-crystal:f-p2-design-protocols-power-at-sesoi-inconclusive
+    relation: supports
+  - finding: hyperbolic-blood-plasma:f-issues-protocol-and-publication-limitation-small-sample-significance
+    relation: same
+    note_en: 7 patients against at least 30 needed.
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-confirmation-needs-5
+    relation: supports
+    note_en: At least 5 cycles needed.
+  - finding: research-hub:f-p1-dream-sync-nft-limitation-subjects
+    relation: supports
+    note_en: Paper's only stated limitation is the number of subjects.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-asrp-self-published-work-is-not-independent-validation
+  claim_en: ASRP's own papers, reviews and reports (own DOI prefix, shared authors, self-citation) do not count as independent
+    validation of its methods or devices.
+  claim_ru: Собственные статьи, обзоры и отчёты ASRP (собственный префикс DOI, общие авторы, самоцитирование) не являются
+    независимой валидацией её методов и устройств.
+  members:
+  - finding: inspira-x:f-p1-clinical-article-identifiers-self-published
+    relation: same
+  - finding: research-hub:f-p3-forecasting-asrp-self-citation-16-of-57
+    relation: supports
+  - finding: research-hub:f-p5-bci-review-self-independent-group
+    relation: supports
+    note_en: Review calls its authors an independent group.
+  - finding: asrp-drift:f-p1-master-cards-bci-review-self-published-no-doi
+    relation: supports
+  - finding: hyperbolic-daat-crystal:f-p3-model-catalog-literature-asrp-chrono-report-only-inhouse-data
+    relation: same
+    note_en: Only in-house data; DOI registered by ASRP.
+  - finding: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c1-asrp-chain-single-origin
+    relation: supports
+  - finding: research-hub:f-p2-lucid-stress-griv-algorithm-validated-claim
+    relation: supports
+    note_en: '''Validated'' rests on a paper that itself does not claim it.'
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-asrp-texts-misreport-or-overstate-cited-literature
+  claim_en: ASRP texts often misreport, overstate or misattribute the sources they cite; independent reading notes grade a
+    large share of cited items as overstated or misreported.
+  claim_ru: Тексты ASRP часто искажают, преувеличивают или неверно атрибутируют цитируемые источники; независимые заметки
+    о чтении относят заметную долю ссылок к преувеличенным или искажённым.
+  members:
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-baird2018-awake-mri-not-dream
+    relation: same
+    note_en: Awake MRI misreported as confirmation.
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-lenogue2020-cell-culture-not-consciousness
+    relation: supports
+  - finding: inspira-x:f-p4-overview-references-verdict-totals-32-notes-34-records
+    relation: supports
+    note_en: 2 matches, 5 overstated, 3 misreported of 32 notes.
+  - finding: hyperbolic-daat-crystal:f-p3-model-catalog-literature-spec-audit-summary-32-items
+    relation: supports
+    note_en: 9 of 32 not found, 7 misattributed.
+  - finding: banchenko-dream-research:f-p5-notes-a-m-luke2001-verdict-misreported
+    relation: supports
+  - finding: hyperbolic-saccharomyces:f-p5-notes-pseudorep-study-verdict-tally
+    relation: supports
+    note_en: 3 overstated, 1 misreported.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-ai-agent-reviews-are-not-independent-review
+  claim_en: Reviews, audits and critiques run by the same project's AI agents or assistants are not independent review and
+    do not replace a human sceptic or external expert.
+  claim_ru: Рецензии, аудиты и критика, выполненные ИИ-агентами или ассистентами того же проекта, не являются независимой
+    проверкой и не заменяют живого скептика или внешнего эксперта.
+  members:
+  - finding: hyperbolic-agricultural:f-channel17-series-agent-assistant-vision-not-independent
+    relation: same
+  - finding: hyperbolic-agricultural:f-channel17-series-agent-not-done
+    relation: supports
+    note_en: Independent botanist and sceptic were not run.
+  - finding: axionetic-art:f-market-audits-p11-audit-not-independent-review
+    relation: supports
+  - finding: axionetic-art:f-market-audits-skeptic-review-not-peer-review
+    relation: supports
+  - finding: hyperbolic-emitter-programs:f-part-5-docs-reference-ux-critics-are-agents
+    relation: supports
+    note_en: UX audit executed by agent critics.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-smartphone-photo-capture-not-standardised
+  claim_en: Smartphone or eyepiece photographs used as outcome data are not standardised (white balance, exposure, angle,
+    scale, timing), so image differences can come from capture rather than treatment.
+  claim_ru: Фотографии со смартфона или через окуляр, используемые как данные об исходе, не стандартизированы (баланс белого,
+    экспозиция, ракурс, масштаб, время), поэтому различия на снимках могут отражать съёмку, а не воздействие.
+  members:
+  - finding: hyperbolic-agricultural:f-microscopy-exp29-greenness-capture-dependent
+    relation: same
+  - finding: hyperbolic-agricultural:f-ecosystem-open-photos-percipient-incoming-macro-no-scale-or-colour-reference
+    relation: supports
+  - finding: hyperbolic-blood-plasma:f-issues-protocol-and-publication-limitation-photo-angles-noise
+    relation: same
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-dino-signal-maybe-confound
+    relation: supports
+    note_en: Embeddings encode lighting and tube position.
+  - finding: hyperbolic-blood-plasma:f-donor-sessions-d04-photos-inside-irradiation
+    relation: supports
+    note_en: EXIF times precede end of irradiation.
+  - finding: hyperbolic-saccharomyces:f-p3-design-prereg-imaging-confound-endpoint
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-cycle1-protocol
+    relation: supports
+    note_en: Cycle 1 used a different imaging protocol.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-percipient-sessions-lack-blinding-and-baseline
+  claim_en: Percipient (ECP) sessions in ASRP studies are single, partly unblinded sessions with post-hoc scoring and no chance
+    baseline, so they can only generate hypotheses.
+  claim_ru: Сессии с перципиентами (ECP) в исследованиях ASRP - единичные, частично не слепые, со скорингом после раскрытия
+    и без базовой вероятности, поэтому годятся лишь для генерации гипотез.
+  members:
+  - finding: uap-reverse-engineering:f-track1-experiment-ecp-blinding-compromised
+    relation: same
+  - finding: uap-reverse-engineering:f-track1-experiment-ecp-scoring-post-hoc-no-baseline
+    relation: supports
+  - finding: uap-reverse-engineering:f-track1-experiment-ecp-hypothesis-generation-only
+    relation: supports
+  - finding: hyperbolic-agricultural:f-ecosystem-open-photos-percipient-percipient-only-plant-data-one-session
+    relation: supports
+    note_en: n=3 trays, researcher-assigned post-hoc codes.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-classifier-validation-leaks-or-lacks-holdout
+  claim_en: Machine-vision and ML results in ASRP studies are validated at frame level, on crops or without a held-out set,
+    so reported accuracy overstates discrimination.
+  claim_ru: Результаты машинного зрения и ML в исследованиях ASRP проверены на уровне кадров, на кропах или без отложенной
+    выборки, поэтому заявленная точность завышает различающую способность.
+  members:
+  - finding: hyperbolic-agricultural:f-pattern-embedding-frame-level-leakage-inflates-92pct
+    relation: same
+    note_en: 92% inflated by sample-level leakage.
+  - finding: banchenko-dream-research:f-p3-readme-guide-t2-model-training-no-holdout
+    relation: same
+  - finding: uap-reverse-engineering:f-track1-experiment-ai-siglip-full-photo-0-89
+    relation: supports
+    note_en: Headline 0.98 is a crop score.
+  - finding: uap-reverse-engineering:f-track1-experiment-ai-control-within-fossil-range
+    relation: supports
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-anomalous-anticipation-psi-effects-contested
+  claim_en: Anomalous anticipation and dream-ESP effects are real and cumulatively supported; the evidence from preregistered
+    replications points the other way.
+  claim_ru: Эффекты аномального предвосхищения и ESP во сне реальны и кумулятивно подтверждены; данные предрегистрированных
+    репликаций говорят обратное.
+  members:
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-bem2015-meta-90-experiments
+    relation: supports
+  - finding: research-hub:f-p3-forecasting-bem-meta-report
+    relation: supports
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-cardena2018-cumulative-support-psi
+    relation: supports
+  - finding: research-hub:f-p3-forecasting-cardena-report
+    relation: supports
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-kekecs2023-chance-guess-rate
+    relation: undermines
+    note_en: 49.89% in 37,836 preregistered trials.
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-ritchie2012-three-failed-replications
+    relation: undermines
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-tressoldi2024-ganzfeld-not-neurobiology
+    relation: qualifies
+    note_en: Registered-report effect about .08.
+  - finding: banchenko-dream-research:f-p6-notes-m-z-storm2017-es-declined
+    relation: qualifies
+    note_en: Effect size fell over 51 years.
+  - finding: axionetic-art:f-science-ac-presentiment-contested
+    relation: qualifies
+  notes_en: Reports and hubs cite the favourable meta-analyses; failed preregistered replications are cited by one corner
+    only.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-studies-are-specifications-without-experimental-data
+  claim_en: Many ASRP study repositories hold specifications, inventories or plans only, with no experiment, measurement,
+    dataset or protocol results behind their stated claims.
+  claim_ru: Многие репозитории исследований ASRP содержат только спецификации, инвентари или планы, без экспериментов, измерений,
+    наборов данных и результатов протоколов за заявленными утверждениями.
+  members:
+  - finding: asrp-drift:f-p3-readme-layers-repo-no-data-no-code
+    relation: same
+  - finding: gms:f-p3-front-guide-en-no-dataset-or-measurement
+    relation: same
+  - finding: qtdsa:f-spec-no-validated-result
+    relation: same
+  - finding: hyperbolic-emitter-programs:f-part-1-overview-ip-no-protocol-no-results
+    relation: same
+  - finding: axionetic-art:f-science-no-data-no-ethics-no-prereg
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p2-design-protocols-status-no-human-data
+    relation: same
+  - finding: hyperbolic-platform:f-guide-evidence-no-raw-data
+    relation: same
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-expectancy-and-placebo-explain-crystal-and-biofield-effects
+  claim_en: Reported effects of crystals, biofield and device interventions on subjective outcomes follow belief and expectation,
+    and blinding is needed to separate them from specific effects.
+  claim_ru: Заявленные эффекты кристаллов, биополя и устройств на субъективные исходы следуют за верой и ожиданием, а отделить
+    их от специфического действия можно только слепым дизайном.
+  members:
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-ev-no-blinded-crystal-specific-effect
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p5-crystals-biofield-water-escola2025
+    relation: supports
+    note_en: Anxiety fell only in believers, real or placebo crystal.
+  - finding: axionetic-art:f-science-bio-rct-mixed
+    relation: qualifies
+    note_en: Biofield RCTs mixed, with blinding problems.
+  - finding: inspira-x:f-p6-literature-notes-holland2012-blinding-overestimate
+    relation: supports
+    note_en: Unblinded patient-reported outcomes overestimated.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
+  claim_en: Nominal p-values quoted from the ASRP pilots are uncorrected, descriptive, or based on non-independent units,
+    and cannot be read as inferential tests.
+  claim_ru: Номинальные p-значения в пилотах ASRP не скорректированы, описательны или посчитаны по зависимым единицам и не
+    могут читаться как проверка гипотез.
+  members:
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-p-exact-0024
+    relation: same
+    note_en: One run, one-sided, uncorrected.
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-descriptive-binomial-p
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-pseudoreplication
+    relation: supports
+    note_en: Per-field p-values inflated.
+  - finding: hyperbolic-agricultural:f-pattern-embedding-nuclear-area-fraction-higher-treated
+    relation: supports
+    note_en: Fails Bonferroni x3.
+  - finding: hyperbolic-agricultural:f-pattern-embedding-coherence-density-survive-bonferroni
+    relation: qualifies
+    note_en: Survives Bonferroni but treats frames as independent.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-asrp-science-self-published-not-independent-validation
+  claim_en: ASRP Science papers and reports (DOI prefix 10.66082, ASRP's own Crossref prefix) are published by ASRP itself
+    and are neither peer-reviewed nor independent validation, yet several studies use them as their evidence anchor.
+  claim_ru: Статьи и отчёты ASRP Science (префикс DOI 10.66082, собственный префикс Crossref у ASRP) издаёт сам ASRP; они
+    не проходят независимое рецензирование и не являются независимой проверкой, но несколько исследований используют их как
+    опорное доказательство.
+  members:
+  - finding: asrp-drift:f-p4-spec-catalog-asrp-crossref-prefix
+    relation: supports
+  - finding: banchenko-dream-research:f-p4-analysis-intake-asrp-crossref-publisher
+    relation: supports
+  - finding: global-forecasting-system:f-p5-track4-analysis-ci-own-doi-prefix-crossref-service
+    relation: supports
+  - finding: hyperbolic-platform:f-readme-spec-doi-misattribution-history
+    relation: supports
+  - finding: inspira-x:f-p1-clinical-article-identifiers-self-published
+    relation: supports
+  - finding: hyperbolic-daat-crystal:f-p3-model-catalog-literature-asrp-chrono-report-only-inhouse-data
+    relation: supports
+    note_en: Report is the only in-house emitter data, not peer-reviewed, DOI registered by ASRP.
+    note_ru: Отчёт - единственные собственные данные по эмиттеру, без рецензии, DOI зарегистрирован самим ASRP.
+  - finding: hyperbolic-blood-plasma:f-issues-protocol-and-publication-publication-plan-internal-peer-review
+    relation: qualifies
+    note_en: Planned review is for the ASRP.science journal, the same house venue.
+    note_ru: Планируемое рецензирование - в журнале ASRP.science, то есть в том же собственном издании.
+  notes_en: 'Shared foundation: the same self-published venue underlies evidence in at least six corners.'
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-asrp-ecosystem-cross-references-not-independent
+  claim_en: Agreement between ASRP repositories about each other (module-of, feeds, shared layers, shared whitepaper) comes
+    from one authoring pipeline with overlapping authors, so it is cross-consistency and not independent confirmation.
+  claim_ru: Согласие репозиториев ASRP друг о друге (модуль, питает, общие слои, общий whitepaper) исходит из одного авторского
+    конвейера с пересекающимися авторами; это перекрёстная согласованность, а не независимое подтверждение.
+  members:
+  - finding: hyperbolic-daat-crystal:f-p3-model-catalog-literature-audit-c1-asrp-chain-single-origin
+    relation: same
+  - finding: asrp-drift:f-p2-ecosystem-relations-inspira-x-not-independent
+    relation: same
+  - finding: hyperbolic-platform:f-ecosystem-inspira-x-mentions-one-fact
+    relation: supports
+  - finding: banchenko-dream-research:f-p4-analysis-intake-coauthor-overlap-three-papers
+    relation: supports
+  - finding: global-forecasting-system:f-p5-track4-analysis-rp-genuine-links-only-two
+    relation: qualifies
+    note_en: Only two inter-study links are genuine research dependencies.
+    note_ru: Лишь две связи между исследованиями являются настоящими исследовательскими зависимостями.
+  notes_en: 'Same method weakness repeated: each study is a node in one self-referencing ecosystem.'
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-yeast-ch17-density-plus-83-percent
+  claim_en: Under emitter channel CH17 yeast cell density rose about 83 percent (and fell 21 percent under CH21) versus control;
+    this is a reproducible directional field effect.
+  claim_ru: Под воздействием канала эмиттера CH17 плотность клеток дрожжей выросла примерно на 83 процента (а под CH21 снизилась
+    на 21 процент) относительно контроля; это воспроизводимый направленный эффект поля.
+  members:
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-count-ch17-plus83
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p4-archive-fieldlit-ch17-plus-83-percent
+    relation: same
+  - finding: hyperbolic-agricultural:f-channel17-series-article-yeast-cycles
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-prior-yeast-density-ch17-ch21
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p2-design-protocols-yeast-prior-density
+    relation: same
+  - finding: hyperbolic-platform:f-core-thesis-yeast-ch17-plus-83-percent-preliminary
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p4-archive-fieldlit-reproducible-directional-effect
+    relation: supports
+  - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-caveat-two-of-three-cycles
+    relation: qualifies
+    note_en: Only two of three cycles agree; data pseudoreplicated; 5+ cycles needed.
+    note_ru: Согласуются лишь два цикла из трёх; данные псевдореплицированы; нужно не менее 5 циклов.
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-pseudoreplication
+    relation: qualifies
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-count-n2-cycles
+    relation: qualifies
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-audit-yeast-not-confirmed
+    relation: undermines
+  notes_en: The same ASRP number is reused in four corners as preliminary evidence while the source study says it rests on
+    two cycles of pseudoreplicated fields.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-plasma-clotting-ch19-ch21-blinded-gemini
+  claim_en: Blood plasma clots more under CH19 and less under CH21 than control (clot rate 78 / 65 / 41 percent), confirmed
+    by a blinded Gemini run (57.9 percent, p = 0.027).
+  claim_ru: Плазма крови сворачивается сильнее под CH19 и слабее под CH21, чем в контроле (доля сгустков 78 / 65 / 41 процент),
+    что подтверждено слепым прогоном Gemini (57,9 процента, p = 0,027).
+  members:
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gemini-p-0027-reported
+    relation: supports
+  - finding: hyperbolic-blood-plasma:f-issues-protocol-and-publication-hypothesis-supported
+    relation: supports
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-prior-plasma-clotting-ch19-ch21
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p2-design-protocols-plasma-prior-clotting
+    relation: same
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-p-exact-0024
+    relation: qualifies
+    note_en: Exact p is 0.024, one uncorrected run of 19 verdicts.
+    note_ru: Точное p равно 0,024; один прогон из 19 вердиктов без поправки.
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-position-confounded-with-channel
+    relation: undermines
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-null-no-coagulation-measurement
+    relation: undermines
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-verdict-pilot-weak-analysis
+    relation: undermines
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-ordering-ch19-ch21-control
+    relation: undermines
+  - finding: hyperbolic-platform:f-guide-evidence-no-independent-replication-plasma
+    relation: undermines
+  notes_en: The DAAT study imports the plasma result as a prior; the plasma study itself shows it is confounded and never
+    measured clotting.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-plant-classifier-92-percent-pseudoreplicated
+  claim_en: A DINOv2 classifier separates broccoli epidermis frames of treated and control plants with balanced accuracy 92
+    percent (p = 0.001), showing a field effect on plant tissue.
+  claim_ru: Классификатор DINOv2 разделяет кадры эпидермиса брокколи обработанных и контрольных растений с точностью 92 процента
+    (p = 0,001), что показывает действие поля на ткань растения.
+  members:
+  - finding: hyperbolic-agricultural:f-channel17-series-article-dinov2-metrics
+    relation: same
+  - finding: hyperbolic-agricultural:f-pattern-embedding-dinov2-classifier-balanced-accuracy
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-prior-plants-classifier-92
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p2-design-protocols-broccoli-prior-pseudoreplication
+    relation: qualifies
+  - finding: hyperbolic-agricultural:f-readme-plan-evidence-frames-separable-not-effect
+    relation: qualifies
+  - finding: hyperbolic-agricultural:f-pattern-embedding-pseudoreplication-first-order-limit
+    relation: qualifies
+  - finding: hyperbolic-agricultural:f-channel17-series-article-own-limitations
+    relation: qualifies
+  - finding: hyperbolic-agricultural:f-pattern-embedding-llm-panel-chance-classification
+    relation: undermines
+    note_en: Blind LLM panel classified at chance (51 percent).
+    note_ru: Слепая панель LLM классифицировала на уровне случая (51 процент).
+  notes_en: The same figure is reused as prior evidence while the source study calls it frame-level pseudoreplication.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-ch19-faster-ch21-slower-direction-transfers-across-studies
+  claim_en: CH19 speeds and CH21 slows biological process rates (programme sign +1 / -1), a direction established in plasma
+    and yeast and transferable to other substrates.
+  claim_ru: CH19 ускоряет, а CH21 замедляет скорость биологических процессов (знак программы +1 / -1); направление установлено
+    на плазме и дрожжах и переносится на другие субстраты.
+  members:
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-model-sigma-sign-from-tier-c
+    relation: same
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-prior-hypothesis-field-shifts-process-rate
+    relation: supports
+  - finding: hyperbolic-saccharomyces:f-p3-design-prereg-h3-directional-from-plasma
+    relation: supports
+  - finding: hyperbolic-saccharomyces:f-p3-design-prereg-prereg-ch19-prediction
+    relation: supports
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-ordering-ch19-ch21-control
+    relation: qualifies
+  - finding: hyperbolic-saccharomyces:f-p4-archive-fieldlit-ch19-not-different-from-control
+    relation: undermines
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-ch19-not-elongated
+    relation: undermines
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-obs-reports-rank-channels-inconsistently
+    relation: undermines
+  notes_en: The sign is imported as a prior from study to study, while the yeast study's own CH19 hypothesis fails and the
+    plasma ordering is reported inconsistently.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-one-hfield-mechanism-across-unrelated-substrates
+  claim_en: One H-field mechanism acts across seeds, blood plasma, yeast and human autonomic state, and this convergence is
+    hard to explain by substrate artefacts.
+  claim_ru: Один механизм H-поля действует на семена, плазму крови, дрожжи и автономное состояние человека, и это схождение
+    трудно объяснить артефактами субстратов.
+  members:
+  - finding: hyperbolic-platform:f-core-thesis-single-mechanism-covers-unrelated-domains
+    relation: supports
+  - finding: hyperbolic-platform:f-core-thesis-convergence-hard-to-explain-by-artefacts
+    relation: supports
+  - finding: hyperbolic-platform:f-core-thesis-repo-has-no-own-dataset-theory-synthetic
+    relation: undermines
+  - finding: hyperbolic-platform:f-guide-evidence-no-independent-replication-plasma
+    relation: undermines
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-verdict-pilot-weak-analysis
+    relation: undermines
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-methods-not-independent
+    relation: qualifies
+  - finding: hyperbolic-agricultural:f-readme-plan-evidence-no-rct-results
+    relation: undermines
+  - finding: hyperbolic-daat-crystal:f-p1-core-theory-audit-yeast-not-confirmed
+    relation: undermines
+  - finding: hyperbolic-saccharomyces:f-p4-archive-fieldlit-ch19-not-different-from-control
+    relation: undermines
+  notes_en: The platform thesis rests on sub-studies that each report preliminary or no data; contradiction between the platform
+    convergence argument and the sub-studies' own limits.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-blinded-llm-scoring-position-and-orientation-confound
+  claim_en: Above-chance verdicts of a blinded vision-LLM on treated versus control images show a field effect.
+  claim_ru: Выше-случайные вердикты слепой vision-LLM по снимкам обработанных и контрольных образцов показывают действие поля.
+  members:
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-position-confounded-with-channel
+    relation: undermines
+    note_en: Channel 19 is always letter B, so position preference looks like recognition.
+    note_ru: Канал 19 всегда обозначен буквой B, поэтому предпочтение позиции выглядит как распознавание.
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-11-of-19-position
+    relation: undermines
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-flip-verdict-mirrors
+    relation: qualifies
+    note_en: Mirroring the frame mirrored the verdict, guarding against pure position bias; but one frame, one model.
+    note_ru: Зеркальное отражение кадра зеркально поменяло вердикт, что защищает от чистого эффекта позиции; но один кадр
+      и одна модель.
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-ten-of-ten
+    relation: supports
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-single-model-family
+    relation: undermines
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-single-frame-no-replication
+    relation: undermines
+  - finding: hyperbolic-agricultural:f-pattern-embedding-llm-panel-chance-classification
+    relation: undermines
+  - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-blinding-at-scoring-only
+    relation: undermines
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-llm-order
+    relation: supports
+  notes_en: 'Same method weakness in three corners: fixed letter map, single model family, blinding at scoring only; one study
+    tests orientation, another does not.'
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-dream-sync-does-not-raise-lucid-dreams
+  claim_en: 'Synchronisation did not raise lucid dreams: their number fell from 62 to 48 (the paper says minus 33 percent,
+    the counts give minus 22.6 percent) while the abstract says frequency stayed stable.'
+  claim_ru: 'Синхронизация не повысила число осознанных снов: оно упало с 62 до 48 (статья пишет минус 33 процента, по счёту
+    - минус 22,6 процента), тогда как в аннотации сказано, что частота осталась стабильной.'
+  members:
+  - finding: banchenko-dream-research:f-p1-dream-sync-result-ld-count
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-ld-not-increased-vs-abstract
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-result-ld-not-increased
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-result-ld-count-percent-mismatch
+    relation: same
+  - finding: research-hub:f-p1-dream-sync-nft-ld-percent-mismatch
+    relation: same
+  - finding: banchenko-dream-research:f-p1-dream-sync-abstract-ld-stable-vs-data
+    relation: qualifies
+  - finding: research-hub:f-p1-dream-sync-nft-group-dreams-lucid-share-fell
+    relation: supports
+  - finding: banchenko-dream-research:f-p1-dream-sync-result-group-dreams-lucid-drop
+    relation: supports
+  notes_en: Negative result reported identically in two corners, including the same internal inconsistency in the paper.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-dream-event-forecasting-shown-by-asrp-paper
+  claim_en: 'Dream-based forecasting is demonstrated: dreams predict stock-market and socio-political events (regression R-squared
+    0.111, called ''verified predictions'').'
+  claim_ru: 'Прогнозирование по снам показано: сны предсказывают события фондового рынка и общественно-политические события
+    (регрессия R-квадрат 0,111, названная ''проверенными прогнозами'').'
+  members:
+  - finding: research-hub:f-p3-forecasting-reg-claim-direct-impact
+    relation: supports
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper2-states-demonstrated-despite-null
+    relation: supports
+  - finding: global-forecasting-system:f-p6-track4-raw-design-e-homepage-claims-r2-111-and-39pct-lucid
+    relation: supports
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper2-ten-row-regression
+    relation: undermines
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper2-all-p-nonsignificant
+    relation: undermines
+  - finding: research-hub:f-p3-forecasting-reg1-null
+    relation: undermines
+  - finding: research-hub:f-p3-forecasting-reg2-null
+    relation: undermines
+  - finding: research-hub:f-p3-forecasting-table1-n10
+    relation: undermines
+  - finding: research-hub:f-p3-forecasting-own-admit-coincidence
+    relation: undermines
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-no-aggregate-accuracy
+    relation: undermines
+  - finding: global-forecasting-system:f-p6-track4-raw-design-sn-paper-cited-as-evidence-contradicted-by-own-tables
+    relation: qualifies
+  notes_en: A key ASRP paper is cited as evidence across the ecosystem while its own tables show no significant predictor.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-paper2-fibonacci-beacons-dream-patterns
+  claim_en: Dream-to-event intervals cluster near Fibonacci numbers (1, 3, 7, 21, 35 days), and people perceive historical
+    epochs at discrete 'beacons' of about 30, 70-80 and 100 years.
+  claim_ru: Интервалы между сном и событием группируются около чисел Фибоначчи (1, 3, 7, 21, 35 дней), а люди воспринимают
+    исторические эпохи на дискретных 'маяках' около 30, 70-80 и 100 лет.
+  members:
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper2-fibonacci-intervals
+    relation: same
+  - finding: research-hub:f-p3-forecasting-event-intervals-fibonacci
+    relation: same
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper2-beacons-of-time
+    relation: same
+  - finding: research-hub:f-p3-forecasting-beacons-of-time
+    relation: same
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper-claims-not-independently-replicated
+    relation: undermines
+  - finding: research-hub:f-p3-forecasting-interval-counts
+    relation: qualifies
+    note_en: 'Only 12 events: 3, 5, 1, 3 on days 1, 3, 7, 21.'
+    note_ru: 'Всего 12 событий: 3, 5, 1, 3 на 1, 3, 7 и 21 день.'
+  - finding: global-forecasting-system:f-p6-track4-raw-design-sn-temporal-windows-from-twelve-cases
+    relation: qualifies
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper2-158-dreams-split
+    relation: qualifies
+    note_en: 158 dreams but split parts add to 136.
+    note_ru: 158 снов, но части в сумме дают 136.
+  - finding: research-hub:f-p3-forecasting-dream-sample-158
+    relation: qualifies
+  notes_en: Reported identically in two corners; one records the claims as never independently replicated and the counts as
+    tiny.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-precognition-literature-cited-one-sidedly
+  claim_en: The psi and precognition literature supports a real effect of future events on present dreams or physiology (Bem
+    meta-analysis, Mossbridge, Cardena).
+  claim_ru: Литература по пси и предвидению подтверждает реальное влияние будущих событий на нынешние сны или физиологию (метаанализ
+    Бема, Моссбридж, Карденья).
+  members:
+  - finding: research-hub:f-p3-forecasting-bem-meta-report
+    relation: supports
+  - finding: research-hub:f-p3-forecasting-cardena-report
+    relation: supports
+  - finding: research-hub:f-p3-forecasting-mossbridge-report
+    relation: supports
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-pa-cites-no-failed-replications
+    relation: undermines
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-kekecs2023-chance-guess-rate
+    relation: undermines
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-ritchie2012-three-failed-replications
+    relation: undermines
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-galak2012-seven-experiments-d004
+    relation: undermines
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-bem2015-independent-replications-006
+    relation: qualifies
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-mossbridge2012-replication-needed
+    relation: qualifies
+  notes_en: 'The same external sources are used by an ASRP paper and audited in another corner: failed replications are not
+    cited.'
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-dream-forecasting-mechanism-hypotheses-untested
+  claim_en: The mechanism hypotheses of the shared ASRP whitepaper and Paper 2 (Gaia superorganism, brain as H-field antenna,
+    simulation, 11+1 dimensions, Orch-OR) explain a dream-based forecasting signal and are supported by the cited literature.
+  claim_ru: Механизмы из общего whitepaper и Paper 2 ASRP (Гайя-сверхорганизм, мозг как антенна H-поля, симуляция, 11+1 измерений,
+    Orch-OR) объясняют прогностический сигнал снов и подкреплены цитируемой литературой.
+  members:
+  - finding: research-hub:f-p3-forecasting-hyp-h-field-antenna
+    relation: supports
+  - finding: research-hub:f-p3-forecasting-hyp-multidimensional-brain
+    relation: supports
+  - finding: research-hub:f-p4-gms-gfs-orch-or-premise
+    relation: supports
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper2-four-mechanism-hypotheses-speculative
+    relation: undermines
+  - finding: gms:f-p1-whitepaper-four-mechanism-hypotheses
+    relation: qualifies
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-reimann2017-simplices-not-dimensions
+    relation: undermines
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-lovelock1989-gaia-not-intelligent
+    relation: undermines
+  - finding: global-forecasting-system:f-p5-track4-analysis-to-h-field-whitepaper-not-found-in-gfs-model
+    relation: qualifies
+  - finding: research-hub:f-p4-gms-gfs-no-theory-of-consciousness
+    relation: undermines
+  notes_en: Shared foundation of GFS and GMS; two corners record the hypotheses as speculative and a third shows cited sources
+    do not say what is claimed.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-kletetschka-3d-time-as-asrp-theoretical-support
+  claim_en: The three-dimensional time framework (Kletetschka 2025, DOI 10.1142/S2424942425500045, T+/T0/T-) is theoretical
+    support for ASRP mechanisms (forecasting substrate; H-field kinetic shift).
+  claim_ru: Формализм трёхмерного времени (Клетечка 2025, DOI 10.1142/S2424942425500045, T+/T0/T-) служит теоретической опорой
+    механизмов ASRP (временная подложка прогнозирования; сдвиг кинетики H-полем).
+  members:
+  - finding: hyperbolic-platform:f-core-thesis-platform-adopts-3d-time-as-formal-language-for-kinetic-shift
+    relation: supports
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-3d-time-is-theoretical-support-not-gfs-paper
+    relation: supports
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-kletetschka2025-particle-physics-not-forecasting
+    relation: undermines
+  - finding: hyperbolic-platform:f-core-thesis-three-dimensional-time-not-asrp-publication
+    relation: qualifies
+  - finding: hyperbolic-platform:f-core-thesis-three-dimensional-time-doi-not-verified-against-journal
+    relation: qualifies
+  notes_en: One external theory paper is used by two ASRP studies for different purposes; the paper is about particle generations
+    and the DOI is not verified against the journal.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-asrp-texts-overstate-or-misreport-cited-sources
+  claim_en: ASRP texts and ASRP-internal specifications overstate or misreport the sources they cite; every full reference
+    audit finds a share of overstated or misreported citations.
+  claim_ru: Тексты и внутренние спецификации ASRP преувеличивают или искажают источники, на которые ссылаются; каждый полный
+    аудит ссылок находит долю преувеличенных или искажённых цитирований.
+  members:
+  - finding: global-forecasting-system:f-p2-literature-notes-and-bem-precognition-references-readme-verdict-tally
+    relation: supports
+  - finding: inspira-x:f-p4-overview-references-verdict-totals-32-notes-34-records
+    relation: replicates
+  - finding: hyperbolic-saccharomyces:f-p5-notes-pseudorep-study-verdict-tally
+    relation: qualifies
+    note_en: 'Lower rate: 3 overstated, 1 misreported, 21 not checked.'
+    note_ru: 'Меньшая доля: 3 преувеличены, 1 искажён, 21 не проверен.'
+  - finding: hyperbolic-daat-crystal:f-p3-model-catalog-literature-spec-audit-summary-32-items
+    relation: replicates
+    note_en: 7 of 32 misreported, 9 not found.
+    note_ru: 7 из 32 искажены, 9 не найдены.
+  - finding: hyperbolic-daat-crystal:f-p6-meridians-notes-qa-audit-lundholm-intense
+    relation: supports
+  - finding: inspira-x:f-p4-overview-references-verdict-reference-list-misreported-table-row
+    relation: supports
+  - finding: banchenko-dream-research:f-p6-notes-m-z-nakashima2009-verdict-overstated
+    relation: supports
+  - finding: hyperbolic-saccharomyces:f-p5-notes-pseudorep-schmidtglenewinkel2014-study-overstated
+    relation: supports
+  notes_en: 'Same method weakness repeated across six corners: citation mismatches (10 of 44 misreported in GFS notes, 8 of
+    36 in the Dubna refs, 3 of 32 in Inspira-X, 7 of 32 in the DAAT spec).'
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-red-light-restores-pineal-melatonin
+  claim_en: Evening red light restores pineal function and raises melatonin and serotonin, improving sleep and enabling lucid-dream
+    induction.
+  claim_ru: Красный свет по вечерам восстанавливает функцию шишковидной железы и повышает мелатонин и серотонин, улучшая сон
+    и помогая вызывать осознанные сны.
+  members:
+  - finding: research-hub:f-p2-lucid-stress-lucid-red-light-melatonin-pineal
+    relation: supports
+  - finding: research-hub:f-p2-lucid-stress-lucid-hypothesis-viii-daylight-red-serotonin
+    relation: supports
+  - finding: banchenko-dream-research:f-p2-lucid-market-t1-red-light-melatonin
+    relation: supports
+  - finding: banchenko-dream-research:f-p5-notes-a-m-figueiro2010-verdict-misreported
+    relation: undermines
+  - finding: banchenko-dream-research:f-p5-notes-a-m-figueiro2010-blue-melatonin
+    relation: undermines
+  - finding: banchenko-dream-research:f-p6-notes-m-z-murphy2019-verdict-overstated
+    relation: undermines
+  - finding: banchenko-dream-research:f-p6-notes-m-z-zhao2012-verdict-overstated
+    relation: undermines
+  - finding: banchenko-dream-research:f-p6-notes-m-z-terman2005-hypothesis-viii-warning
+    relation: qualifies
+  notes_en: The same ASRP claim appears in two papers read by two corners; the cited sources fail to show it.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-banchenko-papers-misstate-duane-kline-kox
+  claim_en: Duane and Behrendt 1965 recorded EEG of two sleepers in joint activity; Kline 2014 shows exercise increases REM
+    sleep; Kox 2014 supports breathing-induced catecholamines linked to pineal DMT; Colantuoni 2001 supports total sugar abstinence.
+  claim_ru: Дуэйн и Беренд (1965) записали ЭЭГ двух спящих при совместной деятельности; Клайн (2014) показал, что упражнения
+    увеличивают фазу REM; Кокс (2014) подтверждает связь дыхательных техник с катехоламинами и ДМТ шишковидной железы; Колантуони
+    (2001) обосновывает полный отказ от сахара.
+  members:
+  - finding: research-hub:f-p1-dream-sync-nft-duane-first-eeg
+    relation: supports
+  - finding: banchenko-dream-research:f-p1-dream-sync-duane-first-simultaneous-eeg
+    relation: supports
+  - finding: banchenko-dream-research:f-p5-notes-a-m-duane1965-verdict-misreported
+    relation: undermines
+  - finding: banchenko-dream-research:f-p5-notes-a-m-duane1965-twins-alpha
+    relation: qualifies
+  - finding: research-hub:f-p2-lucid-stress-lucid-exercise-improves-sleep-rem
+    relation: supports
+  - finding: banchenko-dream-research:f-p5-notes-a-m-kline2014-verdict-rem-overstated
+    relation: undermines
+  - finding: research-hub:f-p1-dream-sync-nft-kox-sympathetic-immune
+    relation: supports
+  - finding: banchenko-dream-research:f-p5-notes-a-m-kox2014-verdict-misreported
+    relation: undermines
+  - finding: research-hub:f-p2-lucid-stress-lucid-low-sugar-diet-dopamine-opioid
+    relation: supports
+  - finding: banchenko-dream-research:f-p5-notes-a-m-colantuoni2001-verdict-overstated
+    relation: undermines
+  notes_en: The same external sources are cited by papers read in two corners, and the audit shows each source says something
+    narrower.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-grivtsova-alpha-method-evidence-weak
+  claim_en: The Grivtsova alpha-rhythm stress-correction method is demonstrated by a 25-patient study (indicators normalised
+    in one month) and is a sound basis for later platform layers.
+  claim_ru: Метод Гривцовой коррекции стресса через альфа-ритм подтверждён исследованием на 25 пациентах (показатели нормализовались
+    за месяц) и служит надёжной основой для последующих слоёв платформы.
+  members:
+  - finding: asrp-drift:f-p6-grivtsova-paper-result-indicators-normalised-one-month
+    relation: supports
+  - finding: research-hub:f-p2-lucid-stress-griv-effect-normalised-after-one-month
+    relation: supports
+  - finding: asrp-drift:f-p1-master-cards-layer1-grivtsova-alpha
+    relation: supports
+  - finding: asrp-drift:f-p6-grivtsova-paper-sample-25-uncontrolled-single-center
+    relation: undermines
+  - finding: research-hub:f-p2-lucid-stress-griv-sample-25-patients
+    relation: undermines
+  - finding: asrp-drift:f-p6-grivtsova-paper-selection-showcased-participants-by-data-clarity
+    relation: undermines
+  - finding: asrp-drift:f-p6-grivtsova-paper-result-attrition-not-all-returned
+    relation: undermines
+  - finding: research-hub:f-p2-lucid-stress-griv-bp-drop-10-units-no-data
+    relation: undermines
+  - finding: asrp-drift:f-p6-grivtsova-paper-alpha-mechanism-no-unified-theory
+    relation: qualifies
+  - finding: research-hub:f-p2-lucid-stress-griv-alpha-mechanisms-no-unified-theory
+    relation: qualifies
+  - finding: asrp-drift:f-p6-grivtsova-paper-claim-hypotheses-confirmed-larger-sample-needed
+    relation: qualifies
+  - finding: research-hub:f-p2-lucid-stress-griv-hypotheses-confirmed-more-participants-needed
+    relation: qualifies
+  notes_en: One small uncontrolled paper is the base for drift's Signal Acquisition layer and a research-hub report; its own
+    mechanism is acknowledged as not understood.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-gms-rests-on-single-shared-whitepaper
+  claim_en: GMS (tokenised consciousness states) is supported by the shared GMS/GFS whitepaper (DOI 10.33140/JIBF.03.01.03),
+    which establishes a working mechanism for storing and trading mental objects.
+  claim_ru: GMS (токенизированные состояния сознания) подкреплена общим whitepaper GMS/GFS (DOI 10.33140/JIBF.03.01.03), который
+    устанавливает рабочий механизм хранения и обмена ментальными объектами.
+  members:
+  - finding: gms:f-p2-ecosystem-gms-gfs-one-whitepaper
+    relation: supports
+  - finding: global-forecasting-system:f-p5-track4-analysis-gms-gfs-and-gms-share-one-whitepaper
+    relation: supports
+  - finding: gms:f-p3-front-guide-en-no-gms-only-publication
+    relation: supports
+  - finding: research-hub:f-p4-gms-gfs-shared-mental-object
+    relation: supports
+  - finding: research-hub:f-p4-gms-gfs-raw-data-not-state
+    relation: undermines
+  - finding: research-hub:f-p4-gms-gfs-no-objective-mapping
+    relation: undermines
+  - finding: research-hub:f-p4-gms-gfs-no-theory-of-consciousness
+    relation: undermines
+  - finding: axionetic-art:f-patents-pub-2025-no-peer-review
+    relation: qualifies
+  notes_en: Single shared foundation of GMS and GFS; sibling findings record that the whitepaper itself admits the missing
+    basis.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-gfs-paper2-doi-and-attribution
+  claim_en: DOI 10.33425/2690-8077.1119 identifies the GFS Forecasting paper (Japan Journal of Research, 2024) and no other
+    ASRP paper; ASRP has a documented history of misattributed DOIs.
+  claim_ru: DOI 10.33425/2690-8077.1119 принадлежит статье по прогнозированию GFS (Japan Journal of Research, 2024) и никакой
+    другой статье ASRP; у ASRP есть задокументированная история неверно приписанных DOI.
+  members:
+  - finding: global-forecasting-system:f-p1-hub-guide-tracks-paper2-doi-and-dates
+    relation: same
+  - finding: global-forecasting-system:f-p6-track4-raw-design-d-doi-jjr-forecasting-resolves-crossref
+    relation: same
+  - finding: inspira-x:f-p1-clinical-doi-anti-collision-gfs
+    relation: same
+  - finding: banchenko-dream-research:f-p4-analysis-intake-gfs-paper-referenced-only
+    relation: supports
+  - finding: hyperbolic-platform:f-readme-spec-doi-misattribution-history
+    relation: supports
+  notes_en: 'Citation-mismatch risk: one DOI confused between papers across studies.'
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
