@@ -9,6 +9,80 @@ thesis:
     цитируются самими авторами, литература, на которую они ссылаются, в основном смежная, а не прямая проверка, а показанные
     данные не поднимают ни одно утверждение выше E1.
   source_locator: README.md:144
+  context:
+    for:
+    - title: 'Induction of lucid dreams: a systematic review of evidence'
+      doi: 10.1016/j.concog.2012.07.003
+      year: 2012
+      relation: supports
+      note_en: 'Systematic review of 35 studies: methodological quality was relatively low and no induction technique was verified
+        to induce lucid dreams reliably.'
+      note_ru: 'Систематический обзор 35 исследований: методологическое качество относительно низкое, надёжность ни одной методики
+        вызывания осознанных снов не подтверждена.'
+    - title: 'Interbrain synchrony: on wavy ground'
+      doi: 10.1016/j.tins.2022.02.002
+      year: 2022
+      relation: supports
+      note_en: Argues that research on interbrain synchrony lacks a definition and guiding theory and permits undue flexibility
+        in testing, which weakens papers that build on it.
+      note_ru: Утверждает, что в исследованиях межмозговой синхронизации нет определения и направляющей теории, а гибкость проверки
+        чрезмерна, что ослабляет работы, опирающиеся на неё.
+    - title: 'Failing the future: three unsuccessful attempts to replicate Bem''s retroactive facilitation of recall effect'
+      doi: 10.1371/journal.pone.0033423
+      year: 2012
+      relation: supports
+      note_en: Three preregistered replications of a precognition experiment failed (combined n = 150), in line with the thesis
+        that psi-based premises of the reports are not established.
+      note_ru: 'Три предрегистрированные репликации эксперимента на предвидение не удались (суммарно n = 150), что согласуется
+        с тезисом: опора отчётов на psi не доказана.'
+    - title: Estimating the reproducibility of psychological science
+      doi: 10.1126/science.aac4716
+      year: 2015
+      relation: meta-analysis
+      note_en: Replications of 100 studies gave effects about half the original size and 36% significant results; shows why
+        small uncontrolled self-report studies need caution.
+      note_ru: Репликации 100 исследований дали эффекты примерно вдвое меньше исходных и 36% значимых результатов; показывает,
+        почему к малым неконтролируемым исследованиям на самоотчётах нужна осторожность.
+    against:
+    - title: 'The experimental evidence for parapsychological phenomena: A review'
+      doi: 10.1037/amp0000236
+      year: 2018
+      relation: critiques
+      note_en: Reviews psi meta-analyses and concludes the evidence is comparable to established phenomena; it is the work the
+        forecasting report relies on, but it is by an author in the field and does not test the hub's claims.
+      note_ru: Обзор метаанализов по psi с выводом, что свидетельства сопоставимы с установленными явлениями; на него опирается
+        отчёт о прогнозировании, но автор работает в этой области, и обзор не проверяет утверждения хаба.
+    - title: 'Feeling the future: A meta-analysis of 90 experiments on the anomalous anticipation of random future events'
+      doi: 10.12688/f1000research.7177.1
+      year: 2015
+      relation: meta-analysis
+      note_en: Reports a small but statistically significant pooled effect for anticipation; by the author of the original experiments
+        and not about dreams or markets.
+      note_ru: Сообщает малый, но статистически значимый суммарный эффект предвидения; написан автором исходных экспериментов
+        и не касается снов или рынков.
+    - title: Inter-brain synchronization during social interaction
+      doi: 10.1371/journal.pone.0012166
+      year: 2010
+      relation: critiques
+      note_en: Hyperscanning EEG study showing oscillatory synchronisation between two brains in a face-to-face imitation task;
+        supports that inter-brain synchrony exists, but not for dreams or remote participants.
+      note_ru: Гиперсканинговое ЭЭГ-исследование межмозговой синхронизации колебаний при имитации лицом к лицу; поддерживает
+        существование межмозговой синхронизации, но не для снов и удалённых участников.
+    summary_en: 'Independent literature supports the first part of the thesis: reviews find the methodological quality of lucid-dream
+      induction studies low and no technique verified, critics find interbrain-synchrony research too flexible, and preregistered
+      replications of a related precognition experiment failed. Works that speak against the thesis are reviews and meta-analyses
+      of psi anticipation and hyperscanning studies; they are by authors in their own fields and none tests dream synchronisation,
+      the Banchenko algorithm, dream forecasting of markets or consciousness-state exchange. No independent study of the programme''s
+      own claims was found, and this search is partial because OpenAlex reached its daily limit and Europe PMC was used.'
+    summary_ru: 'Независимая литература поддерживает первую часть тезиса: обзоры находят низкое методологическое качество исследований
+      вызывания осознанных снов и отсутствие проверенной методики, критики считают исследования межмозговой синхронизации слишком
+      гибкими, а предрегистрированные репликации родственного эксперимента на предвидение не удались. Работы против тезиса -
+      обзоры и метаанализы по предвидению psi и гиперсканинговые исследования; их авторы работают в своих областях, и ни одна
+      не проверяет синхронизацию снов, алгоритм Банченко, прогнозирование рынков по снам или обмен состояниями сознания. Независимых
+      исследований собственных утверждений программы не найдено; поиск частичный, так как у OpenAlex закончился дневной лимит
+      и использовался Europe PMC.'
+    checked_by: agent:sonnet:run-research-hub-0802
+    checked_at: '2026-12-07'
 premises:
 - id: pr-programme-claims
   claim_en: 'The hub''s reports state the Banchenko programme''s own claims: dream synchronisation changes dream content,
