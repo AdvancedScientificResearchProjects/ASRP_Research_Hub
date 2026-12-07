@@ -35,16 +35,54 @@
     "supports": [
      "axionetic-art",
      "hyperbolic-agricultural",
+     "hyperbolic-emitter-programs",
      "inspira-x"
     ],
     "qualifies": [
      "hyperbolic-platform",
      "inspira-x"
+    ],
+    "undermines": [
+     "hyperbolic-blood-plasma"
     ]
    },
    "best": "E1",
    "bad": [
     "inspira-x:f-p2-product-patents-not-granted"
+   ]
+  },
+  {
+   "id": "c-asrp-self-published-work-is-not-independent-validation",
+   "en": "ASRP's own papers, reviews and reports (own DOI prefix, shared authors, self-citation) do not count as independent validation of its methods or devices.",
+   "ru": "Собственные статьи, обзоры и отчёты ASRP (собственный префикс DOI, общие авторы, самоцитирование) не являются независимой валидацией её методов и устройств.",
+   "corners": [
+    "asrp-drift",
+    "axionetic-art",
+    "banchenko-dream-research",
+    "gms",
+    "hyperbolic-daat-crystal",
+    "inspira-x",
+    "research-hub",
+    "uap-reverse-engineering"
+   ],
+   "rel": {
+    "same": [
+     "axionetic-art",
+     "banchenko-dream-research",
+     "gms",
+     "hyperbolic-daat-crystal",
+     "inspira-x",
+     "uap-reverse-engineering"
+    ],
+    "supports": [
+     "asrp-drift",
+     "hyperbolic-daat-crystal",
+     "research-hub"
+    ]
+   },
+   "best": "E1",
+   "bad": [
+    "gms:f-p1-whitepaper-card-authors-asrp-founders"
    ]
   },
   {
@@ -121,36 +159,8 @@
    "best": "E1",
    "bad": [
     "global-forecasting-system:f-p1-hub-guide-tracks-patent-held-by-asrp-llp-claim-refuted",
-    "gms:f-p1-whitepaper-gfs-kazpatent-application-number"
-   ]
-  },
-  {
-   "id": "c-asrp-publications-self-published-not-independent",
-   "en": "The programme's key papers and reviews are ASRP-authored or self-published in ASRP's own or pay-to-publish venues with shared authors and self-citation, so none counts as independent evidence.",
-   "ru": "Ключевые статьи и обзоры программы написаны авторами ASRP или опубликованы самими ASRP либо в платных журналах, с общими авторами и самоцитированием, поэтому ни одна не считается независимым доказательством.",
-   "corners": [
-    "asrp-drift",
-    "axionetic-art",
-    "banchenko-dream-research",
-    "gms",
-    "inspira-x",
-    "research-hub",
-    "uap-reverse-engineering"
-   ],
-   "rel": {
-    "same": [
-     "asrp-drift",
-     "axionetic-art",
-     "banchenko-dream-research",
-     "gms",
-     "inspira-x",
-     "research-hub",
-     "uap-reverse-engineering"
-    ]
-   },
-   "best": "E1",
-   "bad": [
-    "gms:f-p1-whitepaper-card-authors-asrp-founders"
+    "gms:f-p1-whitepaper-gfs-kazpatent-application-number",
+    "hyperbolic-platform:f-guide-rest-applicants-not-named"
    ]
   },
   {
@@ -204,6 +214,40 @@
      "hyperbolic-emitter-programs",
      "hyperbolic-platform",
      "qtdsa"
+    ]
+   },
+   "best": "E1",
+   "bad": []
+  },
+  {
+   "id": "c-uncontrolled-pilots-cannot-attribute-effect",
+   "en": "Before/after pilots without control group, randomisation or blinding (dream-sync, 77-person breathing pilot, 25-patient alpha study, ECP session) cannot attribute the observed change to the intervention.",
+   "ru": "Пилоты «до/после» без контрольной группы, рандомизации и ослепления (синхронизация снов, пилот дыхания на 77 человек, исследование альфа на 25 пациентах, сессия ECP) не позволяют приписать наблюдаемое изменение вмешательству.",
+   "corners": [
+    "asrp-drift",
+    "banchenko-dream-research",
+    "hyperbolic-agricultural",
+    "hyperbolic-daat-crystal",
+    "inspira-x",
+    "research-hub",
+    "uap-reverse-engineering"
+   ],
+   "rel": {
+    "same": [
+     "asrp-drift",
+     "banchenko-dream-research",
+     "hyperbolic-agricultural",
+     "hyperbolic-daat-crystal",
+     "inspira-x"
+    ],
+    "supports": [
+     "hyperbolic-agricultural",
+     "inspira-x",
+     "research-hub",
+     "uap-reverse-engineering"
+    ],
+    "qualifies": [
+     "research-hub"
     ]
    },
    "best": "E1",
@@ -291,66 +335,6 @@
    "bad": []
   },
   {
-   "id": "c-patent-kz-2025-1095-is-application-not-validation",
-   "en": "Patent application KZ 2025/1095.1 (the family patent for the emitters) is only a filed application, not a granted patent, and neither protects the technology nor validates the field effect.",
-   "ru": "Заявка KZ 2025/1095.1 (семейная заявка на эмиттеры) - лишь поданная заявка, а не выданный патент; она не защищает технологию и не подтверждает эффект поля.",
-   "corners": [
-    "hyperbolic-agricultural",
-    "hyperbolic-blood-plasma",
-    "hyperbolic-daat-crystal",
-    "hyperbolic-emitter-programs",
-    "hyperbolic-platform",
-    "hyperbolic-saccharomyces"
-   ],
-   "rel": {
-    "same": [
-     "hyperbolic-agricultural",
-     "hyperbolic-blood-plasma",
-     "hyperbolic-daat-crystal",
-     "hyperbolic-emitter-programs",
-     "hyperbolic-platform",
-     "hyperbolic-saccharomyces"
-    ],
-    "supports": [
-     "hyperbolic-agricultural",
-     "hyperbolic-emitter-programs"
-    ],
-    "undermines": [
-     "hyperbolic-blood-plasma"
-    ]
-   },
-   "best": "E1",
-   "bad": []
-  },
-  {
-   "id": "c-small-uncontrolled-pilots-cannot-show-causation",
-   "en": "Small before/after or single-group pilots without a control group or randomisation cannot show that the intervention caused the change; the studies concede this themselves.",
-   "ru": "Небольшие пилоты до/после или с одной группой, без контроля и рандомизации, не могут показать, что вмешательство вызвало изменение; сами исследования это признают.",
-   "corners": [
-    "asrp-drift",
-    "banchenko-dream-research",
-    "hyperbolic-agricultural",
-    "hyperbolic-daat-crystal",
-    "inspira-x",
-    "research-hub"
-   ],
-   "rel": {
-    "same": [
-     "asrp-drift",
-     "banchenko-dream-research",
-     "hyperbolic-agricultural",
-     "hyperbolic-daat-crystal",
-     "inspira-x"
-    ],
-    "supports": [
-     "hyperbolic-agricultural",
-     "research-hub"
-    ]
-   },
-   "best": "E1",
-   "bad": []
-  },
-  {
    "id": "c-all-asrp-results-preliminary-not-confirmatory",
    "en": "All ASRP hyperbolic-field results (plasma, yeast, plants, human) are preliminary or exploratory (tier C); none is confirmatory.",
    "ru": "Все результаты ASRP по гиперболическому полю (плазма, дрожжи, растения, человек) предварительные или поисковые (уровень C); подтверждающих нет.",
@@ -420,33 +404,6 @@
      "global-forecasting-system",
      "hyperbolic-daat-crystal",
      "hyperbolic-saccharomyces",
-     "inspira-x"
-    ]
-   },
-   "best": "E1",
-   "bad": []
-  },
-  {
-   "id": "c-asrp-texts-overstate-or-misreport-cited-sources",
-   "en": "ASRP texts and ASRP-internal specifications overstate or misreport the sources they cite; every full reference audit finds a share of overstated or misreported citations.",
-   "ru": "Тексты и внутренние спецификации ASRP преувеличивают или искажают источники, на которые ссылаются; каждый полный аудит ссылок находит долю преувеличенных или искажённых цитирований.",
-   "corners": [
-    "banchenko-dream-research",
-    "global-forecasting-system",
-    "hyperbolic-daat-crystal",
-    "hyperbolic-saccharomyces",
-    "inspira-x"
-   ],
-   "rel": {
-    "supports": [
-     "banchenko-dream-research",
-     "global-forecasting-system",
-     "hyperbolic-daat-crystal",
-     "hyperbolic-saccharomyces",
-     "inspira-x"
-    ],
-    "replicates": [
-     "hyperbolic-daat-crystal",
      "inspira-x"
     ],
     "qualifies": [
@@ -529,6 +486,7 @@
      "hyperbolic-platform"
     ],
     "supports": [
+     "hyperbolic-platform",
      "hyperbolic-saccharomyces"
     ],
     "undermines": [
@@ -537,11 +495,17 @@
      "hyperbolic-daat-crystal",
      "hyperbolic-platform",
      "hyperbolic-saccharomyces"
+    ],
+    "qualifies": [
+     "hyperbolic-platform",
+     "hyperbolic-saccharomyces"
     ]
    },
    "best": "E2",
    "bad": [
-    "hyperbolic-platform:f-core-thesis-convergence-hard-to-explain-by-artefacts"
+    "hyperbolic-platform:f-core-thesis-convergence-hard-to-explain-by-artefacts",
+    "hyperbolic-platform:f-core-thesis-convergence-is-claim-not-meta-analysis",
+    "hyperbolic-saccharomyces:f-p4-archive-fieldlit-ch19-not-different-from-control"
    ]
   },
   {
@@ -568,68 +532,6 @@
    },
    "best": "E1",
    "bad": []
-  },
-  {
-   "id": "c-one-hfield-mechanism-across-unrelated-substrates",
-   "en": "One H-field mechanism acts across seeds, blood plasma, yeast and human autonomic state, and this convergence is hard to explain by substrate artefacts.",
-   "ru": "Один механизм H-поля действует на семена, плазму крови, дрожжи и автономное состояние человека, и это схождение трудно объяснить артефактами субстратов.",
-   "corners": [
-    "hyperbolic-agricultural",
-    "hyperbolic-blood-plasma",
-    "hyperbolic-daat-crystal",
-    "hyperbolic-platform",
-    "hyperbolic-saccharomyces"
-   ],
-   "rel": {
-    "supports": [
-     "hyperbolic-platform"
-    ],
-    "undermines": [
-     "hyperbolic-agricultural",
-     "hyperbolic-blood-plasma",
-     "hyperbolic-daat-crystal",
-     "hyperbolic-platform",
-     "hyperbolic-saccharomyces"
-    ],
-    "qualifies": [
-     "hyperbolic-saccharomyces"
-    ]
-   },
-   "best": "E1",
-   "bad": [
-    "hyperbolic-platform:f-core-thesis-convergence-hard-to-explain-by-artefacts"
-   ]
-  },
-  {
-   "id": "c-one-hfield-mechanism-acts-across-substrates",
-   "en": "One hyperbolic-field mechanism shifts process kinetics across seeds, blood plasma, yeast and human autonomic state, and this convergence is hard to explain by substrate-specific artefacts.",
-   "ru": "Один механизм гиперболического поля сдвигает кинетику процессов в семенах, плазме крови, дрожжах и вегетативном состоянии человека, и эту сходимость трудно объяснить артефактами конкретных субстратов.",
-   "corners": [
-    "hyperbolic-agricultural",
-    "hyperbolic-blood-plasma",
-    "hyperbolic-daat-crystal",
-    "hyperbolic-platform",
-    "hyperbolic-saccharomyces"
-   ],
-   "rel": {
-    "same": [
-     "hyperbolic-platform"
-    ],
-    "qualifies": [
-     "hyperbolic-platform"
-    ],
-    "undermines": [
-     "hyperbolic-agricultural",
-     "hyperbolic-blood-plasma",
-     "hyperbolic-daat-crystal",
-     "hyperbolic-saccharomyces"
-    ]
-   },
-   "best": "E1",
-   "bad": [
-    "hyperbolic-platform:f-core-thesis-convergence-hard-to-explain-by-artefacts",
-    "hyperbolic-platform:f-core-thesis-convergence-is-claim-not-meta-analysis"
-   ]
   },
   {
    "id": "c-patent-exam-stage-substantive-examination",
@@ -692,34 +594,6 @@
    ]
   },
   {
-   "id": "c-uncontrolled-pilots-cannot-attribute-effect",
-   "en": "Before/after pilots without control group, randomisation or blinding (dream-sync, 77-person breathing pilot, 25-patient alpha study, ECP session) cannot attribute the observed change to the intervention.",
-   "ru": "Пилоты «до/после» без контрольной группы, рандомизации и ослепления (синхронизация снов, пилот дыхания на 77 человек, исследование альфа на 25 пациентах, сессия ECP) не позволяют приписать наблюдаемое изменение вмешательству.",
-   "corners": [
-    "asrp-drift",
-    "banchenko-dream-research",
-    "inspira-x",
-    "research-hub",
-    "uap-reverse-engineering"
-   ],
-   "rel": {
-    "same": [
-     "asrp-drift",
-     "banchenko-dream-research",
-     "inspira-x"
-    ],
-    "supports": [
-     "inspira-x",
-     "uap-reverse-engineering"
-    ],
-    "qualifies": [
-     "research-hub"
-    ]
-   },
-   "best": "E1",
-   "bad": []
-  },
-  {
    "id": "c-anomalous-anticipation-psi-effects-contested",
    "en": "Anomalous anticipation and dream-ESP effects are real and cumulatively supported; the evidence from preregistered replications points the other way.",
    "ru": "Эффекты аномального предвосхищения и ESP во сне реальны и кумулятивно подтверждены; данные предрегистрированных репликаций говорят обратное.",
@@ -769,59 +643,6 @@
    "best": "E1",
    "bad": [
     "banchenko-dream-research:f-p1-dream-sync-abstract-ld-stable-vs-data"
-   ]
-  },
-  {
-   "id": "c-asrp-self-published-work-is-not-independent-validation",
-   "en": "ASRP's own papers, reviews and reports (own DOI prefix, shared authors, self-citation) do not count as independent validation of its methods or devices.",
-   "ru": "Собственные статьи, обзоры и отчёты ASRP (собственный префикс DOI, общие авторы, самоцитирование) не являются независимой валидацией её методов и устройств.",
-   "corners": [
-    "asrp-drift",
-    "hyperbolic-daat-crystal",
-    "inspira-x",
-    "research-hub"
-   ],
-   "rel": {
-    "same": [
-     "hyperbolic-daat-crystal",
-     "inspira-x"
-    ],
-    "supports": [
-     "asrp-drift",
-     "hyperbolic-daat-crystal",
-     "research-hub"
-    ]
-   },
-   "best": "E1",
-   "bad": []
-  },
-  {
-   "id": "c-ch17-raises-yeast-cell-count-83-percent",
-   "en": "In yeast cycles 2-3, CH17 exposure gave about 83% more cells per field than control (CH21 about 21% fewer); the same one batch is quoted in four corners as preliminary support.",
-   "ru": "В циклах 2-3 дрожжей CH17 дал примерно на 83% больше клеток на поле, чем контроль (CH21 примерно на 21% меньше); эта одна партия цитируется в четырёх корнерах как предварительная опора.",
-   "corners": [
-    "hyperbolic-agricultural",
-    "hyperbolic-daat-crystal",
-    "hyperbolic-platform",
-    "hyperbolic-saccharomyces"
-   ],
-   "rel": {
-    "same": [
-     "hyperbolic-agricultural",
-     "hyperbolic-daat-crystal",
-     "hyperbolic-platform",
-     "hyperbolic-saccharomyces"
-    ],
-    "undermines": [
-     "hyperbolic-saccharomyces"
-    ],
-    "qualifies": [
-     "hyperbolic-saccharomyces"
-    ]
-   },
-   "best": "E2",
-   "bad": [
-    "hyperbolic-saccharomyces:f-p4-archive-fieldlit-ch17-no-a-priori-prediction"
    ]
   },
   {
@@ -954,31 +775,6 @@
    "bad": []
   },
   {
-   "id": "c-pseudoreplication-inflates-hyperbolic-signals",
-   "en": "The positive signals in the hyperbolic-field studies rest on non-independent units (frames, microscope fields, photographs) treated as independent, so p-values are inflated; the true independent unit (plant, dish, donor) gives far lower power.",
-   "ru": "Положительные сигналы в исследованиях гиперболического поля опираются на зависимые единицы (кадры, поля зрения, фотографии), принятые за независимые, поэтому p-значения завышены; настоящая независимая единица (растение, чашка, донор) даёт намного меньшую мощность.",
-   "corners": [
-    "hyperbolic-agricultural",
-    "hyperbolic-blood-plasma",
-    "hyperbolic-daat-crystal",
-    "hyperbolic-saccharomyces"
-   ],
-   "rel": {
-    "same": [
-     "hyperbolic-agricultural",
-     "hyperbolic-daat-crystal",
-     "hyperbolic-saccharomyces"
-    ],
-    "supports": [
-     "hyperbolic-agricultural",
-     "hyperbolic-blood-plasma",
-     "hyperbolic-saccharomyces"
-    ]
-   },
-   "best": "E1",
-   "bad": []
-  },
-  {
    "id": "c-pseudoreplication-inflates-pilot-statistics",
    "en": "Frames, fields or triplets from the same sample or donor are pseudoreplicates, so per-frame statistics in the ASRP pilots overstate evidence; the independent unit is the plant, cycle or donor.",
    "ru": "Кадры, поля или триплеты одного образца или донора - псевдореплики, поэтому статистика по кадрам в пилотах ASRP завышает доказательность; независимая единица - растение, цикл или донор.",
@@ -996,64 +792,11 @@
     "supports": [
      "hyperbolic-agricultural",
      "hyperbolic-blood-plasma",
-     "hyperbolic-daat-crystal"
-    ]
-   },
-   "best": "E1",
-   "bad": []
-  },
-  {
-   "id": "c-uncontrolled-pilots-cannot-separate-effect",
-   "en": "The pilots behind ASRP product and programme claims (dream synchronisation, Inspira-X breathing article, Grivtsova alpha method) are uncontrolled before/after designs that cannot separate the intervention from practice, expectation or natural change.",
-   "ru": "Пилоты, на которых держатся заявления ASRP (синхронизация снов, статья об Inspira-X, метод Гривцовой), — это неконтролируемые схемы «до/после», которые не позволяют отделить эффект вмешательства от тренировки, ожиданий и естественных изменений.",
-   "corners": [
-    "asrp-drift",
-    "banchenko-dream-research",
-    "inspira-x",
-    "research-hub"
-   ],
-   "rel": {
-    "same": [
-     "asrp-drift",
-     "banchenko-dream-research",
-     "inspira-x"
-    ],
-    "supports": [
-     "inspira-x",
-     "research-hub"
-    ]
-   },
-   "best": "E1",
-   "bad": []
-  },
-  {
-   "id": "c-yeast-ch17-density-plus-83-percent",
-   "en": "Under emitter channel CH17 yeast cell density rose about 83 percent (and fell 21 percent under CH21) versus control; this is a reproducible directional field effect.",
-   "ru": "Под воздействием канала эмиттера CH17 плотность клеток дрожжей выросла примерно на 83 процента (а под CH21 снизилась на 21 процент) относительно контроля; это воспроизводимый направленный эффект поля.",
-   "corners": [
-    "hyperbolic-agricultural",
-    "hyperbolic-daat-crystal",
-    "hyperbolic-platform",
-    "hyperbolic-saccharomyces"
-   ],
-   "rel": {
-    "same": [
-     "hyperbolic-agricultural",
      "hyperbolic-daat-crystal",
-     "hyperbolic-platform",
      "hyperbolic-saccharomyces"
-    ],
-    "supports": [
-     "hyperbolic-saccharomyces"
-    ],
-    "qualifies": [
-     "hyperbolic-saccharomyces"
-    ],
-    "undermines": [
-     "hyperbolic-daat-crystal"
     ]
    },
-   "best": "E2",
+   "best": "E1",
    "bad": []
   },
   {
@@ -1077,14 +820,17 @@
      "hyperbolic-saccharomyces"
     ],
     "undermines": [
-     "hyperbolic-daat-crystal"
+     "hyperbolic-daat-crystal",
+     "hyperbolic-saccharomyces"
     ],
     "qualifies": [
      "hyperbolic-saccharomyces"
     ]
    },
    "best": "E2",
-   "bad": []
+   "bad": [
+    "hyperbolic-saccharomyces:f-p4-archive-fieldlit-ch17-no-a-priori-prediction"
+   ]
   },
   {
    "id": "c-ai-agent-reviews-are-not-independent-review",
@@ -1106,7 +852,9 @@
     ]
    },
    "best": "E1",
-   "bad": []
+   "bad": [
+    "hyperbolic-emitter-programs:f-part-5-docs-reference-ux-critics-are-agents"
+   ]
   },
   {
    "id": "c-alpha-mechanism-no-unified-theory",
@@ -1146,7 +894,9 @@
     ]
    },
    "best": "E1",
-   "bad": []
+   "bad": [
+    "research-hub:f-p1-dream-sync-nft-citation-number-mismatch"
+   ]
   },
   {
    "id": "c-asrp-names-reused-for-different-things",
@@ -1168,7 +918,10 @@
     ]
    },
    "best": "E1",
-   "bad": []
+   "bad": [
+    "gms:f-p2-ecosystem-banchenko-market-collision",
+    "global-forecasting-system:f-p5-track4-analysis-nr-foresight-forecasting-noaa-three-names"
+   ]
   },
   {
    "id": "c-bci-review-vendor-specs-not-measured",
@@ -1310,7 +1063,9 @@
    },
    "best": "E1",
    "bad": [
-    "hyperbolic-saccharomyces:f-p3-design-prereg-prereg-ch19-prediction"
+    "hyperbolic-saccharomyces:f-p3-design-prereg-prereg-ch19-prediction",
+    "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-ordering-ch19-ch21-control",
+    "hyperbolic-saccharomyces:f-p4-archive-fieldlit-ch19-not-different-from-control"
    ]
   },
   {
@@ -1407,7 +1162,9 @@
     ]
    },
    "best": "E1",
-   "bad": []
+   "bad": [
+    "banchenko-dream-research:f-p3-readme-guide-t3-model-no-operation"
+   ]
   },
   {
    "id": "c-dreams-forecast-events-unproven",
@@ -1772,7 +1529,9 @@
     ]
    },
    "best": "E1",
-   "bad": []
+   "bad": [
+    "hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-ordering-ch19-ch21-control"
+   ]
   },
   {
    "id": "c-smartphone-photo-capture-not-standardised",
@@ -1819,7 +1578,9 @@
     ]
    },
    "best": "E1",
-   "bad": []
+   "bad": [
+    "axionetic-art:f-science-hasson-shared-input-core-alternative"
+   ]
   },
   {
    "id": "c-whitepaper-implementation-claims-vs-no-code",
@@ -1882,31 +1643,6 @@
    },
    "best": "E1",
    "bad": []
-  },
-  {
-   "id": "c-asrp-bci-review-vendor-specs-self-published",
-   "en": "The ASRP BCI technical review is a self-published compilation of vendor-stated device specifications without a DOI; its figures are not measurements, and it gives no evidence for BCI integration in ASRP.drift.",
-   "ru": "Технический обзор ASRP по BCI — самиздатная компиляция заявленных производителями характеристик устройств, без DOI; его цифры не являются измерениями, и он не даёт доказательств BCI-интеграции в ASRP.drift.",
-   "corners": [
-    "asrp-drift",
-    "research-hub"
-   ],
-   "rel": {
-    "supports": [
-     "asrp-drift",
-     "research-hub"
-    ],
-    "same": [
-     "asrp-drift"
-    ],
-    "qualifies": [
-     "asrp-drift"
-    ]
-   },
-   "best": "E1",
-   "bad": [
-    "asrp-drift:f-p1-master-cards-drift-bci-integration-no-evidence-in-corpus"
-   ]
   },
   {
    "id": "c-banchenko-papers-misstate-duane-kline-kox",
@@ -2058,51 +1794,31 @@
    "bad": []
   },
   {
-   "id": "c-dream-sync-does-not-raise-lucid-dreams",
-   "en": "Synchronisation did not raise lucid dreams: their number fell from 62 to 48 (the paper says minus 33 percent, the counts give minus 22.6 percent) while the abstract says frequency stayed stable.",
-   "ru": "Синхронизация не повысила число осознанных снов: оно упало с 62 до 48 (статья пишет минус 33 процента, по счёту - минус 22,6 процента), тогда как в аннотации сказано, что частота осталась стабильной.",
+   "id": "c-dream-sync-lucid-not-raised",
+   "en": "In the dream-synchronisation pilot, synchronisation did not raise lucid dreaming: the lucid count fell from 62 to 48 (the paper says minus 33 percent, the counts give minus 22.6 percent) and lucid dreams among group-featuring dreams fell from 20 of 21 to 10 of 55, although the abstract says lucid frequency stayed stable.",
+   "ru": "В пилоте по синхронизации снов синхронизация не повысила осознанность: число осознанных снов упало с 62 до 48, а среди снов о группе — с 20 из 21 до 10 из 55 (по статье минус 33 процента, по подсчётам минус 22,6 процента); в аннотации частота названа стабильной.",
    "corners": [
     "banchenko-dream-research",
     "research-hub"
    ],
    "rel": {
     "same": [
+     "banchenko-dream-research",
+     "research-hub"
+    ],
+    "supports": [
      "banchenko-dream-research",
      "research-hub"
     ],
     "qualifies": [
      "banchenko-dream-research"
-    ],
-    "supports": [
-     "banchenko-dream-research",
-     "research-hub"
     ]
    },
    "best": "E1",
    "bad": [
+    "banchenko-dream-research:f-p3-readme-guide-t2-content-vs-lucid-summary",
     "banchenko-dream-research:f-p1-dream-sync-abstract-ld-stable-vs-data"
    ]
-  },
-  {
-   "id": "c-dream-sync-lucid-not-raised",
-   "en": "In the dream-synchronisation pilot, synchronisation did not raise lucid dreaming: the lucid count fell from 62 to 48 and lucid dreams among group-featuring dreams fell from 20 of 21 to 10 of 55.",
-   "ru": "В пилоте по синхронизации снов синхронизация не повысила осознанность: число осознанных снов упало с 62 до 48, а среди снов о группе — с 20 из 21 до 10 из 55.",
-   "corners": [
-    "banchenko-dream-research",
-    "research-hub"
-   ],
-   "rel": {
-    "same": [
-     "banchenko-dream-research",
-     "research-hub"
-    ],
-    "supports": [
-     "banchenko-dream-research",
-     "research-hub"
-    ]
-   },
-   "best": "E1",
-   "bad": []
   },
   {
    "id": "c-dream-sync-pilot-confounded-no-control",
@@ -2213,7 +1929,8 @@
    },
    "best": "E1",
    "bad": [
-    "asrp-drift:f-p1-master-cards-layer1-grivtsova-alpha"
+    "asrp-drift:f-p1-master-cards-layer1-grivtsova-alpha",
+    "research-hub:f-p2-lucid-stress-griv-sample-25-patients"
    ]
   },
   {
@@ -2229,28 +1946,11 @@
      "asrp-drift",
      "research-hub"
     ],
-    "undermines": [
-     "research-hub"
-    ]
-   },
-   "best": "E1",
-   "bad": []
-  },
-  {
-   "id": "c-grivtsova-alpha-method-weak-evidence",
-   "en": "The Grivtsova alpha-rhythm correction paper rests on about 25 patients in one centre without a control group, a showcased subgroup chosen for clear data and attrition; its normalisation and blood-pressure claims are given without tables.",
-   "ru": "Работа Гривцовой по коррекции альфа-ритма опирается примерно на 25 пациентов одного центра без контрольной группы, на показанную подгруппу, отобранную по чёткости данных, и на отсев; выводы о нормализации и давлении даны без таблиц.",
-   "corners": [
-    "asrp-drift",
-    "research-hub"
-   ],
-   "rel": {
-    "same": [
-     "asrp-drift",
-     "research-hub"
-    ],
     "supports": [
      "asrp-drift"
+    ],
+    "undermines": [
+     "research-hub"
     ],
     "qualifies": [
      "asrp-drift",
@@ -2258,7 +1958,9 @@
     ]
    },
    "best": "E1",
-   "bad": []
+   "bad": [
+    "research-hub:f-p2-lucid-stress-griv-sample-25-patients"
+   ]
   },
   {
    "id": "c-hyperbolic-field-theory-supports-biological-effect",
@@ -2393,6 +2095,7 @@
    "best": "E1",
    "bad": [
     "hyperbolic-agricultural:f-pattern-embedding-dinov2-classifier-balanced-accuracy",
+    "hyperbolic-agricultural:f-channel17-series-article-own-limitations",
     "hyperbolic-agricultural:f-pattern-embedding-llm-panel-chance-classification"
    ]
   },
@@ -2462,7 +2165,9 @@
     ]
    },
    "best": "E1",
-   "bad": []
+   "bad": [
+    "research-hub:f-p2-lucid-stress-lucid-red-light-melatonin-pineal"
+   ]
   },
   {
    "id": "c-stress-correction-prerequisite-for-lucid-dreaming",
@@ -2479,25 +2184,8 @@
     ]
    },
    "best": "E0",
-   "bad": []
-  },
-  {
-   "id": "c-sync-did-not-raise-lucid-dreams",
-   "en": "In the same pilot, synchronisation did not raise lucid dreaming: lucid dreams fell from 62 to 48 and the lucid share of group-featuring dreams fell from 20 of 21 to 10 of 55, although the abstract says lucid frequency \"remained stable\".",
-   "ru": "В том же пилоте синхронизация не повысила число осознанных снов: они упали с 62 до 48, а доля осознанных среди снов о группе — с 20 из 21 до 10 из 55, хотя в аннотации сказано, что частота осознанных снов «осталась стабильной».",
-   "corners": [
-    "banchenko-dream-research",
-    "research-hub"
-   ],
-   "rel": {
-    "same": [
-     "banchenko-dream-research",
-     "research-hub"
-    ]
-   },
-   "best": "E1",
    "bad": [
-    "banchenko-dream-research:f-p1-dream-sync-abstract-ld-stable-vs-data"
+    "asrp-drift:f-p6-grivtsova-paper-claim-stress-correction-prerequisite"
    ]
   },
   {
@@ -2530,7 +2218,7 @@
   [
    "asrp-drift",
    "banchenko-dream-research",
-   14
+   12
   ],
   [
    "asrp-drift",
@@ -2575,7 +2263,7 @@
   [
    "asrp-drift",
    "inspira-x",
-   11
+   8
   ],
   [
    "asrp-drift",
@@ -2585,7 +2273,7 @@
   [
    "asrp-drift",
    "research-hub",
-   15
+   10
   ],
   [
    "asrp-drift",
@@ -2620,7 +2308,7 @@
   [
    "axionetic-art",
    "hyperbolic-daat-crystal",
-   3
+   4
   ],
   [
    "axionetic-art",
@@ -2660,7 +2348,7 @@
   [
    "banchenko-dream-research",
    "global-forecasting-system",
-   15
+   14
   ],
   [
    "banchenko-dream-research",
@@ -2695,12 +2383,12 @@
   [
    "banchenko-dream-research",
    "hyperbolic-saccharomyces",
-   3
+   2
   ],
   [
    "banchenko-dream-research",
    "inspira-x",
-   14
+   11
   ],
   [
    "banchenko-dream-research",
@@ -2710,7 +2398,7 @@
   [
    "banchenko-dream-research",
    "research-hub",
-   23
+   19
   ],
   [
    "banchenko-dream-research",
@@ -2735,7 +2423,7 @@
   [
    "global-forecasting-system",
    "hyperbolic-daat-crystal",
-   4
+   3
   ],
   [
    "global-forecasting-system",
@@ -2745,12 +2433,12 @@
   [
    "global-forecasting-system",
    "hyperbolic-saccharomyces",
-   2
+   1
   ],
   [
    "global-forecasting-system",
    "inspira-x",
-   8
+   7
   ],
   [
    "global-forecasting-system",
@@ -2775,7 +2463,7 @@
   [
    "gms",
    "hyperbolic-daat-crystal",
-   2
+   3
   ],
   [
    "gms",
@@ -2815,69 +2503,69 @@
   [
    "hyperbolic-agricultural",
    "hyperbolic-blood-plasma",
-   20
+   16
   ],
   [
    "hyperbolic-agricultural",
    "hyperbolic-daat-crystal",
-   20
+   14
   ],
   [
    "hyperbolic-agricultural",
    "hyperbolic-emitter-programs",
-   5
+   4
   ],
   [
    "hyperbolic-agricultural",
    "hyperbolic-platform",
+   12
+  ],
+  [
+   "hyperbolic-agricultural",
+   "hyperbolic-saccharomyces",
+   14
+  ],
+  [
+   "hyperbolic-agricultural",
+   "inspira-x",
+   4
+  ],
+  [
+   "hyperbolic-agricultural",
+   "qtdsa",
+   4
+  ],
+  [
+   "hyperbolic-agricultural",
+   "research-hub",
+   1
+  ],
+  [
+   "hyperbolic-agricultural",
+   "uap-reverse-engineering",
+   4
+  ],
+  [
+   "hyperbolic-blood-plasma",
+   "hyperbolic-daat-crystal",
+   15
+  ],
+  [
+   "hyperbolic-blood-plasma",
+   "hyperbolic-emitter-programs",
+   3
+  ],
+  [
+   "hyperbolic-blood-plasma",
+   "hyperbolic-platform",
+   10
+  ],
+  [
+   "hyperbolic-blood-plasma",
+   "hyperbolic-saccharomyces",
    17
   ],
   [
-   "hyperbolic-agricultural",
-   "hyperbolic-saccharomyces",
-   20
-  ],
-  [
-   "hyperbolic-agricultural",
-   "inspira-x",
-   4
-  ],
-  [
-   "hyperbolic-agricultural",
-   "qtdsa",
-   4
-  ],
-  [
-   "hyperbolic-agricultural",
-   "research-hub",
-   1
-  ],
-  [
-   "hyperbolic-agricultural",
-   "uap-reverse-engineering",
-   3
-  ],
-  [
-   "hyperbolic-blood-plasma",
-   "hyperbolic-daat-crystal",
-   19
-  ],
-  [
-   "hyperbolic-blood-plasma",
-   "hyperbolic-emitter-programs",
-   4
-  ],
-  [
-   "hyperbolic-blood-plasma",
-   "hyperbolic-platform",
-   13
-  ],
-  [
-   "hyperbolic-blood-plasma",
-   "hyperbolic-saccharomyces",
-   21
-  ],
-  [
    "hyperbolic-blood-plasma",
    "inspira-x",
    2
@@ -2900,22 +2588,22 @@
   [
    "hyperbolic-daat-crystal",
    "hyperbolic-emitter-programs",
-   5
+   4
   ],
   [
    "hyperbolic-daat-crystal",
    "hyperbolic-platform",
-   20
+   15
   ],
   [
    "hyperbolic-daat-crystal",
    "hyperbolic-saccharomyces",
-   21
+   14
   ],
   [
    "hyperbolic-daat-crystal",
    "inspira-x",
-   7
+   6
   ],
   [
    "hyperbolic-daat-crystal",
@@ -2928,14 +2616,19 @@
    3
   ],
   [
+   "hyperbolic-daat-crystal",
+   "uap-reverse-engineering",
+   2
+  ],
+  [
    "hyperbolic-emitter-programs",
    "hyperbolic-platform",
-   5
+   4
   ],
   [
    "hyperbolic-emitter-programs",
    "hyperbolic-saccharomyces",
-   4
+   3
   ],
   [
    "hyperbolic-emitter-programs",
@@ -2950,7 +2643,7 @@
   [
    "hyperbolic-platform",
    "hyperbolic-saccharomyces",
-   13
+   8
   ],
   [
    "hyperbolic-platform",
@@ -2965,7 +2658,7 @@
   [
    "hyperbolic-saccharomyces",
    "inspira-x",
-   3
+   2
   ],
   [
    "hyperbolic-saccharomyces",
@@ -2990,7 +2683,7 @@
   [
    "inspira-x",
    "research-hub",
-   7
+   4
   ],
   [
    "inspira-x",
@@ -3199,6 +2892,27 @@
   ],
   [
    "claim",
+   "c-patent-application-is-not-validation",
+   [
+    "asrp-drift",
+    "axionetic-art",
+    "banchenko-dream-research",
+    "gms",
+    "hyperbolic-agricultural",
+    "hyperbolic-blood-plasma",
+    "hyperbolic-daat-crystal",
+    "hyperbolic-emitter-programs",
+    "hyperbolic-platform",
+    "hyperbolic-saccharomyces",
+    "inspira-x",
+    "qtdsa"
+   ],
+   [
+    "hyperbolic-blood-plasma"
+   ]
+  ],
+  [
+   "claim",
    "c-gfs-patent-applicants-individuals-not-llp",
    [
     "axionetic-art",
@@ -3213,21 +2927,6 @@
   ],
   [
    "claim",
-   "c-patent-kz-2025-1095-is-application-not-validation",
-   [
-    "hyperbolic-agricultural",
-    "hyperbolic-blood-plasma",
-    "hyperbolic-daat-crystal",
-    "hyperbolic-emitter-programs",
-    "hyperbolic-platform",
-    "hyperbolic-saccharomyces"
-   ],
-   [
-    "hyperbolic-blood-plasma"
-   ]
-  ],
-  [
-   "claim",
    "c-hfield-shifts-kinetics-across-substrates",
    [
     "hyperbolic-platform",
@@ -3238,33 +2937,6 @@
     "hyperbolic-blood-plasma",
     "hyperbolic-daat-crystal",
     "hyperbolic-platform",
-    "hyperbolic-saccharomyces"
-   ]
-  ],
-  [
-   "claim",
-   "c-one-hfield-mechanism-across-unrelated-substrates",
-   [
-    "hyperbolic-platform"
-   ],
-   [
-    "hyperbolic-agricultural",
-    "hyperbolic-blood-plasma",
-    "hyperbolic-daat-crystal",
-    "hyperbolic-platform",
-    "hyperbolic-saccharomyces"
-   ]
-  ],
-  [
-   "claim",
-   "c-one-hfield-mechanism-acts-across-substrates",
-   [
-    "hyperbolic-platform"
-   ],
-   [
-    "hyperbolic-agricultural",
-    "hyperbolic-blood-plasma",
-    "hyperbolic-daat-crystal",
     "hyperbolic-saccharomyces"
    ]
   ],
@@ -3305,19 +2977,6 @@
   ],
   [
    "claim",
-   "c-ch17-raises-yeast-cell-count-83-percent",
-   [
-    "hyperbolic-agricultural",
-    "hyperbolic-daat-crystal",
-    "hyperbolic-platform",
-    "hyperbolic-saccharomyces"
-   ],
-   [
-    "hyperbolic-saccharomyces"
-   ]
-  ],
-  [
-   "claim",
    "c-gms-rests-on-single-shared-whitepaper",
    [
     "global-forecasting-system",
@@ -3345,19 +3004,6 @@
   ],
   [
    "claim",
-   "c-yeast-ch17-density-plus-83-percent",
-   [
-    "hyperbolic-agricultural",
-    "hyperbolic-daat-crystal",
-    "hyperbolic-platform",
-    "hyperbolic-saccharomyces"
-   ],
-   [
-    "hyperbolic-daat-crystal"
-   ]
-  ],
-  [
-   "claim",
    "c-yeast-ch17-more-cells",
    [
     "hyperbolic-agricultural",
@@ -3366,7 +3012,8 @@
     "hyperbolic-saccharomyces"
    ],
    [
-    "hyperbolic-daat-crystal"
+    "hyperbolic-daat-crystal",
+    "hyperbolic-saccharomyces"
    ]
   ],
   [
@@ -4041,7 +3688,6 @@
     "banchenko-dream-research:f-p1-dream-sync-result-group-dreams",
     "banchenko-dream-research:f-p1-dream-sync-result-group-dreams-lucid-drop",
     "banchenko-dream-research:f-p1-dream-sync-result-ld-count",
-    "banchenko-dream-research:f-p1-dream-sync-result-ld-count-percent-mismatch",
     "banchenko-dream-research:f-p1-dream-sync-result-ld-not-increased",
     "banchenko-dream-research:f-p1-dream-sync-result-ld-share",
     "banchenko-dream-research:f-p1-dream-sync-result-ld-whole-group-unchanged",
@@ -4320,6 +3966,15 @@
    ]
   ],
   [
+   "asrp-drift:f-p1-master-cards-phase4-partner-targets",
+   "failed-check",
+   [],
+   [
+    "asrp-drift:p-context-own-disclaimers"
+   ],
+   []
+  ],
+  [
    "asrp-drift:f-p2-ecosystem-relations-graph-three-node-ids",
    "failed-check",
    [],
@@ -4356,6 +4011,24 @@
    []
   ],
   [
+   "axionetic-art:f-science-hasson-shared-input-core-alternative",
+   "failed-check",
+   [],
+   [
+    "axionetic-art:p-2"
+   ],
+   []
+  ],
+  [
+   "axionetic-art:f-science-human-research-blocked",
+   "failed-check",
+   [],
+   [
+    "axionetic-art:p-8"
+   ],
+   []
+  ],
+  [
    "axionetic-art:f-science-similarity-not-reproduction",
    "failed-check",
    [
@@ -4385,8 +4058,44 @@
    []
   ],
   [
+   "banchenko-dream-research:f-p2-lucid-market-t1-nonparametric-no-test",
+   "failed-check",
+   [],
+   [
+    "banchenko-dream-research:p-track1-precondition"
+   ],
+   []
+  ],
+  [
+   "banchenko-dream-research:f-p3-readme-guide-hub-all-preliminary",
+   "failed-check",
+   [],
+   [
+    "banchenko-dream-research:p-publication-independence"
+   ],
+   []
+  ],
+  [
+   "banchenko-dream-research:f-p3-readme-guide-t3-model-no-operation",
+   "failed-check",
+   [],
+   [
+    "banchenko-dream-research:p-track3-model"
+   ],
+   []
+  ],
+  [
+   "banchenko-dream-research:f-p6-notes-m-z-stumbrys2012-verdict-matches",
+   "failed-check",
+   [],
+   [
+    "banchenko-dream-research:p-citations-overstated"
+   ],
+   []
+  ],
+  [
    "global-forecasting-system:f-p1-hub-guide-tracks-patent-held-by-asrp-llp-claim-refuted",
-   "refuted",
+   "failed-check",
    [],
    [
     "global-forecasting-system:p-publication-record"
@@ -4434,6 +4143,15 @@
    ]
   ],
   [
+   "gms:f-p1-whitepaper-data-pack-status-vs-later-correction",
+   "failed-check",
+   [],
+   [
+    "gms:p-7-study-reliability"
+   ],
+   []
+  ],
+  [
    "gms:f-p1-whitepaper-gfs-kazpatent-application-number",
    "failed-check",
    [],
@@ -4479,6 +4197,24 @@
    [],
    [
     "gms:p-2-substrate-layer"
+   ],
+   []
+  ],
+  [
+   "hyperbolic-agricultural:f-channel17-series-article-own-limitations",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-agricultural:p-article"
+   ],
+   []
+  ],
+  [
+   "hyperbolic-agricultural:f-ecosystem-open-photos-percipient-photo-set-no-comparison-drawn",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-agricultural:p-photos"
    ],
    []
   ],
@@ -4657,6 +4393,15 @@
    []
   ],
   [
+   "hyperbolic-blood-plasma:f-donor-sessions-i3-channel-time-claim",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-blood-plasma:p-hypothesis-and-motivation"
+   ],
+   []
+  ],
+  [
    "hyperbolic-blood-plasma:f-donor-sessions-i3-coagulation-assays-planned",
    "failed-check",
    [
@@ -4666,6 +4411,15 @@
    [
     "hyperbolic-blood-plasma"
    ]
+  ],
+  [
+   "hyperbolic-blood-plasma:f-donor-sessions-i3-timelapse-vs-stills",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-blood-plasma:p-planned-work-not-done"
+   ],
+   []
   ],
   [
    "hyperbolic-blood-plasma:f-early-reports-and-planned-work-llm-vision-validated-primary-tool",
@@ -4691,6 +4445,15 @@
    [],
    [
     "hyperbolic-daat-crystal:p-2-crystal-acts-on-body"
+   ],
+   []
+  ],
+  [
+   "hyperbolic-daat-crystal:f-p2-design-protocols-cuso4-identity-unconfirmed",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-daat-crystal:p-8-material-identity"
    ],
    []
   ],
@@ -4731,11 +4494,110 @@
    []
   ],
   [
+   "hyperbolic-emitter-programs:f-part-2-evidence-open-adam-kadmon-normalises-all-programs-no-procedure",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-emitter-programs:p-tree-convention"
+   ],
+   []
+  ],
+  [
+   "hyperbolic-emitter-programs:f-part-2-evidence-open-planet-correspondences-avvadon-cross-check-not-recorded",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-emitter-programs:p-tree-convention"
+   ],
+   []
+  ],
+  [
+   "hyperbolic-emitter-programs:f-part-2-evidence-open-pyramid-recordings-no-source-no-licence",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-emitter-programs:p-raw-archive"
+   ],
+   []
+  ],
+  [
+   "hyperbolic-emitter-programs:f-part-4-raw-data-missions-voyager-licence-status",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-emitter-programs:p-raw-archive"
+   ],
+   []
+  ],
+  [
+   "hyperbolic-emitter-programs:f-part-5-docs-reference-ak-totals-consistent",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-emitter-programs:p-count-consistency"
+   ],
+   []
+  ],
+  [
+   "hyperbolic-emitter-programs:f-part-5-docs-reference-catalog-raw-total-mismatch",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-emitter-programs:p-raw-archive"
+   ],
+   []
+  ],
+  [
+   "hyperbolic-emitter-programs:f-part-5-docs-reference-catalog-total-runtime-size",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-emitter-programs:p-count-consistency"
+   ],
+   []
+  ],
+  [
    "hyperbolic-emitter-programs:f-part-5-docs-reference-playback-raw-data-pipeline",
    "failed-check",
    [],
    [
     "hyperbolic-emitter-programs:p-transform-pending"
+   ],
+   []
+  ],
+  [
+   "hyperbolic-emitter-programs:f-part-5-docs-reference-tree-pillars-worlds",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-emitter-programs:p-tree-convention"
+   ],
+   []
+  ],
+  [
+   "hyperbolic-emitter-programs:f-part-5-docs-reference-ux-critics-are-agents",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-emitter-programs:p-own-agents"
+   ],
+   []
+  ],
+  [
+   "hyperbolic-emitter-programs:f-part-6-program-folders-channel-17-row-sum-mismatch",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-emitter-programs:p-count-consistency"
+   ],
+   []
+  ],
+  [
+   "hyperbolic-emitter-programs:f-part-6-program-folders-muladhara-row-sum-mismatch",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-emitter-programs:p-count-consistency"
    ],
    []
   ],
@@ -4756,6 +4618,24 @@
    [],
    [
     "hyperbolic-platform:p-2"
+   ],
+   []
+  ],
+  [
+   "hyperbolic-platform:f-guide-rest-applicants-not-named",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-platform:p-9"
+   ],
+   []
+  ],
+  [
+   "hyperbolic-saccharomyces:f-p2-density-results-ch21-matches-prediction",
+   "failed-check",
+   [],
+   [
+    "hyperbolic-saccharomyces:p-hypothesis-origin"
    ],
    []
   ],
@@ -4811,6 +4691,15 @@
    ]
   ],
   [
+   "inspira-x:f-p3-ecosystem-guide-device-design-described",
+   "failed-check",
+   [],
+   [
+    "inspira-x:p-9"
+   ],
+   []
+  ],
+  [
    "inspira-x:f-p4-overview-references-device-no-airflow-literature-not-applicable",
    "failed-check",
    [
@@ -4827,6 +4716,15 @@
    [],
    [
     "inspira-x:p-5"
+   ],
+   []
+  ],
+  [
+   "qtdsa:f-guides-depends-on-external-references",
+   "failed-check",
+   [],
+   [
+    "qtdsa:p-reference-system"
    ],
    []
   ],
@@ -4911,6 +4809,60 @@
    []
   ],
   [
+   "qtdsa:f-spec-status-line-last-updated",
+   "failed-check",
+   [],
+   [
+    "qtdsa:p-record-incomplete"
+   ],
+   []
+  ],
+  [
+   "research-hub:f-p1-dream-sync-nft-cell-seven-vs-eight",
+   "failed-check",
+   [],
+   [
+    "research-hub:pr-internal-inconsistency"
+   ],
+   []
+  ],
+  [
+   "research-hub:f-p1-dream-sync-nft-citation-number-mismatch",
+   "failed-check",
+   [],
+   [
+    "research-hub:pr-internal-inconsistency"
+   ],
+   []
+  ],
+  [
+   "uap-reverse-engineering:f-dubna-element115-refs-refs-base-counts",
+   "failed-check",
+   [],
+   [
+    "uap-reverse-engineering:p-reference-base-quality"
+   ],
+   []
+  ],
+  [
+   "uap-reverse-engineering:f-dubna-element115-refs-refs-verdict-totals",
+   "failed-check",
+   [],
+   [
+    "uap-reverse-engineering:p-reference-base-quality"
+   ],
+   []
+  ],
+  [
+   "uap-reverse-engineering:f-gershtein-osint-people-corporate-osint-element115-independent-repro-flag",
+   "failed-check",
+   [],
+   [
+    "uap-reverse-engineering:p-method-layer-and-checks"
+   ],
+   []
+  ],
+  [
    "uap-reverse-engineering:f-pursue-archive-r01-no-sensor-data-no-hardware",
    "failed-check",
    [
@@ -4920,6 +4872,51 @@
    [
     "uap-reverse-engineering"
    ]
+  ],
+  [
+   "uap-reverse-engineering:f-track1-experiment-ecp-divergent-details",
+   "failed-check",
+   [],
+   [
+    "uap-reverse-engineering:p-ecp-matches-descriptive-detail"
+   ],
+   []
+  ],
+  [
+   "uap-reverse-engineering:f-track1-experiment-ecp-protocol-thresholds",
+   "failed-check",
+   [],
+   [
+    "uap-reverse-engineering:p-no-validation-detail"
+   ],
+   []
+  ],
+  [
+   "uap-reverse-engineering:f-track1-experiment-ecp-radioactivity-not-detected",
+   "failed-check",
+   [],
+   [
+    "uap-reverse-engineering:p-ecp-matches-descriptive-detail"
+   ],
+   []
+  ],
+  [
+   "uap-reverse-engineering:f-uap-publications-corpus-bruehl-bonferroni-critique-not-computed",
+   "failed-check",
+   [],
+   [
+    "uap-reverse-engineering:p-literature-mixed"
+   ],
+   []
+  ],
+  [
+   "uap-reverse-engineering:f-uap-publications-corpus-limina-publisher-scu-vs-suaps",
+   "failed-check",
+   [],
+   [
+    "uap-reverse-engineering:p-reference-base-quality"
+   ],
+   []
   ]
  ],
  "blast_top": [
@@ -5229,7 +5226,7 @@
    0,
    37,
    24,
-   8
+   10
   ],
   [
    "axionetic-art",
@@ -5245,7 +5242,7 @@
    0,
    134,
    30,
-   2
+   4
   ],
   [
    "banchenko-dream-research",
@@ -5261,7 +5258,7 @@
    0,
    82,
    19,
-   4
+   9
   ],
   [
    "global-forecasting-system",
@@ -5274,10 +5271,10 @@
     0
    ],
    702,
-   2,
+   1,
    213,
    71,
-   3
+   5
   ],
   [
    "gms",
@@ -5293,7 +5290,7 @@
    0,
    33,
    54,
-   6
+   8
   ],
   [
    "hyperbolic-agricultural",
@@ -5309,7 +5306,7 @@
    0,
    70,
    35,
-   3
+   5
   ],
   [
    "hyperbolic-blood-plasma",
@@ -5325,7 +5322,7 @@
    0,
    74,
    74,
-   20
+   23
   ],
   [
    "hyperbolic-daat-crystal",
@@ -5341,7 +5338,7 @@
    0,
    258,
    50,
-   6
+   7
   ],
   [
    "hyperbolic-emitter-programs",
@@ -5357,7 +5354,7 @@
    0,
    49,
    22,
-   5
+   16
   ],
   [
    "hyperbolic-platform",
@@ -5373,7 +5370,7 @@
    0,
    35,
    9,
-   2
+   3
   ],
   [
    "hyperbolic-saccharomyces",
@@ -5389,7 +5386,7 @@
    0,
    59,
    44,
-   4
+   6
   ],
   [
    "inspira-x",
@@ -5405,7 +5402,7 @@
    0,
    77,
    22,
-   5
+   6
   ],
   [
    "qtdsa",
@@ -5421,7 +5418,7 @@
    0,
    24,
    20,
-   8
+   10
   ],
   [
    "research-hub",
@@ -5437,7 +5434,7 @@
    0,
    42,
    57,
-   0
+   4
   ],
   [
    "uap-reverse-engineering",
@@ -5453,7 +5450,7 @@
    0,
    171,
    23,
-   4
+   12
   ]
  ],
  "weak_critical": [

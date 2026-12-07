@@ -6,6 +6,141 @@ Generated; newest first.
 
 | finding | change | from | to |
 |---|---|---|---|
+| asrp-drift:f-p1-master-cards-phase4-partner-targets | changed |  | record_status: stated → open; semantic: pass → fail |
+| asrp-drift:f-p6-grivtsova-paper-claim-bancheko-validated-disseminated | changed |  | record_status: stated → proven |
+| asrp-drift:f-p6-grivtsova-paper-claim-stress-correction-prerequisite | changed |  | record_status: proven → open; semantic: pass → fail |
+| axionetic-art:f-science-hasson-shared-input-core-alternative | changed |  | record_status: stated → open; semantic: pass → fail |
+| axionetic-art:f-science-human-research-blocked | changed |  | record_status: stated → open; semantic: pass → fail |
+| banchenko-dream-research:f-p2-lucid-market-t1-nonparametric-no-test | changed |  | record_status: proven → open; semantic: pass → fail |
+| banchenko-dream-research:f-p3-readme-guide-hub-all-preliminary | changed |  | record_status: stated → open; semantic: pass → fail |
+| banchenko-dream-research:f-p3-readme-guide-t2-content-vs-lucid-summary | changed |  | record_status: stated → open; semantic: pass → fail |
+| banchenko-dream-research:f-p3-readme-guide-t3-model-no-operation | changed |  | record_status: stated → open; semantic: pass → fail |
+| banchenko-dream-research:f-p6-notes-m-z-stumbrys2012-verdict-matches | changed |  | record_status: stated → open; semantic: pass → fail |
+| global-forecasting-system:f-p1-hub-guide-tracks-patent-held-by-asrp-llp-claim-refuted | changed |  | record_status: refuted → open; semantic: pass → fail |
+| global-forecasting-system:f-p3-forecasting-and-dream-papers-solomonova-home-devices-do-not-rival-lab | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p3-forecasting-and-dream-papers-solomonova-individual-differences-in-introspection | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p3-forecasting-and-dream-papers-solomonova-windt-transparency-view | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p4-theory-and-sensor-papers-vorontsova-9word-accuracy-84 | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p4-theory-and-sensor-papers-vorontsova-hypothesis1-claimed-confirmed | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p4-theory-and-sensor-papers-vorontsova-larger-group-worse | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p4-theory-and-sensor-papers-vorontsova-out-of-sample-binary-52 | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p5-track4-analysis-nr-foresight-forecasting-noaa-three-names | changed |  | record_status: stated → open; semantic: pass → fail |
+| gms:f-p1-whitepaper-data-pack-status-vs-later-correction | changed |  | record_status: stated → open; semantic: pass → fail |
+| gms:f-p2-ecosystem-banchenko-market-collision | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-agricultural:f-channel17-series-article-own-limitations | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-agricultural:f-ecosystem-open-photos-percipient-photo-set-no-comparison-drawn | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-ordering-ch19-ch21-control | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-priming-batch-perplexity-0-vs-53 | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-priming-comparative-direction | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-priming-mechanism-deceleration | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-priming-unpredictable-blinding-needed | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-consent-screening-not-in-repo | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-paper-planned-no-manuscript | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-patent-is-application | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-perplexity-prompt-priming | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-verdict-pilot-weak-analysis | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-hub-patent-fractal-core-technology | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-all-repos-use-patented-emitters | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-ch19-older-accelerated | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-ch21-younger-delayed | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-patent-protected-technology | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-readme-timelapse-5min-24-48h | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-design-protocol-prereg-def-exploratory-pilot | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-design-protocol-prereg-hypothesis-temporal-modulation | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-design-protocol-prereg-null-no-consent-artefact | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-design-protocol-prereg-null-no-emitter-specification | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-design-protocol-prereg-null-no-manuscript-or-submission | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-design-protocol-prereg-null-timelapse-not-in-dataset | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-design-protocol-prereg-obs-dataset-101-photos-7-donors | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-design-protocol-prereg-obs-exposure-time-documents-disagree | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-design-protocol-prereg-obs-multichannel-24-vs-34 | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-design-protocol-prereg-obs-photo-categories-40-15-34-12 | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-design-protocol-prereg-obs-single-channel-67-vs-40 | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-design-protocol-prereg-patent-first-biological-test | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-design-protocol-prereg-patent-is-application-not-granted | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-design-protocol-prereg-patent-no-emitter-spec-in-study | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-donor-sessions-d-design-unbalanced | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-donor-sessions-d01-exif-before-collection | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-donor-sessions-d02-photo-time-captions-conflict | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-donor-sessions-d03-sample-data-missing | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-donor-sessions-d04-photos-inside-irradiation | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-donor-sessions-d05-protocol-gaps | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-donor-sessions-d07-photos-inside-irradiation | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-donor-sessions-i3-centrifugation-conflict | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-donor-sessions-i3-channel-time-claim | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-blood-plasma:f-donor-sessions-i3-exposure-duration-conflict | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-donor-sessions-i3-screening-consent | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-donor-sessions-i3-timelapse-vs-stills | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-blood-plasma:f-early-reports-and-planned-work-ch21-threshold-delayed-onset-mechanism | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-early-reports-and-planned-work-channel-meaning-definition | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-early-reports-and-planned-work-issue6-ch19-acceleration-confirmed | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-early-reports-and-planned-work-issue6-ch21-deceleration-confirmed | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-early-reports-and-planned-work-issue6-photo-counts-101 | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-early-reports-and-planned-work-llm-vision-clot-frequency-combined-78-65-41 | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-early-reports-and-planned-work-llm-vision-clot-frequency-labeled-71-62-54 | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-issues-protocol-and-publication-ch19-older-interpretation | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-issues-protocol-and-publication-ch21-younger-interpretation | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-issues-protocol-and-publication-method-sample-and-photo-counts | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-issues-protocol-and-publication-perplexity-blinding-reversal-53-to-0 | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-issues-protocol-and-publication-primary-hypothesis-temporal-modulation | changed |  | record_status: stated → proven |
+| hyperbolic-blood-plasma:f-issues-protocol-and-publication-publication-plan-internal-peer-review | changed |  | record_status: stated → proven |
+| hyperbolic-daat-crystal:f-p2-design-protocols-cuso4-identity-unconfirmed | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-emitter-programs:f-part-1-overview-ip-no-personal-data | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-1-overview-ip-no-therapeutic-claim | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-2-evidence-open-adam-kadmon-normalises-all-programs-no-procedure | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-emitter-programs:f-part-2-evidence-open-daat-1-position-crossing-paths-15-17 | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-2-evidence-open-fixed-sets-22-11-7-never-renumbered | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-2-evidence-open-muladhara-24-files-catalog-row-stale | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-2-evidence-open-path-number-is-naming-scheme | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-2-evidence-open-planet-correspondences-avvadon-cross-check-not-recorded | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-emitter-programs:f-part-2-evidence-open-programs-first-described-as-healing-now-research-artifacts | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-2-evidence-open-pyramid-recordings-no-source-no-licence | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-emitter-programs:f-part-2-evidence-open-raw-data-house-rule-no-fabricated-material-vs-synthetic-tones | changed |  | record_status: open → proven |
+| hyperbolic-emitter-programs:f-part-2-evidence-open-raw-data-stated-75-54-vs-counted-89-68 | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-2-evidence-open-raw-data-verbatim-copies-no-asrp-authorship | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-2-evidence-open-single-file-numbered-3-in-channel-14-and-systems | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-2-evidence-open-sun-sonification-sha256-matches-catalog | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-2-evidence-open-third-party-charts-not-made-by-asrp | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-2-evidence-open-ux-review-verification-section-empty | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-2-evidence-open-work-log-agent-roles-no-autonomous-runtime | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-3-raw-data-sun-raw-data-file-count-inconsistent-across-readmes | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-4-raw-data-missions-mars-no-archival-copy | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-4-raw-data-missions-pulsar-period-range-mismatch | changed |  | record_status: open → proven |
+| hyperbolic-emitter-programs:f-part-4-raw-data-missions-pyramid-pure-tones-method | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-4-raw-data-missions-voyager-licence-status | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-emitter-programs:f-part-5-docs-reference-ak-totals-consistent | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-emitter-programs:f-part-5-docs-reference-catalog-raw-total-mismatch | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-emitter-programs:f-part-5-docs-reference-catalog-total-runtime-size | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-emitter-programs:f-part-5-docs-reference-tree-pillars-worlds | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-emitter-programs:f-part-5-docs-reference-ux-critics-are-agents | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-emitter-programs:f-part-6-program-folders-channel-17-row-sum-mismatch | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-emitter-programs:f-part-6-program-folders-channels-index-matches-pages | changed |  | record_status: stated → proven |
+| hyperbolic-emitter-programs:f-part-6-program-folders-muladhara-row-sum-mismatch | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-platform:f-guide-rest-applicants-not-named | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-saccharomyces:f-p2-density-results-ch21-matches-prediction | changed |  | record_status: stated → open; semantic: pass → fail |
+| hyperbolic-saccharomyces:f-p4-archive-fieldlit-ch19-not-different-from-control | changed |  | record_status: stated → open; semantic: pass → fail |
+| inspira-x:f-p3-ecosystem-guide-device-design-described | changed |  | record_status: stated → open; semantic: pass → fail |
+| inspira-x:f-p6-literature-notes-bruton2018-no-physiology-change | changed |  | record_status: stated → proven |
+| qtdsa:f-guides-depends-on-external-references | changed |  | record_status: stated → open; semantic: pass → fail |
+| qtdsa:f-spec-status-line-last-updated | changed |  | semantic: pass → fail |
+| research-hub:f-p1-dream-sync-nft-cell-seven-vs-eight | changed |  | record_status: stated → open; semantic: pass → fail |
+| research-hub:f-p1-dream-sync-nft-citation-number-mismatch | changed |  | record_status: stated → open; semantic: pass → fail |
+| research-hub:f-p2-lucid-stress-griv-sample-25-patients | changed |  | record_status: proven → open; semantic: pass → fail |
+| research-hub:f-p2-lucid-stress-lucid-red-light-melatonin-pineal | changed |  | record_status: stated → open; semantic: pass → fail |
+| uap-reverse-engineering:f-dubna-element115-refs-refs-base-counts | changed |  | record_status: stated → open; semantic: pass → fail |
+| uap-reverse-engineering:f-dubna-element115-refs-refs-verdict-totals | changed |  | semantic: pass → fail |
+| uap-reverse-engineering:f-gershtein-osint-people-corporate-osint-element115-independent-repro-flag | changed |  | semantic: pass → fail |
+| uap-reverse-engineering:f-track1-experiment-ecp-divergent-details | changed |  | record_status: stated → open; semantic: pass → fail |
+| uap-reverse-engineering:f-track1-experiment-ecp-protocol-thresholds | changed |  | semantic: pass → fail |
+| uap-reverse-engineering:f-track1-experiment-ecp-radioactivity-not-detected | changed |  | record_status: stated → open; semantic: pass → fail |
+| uap-reverse-engineering:f-uap-publications-corpus-bruehl-bonferroni-critique-not-computed | changed |  | semantic: pass → fail |
+| uap-reverse-engineering:f-uap-publications-corpus-knuth-2025-ubatuba-physical-evidence-terrestrial | changed |  | record_status: stated → proven |
+| uap-reverse-engineering:f-uap-publications-corpus-limina-publisher-scu-vs-suaps | changed |  | semantic: pass → fail |
+
+## 2026-12-07
+
+| finding | change | from | to |
+|---|---|---|---|
 | asrp-drift:f-p1-master-cards-drift-bci-integration-no-evidence-in-corpus | changed |  | semantic: pass → fail |
 | asrp-drift:f-p1-master-cards-identity-eeg-ai-purpose | changed |  | record_status: stated → proven |
 | asrp-drift:f-p1-master-cards-layer1-grivtsova-alpha | changed |  | record_status: stated → open; semantic: pass → fail |
