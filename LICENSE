@@ -1,0 +1,19 @@
+ASRP Proprietary License Notice
+
+Copyright (c) 2023-2026 Advanced Scientific Research Projects LLP.
+All rights reserved.
+
+This repository is the research registry hub of Advanced Scientific Research Projects
+(ASRP / ТОО «Перспективные Научно-Исследовательские Разработки»). No permission to copy,
+modify, distribute, sublicense, or use its contents outside ASRP is granted unless a
+separate written agreement says otherwise.
+
+Third-party material keeps its own copyright and license terms. In particular:
+
+- Study repositories connected as git submodules under studies/ and journal/ are separate
+  works under their own licenses; this notice does not change their licensing.
+- Papers, figures and other material under reports/ that were published by third-party
+  publishers or co-authors keep their original terms. For example,
+  reports/grivtsova-stress-diagnostics/ is licensed under CC BY 4.0, as stated in its
+  README and metadata.yaml.
+- Cited works listed in this registry remain the property of their authors and publishers.
