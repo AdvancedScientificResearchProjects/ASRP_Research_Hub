@@ -6,6 +6,33 @@ Generated; newest first.
 
 | finding | change | from | to |
 |---|---|---|---|
+| banchenko-dream-research:f-p5-notes-a-m-figueiro2010-blue-melatonin | changed |  | record_status: stated → proven |
+| banchenko-dream-research:f-p5-notes-a-m-figueiro2010-melatonin-n7 | changed |  | record_status: stated → proven |
+| banchenko-dream-research:f-p5-notes-a-m-fogli2020-dreambank-size | changed |  | record_status: stated → proven |
+| banchenko-dream-research:f-p5-notes-a-m-fogli2020-validated-tool | changed |  | record_status: stated → proven |
+| banchenko-dream-research:f-p6-notes-m-z-storm2017-effect-sizes | changed |  | record_status: stated → proven |
+| banchenko-dream-research:f-p6-notes-m-z-storm2017-es-declined | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p1-hub-guide-tracks-paper2-158-dreams-split | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p1-hub-guide-tracks-paper2-beacons-of-time | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p1-hub-guide-tracks-paper2-fibonacci-intervals | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p1-hub-guide-tracks-paper2-synchronous-dream-peaks | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p2-literature-notes-and-bem-precognition-arnal2020-dreem-accuracy | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p2-literature-notes-and-bem-precognition-brier-uninformed-025 | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p2-literature-notes-and-bem-precognition-galak2012-seven-experiments-d004 | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p2-literature-notes-and-bem-precognition-guo2017-ece-bins | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p2-literature-notes-and-bem-precognition-guo2017-temperature-scaling | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p2-literature-notes-and-bem-precognition-halawi2024-llm-near-crowd | changed |  | record_status: stated → proven |
+| global-forecasting-system:f-p2-literature-notes-and-bem-precognition-storm2017-dream-esp-mean-z | changed |  | record_status: stated → proven |
+| gms:f-p3-front-guide-en-whitepaper-ethics-risks | changed |  | record_status: stated → proven |
+| hyperbolic-daat-crystal:f-p6-meridians-notes-qa-lundholm2015-thz-lysozyme | changed |  | record_status: stated → proven |
+| uap-reverse-engineering:f-dubna-element115-refs-gates-2015-chains | changed |  | record_status: stated → proven |
+| uap-reverse-engineering:f-dubna-element115-refs-oganessian-2004-assignment | changed |  | record_status: stated → proven |
+| uap-reverse-engineering:f-dubna-element115-refs-oganessian-2004-chains | changed |  | record_status: stated → proven |
+
+## 2026-12-07
+
+| finding | change | from | to |
+|---|---|---|---|
 | asrp-drift:f-p1-master-cards-phase4-partner-targets | changed |  | record_status: stated → open; semantic: pass → fail |
 | asrp-drift:f-p6-grivtsova-paper-claim-bancheko-validated-disseminated | changed |  | record_status: stated → proven |
 | asrp-drift:f-p6-grivtsova-paper-claim-stress-correction-prerequisite | changed |  | record_status: proven → open; semantic: pass → fail |
