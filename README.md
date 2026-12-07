@@ -2,6 +2,10 @@
 
 **English | [Русская версия](README.ru.md)**
 
+<div align="center">
+<img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP Research Hub: 14 studies, three streams, one registry">
+</div>
+
 <!-- asrp.memory:passport -->
 > **Passport:** `asrp.research-hub` · status `active` · classification `INTERNAL` · mounted in [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) at `sources/research-hub` · machine-readable: [`metadata.yaml`](./metadata.yaml)
 
@@ -106,6 +110,8 @@ Stream 1 — the 14 GitHub study repositories, connected as git submodules under
 marked **Private — not yet published** cannot be opened by a public viewer; they are listed so the
 scope of the program is visible, not to imply they are available. Heavy studies (`hyperbolic-blood-plasma`
 ~948 MB, `hyperbolic-saccharomyces` ~2.4 GB) are gitlink-only — their bytes are **not** cloned on `git clone`.
+
+<img src="docs/assets/visuals/study-map.en.svg" width="100%" alt="Study map: 14 study repositories in 8 families, with visibility">
 
 | # | Study | Stream 1 repo | Visibility | Status | Lead |
 |---|---|---|---|---|---|
@@ -228,6 +234,8 @@ Central neurointegration platform; the BCI/neural-interface technical review (re
 
 ## Streams (1 · 2 · 3)
 
+<img src="docs/assets/visuals/streams.en.svg" width="100%" alt="Three streams flowing into the registry hub">
+
 | Stream | Surface | Status |
 |---|---|---|
 | **Stream 1** | GitHub study repositories (`studies/` submodules) | **Active** — 7 public, 7 private |
@@ -271,6 +279,9 @@ asrp.research-hub/
 ├── .gitmodules                       # Stream 1 & 3 submodule pointers
 │
 ├── archive/                          # Byte-identical copies of files before a rewording pass
+│
+├── docs/assets/visuals/              # README visuals (EN/RU SVG), generated from metadata.yaml
+├── tools/build_visuals.py            # Generator of the visuals; theme in tools/theme/asrp-dark.json
 │
 ├── journal/
 │   └── documents/                    → asrp.science-documents (STREAM 3, PRIVATE; 2 active DOI-bearing articles)

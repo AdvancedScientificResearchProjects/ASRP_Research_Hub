@@ -2,6 +2,10 @@
 
 **[English version](README.md) | Русский**
 
+<div align="center">
+<img src="docs/assets/visuals/hero-banner.ru.svg" width="100%" alt="Научный хаб ASRP: 14 исследований, три потока, один реестр">
+</div>
+
 <!-- asrp.memory:passport -->
 > **Паспорт:** `asrp.research-hub` · статус `active` · классификация `INTERNAL` · подключён в [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) как `sources/research-hub` · машиночитаемый файл: [`metadata.yaml`](./metadata.yaml)
 
@@ -108,6 +112,8 @@ ASRP живёт на трёх параллельных поверхностях,
 был виден охват программы, а не чтобы подразумевать их доступность. Тяжёлые исследования
 (`hyperbolic-blood-plasma` ~948 МБ, `hyperbolic-saccharomyces` ~2.4 ГБ) подключены gitlink-указателем —
 их байты **не** клонируются при `git clone`.
+
+<img src="docs/assets/visuals/study-map.ru.svg" width="100%" alt="Карта исследований: 14 репозиториев в 8 семействах, с видимостью">
 
 | # | Исследование | Репо Потока 1 | Видимость | Статус | Главный файл |
 |---|---|---|---|---|---|
@@ -231,6 +237,8 @@ Inspira-X.
 
 ## Потоки (1 · 2 · 3)
 
+<img src="docs/assets/visuals/streams.ru.svg" width="100%" alt="Три потока, входящие в хаб-реестр">
+
 | Поток | Поверхность | Статус |
 |---|---|---|
 | **Поток 1** | GitHub-исследования (субмодули `studies/`) | **Активен** — 7 публичных, 7 приватных |
@@ -274,6 +282,9 @@ asrp.research-hub/
 ├── .gitmodules                       # Указатели субмодулей Потоков 1 и 3
 │
 ├── archive/                          # Байт-в-байт копии файлов до правки формулировок
+│
+├── docs/assets/visuals/              # Визуалы README (EN/RU SVG), генерируются из metadata.yaml
+├── tools/build_visuals.py            # Генератор визуалов; тема в tools/theme/asrp-dark.json
 │
 ├── journal/
 │   └── documents/                    → asrp.science-documents (ПОТОК 3, ПРИВАТНОЕ; 2 активные статьи с DOI)
