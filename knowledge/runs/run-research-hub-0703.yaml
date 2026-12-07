@@ -1,0 +1,28 @@
+standard: asrp-knowledge/1.1
+run_id: run-research-hub-0703
+date: '2026-12-07'
+corner: research-hub
+step: argument
+models:
+  main: claude-sonnet-5-5
+prompt_version: claims-dedup/1.0
+inputs:
+- path: knowledge/claims.yaml
+  sha256: 450b79586519e07e68c6ce0dbb7366d7b5f39ea650e348d613129ec515a5a13a
+outputs:
+- path: knowledge/claims.yaml
+  sha256: aeb0a74b9bad00283bae390b007f26a5810642bf17f80b8f023eed6c14cb054e
+counts:
+  before: 99
+  after: 85
+  merged_pairs: 14
+notes: 'Merged duplicate hub claims; kept <- dropped: c-hfield-shifts-kinetics-across-substrates <- c-one-hfield-mechanism-acts-across-substrates;
+  c-hfield-shifts-kinetics-across-substrates <- c-one-hfield-mechanism-across-unrelated-substrates; c-yeast-ch17-more-cells
+  <- c-yeast-ch17-density-plus-83-percent; c-yeast-ch17-more-cells <- c-ch17-raises-yeast-cell-count-83-percent; c-patent-application-is-not-validation
+  <- c-patent-kz-2025-1095-is-application-not-validation; c-dream-sync-lucid-not-raised <- c-sync-did-not-raise-lucid-dreams;
+  c-dream-sync-lucid-not-raised <- c-dream-sync-does-not-raise-lucid-dreams; c-grivtsova-alpha-method-weak-design <- c-grivtsova-alpha-method-weak-evidence;
+  c-asrp-self-published-work-is-not-independent-validation <- c-asrp-publications-self-published-not-independent; c-uncontrolled-pilots-cannot-attribute-effect
+  <- c-uncontrolled-pilots-cannot-separate-effect; c-uncontrolled-pilots-cannot-attribute-effect <- c-small-uncontrolled-pilots-cannot-show-causation;
+  c-bci-review-vendor-specs-not-measured <- c-asrp-bci-review-vendor-specs-self-published; c-pseudoreplication-inflates-pilot-statistics
+  <- c-pseudoreplication-inflates-hyperbolic-signals; c-asrp-texts-misreport-or-overstate-cited-literature <- c-asrp-texts-overstate-or-misreport-cited-sources.
+  Opposite-stance pairs and different statements sharing members were left separate.'
