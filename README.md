@@ -103,15 +103,15 @@ scope of the program is visible, not to imply they are available. Heavy studies 
 
 | # | Study | Stream 1 repo | Visibility | Status | Lead |
 |---|---|---|---|---|---|
-| 1 | Hyperbolic Field — Agricultural | [Hyperbolic_Field_Agricultural_Study](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) | Public | Available | [`studies/hyperbolic-agricultural`](studies/hyperbolic-agricultural) |
-| 2 | Hyperbolic Field — Blood Plasma | [Hyperbolic_Field_BloodPlasma_Study](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) | Public (gitlink, 948 MB) | Available | [`studies/hyperbolic-blood-plasma`](studies/hyperbolic-blood-plasma) |
-| 3 | Hyperbolic Field — *Saccharomyces cerevisiae* | [Hyperbolic_Field_SaccharomycesCerevisiae_Study](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study) | Public (gitlink, 2.4 GB) | Available | [`studies/hyperbolic-saccharomyces`](studies/hyperbolic-saccharomyces) |
-| 4 | Hyperbolic Field — DAAT Crystal | [Hyperbolic_Field_DAAT_Crystal_Study](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study) | Public | Available | [`studies/hyperbolic-daat-crystal`](studies/hyperbolic-daat-crystal) |
-| 5 | UAP Reverse Engineering | [UAP_Reverse_Engineering_Study](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) | Public | Available | [`studies/uap-reverse-engineering`](studies/uap-reverse-engineering) |
+| 1 | Hyperbolic Field — Agricultural | [ASRP_Hyperbolic_Field_Agricultural_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study) | Public | Available | [`studies/hyperbolic-agricultural`](studies/hyperbolic-agricultural) |
+| 2 | Hyperbolic Field — Blood Plasma | [ASRP_Hyperbolic_Field_BloodPlasma_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study) | Public (gitlink, 948 MB) | Available | [`studies/hyperbolic-blood-plasma`](studies/hyperbolic-blood-plasma) |
+| 3 | Hyperbolic Field — *Saccharomyces cerevisiae* | [ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study) | Public (gitlink, 2.4 GB) | Available | [`studies/hyperbolic-saccharomyces`](studies/hyperbolic-saccharomyces) |
+| 4 | Hyperbolic Field — DAAT Crystal | [ASRP_Hyperbolic_Field_DAAT_Crystal_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study) | Public | Available | [`studies/hyperbolic-daat-crystal`](studies/hyperbolic-daat-crystal) |
+| 5 | UAP Reverse Engineering | [ASRP_UAP_Reverse_Engineering_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study) | Public | Available | [`studies/uap-reverse-engineering`](studies/uap-reverse-engineering) |
 | 6 | Quantum-Grade Time Deviation Sensor Array (QTDSA) | [ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA) | Public | Available | [`studies/qtdsa`](studies/qtdsa) |
-| 7 | Axionetic Sensing Reactions Platform in Art (ASRP.art) | [Axionetic_Sensing_Reactions_Platform_in_Art](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) | Public | Available | [`studies/axionetic-art`](studies/axionetic-art) |
-| 8 | Hyperbolic Field — Emitter Programs | [Hyperbolic_Field_Emitter_Programs](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs) | **Private — not yet published** | Planned | [`studies/hyperbolic-emitter-programs`](studies/hyperbolic-emitter-programs) |
-| 9 | Hyperbolic Field — Platform (theoretical umbrella) | [Hyperbolic_Field_Platform_Study](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Platform_Study) | **Private — not yet published** | Planned | [`studies/hyperbolic-platform`](studies/hyperbolic-platform) |
+| 7 | Axionetic Sensing Reactions Platform in Art (ASRP.art) | [ASRP_Axionetic_Sensing_Reactions_Platform_in_Art](https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art) | Public | Available | [`studies/axionetic-art`](studies/axionetic-art) |
+| 8 | Hyperbolic Field — Emitter Programs | [ASRP_Hyperbolic_Field_Emitter_Programs](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs) | **Private — not yet published** | Planned | [`studies/hyperbolic-emitter-programs`](studies/hyperbolic-emitter-programs) |
+| 9 | Hyperbolic Field — Platform (theoretical umbrella) | [ASRP_Hyperbolic_Field_Platform_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study) | **Private — not yet published** | Planned | [`studies/hyperbolic-platform`](studies/hyperbolic-platform) |
 | 10 | Global Forecasting System (GFS) | [Global_Forecasting_System_Study](https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study) | **Private — not yet published** | Planned | [`studies/global-forecasting-system`](studies/global-forecasting-system) |
 | 11 | Global Mental System (GMS) | [Global_Mental_System_Study](https://github.com/AdvancedScientificResearchProjects/Global_Mental_System_Study) | **Private — not yet published** | Planned | [`studies/gms`](studies/gms) |
 | 12 | Inspira-X (respiratory analysis) | [Inspira-X_Study](https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study) | **Private — not yet published** | Planned | [`studies/inspira-x`](studies/inspira-x) |
@@ -276,15 +276,15 @@ asrp.research-hub/
 │   └── documents/                    → asrp.science-documents (STREAM 3, PRIVATE; 2 active DOI-bearing articles)
 │
 ├── studies/                          # STREAM 1 — 14 study repos as git submodules (gitlink pointers only)
-│   ├── hyperbolic-agricultural/      → Hyperbolic_Field_Agricultural_Study            (PUBLIC)
-│   ├── hyperbolic-blood-plasma/      → Hyperbolic_Field_BloodPlasma_Study             (PUBLIC, gitlink 948 MB, update=none)
-│   ├── hyperbolic-saccharomyces/     → Hyperbolic_Field_SaccharomycesCerevisiae_Study (PUBLIC, gitlink 2.4 GB, update=none)
-│   ├── hyperbolic-daat-crystal/      → Hyperbolic_Field_DAAT_Crystal_Study            (PUBLIC)
-│   ├── uap-reverse-engineering/      → UAP_Reverse_Engineering_Study                  (PUBLIC)
+│   ├── hyperbolic-agricultural/      → ASRP_Hyperbolic_Field_Agricultural_Study       (PUBLIC)
+│   ├── hyperbolic-blood-plasma/      → ASRP_Hyperbolic_Field_BloodPlasma_Study        (PUBLIC, gitlink 948 MB, update=none)
+│   ├── hyperbolic-saccharomyces/     → ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study (PUBLIC, gitlink 2.4 GB, update=none)
+│   ├── hyperbolic-daat-crystal/      → ASRP_Hyperbolic_Field_DAAT_Crystal_Study       (PUBLIC)
+│   ├── uap-reverse-engineering/      → ASRP_UAP_Reverse_Engineering_Study             (PUBLIC)
 │   ├── qtdsa/                        → ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA (PUBLIC)
-│   ├── axionetic-art/                → Axionetic_Sensing_Reactions_Platform_in_Art    (PUBLIC)
-│   ├── hyperbolic-emitter-programs/  → Hyperbolic_Field_Emitter_Programs              (PRIVATE — not yet published)
-│   ├── hyperbolic-platform/          → Hyperbolic_Field_Platform_Study                (PRIVATE — not yet published)
+│   ├── axionetic-art/                → ASRP_Axionetic_Sensing_Reactions_Platform_in_Art    (PUBLIC)
+│   ├── hyperbolic-emitter-programs/  → ASRP_Hyperbolic_Field_Emitter_Programs         (PRIVATE — not yet published)
+│   ├── hyperbolic-platform/          → ASRP_Hyperbolic_Field_Platform_Study           (PRIVATE — not yet published)
 │   ├── global-forecasting-system/    → Global_Forecasting_System_Study                (PRIVATE — not yet published)
 │   ├── gms/                          → Global_Mental_System_Study                     (PRIVATE — not yet published)
 │   ├── inspira-x/                    → Inspira-X_Study                                (PRIVATE — not yet published)
@@ -337,10 +337,10 @@ How to report a problem and what never enters this repository: [`SECURITY.md`](S
 
 | Repository | Direction | Link |
 |---|---|---|
-| **Hyperbolic Field Agricultural Study** | Plant & seed growth | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
-| **Hyperbolic Field Blood Plasma Study** | Blood plasma coagulation | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) |
-| **UAP Reverse Engineering Study** | UAP / cybernetics | [View](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
-| **ASRP.art** | Art & consciousness | [View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
+| **Hyperbolic Field Agricultural Study** | Plant & seed growth | [View](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study) |
+| **Hyperbolic Field Blood Plasma Study** | Blood plasma coagulation | [View](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study) |
+| **UAP Reverse Engineering Study** | UAP / cybernetics | [View](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study) |
+| **ASRP.art** | Art & consciousness | [View](https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art) |
 
 Machine-readable links to the ASRP control plane (agent hierarchy, model vault) and the repository standard: [`.asrp/project.yaml`](.asrp/project.yaml).
 
