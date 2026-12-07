@@ -117,5 +117,9 @@ Russian part followed by a full English part. Reference:
 - If you changed `metadata.yaml` (studies, streams, reports, journal papers, patents), regenerate the README
   visuals: `python3 tools/build_visuals.py`, then `python3 tools/build_visuals.py --check` must pass. Never edit
   the SVGs in `docs/assets/visuals/` by hand — fix the generator instead.
+- Knowledge views (ADR-0006, knowledge standard `asrp-knowledge/1.0` in ASRP_All_Memory `rules/`): after a
+  study's `knowledge/` changed (submodule bump) or the hub's own `knowledge/` changed, run
+  `python3 tools/build_knowledge_views.py`, then `--check` must pass. Never edit `docs/knowledge/` by hand.
+  Visibility is one flag, `.asrp/knowledge-views.yaml` → `hub_public`; set it to `true` before the hub goes public.
 - Commit messages follow Conventional Commits (`feat|fix|docs|chore|refactor|…(scope): subject`).
 - Only commit when explicitly asked to.
