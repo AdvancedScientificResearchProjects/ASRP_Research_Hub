@@ -1,0 +1,22 @@
+standard: asrp-knowledge/1.0
+run_id: run-research-hub-0103
+date: '2026-12-07'
+corner: research-hub
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: knowledge/files/forecasting-banchenko-technology/paper.txt
+  sha256: 14465c5cf565ac2dcc2e5980dcf0db153164167d3d98b7561009a4cf68165d5d
+- path: reports/forecasting-banchenko-technology/README.md
+  sha256: 156882191f6fb25c31508ed3b3830d8e617ae108172dcddbd98ed493a347bc01
+- path: reports/forecasting-banchenko-technology/metadata.yaml
+  sha256: 01d1b69cc189c3356e80772dfc8463a7f7378b26a04a3da51fd99e4d5611bd70
+outputs:
+- path: knowledge/_parts/p3-forecasting.yaml
+  sha256: 9429a1cf8353c06af847cec4f145065645e6742d1d753ce55492ae33026661b0
+counts:
+  sources: 0
+  findings: 36
+notes: Part p3-forecasting. All quotes self-checked (whitespace-normalised, lines line-1..line+3). Findings stay stated/open, E0/E1, verification pending.

@@ -1,0 +1,18 @@
+standard: asrp-knowledge/1.0
+run_id: run-research-hub-0201
+date: '2026-12-07'
+corner: research-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/files/banchenko-dream-synchronization/paper.txt
+  sha256: 6f6fb0c87729c930e93fb6a3ee9b665f90300db2fab66c1fab4f99380d4bf1ab
+outputs:
+- path: knowledge/_parts/p1-dream-sync-nft.yaml
+  sha256: 353265b5dc560bfe196b1460295b521a768f3df2d9ff6bcce2123a428ca47a28
+counts:
+  sources: 0
+  findings: 66
+notes: 'Part p1-dream-sync-nft. Mechanical 66/66 pass. Semantic 62 pass, 4 fail (group-composition, seven-parameters, table-locations-spaces-interior, sea-not-tag-meme: quote does not cover the full claim). Proven only for the paper own-text statements of design, data and hypotheses; review statements, README-derived and computed findings stay stated. No finding raised above E1.'

@@ -1,0 +1,18 @@
+standard: asrp-knowledge/1.0
+run_id: run-research-hub-0204
+date: '2026-12-07'
+corner: research-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/_parts/p4-gms-gfs.yaml
+  sha256: 66e5ede953b065ead72f71fbbc617b2aca5cc43916a268dfb6bcd52b531fc5ac
+outputs:
+- path: knowledge/_parts/p4-gms-gfs.yaml
+  sha256: 555b622a4df32c20e83ace4456b2526c040e98841a344028c33fdafa7cfcfeed
+counts:
+  sources: 0
+  findings: 64
+notes: 'Part p4-gms-gfs. Mechanical 64/64 pass. Semantic 61 pass (raised to proven, evidence level unchanged), 3 fail (method-intuitive-insights, dream-exchange-not-yet-operating, dream-value-predictive-power).'

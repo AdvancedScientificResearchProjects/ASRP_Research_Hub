@@ -1,0 +1,26 @@
+run_id: run-research-hub-0104
+date: '2026-12-07'
+corner: research-hub
+step: extract
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-extract/1.0
+inputs:
+- path: knowledge/files/gms-gfs-architectural-whitepaper/paper.txt
+  sha256: c116a4a4d30277d8a6a5ec913e82a366c80ed6894e12dec06afcd30e415028f5
+- path: reports/gms-gfs-architectural-whitepaper/README.md
+  sha256: ff10b670aafddf954933ccfe3d0a5474b4d9a4f8e60078ff1a89a38018e2fbdc
+- path: reports/gms-gfs-architectural-whitepaper/metadata.yaml
+  sha256: 1fc1e262792d48330a872b59f81028707cf19b786c4029e23e28653e9b1616e5
+- path: knowledge/sources.yaml
+  sha256: 90ed86c9583b3d274647b19f0193273a27b3212f6782125045787fde68970cac
+outputs:
+- path: knowledge/_parts/p4-gms-gfs.yaml
+  sha256: 66e5ede953b065ead72f71fbbc617b2aca5cc43916a268dfb6bcd52b531fc5ac
+counts:
+  sources: 0
+  findings: 64
+notes: 'Part p4-gms-gfs: GMS/GFS architectural whitepaper (JIBF 2025). Findings only;
+  no second evidence from stored cited sources because this step was limited to the
+  whitepaper text, README and metadata. All quotes self-checked against paper.txt
+  (line-1..line+3 window).'
