@@ -10527,6 +10527,16 @@ findings:
     quote: A Bayesian analysis yielded a Bayes Factor of 1.4 x 10 9 , greatly exceeding the criterion value of 100 for "decisive evidence" in support of the experimental hypothesis. When DJB's original experiments are excluded, the combined effect size for replications by independent investigators is 0.06, z = 4.16
     quote_lang: en
     relation: supports
+  - source: bem-2015-feeling-future-meta
+    locator: knowledge/files/bem-2015-feeling-future-meta/paper.txt:27
+    quote: We here report a meta-analysis of 90 experiments from 33 laboratories in 14 countries which yielded an overall effect greater than 6 sigma, z = 6.40, p = 1.2 × 10-10  with an effect size (Hedges’ g) of 0.09.
+    quote_lang: en
+    relation: supports
+  - source: bem-2015-feeling-future-meta
+    locator: knowledge/files/bem-2015-feeling-future-meta/paper.txt:30
+    quote: A Bayesian analysis yielded a Bayes Factor of 5.1 × 109, greatly exceeding the criterion value of 100 for “decisive evidence”
+    quote_lang: en
+    relation: qualifies
   independence:
     independent_sources: 1
     shared_authors: 'no'
