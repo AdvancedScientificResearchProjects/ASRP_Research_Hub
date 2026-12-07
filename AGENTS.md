@@ -114,5 +114,8 @@ Russian part followed by a full English part. Reference:
   `.gitmodules`, and/or a new `studies/<slug>` submodule entry).
 - If you touched `.gitmodules`, run `git submodule status` to confirm the new entry resolves correctly.
 - Check that every relative link in both READMEs resolves to an existing path.
+- If you changed `metadata.yaml` (studies, streams, reports, journal papers, patents), regenerate the README
+  visuals: `python3 tools/build_visuals.py`, then `python3 tools/build_visuals.py --check` must pass. Never edit
+  the SVGs in `docs/assets/visuals/` by hand — fix the generator instead.
 - Commit messages follow Conventional Commits (`feat|fix|docs|chore|refactor|…(scope): subject`).
 - Only commit when explicitly asked to.
