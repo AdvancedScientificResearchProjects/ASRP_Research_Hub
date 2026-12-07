@@ -273,6 +273,7 @@ asrp.research-hub/
 ├── AGENTS.md                         # Maintainer rules for any agent runtime (registry mechanics)
 ├── CLAUDE.md                         # Thin Claude Code bootstrap → AGENTS.md
 ├── CONTRIBUTING.md                   # How to propose a change
+├── LICENSE                           # All rights reserved; third-party material keeps its own terms
 ├── SECURITY.md                       # How to report a problem; what never enters the repo
 ├── metadata.yaml                     # Machine-readable source of truth
 ├── .asrp/project.yaml                # ASRP ecosystem links (control plane, standard)

@@ -27,8 +27,7 @@ repository_standard:
   version: 1.0.0
   reference_standard_doc: ../ASRP_Agents_Hierarchy/docs/standards/ASRP_REPOSITORY_STANDARD.md
   adopted_on: '2026-12-07'
-  open_gaps:
-    - LICENSE not yet chosen by the owner
+  open_gaps: []
 project_agent_profile:
   status: NOT_BOUND
   discovery_status: NOT_FOUND
