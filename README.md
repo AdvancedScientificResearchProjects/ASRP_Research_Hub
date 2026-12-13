@@ -3,7 +3,13 @@
 **English | [Русская версия](README.ru.md)**
 
 <div align="center">
-<img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP Research Hub: 14 studies, three streams, one registry">
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP Research Hub: 14 studies, three streams, one registry"></picture>
+
+<details><summary>Figure description</summary>
+
+ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of ASRP research, cross-referenced across three streams. 14 studies; 7 public · 7 private; 7 reports; 2 journal DOIs.
+
+</details>
 </div>
 
 <!-- asrp.memory:passport -->
@@ -47,20 +53,20 @@
 
 ## Navigation
 
-|   | Section | What is inside | Status |
-|:-:|---|---|---|
-| <img src="docs/assets/visuals/icons/overview.svg" width="28" alt=""> | **[Overview](#overview)** | What the hub is; the three streams; honest current state | Available |
-| <img src="docs/assets/visuals/icons/studies.svg" width="28" alt=""> | **[Research registry — studies](#research-registry--studies)** | 14 study repos: 7 public, 7 private | Available |
-| <img src="docs/assets/visuals/icons/publications.svg" width="28" alt=""> | **[Research registry — publications and reports](#research-registry--publications-and-reports)** | DOI-keyed seed of papers + standalone PDF reports | In progress |
-| <img src="docs/assets/visuals/icons/families.svg" width="28" alt=""> | **[Study families](#study-families)** | Per-family sections linking each study | Available |
-| <img src="docs/assets/visuals/icons/streams.svg" width="28" alt=""> | **[Streams (1 · 2 · 3)](#streams-1--2--3)** | Streams 1 & 3 active; Stream 2 planned | Mixed |
-| <img src="docs/assets/visuals/icons/team.svg" width="28" alt=""> | **[Research team](#research-team)** | Program, science and technology leads | Available |
-| <img src="docs/assets/visuals/icons/structure.svg" width="28" alt=""> | **[Structure](#structure)** | Folder tree, submodules, generated visuals | Available |
-| <img src="docs/assets/visuals/icons/security.svg" width="28" alt=""> | **[Security](#security)** | 4-tier data classification; how to report a problem | Defined |
-| <img src="docs/assets/visuals/icons/ecosystem.svg" width="28" alt=""> | **[ASRP ecosystem](#asrp-ecosystem)** | Related research repositories | Defined |
-| <img src="docs/assets/visuals/icons/patent.svg" width="28" alt=""> | **[Patent connection](#patent-connection--patent-portfolio)** | Patent applications and the studies they rest on | Defined |
-| <img src="docs/assets/visuals/icons/contact.svg" width="28" alt=""> | **[Contact information](#contact-information)** | Organization, website, e-mail | Available |
-| <img src="docs/assets/visuals/icons/disclaimer.svg" width="28" alt=""> | **[Disclaimer](#disclaimer)** | What the hub is not; how to read ⚠ | Defined |
+|  | Section · What is inside · Status |
+|:-:|---|
+| <img src="docs/assets/visuals/icons/overview.svg" width="28" alt=""> | **[Overview](#overview)**<br>What the hub is; the three streams; honest current state<br>Available |
+| <img src="docs/assets/visuals/icons/studies.svg" width="28" alt=""> | **[Research registry — studies](#research-registry--studies)**<br>14 study repos: 7 public, 7 private<br>Available |
+| <img src="docs/assets/visuals/icons/publications.svg" width="28" alt=""> | **[Research registry — publications and reports](#research-registry--publications-and-reports)**<br>DOI-keyed seed of papers + standalone PDF reports<br>In progress |
+| <img src="docs/assets/visuals/icons/families.svg" width="28" alt=""> | **[Study families](#study-families)**<br>Per-family sections linking each study<br>Available |
+| <img src="docs/assets/visuals/icons/streams.svg" width="28" alt=""> | **[Streams (1 · 2 · 3)](#streams-1--2--3)**<br>Streams 1 & 3 active; Stream 2 planned<br>Mixed |
+| <img src="docs/assets/visuals/icons/team.svg" width="28" alt=""> | **[Research team](#research-team)**<br>Program, science and technology leads<br>Available |
+| <img src="docs/assets/visuals/icons/structure.svg" width="28" alt=""> | **[Structure](#structure)**<br>Folder tree, submodules, generated visuals<br>Available |
+| <img src="docs/assets/visuals/icons/security.svg" width="28" alt=""> | **[Security](#security)**<br>4-tier data classification; how to report a problem<br>Defined |
+| <img src="docs/assets/visuals/icons/ecosystem.svg" width="28" alt=""> | **[ASRP ecosystem](#asrp-ecosystem)**<br>Related research repositories<br>Defined |
+| <img src="docs/assets/visuals/icons/patent.svg" width="28" alt=""> | **[Patent connection](#patent-connection--patent-portfolio)**<br>Patent applications and the studies they rest on<br>Defined |
+| <img src="docs/assets/visuals/icons/contact.svg" width="28" alt=""> | **[Contact information](#contact-information)**<br>Organization, website, e-mail<br>Available |
+| <img src="docs/assets/visuals/icons/disclaimer.svg" width="28" alt=""> | **[Disclaimer](#disclaimer)**<br>What the hub is not; how to read ⚠<br>Defined |
 
 ---
 
@@ -99,24 +105,30 @@ marked **Private — not yet published** cannot be opened by a public viewer; th
 scope of the program is visible, not to imply they are available. Heavy studies (`hyperbolic-blood-plasma`
 ~948 MB, `hyperbolic-saccharomyces` ~2.4 GB) are gitlink-only — their bytes are **not** cloned on `git clone`.
 
-<img src="docs/assets/visuals/study-map.en.svg" width="100%" alt="Study map: 14 study repositories in 8 families, with visibility">
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/study-map-mobile.en.svg"><img src="docs/assets/visuals/study-map.en.svg" width="100%" alt="Study map: 14 study repositories in 8 families, with visibility"></picture>
 
-| # | Study | Stream 1 repo | Visibility | Status | Lead |
-|---|---|---|---|---|---|
-| 1 | Hyperbolic Field — Agricultural | [Hyperbolic_Field_Agricultural_Study](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) | Public | Available | [`studies/hyperbolic-agricultural`](studies/hyperbolic-agricultural) |
-| 2 | Hyperbolic Field — Blood Plasma | [Hyperbolic_Field_BloodPlasma_Study](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) | Public (gitlink, 948 MB) | Available | [`studies/hyperbolic-blood-plasma`](studies/hyperbolic-blood-plasma) |
-| 3 | Hyperbolic Field — *Saccharomyces cerevisiae* | [Hyperbolic_Field_SaccharomycesCerevisiae_Study](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study) | Public (gitlink, 2.4 GB) | Available | [`studies/hyperbolic-saccharomyces`](studies/hyperbolic-saccharomyces) |
-| 4 | Hyperbolic Field — DAAT Crystal | [Hyperbolic_Field_DAAT_Crystal_Study](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study) | Public | Available | [`studies/hyperbolic-daat-crystal`](studies/hyperbolic-daat-crystal) |
-| 5 | UAP Reverse Engineering | [UAP_Reverse_Engineering_Study](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) | Public | Available | [`studies/uap-reverse-engineering`](studies/uap-reverse-engineering) |
-| 6 | Quantum-Grade Time Deviation Sensor Array (QTDSA) | [ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA) | Public | Available | [`studies/qtdsa`](studies/qtdsa) |
-| 7 | Axionetic Sensing Reactions Platform in Art (ASRP.art) | [Axionetic_Sensing_Reactions_Platform_in_Art](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) | Public | Available | [`studies/axionetic-art`](studies/axionetic-art) |
-| 8 | Hyperbolic Field — Emitter Programs | [Hyperbolic_Field_Emitter_Programs](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs) | **Private — not yet published** | Planned | [`studies/hyperbolic-emitter-programs`](studies/hyperbolic-emitter-programs) |
-| 9 | Hyperbolic Field — Platform (theoretical umbrella) | [Hyperbolic_Field_Platform_Study](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Platform_Study) | **Private — not yet published** | Planned | [`studies/hyperbolic-platform`](studies/hyperbolic-platform) |
-| 10 | Global Forecasting System (GFS) | [Global_Forecasting_System_Study](https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study) | **Private — not yet published** | Planned | [`studies/global-forecasting-system`](studies/global-forecasting-system) |
-| 11 | Global Mental System (GMS) | [Global_Mental_System_Study](https://github.com/AdvancedScientificResearchProjects/Global_Mental_System_Study) | **Private — not yet published** | Planned | [`studies/gms`](studies/gms) |
-| 12 | Inspira-X (respiratory analysis) | [Inspira-X_Study](https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study) | **Private — not yet published** | Planned | [`studies/inspira-x`](studies/inspira-x) |
-| 13 | Banchenko Dream Research (foundation of GFS/GMS) | [Banchenko_Dream_Research_Study](https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study) | **Private — not yet published** | Planned | [`studies/banchenko-dream-research`](studies/banchenko-dream-research) |
-| 14 | ASRP.drift (neurointegration core) | [ASRP_Drift_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study) | **Private — not yet published** | Planned | [`studies/asrp-drift`](studies/asrp-drift) |
+<details><summary>Figure description</summary>
+
+Study map: 14 repositories in 8 families. Hyperbolic Field: Agricultural (public), Blood plasma (public), Yeast (S. cerevisiae) (public), DAAT crystal (public), Emitter programs (private · not yet published), Platform (umbrella) (private · not yet published); UAP / cybernetics: UAP reverse engineering (public); Quantum sensors: QTDSA sensor array (public); Art &amp; consciousness: ASRP.art (public, patent KZ 2025/0592.1 + PCT); GMS / GFS: Global Forecasting System (private · not yet published, patent KZ 2025/1096.1), Global Mental System (private · not yet published); Respiratory, clinical: Inspira-X (private · not yet published, patent KZ 2025/0914.1); Dream research: Dream research (private · not yet published); Neurointegration: ASRP.drift (private · not yet published, patent KZ 413554).
+
+</details>
+
+| # | Study · Stream 1 repo · Visibility · Status · Lead |
+|---|---|
+| 1 | Hyperbolic Field — Agricultural<br>[Hyperbolic_Field_Agricultural_Study](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study)<br>Public · Available<br>[`studies/hyperbolic-agricultural`](studies/hyperbolic-agricultural) |
+| 2 | Hyperbolic Field — Blood Plasma<br>[Hyperbolic_Field_BloodPlasma_Study](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study)<br>Public (gitlink, 948 MB) · Available<br>[`studies/hyperbolic-blood-plasma`](studies/hyperbolic-blood-plasma) |
+| 3 | Hyperbolic Field — *Saccharomyces cerevisiae*<br>[Hyperbolic_<wbr>Field_<wbr>SaccharomycesCerevisiae_<wbr>Study](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_SaccharomycesCerevisiae_Study)<br>Public (gitlink, 2.4 GB) · Available<br>[`studies/hyperbolic-saccharomyces`](studies/hyperbolic-saccharomyces) |
+| 4 | Hyperbolic Field — DAAT Crystal<br>[Hyperbolic_Field_DAAT_Crystal_Study](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_DAAT_Crystal_Study)<br>Public · Available<br>[`studies/hyperbolic-daat-crystal`](studies/hyperbolic-daat-crystal) |
+| 5 | UAP Reverse Engineering<br>[UAP_Reverse_Engineering_Study](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study)<br>Public · Available<br>[`studies/uap-reverse-engineering`](studies/uap-reverse-engineering) |
+| 6 | Quantum-Grade Time Deviation Sensor Array (QTDSA)<br>[ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA)<br>Public · Available<br>[`studies/qtdsa`](studies/qtdsa) |
+| 7 | Axionetic Sensing Reactions Platform in Art (ASRP.art)<br>[Axionetic_<wbr>Sensing_<wbr>Reactions_<wbr>Platform_<wbr>in_<wbr>Art](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art)<br>Public · Available<br>[`studies/axionetic-art`](studies/axionetic-art) |
+| 8 | Hyperbolic Field — Emitter Programs<br>[Hyperbolic_Field_Emitter_Programs](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Emitter_Programs)<br>**Private — not yet published** · Planned<br>[`studies/hyperbolic-emitter-programs`](studies/hyperbolic-emitter-programs) |
+| 9 | Hyperbolic Field — Platform (theoretical umbrella)<br>[Hyperbolic_Field_Platform_Study](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Platform_Study)<br>**Private — not yet published** · Planned<br>[`studies/hyperbolic-platform`](studies/hyperbolic-platform) |
+| 10 | Global Forecasting System (GFS)<br>[Global_Forecasting_System_Study](https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study)<br>**Private — not yet published** · Planned<br>[`studies/global-forecasting-system`](studies/global-forecasting-system) |
+| 11 | Global Mental System (GMS)<br>[Global_Mental_System_Study](https://github.com/AdvancedScientificResearchProjects/Global_Mental_System_Study)<br>**Private — not yet published** · Planned<br>[`studies/gms`](studies/gms) |
+| 12 | Inspira-X (respiratory analysis)<br>[Inspira-X_Study](https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study)<br>**Private — not yet published** · Planned<br>[`studies/inspira-x`](studies/inspira-x) |
+| 13 | Banchenko Dream Research (foundation of GFS/GMS)<br>[Banchenko_Dream_Research_Study](https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study)<br>**Private — not yet published** · Planned<br>[`studies/banchenko-dream-research`](studies/banchenko-dream-research) |
+| 14 | ASRP.drift (neurointegration core)<br>[ASRP_Drift_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study)<br>**Private — not yet published** · Planned<br>[`studies/asrp-drift`](studies/asrp-drift) |
 
 7 public · 7 private (not yet published). Streams 2 (ResearchGate) and 3 (journal) reference these same works on the other surfaces.
 
@@ -129,18 +141,18 @@ requests (HTTP 403), so RG IDs are kept **reference-only**. The table below is a
 for a future complete list, not that complete list. `reports/` holds standalone PDFs for works that
 have **no dedicated study repo** — the established exception to "the hub stores no PDF".
 
-| # | Canonical work | DOI / journal | RG ID (ref.) | Date | Stream 1 · Report |
-|---|---|---|---|---|---|
-| 1 | Clinical Validation of Inspira-X | ASRP Science, `10.66082/asrp-2026-001` ⚠ | — | 2026 | ↔ `studies/inspira-x` (private) · Stream 3: [`journal/documents/documents/inspira-x`](journal/documents/documents/inspira-x) (private) |
-| 2 | BCI Systems & Neural Interfaces — Technological Review | no DOI (Technical Report) | 396126506 | 2025-10 | [`studies/asrp-drift`](studies/asrp-drift) (private) · PDF: [`reports/bci-systems-and-neural-interfaces-review/`](reports/bci-systems-and-neural-interfaces-review/) |
-| 3 | GMS/GFS architectural whitepaper | `10.33140/JIBF.03.01.03` · OSF `osf.io/yq5wt` ⚠ | 388438082 | 2025-01 | [`studies/global-forecasting-system`](studies/global-forecasting-system/) (private) + [`studies/gms`](studies/gms/) (private) · PDF: [`reports/gms-gfs-architectural-whitepaper/`](reports/gms-gfs-architectural-whitepaper/) |
-| 4 | Grivtsova stress diagnostics | `10.58372/2835-6276.1206` · OSF `osf.io/trbq5` ⚠ | 394039715 | 2024-08 | PDF: [`reports/grivtsova-stress-diagnostics/`](reports/grivtsova-stress-diagnostics/) |
-| 5 | Forecasting via Banchenko-Technology | `10.33425/2690-8077.1119` ⚠ | 381995064 | 2024-07 | [`studies/global-forecasting-system`](studies/global-forecasting-system/) (private) · PDF: [`reports/forecasting-banchenko-technology/`](reports/forecasting-banchenko-technology/) |
-| 6 | Dream-synchronisation methodology | `10.33140/iimj.02.01.06` · OSF `osf.io/mgpxn` | 378492219 | 2024-01 | [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (private) · PDF: [`reports/banchenko-dream-synchronization/`](reports/banchenko-dream-synchronization/) |
-| 7 | Banchenko-Market funding (blockchain/NFT) | `10.55186/2413046X_2023_8_8_414` ⚠ | 378492156 | 2023-08 | [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (private) · images: [`reports/banchenko-market-nft-funding/`](reports/banchenko-market-nft-funding/) (PDF not stored) |
-| 8 | Lucid dreaming induction (Banchenko Algorithm) | `10.15761/JBN.1000134` | 370913525 | 2023-03 | [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (private) · PDF: [`reports/banchenko-lucid-dreaming-induction/`](reports/banchenko-lucid-dreaming-induction/) |
-| 9 | Reincarnation as an Object of Interdisciplinary Research | ASRP Science, `10.66082/asrp-2026-002` ⚠ | — | 2026 | Stream 3: [`journal/documents/documents/reincarnation-interdisciplinary-research`](journal/documents/documents/reincarnation-interdisciplinary-research) (private) |
-| 10 | Banchenko Business Model (NFT-funding) | OSF `osf.io/3k7tn` | — | 2024-06 | — |
+| # | Canonical work · DOI / journal · RG ID (ref.) · Date · Stream 1 · Report |
+|---|---|
+| 1 | Clinical Validation of Inspira-X<br>ASRP Science, `10.66082/asrp-2026-001` ⚠<br>*RG ID (ref.):* — · *Date:* 2026<br>*Stream 1 · Report:* ↔ `studies/inspira-x` (private) · Stream 3: <a href="journal/documents/documents/inspira-x"><code>journal/<wbr>documents/<wbr>documents/<wbr>inspira-x</code></a> (private) |
+| 2 | BCI Systems & Neural Interfaces — Technological Review<br>no DOI (Technical Report)<br>*RG ID (ref.):* 396126506 · *Date:* 2025-10<br>*Stream 1 · Report:* [`studies/asrp-drift`](studies/asrp-drift) (private) · PDF: [`reports/bci-systems-and-neural-interfaces-review/`](reports/bci-systems-and-neural-interfaces-review/) |
+| 3 | GMS/GFS architectural whitepaper<br>`10.33140/JIBF.03.01.03` · OSF `osf.io/yq5wt` ⚠<br>*RG ID (ref.):* 388438082 · *Date:* 2025-01<br>*Stream 1 · Report:* [`studies/global-forecasting-system`](studies/global-forecasting-system/) (private) + [`studies/gms`](studies/gms/) (private) · PDF: [`reports/gms-gfs-architectural-whitepaper/`](reports/gms-gfs-architectural-whitepaper/) |
+| 4 | Grivtsova stress diagnostics<br>`10.58372/2835-6276.1206` · OSF `osf.io/trbq5` ⚠<br>*RG ID (ref.):* 394039715 · *Date:* 2024-08<br>*Stream 1 · Report:* PDF: [`reports/grivtsova-stress-diagnostics/`](reports/grivtsova-stress-diagnostics/) |
+| 5 | Forecasting via Banchenko-Technology<br>`10.33425/2690-8077.1119` ⚠<br>*RG ID (ref.):* 381995064 · *Date:* 2024-07<br>*Stream 1 · Report:* [`studies/global-forecasting-system`](studies/global-forecasting-system/) (private) · PDF: [`reports/forecasting-banchenko-technology/`](reports/forecasting-banchenko-technology/) |
+| 6 | Dream-synchronisation methodology<br>`10.33140/iimj.02.01.06` · OSF `osf.io/mgpxn`<br>*RG ID (ref.):* 378492219 · *Date:* 2024-01<br>*Stream 1 · Report:* [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (private) · PDF: [`reports/banchenko-dream-synchronization/`](reports/banchenko-dream-synchronization/) |
+| 7 | Banchenko-Market funding (blockchain/NFT)<br>`10.55186/2413046X_2023_8_8_414` ⚠<br>*RG ID (ref.):* 378492156 · *Date:* 2023-08<br>*Stream 1 · Report:* [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (private) · images: [`reports/banchenko-market-nft-funding/`](reports/banchenko-market-nft-funding/) (PDF not stored) |
+| 8 | Lucid dreaming induction (Banchenko Algorithm)<br>`10.15761/JBN.1000134`<br>*RG ID (ref.):* 370913525 · *Date:* 2023-03<br>*Stream 1 · Report:* [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (private) · PDF: [`reports/banchenko-lucid-dreaming-induction/`](reports/banchenko-lucid-dreaming-induction/) |
+| 9 | Reincarnation as an Object of Interdisciplinary Research<br>ASRP Science, `10.66082/asrp-2026-002` ⚠<br>*RG ID (ref.):* — · *Date:* 2026<br>*Stream 1 · Report:* Stream 3: <a href="journal/documents/documents/reincarnation-interdisciplinary-research"><code>journal/<wbr>documents/<wbr>documents/<wbr>reincarnation-interdisciplinary-research</code></a> (private) |
+| 10 | Banchenko Business Model (NFT-funding)<br>OSF `osf.io/3k7tn`<br>*RG ID (ref.):* — · *Date:* 2024-06<br>*Stream 1 · Report:* — |
 
 > **⚠ Caveats (spec B2 — label, don't assert):** rows 1 and 9 are published via **ASRP's own
 > Crossref imprint** (`10.66082`) — a founder-affiliated publisher, **not independent validation**;
@@ -222,7 +234,13 @@ Central neurointegration platform; the BCI/neural-interface technical review (re
 
 ## Streams (1 · 2 · 3)
 
-<img src="docs/assets/visuals/streams.en.svg" width="100%" alt="Three streams flowing into the registry hub">
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/streams-mobile.en.svg"><img src="docs/assets/visuals/streams.en.svg" width="100%" alt="Three streams flowing into the registry hub"></picture>
+
+<details><summary>Figure description</summary>
+
+Three streams, one registry. The hub links the same work on three surfaces. DOI is the primary key. Stream 1, GitHub study repositories: 14 repos: 7 public, 7 private (active); Stream 2, ResearchGate profiles: RG blocks bots (HTTP 403) (planned · not built); Stream 3, asrp.science journal: 2 active DOI articles (10.66082) (active). Every stream points to the hub asrp.research-hub (registry, not a content store); the hub leads to: Studies registry (14 rows · studies/); Publications registry (DOI-keyed seed); Reports (7 works · reports/).
+
+</details>
 
 | Stream | Surface | Status |
 |---|---|---|
@@ -314,12 +332,12 @@ How to report a problem and what never enters this repository: [`SECURITY.md`](S
 
 ### Data classification
 
-| Level | Access | Marking | Description |
-|---|---|---|---|
-| **PUBLIC** | Open | GREEN | General information |
-| **RESEARCH** | Team only | YELLOW | Research data |
-| **RESTRICTED** | Core team | RED | Sensitive analysis |
-| **INTERNAL** | Director only | BLACK | Director-level review only |
+| Level · Access · Marking · Description |
+|---|
+| **PUBLIC**<br>Open · GREEN<br>General information |
+| **RESEARCH**<br>Team only · YELLOW<br>Research data |
+| **RESTRICTED**<br>Core team · RED<br>Sensitive analysis |
+| **INTERNAL**<br>Director only · BLACK<br>Director-level review only |
 
 > This hub is a PUBLIC projection; the full underlying data lives in the (private) study
 > repositories. Reports containing a named individual's health/medical data are **not** published here
@@ -335,12 +353,12 @@ How to report a problem and what never enters this repository: [`SECURITY.md`](S
 
 </div>
 
-| Repository | Direction | Link |
-|---|---|---|
-| **Hyperbolic Field Agricultural Study** | Plant & seed growth | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
-| **Hyperbolic Field Blood Plasma Study** | Blood plasma coagulation | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) |
-| **UAP Reverse Engineering Study** | UAP / cybernetics | [View](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
-| **ASRP.art** | Art & consciousness | [View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
+| Repository | Direction · Link |
+|---|---|
+| **Hyperbolic Field Agricultural Study** | Plant & seed growth<br>[View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
+| **Hyperbolic Field Blood Plasma Study** | Blood plasma coagulation<br>[View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) |
+| **UAP Reverse Engineering Study** | UAP / cybernetics<br>[View](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
+| **ASRP.art** | Art & consciousness<br>[View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
 
 Machine-readable links to the ASRP control plane (agent hierarchy, model vault) and the repository standard: [`.asrp/project.yaml`](.asrp/project.yaml).
 
@@ -350,13 +368,13 @@ Machine-readable links to the ASRP control plane (agent hierarchy, model vault) 
 
 </div>
 
-| Patent | Application | Grounds study | Link |
-|---|---|---|---|
-| **ASRP.drift** | KZ 413554 | `studies/asrp-drift` | [View](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
-| **GFS** | KZ 2025/1096.1 | `studies/global-forecasting-system` | [View](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
-| **ASRP.art** | KZ 2025/0592.1 + PCT | `studies/axionetic-art` | [View](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
-| **Inspira-X** | KZ 2025/0914.1 | `studies/inspira-x` | [View](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
-| **Biophotonic Neurodiagnostic System** | KZ 2025/1097.1 | BCI / EEG diagnostics line | [View](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
+| Patent | Application · Grounds study · Link |
+|---|---|
+| **ASRP.drift** | KZ 413554<br>`studies/asrp-drift`<br>[View](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
+| **GFS** | KZ 2025/1096.1<br>`studies/global-forecasting-system`<br>[View](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
+| **ASRP.art** | KZ 2025/0592.1 + PCT<br>`studies/axionetic-art`<br>[View](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
+| **Inspira-X** | KZ 2025/0914.1<br>`studies/inspira-x`<br>[View](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
+| **Biophotonic Neurodiagnostic System** | KZ 2025/1097.1<br>BCI / EEG diagnostics line<br>[View](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
 
 > Application numbers with a `/.` suffix (e.g. `KZ 2025/1096.1`) are **provisional/pending**;
 > for `KZ 413554` the grounding study says: "KZ 413554 is an application, not a granted patent; its examination status is **not confirmed**" (`studies/asrp-drift/README.md`; `studies/asrp-drift/metadata.yaml`, line 37, `exam_status: TO VERIFY`). Confirm current status in each linked Kazpatent repository. Studies not listed above are **not yet connected to a patent**.
