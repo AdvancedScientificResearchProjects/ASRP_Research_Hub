@@ -72,6 +72,12 @@ The **Research registry — publications and reports** table (`README.md`) and *
 отчётов** (`README.ru.md`) have columns:
 `# | Canonical work | DOI / journal | RG ID (ref.) | Date | Stream 1 · Report`
 
+To fit a phone screen, the wide tables in both READMEs are drawn in at most two cells per row: the key (`#`, section,
+name) on the left, the other columns stacked in the right cell in the header's order (joined with `<br>` / `·`,
+labelled where a value is bare); the data-classification table stacks everything in one cell.
+A new row keeps that form; a name longer than a phone column gets invisible `<wbr>` break points. See
+[`docs/PHONE_CHECK.md`](docs/PHONE_CHECK.md).
+
 - **DOI**: verify it against the actual paper/journal page, not a citation aggregator's guess — this
   repo has a documented history of misattributed DOIs (see the **DOI provenance note** under the
   table). If two studies could plausibly share a similar DOI or title, double-check you're not
@@ -116,6 +122,9 @@ Russian part followed by a full English part. Reference:
 - Check that every relative link in both READMEs resolves to an existing path.
 - If you changed `metadata.yaml` (studies, streams, reports, journal papers, patents), regenerate the README
   visuals: `python3 tools/build_visuals.py`, then `python3 tools/build_visuals.py --check` must pass. Never edit
-  the SVGs in `docs/assets/visuals/` by hand — fix the generator instead.
+  the SVGs in `docs/assets/visuals/` by hand — fix the generator instead. The generator also writes the portrait
+  phone twin `NAME-mobile.<lang>.svg` of each README figure.
+- After changing a figure or a README, run `python3 tools/mobile_pictures.py` (offers the phone twin through
+  `<picture>` and writes the folded figure description), then `python3 -m unittest discover -s tests` must pass.
 - Commit messages follow Conventional Commits (`feat|fix|docs|chore|refactor|…(scope): subject`).
 - Only commit when explicitly asked to.
