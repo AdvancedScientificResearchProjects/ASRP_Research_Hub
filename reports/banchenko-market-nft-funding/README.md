@@ -15,7 +15,7 @@
 
 - **Metadata / Метаданные:** [`metadata.yaml`](metadata.yaml)
 - **Figures / Рисунки:** [`images/`](images/) — fig-01 (NFT value chain / цепочка создания стоимости NFT), fig-02 (NFT business model / бизнес-модель NFT)
-- **Registry row / Строка в реестре:** root `README.md` → "Research Registry — Publications & Reports", row 7 / корневой `README.md` → «Реестр публикаций и отчётов», строка 7
+- **Registry page / Страница в реестре:** [`docs/publications/banchenko-market-nft-funding.md`](../../docs/publications/banchenko-market-nft-funding.md) · [`docs/publications/banchenko-market-nft-funding.ru.md`](../../docs/publications/banchenko-market-nft-funding.ru.md)
 
 ## In brief / Кратко о работе
 

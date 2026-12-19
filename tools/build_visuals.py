@@ -44,6 +44,7 @@ N_PUBLIC = sum(1 for s in STUDIES if s["visibility"] == "public")
 N_PRIVATE = N_STUDIES - N_PUBLIC
 N_FAMILIES = len({s["family"] for s in STUDIES})
 N_REPORTS = sum(1 for p in PUBLICATIONS if p.get("report"))
+N_PUBS = len(PUBLICATIONS)
 N_JOURNAL = sum(1 for p in PUBLICATIONS if p.get("kind") == "self-published")
 N_PATENTS = len(PATENTS)
 STREAMS = META["streams"]
@@ -62,7 +63,7 @@ T = {
         "title": "Research Hub",
         "sub": "One body of ASRP research, cross-referenced across three streams",
         "chips": [f"{N_STUDIES} studies", f"{N_PUBLIC} public · {N_PRIVATE} private",
-                  f"{N_REPORTS} reports", f"{N_JOURNAL} journal DOIs"],
+                  f"{N_PUBS} publications", f"{N_JOURNAL} journal DOIs"],
         "hub": "HUB",
         "map_t": f"Study map: {N_STUDIES} repositories in {N_FAMILIES} families",
         "map_s": "Each card is one study repository (Stream 1). Label = real GitHub visibility.",
@@ -83,7 +84,7 @@ T = {
         "title": "Научный хаб",
         "sub": "Одна совокупность исследований ASRP, связанная через три потока",
         "chips": [f"{N_STUDIES} исследований", f"{N_PUBLIC} публичных · {N_PRIVATE} приватных",
-                  f"{N_REPORTS} отчётов", f"{N_JOURNAL} DOI журнала"],
+                  f"публикаций: {N_PUBS}", f"DOI журнала: {N_JOURNAL}"],
         "hub": "ХАБ",
         "map_t": f"Карта исследований: {N_STUDIES} репозиториев в {N_FAMILIES} семействах",
         "map_s": "Каждая карточка — один репозиторий исследования (Поток 1). Метка — реальная видимость на GitHub.",
