@@ -31,9 +31,9 @@ three parallel surfaces ("streams" / «потоки»):
 By default the hub does **not** duplicate a study's code — that lives in the study's own repo
 (Stream 1). This hub holds:
 
-- `README.md` (English) and `README.ru.md` (Russian) — the registry tables and narrative sections.
-  The two files carry the same content, one language each; **every change goes into both**.
-- `metadata.yaml` — machine-readable source of truth for the registry; keep it in sync with both READMEs.
+- `README.md` (English) and `README.ru.md` (Russian) — the landing page, and `docs/` — one page per study,
+  family and publication; all generated from `metadata.yaml` by `tools/build_pages.py` (never edited by hand).
+- `metadata.yaml` — machine-readable source of truth for the registry (schema v2).
 - `studies/<slug>/` — git submodules pointing at `../<RepoName>.git` (relative URL, sibling repo on
   the same host/org).
 - `reports/` — standalone PDFs for works that have **no dedicated study repo** (Stream 1 = `—`, or a
