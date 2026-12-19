@@ -1,6 +1,8 @@
-# Working with the registry — ASRP_Research_Hub
+**English | [Русский](MAINTAINING.ru.md)**
 
-🌐 English · [Русский](MAINTAINING.ru.md)
+[ASRP Research Hub](../../README.md) › [Site map](../README.md) › **Working with the registry**
+
+# Working with the registry — ASRP_Research_Hub
 
 [↑ AGENTS.md](../../AGENTS.md) · the other mission: [Reading the registry](READING.md)
 

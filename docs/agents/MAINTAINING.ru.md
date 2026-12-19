@@ -1,6 +1,8 @@
-# Работа с реестром — ASRP_Research_Hub
+**[English](MAINTAINING.md) | Русский**
 
-🌐 [English](MAINTAINING.md) · Русский
+[Научный хаб ASRP](../../README.ru.md) › [Карта сайта](../README.ru.md) › **Работа с реестром**
+
+# Работа с реестром — ASRP_Research_Hub
 
 [↑ AGENTS.md](../../AGENTS.md) · другая миссия: [Чтение реестра](READING.ru.md)
 
