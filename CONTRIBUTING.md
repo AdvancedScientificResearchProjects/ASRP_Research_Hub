@@ -8,7 +8,7 @@
 молча.
 
 1. Работайте в отдельной ветке и открывайте pull request в `main`.
-2. Добавляя или меняя исследование или публикацию, следуйте правилам в [`AGENTS.md`](AGENTS.md):
+2. Добавляя или меняя исследование или публикацию, следуйте правилам в [`docs/agents/MAINTAINING.md`](docs/agents/MAINTAINING.md):
    DOI сверяется со страницей статьи, RG ID только справочно, тяжёлые репозитории подключаются
    gitlink-указателем.
 3. Вносите одно и то же изменение в оба README — [`README.md`](README.md) (английский) и
@@ -25,7 +25,7 @@ The hub is a registry, so every change preserves provenance and never silently a
 of a source.
 
 1. Work on a separate branch and open a pull request into `main`.
-2. When adding or changing a study or publication, follow the rules in [`AGENTS.md`](AGENTS.md):
+2. When adding or changing a study or publication, follow the rules in [`docs/agents/MAINTAINING.md`](docs/agents/MAINTAINING.md):
    the DOI is checked against the paper's page, the RG ID is reference-only, heavy repositories are
    connected as gitlink pointers.
 3. Make the same change in both READMEs — [`README.md`](README.md) (English) and

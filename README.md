@@ -277,7 +277,7 @@ ASRP_Research_Hub/
 │
 ├── README.md                         # Hub entry point (English)
 ├── README.ru.md                      # Hub entry point (Russian)
-├── AGENTS.md                         # Maintainer rules for any agent runtime (registry mechanics)
+├── AGENTS.md                         # Agent entry point: what the hub is; read vs work → docs/agents/
 ├── CLAUDE.md                         # Thin Claude Code bootstrap → AGENTS.md
 ├── CONTRIBUTING.md                   # How to propose a change
 ├── LICENSE                           # All rights reserved; third-party material keeps its own terms
@@ -288,6 +288,7 @@ ASRP_Research_Hub/
 │
 ├── archive/                          # Byte-identical copies of files before a rewording pass
 │
+├── docs/agents/                      # READING.md (answer from the registry) · MAINTAINING.md (change it)
 ├── docs/assets/visuals/              # README visuals (EN/RU SVG), generated from metadata.yaml
 ├── tools/build_visuals.py            # Generator of the visuals; theme in tools/theme/asrp-dark.json
 ├── docs/knowledge/                   # Knowledge views (graph, contradictions, evidence map…), generated
