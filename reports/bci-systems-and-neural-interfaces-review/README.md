@@ -17,4 +17,4 @@ exception to "the hub stores no PDF" (see `CLAUDE.md`). No DOI (technical report
 
 - **File / Файл:** [`bci-systems-and-neural-interfaces-review.pdf`](bci-systems-and-neural-interfaces-review.pdf)
 - **Metadata / Метаданные:** [`metadata.yaml`](metadata.yaml)
-- **Registry row / Строка в реестре:** root `README.md` → "Research Registry — Publications & Reports", row 2 / корневой `README.md` → «Реестр публикаций и отчётов», строка 2
+- **Registry page / Страница в реестре:** [`docs/publications/bci-systems-and-neural-interfaces-review.md`](../../docs/publications/bci-systems-and-neural-interfaces-review.md) · [`docs/publications/bci-systems-and-neural-interfaces-review.ru.md`](../../docs/publications/bci-systems-and-neural-interfaces-review.ru.md)

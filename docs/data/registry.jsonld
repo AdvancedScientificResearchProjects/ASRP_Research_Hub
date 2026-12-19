@@ -1,0 +1,611 @@
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Dataset",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub#hub",
+   "name": "ASRP Research Hub",
+   "alternateName": "Научный хаб ASRP",
+   "url": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub",
+   "inLanguage": [
+    "en",
+    "ru"
+   ],
+   "creator": {
+    "@type": "Organization",
+    "name": "Advanced Scientific Research Projects (ASRP)",
+    "url": "https://asrp.tech"
+   }
+  },
+  {
+   "@type": "CreativeWorkSeries",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md",
+   "identifier": "hyperbolic-field",
+   "name": "Hyperbolic Field",
+   "alternateName": "Hyperbolic Field",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub#hub"
+   }
+  },
+  {
+   "@type": "CreativeWorkSeries",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/uap-cybernetics.md",
+   "identifier": "uap-cybernetics",
+   "name": "UAP / cybernetics",
+   "alternateName": "UAP / кибернетика",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub#hub"
+   }
+  },
+  {
+   "@type": "CreativeWorkSeries",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/quantum-sensors.md",
+   "identifier": "quantum-sensors",
+   "name": "Quantum sensors",
+   "alternateName": "Квантовые сенсоры",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub#hub"
+   }
+  },
+  {
+   "@type": "CreativeWorkSeries",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/art-consciousness.md",
+   "identifier": "art-consciousness",
+   "name": "Art & consciousness",
+   "alternateName": "Искусство и сознание",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub#hub"
+   }
+  },
+  {
+   "@type": "CreativeWorkSeries",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/gms-gfs.md",
+   "identifier": "gms-gfs",
+   "name": "GMS / GFS",
+   "alternateName": "GMS / GFS",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub#hub"
+   }
+  },
+  {
+   "@type": "CreativeWorkSeries",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/respiratory-clinical.md",
+   "identifier": "respiratory-clinical",
+   "name": "Respiratory, clinical",
+   "alternateName": "Дыхание, клиника",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub#hub"
+   }
+  },
+  {
+   "@type": "CreativeWorkSeries",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/dream-research.md",
+   "identifier": "dream-research",
+   "name": "Dream research",
+   "alternateName": "Сновидения",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub#hub"
+   }
+  },
+  {
+   "@type": "CreativeWorkSeries",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/neurointegration.md",
+   "identifier": "neurointegration",
+   "name": "Neurointegration",
+   "alternateName": "Нейроинтеграция",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub#hub"
+   }
+  },
+  {
+   "@type": "ResearchProject",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md",
+   "identifier": "hyperbolic-agricultural",
+   "name": "Hyperbolic Field — Agricultural",
+   "alternateName": "Hyperbolic Field — сельскохозяйственное",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md"
+   },
+   "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study"
+  },
+  {
+   "@type": "ResearchProject",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md",
+   "identifier": "hyperbolic-blood-plasma",
+   "name": "Hyperbolic Field — Blood Plasma",
+   "alternateName": "Hyperbolic Field — плазма крови",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md"
+   },
+   "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"
+  },
+  {
+   "@type": "ResearchProject",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md",
+   "identifier": "hyperbolic-saccharomyces",
+   "name": "Hyperbolic Field — Saccharomyces cerevisiae",
+   "alternateName": "Hyperbolic Field — дрожжи Saccharomyces cerevisiae",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md"
+   },
+   "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"
+  },
+  {
+   "@type": "ResearchProject",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.md",
+   "identifier": "hyperbolic-daat-crystal",
+   "name": "Hyperbolic Field — DAAT Crystal",
+   "alternateName": "Hyperbolic Field — кристалл DAAT",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md"
+   }
+  },
+  {
+   "@type": "ResearchProject",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md",
+   "identifier": "uap-reverse-engineering",
+   "name": "UAP Reverse Engineering",
+   "alternateName": "Реверс-инжиниринг UAP",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/uap-cybernetics.md"
+   },
+   "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"
+  },
+  {
+   "@type": "ResearchProject",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/qtdsa.md",
+   "identifier": "qtdsa",
+   "name": "Quantum-Grade Time Deviation Sensor Array (QTDSA)",
+   "alternateName": "Квантовый массив сенсоров отклонения времени (QTDSA)",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/quantum-sensors.md"
+   },
+   "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"
+  },
+  {
+   "@type": "ResearchProject",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.md",
+   "identifier": "axionetic-art",
+   "name": "Axionetic Sensing Reactions Platform in Art (ASRP.art)",
+   "alternateName": "Искусство и сознание (ASRP.art)",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/art-consciousness.md"
+   }
+  },
+  {
+   "@type": "ResearchProject",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-emitter-programs.md",
+   "identifier": "hyperbolic-emitter-programs",
+   "name": "Hyperbolic Field — Emitter Programs",
+   "alternateName": "Hyperbolic Field — программы эмиттера",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md"
+   }
+  },
+  {
+   "@type": "ResearchProject",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-platform.md",
+   "identifier": "hyperbolic-platform",
+   "name": "Hyperbolic Field — Platform (theoretical umbrella)",
+   "alternateName": "Hyperbolic Field — платформа (теоретический зонтик)",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md"
+   }
+  },
+  {
+   "@type": "ResearchProject",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/global-forecasting-system.md",
+   "identifier": "global-forecasting-system",
+   "name": "Global Forecasting System (GFS)",
+   "alternateName": "Глобальная система прогнозирования (GFS)",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/gms-gfs.md"
+   }
+  },
+  {
+   "@type": "ResearchProject",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/gms.md",
+   "identifier": "gms",
+   "name": "Global Mental System (GMS)",
+   "alternateName": "Глобальная ментальная система (GMS)",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/gms-gfs.md"
+   }
+  },
+  {
+   "@type": "ResearchProject",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/inspira-x.md",
+   "identifier": "inspira-x",
+   "name": "Inspira-X (respiratory analysis)",
+   "alternateName": "Inspira-X (респираторный анализ)",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/respiratory-clinical.md"
+   }
+  },
+  {
+   "@type": "ResearchProject",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.md",
+   "identifier": "banchenko-dream-research",
+   "name": "Banchenko Dream Research (foundation of GFS/GMS)",
+   "alternateName": "Исследование сновидений Банченко (фундамент GFS/GMS)",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/dream-research.md"
+   }
+  },
+  {
+   "@type": "ResearchProject",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/asrp-drift.md",
+   "identifier": "asrp-drift",
+   "name": "ASRP.drift (neurointegration core)",
+   "alternateName": "ASRP.drift (ядро нейроинтеграции)",
+   "isPartOf": {
+    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/neurointegration.md"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/inspira-x-clinical-validation.md",
+   "identifier": "inspira-x-clinical-validation",
+   "name": "Clinical Validation of Inspira-X",
+   "alternateName": "Клиническая валидация Inspira-X (Clinical Validation of Inspira-X)",
+   "about": [
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/inspira-x.md"
+    }
+   ],
+   "datePublished": "2026",
+   "sameAs": "https://doi.org/10.66082/asrp-2026-001",
+   "isPartOf": {
+    "@type": "Periodical",
+    "name": "ASRP Science"
+   },
+   "comment": "Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation; the title does not mean that independent clinical validation exists."
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/reincarnation-interdisciplinary-research.md",
+   "identifier": "reincarnation-interdisciplinary-research",
+   "name": "Reincarnation as an Object of Interdisciplinary Research",
+   "alternateName": "Реинкарнация как объект междисциплинарного исследования",
+   "about": [],
+   "datePublished": "2026",
+   "sameAs": "https://doi.org/10.66082/asrp-2026-002",
+   "isPartOf": {
+    "@type": "Periodical",
+    "name": "ASRP Science"
+   },
+   "comment": "Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation."
+  },
+  {
+   "@type": "Report",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/bci-systems-and-neural-interfaces-review.md",
+   "identifier": "bci-systems-and-neural-interfaces-review",
+   "name": "BCI Systems & Neural Interfaces — Technological Review",
+   "alternateName": "Обзор BCI-систем и нейроинтерфейсов (технологический обзор)",
+   "about": [
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/asrp-drift.md"
+    }
+   ],
+   "author": [
+    {
+     "@type": "Person",
+     "name": "Denis Banchenko"
+    },
+    {
+     "@type": "Person",
+     "name": "Valeria Ovseannicova"
+    },
+    {
+     "@type": "Person",
+     "name": "Ivan Savelyev"
+    }
+   ],
+   "datePublished": "2025-10"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/gms-gfs-architectural-whitepaper.md",
+   "identifier": "gms-gfs-architectural-whitepaper",
+   "name": "GMS/GFS architectural whitepaper",
+   "alternateName": "Архитектурный whitepaper GMS/GFS",
+   "about": [
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/global-forecasting-system.md"
+    },
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/gms.md"
+    }
+   ],
+   "author": [
+    {
+     "@type": "Person",
+     "name": "Denis Banchenko"
+    },
+    {
+     "@type": "Person",
+     "name": "Valeria Ovseannicova"
+    },
+    {
+     "@type": "Person",
+     "name": "Mykhailo Mykhailovich Kapustin"
+    },
+    {
+     "@type": "Person",
+     "name": "Vlada Bilovodenko"
+    },
+    {
+     "@type": "Person",
+     "name": "Ivan Savelyev"
+    },
+    {
+     "@type": "Person",
+     "name": "Alireza Sepehri"
+    },
+    {
+     "@type": "Person",
+     "name": "Irina Grivtsova"
+    }
+   ],
+   "datePublished": "2025-01",
+   "sameAs": "https://doi.org/10.33140/JIBF.03.01.03",
+   "isPartOf": {
+    "@type": "Periodical",
+    "name": "Journal of Investment Banking and Finance"
+   },
+   "comment": "Proposed/conceptual architecture (founder-disclosed), not deployed."
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/grivtsova-stress-diagnostics.md",
+   "identifier": "grivtsova-stress-diagnostics",
+   "name": "Grivtsova stress diagnostics",
+   "alternateName": "Диагностика стресса по методу Гривцовой",
+   "about": [],
+   "author": [
+    {
+     "@type": "Person",
+     "name": "Irina Vladimirovna Grivtsova"
+    },
+    {
+     "@type": "Person",
+     "name": "Mykhailo Mykhailovich Kapustin"
+    },
+    {
+     "@type": "Person",
+     "name": "Ivan Viktorovich Savelyev"
+    },
+    {
+     "@type": "Person",
+     "name": "Sofya Mykhailovna Reshetnyak"
+    }
+   ],
+   "datePublished": "2024-08",
+   "sameAs": "https://doi.org/10.58372/2835-6276.1206",
+   "isPartOf": {
+    "@type": "Periodical",
+    "name": "American Journal of Medical and Clinical Research & Reviews"
+   },
+   "comment": "CC BY 4.0-licensed journal paper; Grivtsova is a named co-author. EEG/stress figures are already public via the cited DOI, not internal data. Clinical findings as reported in the paper, not independently re-verified by ASRP."
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/forecasting-banchenko-technology.md",
+   "identifier": "forecasting-banchenko-technology",
+   "name": "Forecasting via Banchenko-Technology",
+   "alternateName": "Прогнозирование по «Banchenko-Technology»",
+   "about": [
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/global-forecasting-system.md"
+    }
+   ],
+   "author": [
+    {
+     "@type": "Person",
+     "name": "Denis Banchenko"
+    },
+    {
+     "@type": "Person",
+     "name": "Vlada Bilovodenko"
+    },
+    {
+     "@type": "Person",
+     "name": "Tatyana Viktorovna Burilova"
+    },
+    {
+     "@type": "Person",
+     "name": "Olena Mutsalkhanova-Yushchenko"
+    },
+    {
+     "@type": "Person",
+     "name": "Mykhailo Mykhailovich Kapustin"
+    },
+    {
+     "@type": "Person",
+     "name": "Ivan Savelyev"
+    },
+    {
+     "@type": "Person",
+     "name": "Ilya Blokhin"
+    },
+    {
+     "@type": "Person",
+     "name": "Igor Nikolaevich Siberia Nekhaev"
+    },
+    {
+     "@type": "Person",
+     "name": "Lev Konstantinovich Shishkin"
+    },
+    {
+     "@type": "Person",
+     "name": "Vadim Stanislavovich Kazakov"
+    },
+    {
+     "@type": "Person",
+     "name": "Tatiana Krestianinova"
+    },
+    {
+     "@type": "Person",
+     "name": "Anna Sergeevna Budanova"
+    },
+    {
+     "@type": "Person",
+     "name": "Irina Grivtsova"
+    },
+    {
+     "@type": "Person",
+     "name": "Irina Nikolaevna Bukach"
+    }
+   ],
+   "datePublished": "2024-07",
+   "sameAs": "https://doi.org/10.33425/2690-8077.1119",
+   "isPartOf": {
+    "@type": "Periodical",
+    "name": "Japan Journal of Research"
+   },
+   "comment": "BlackRock attribution is as presented in the cited paper; not independently verified."
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-business-model-nft.md",
+   "identifier": "banchenko-business-model-nft",
+   "name": "Banchenko Business Model (NFT-funding)",
+   "alternateName": "Бизнес-модель Банченко (NFT-финансирование)",
+   "about": [],
+   "datePublished": "2024-06"
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-dream-synchronization.md",
+   "identifier": "banchenko-dream-synchronization",
+   "name": "Dream-synchronisation methodology",
+   "alternateName": "Методология синхронизации сновидений",
+   "about": [
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.md"
+    }
+   ],
+   "author": [
+    {
+     "@type": "Person",
+     "name": "Mykhailo Mykhailovich Kapustin"
+    },
+    {
+     "@type": "Person",
+     "name": "Irina Nikolaevna Bukach"
+    },
+    {
+     "@type": "Person",
+     "name": "Anna Sergeevna Budanova"
+    },
+    {
+     "@type": "Person",
+     "name": "Tatyana Viktorovna Burilova"
+    },
+    {
+     "@type": "Person",
+     "name": "Olena Mutsalkhanova-Yushchenko"
+    },
+    {
+     "@type": "Person",
+     "name": "Ilya Sergeevich Blokhin"
+    },
+    {
+     "@type": "Person",
+     "name": "Lev Konstantinovich Shishkin"
+    },
+    {
+     "@type": "Person",
+     "name": "Denis Banchenko"
+    }
+   ],
+   "datePublished": "2024-01",
+   "sameAs": "https://doi.org/10.33140/iimj.02.01.06",
+   "isPartOf": {
+    "@type": "Periodical",
+    "name": "International Internal Medicine Journal"
+   }
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-market-nft-funding.md",
+   "identifier": "banchenko-market-nft-funding",
+   "name": "Banchenko-Market funding (blockchain/NFT)",
+   "alternateName": "Финансирование через блокчейн/NFT («Banchenko-Market»)",
+   "about": [
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.md"
+    }
+   ],
+   "author": [
+    {
+     "@type": "Person",
+     "name": "Denis Banchenko"
+    },
+    {
+     "@type": "Person",
+     "name": "Igor Nikolaevich Siberia Nekhaev"
+    },
+    {
+     "@type": "Person",
+     "name": "Olena Mutsalkhanova-Yushchenko"
+    },
+    {
+     "@type": "Person",
+     "name": "Tatyana Viktorovna Burilova"
+    },
+    {
+     "@type": "Person",
+     "name": "Lev Konstantinovich Shishkin"
+    },
+    {
+     "@type": "Person",
+     "name": "Prokofieva Olga Viktorovna"
+    }
+   ],
+   "datePublished": "2023-08",
+   "sameAs": "https://doi.org/10.55186/2413046X_2023_8_8_414",
+   "isPartOf": {
+    "@type": "Periodical",
+    "name": "Moscow Economic Journal"
+   },
+   "comment": "Proposed NFT-funding business model; PDF not yet stored in this repo."
+  },
+  {
+   "@type": "ScholarlyArticle",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-lucid-dreaming-induction.md",
+   "identifier": "banchenko-lucid-dreaming-induction",
+   "name": "Lucid dreaming induction (Banchenko Algorithm)",
+   "alternateName": "Индукция осознанных сновидений (алгоритм Банченко)",
+   "about": [
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.md"
+    }
+   ],
+   "author": [
+    {
+     "@type": "Person",
+     "name": "Denis Yurievich Banchenko"
+    },
+    {
+     "@type": "Person",
+     "name": "Tatyana Viktorovna Burilova"
+    },
+    {
+     "@type": "Person",
+     "name": "L.V. Saveliev"
+    },
+    {
+     "@type": "Person",
+     "name": "Lev Konstantinovich Shishkin"
+    }
+   ],
+   "datePublished": "2023-03",
+   "sameAs": "https://doi.org/10.15761/JBN.1000134",
+   "isPartOf": {
+    "@type": "Periodical",
+    "name": "Brain and Nerves"
+   }
+  }
+ ]
+}
