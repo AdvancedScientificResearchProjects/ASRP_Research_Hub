@@ -64,7 +64,7 @@ in `tests/test_mobile.py` (`SCROLLING_TABLES`). See [`docs/PHONE_CHECK.md`](../P
   `без DOI (<тип>)` in `README.ru.md` — see row 2 (BCI Systems review) as precedent.
 - Keep the row's date in the same granularity the source paper uses (year, or year-month if known).
 - A row that needs a caveat gets ⚠ and a sentence in the **Caveats** / **Оговорки** note that names
-  the row by its number; the same caveat goes into the entry's `caveat:` in `metadata.yaml`.
+  the row by its number; the same caveat goes into the entry's `caveat_en`/`caveat_ru` in `metadata.yaml` `publications[]`.
   Renumbering rows means re-checking every row number in that note.
 
 ### Don't build out Stream 2 infrastructure speculatively
@@ -78,6 +78,22 @@ DOI/RG ID reference is sufficient until that stream is actually built out.
 That's a shared/hard-to-reverse action (new remote repo, visibility settings, org placement) —
 confirm the repo name, visibility, and org/owner with the user before running `gh repo create` or
 equivalent. Don't create it silently as a side effect of registering a study.
+
+## Registry data and generated pages
+
+`metadata.yaml` (schema v2) holds every entity once: `families[]`, `studies[]` (with `title_*`, `short_*`,
+`family` = a family id), `publications[]` (one list in README row order: `kind`, `title_*`, `caveat_en` +
+`caveat_ru`, `studies`/`family`, `report` + `file`, `journal_document`) and `patents[]` (with `studies`). A new
+study, publication or patent application is added there first; a caveat always comes in both languages.
+
+Every page under `docs/studies/`, `docs/families/`, `docs/publications/`, `docs/patents/`, `docs/streams/`, the
+site map `docs/README(.ru).md` and `docs/data/registry.jsonld` is written by `tools/build_pages.py` from
+`metadata.yaml` (and `reports/<id>/metadata.yaml` for full title, venue and author byline). Never edit them by hand:
+change the data or the wording table in the generator. A private study keeps a stub page (title, family, status;
+no repository name or link); publishing it changes only its `visibility:`. Slugs and ids are permanent page URLs —
+do not rename them. The page generator and the link checker never read `private/`. A figure for a page is added by
+dropping `docs/assets/visuals/<slot>.<lang>.svg` (+ `-mobile` twin, written by `tools/build_visuals.py`); the slots
+are marked `<!-- figure-slot: … -->` in the pages.
 
 ## Closed module `private/`
 
@@ -107,6 +123,10 @@ files with a Russian part and an English part; they are scheduled to be split in
   visuals: `python3 tools/build_visuals.py`, then `python3 tools/build_visuals.py --check` must pass. Never edit
   the SVGs in `docs/assets/visuals/` by hand — fix the generator instead. The generator also writes the portrait
   phone twin `NAME-mobile.<lang>.svg` of each README figure.
+- If you changed `metadata.yaml` or `reports/*/metadata.yaml`, regenerate the pages: `python3 tools/build_pages.py`,
+  then `python3 tools/build_pages.py --check` must pass (stale or orphaned page = failure), and
+  `python3 tools/check_links.py` must report 0 problems (links to private repositories are warnings while
+  `hub.visibility` is `private`, errors once it is `public`).
 - After changing a figure or a README, run `python3 tools/mobile_pictures.py` (offers the phone twin through
   `<picture>` and writes the folded figure description), then `python3 -m unittest discover -s tests` must pass.
 - Knowledge views (ADR-0006, knowledge standard `asrp-knowledge/1.0` in ASRP_All_Memory `rules/`): after a

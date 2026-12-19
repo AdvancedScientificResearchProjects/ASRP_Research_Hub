@@ -19,7 +19,7 @@ is stored here as the established exception to "the hub stores no PDF" (see `CLA
 - **Figures / Рисунки:** [`images/`](images/) — figure-1 (market cap / рыночная капитализация), figure-3
   (symbol / символ), figure-4 (state-exchange block diagram / блок-схема обмена состояниями),
   figure-5 (search/purchase/transfer diagram / диаграмма поиска/покупки/передачи), figure-6 (four regions / четыре региона)
-- **Registry row / Строка в реестре:** root `README.md` → "Research Registry — Publications & Reports", row 3 / корневой `README.md` → «Реестр публикаций и отчётов», строка 3
+- **Registry page / Страница в реестре:** [`docs/publications/gms-gfs-architectural-whitepaper.md`](../../docs/publications/gms-gfs-architectural-whitepaper.md) · [`docs/publications/gms-gfs-architectural-whitepaper.ru.md`](../../docs/publications/gms-gfs-architectural-whitepaper.ru.md)
 
 ## In brief / Кратко о работе
 
