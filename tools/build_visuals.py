@@ -16,6 +16,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import math
 import sys
 from collections import OrderedDict
 from html import escape
@@ -62,8 +63,6 @@ T = {
         "kicker": "ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP",
         "title": "Research Hub",
         "sub": "One body of ASRP research, cross-referenced across three streams",
-        "chips": [f"{N_STUDIES} studies", f"{N_PUBLIC} public · {N_PRIVATE} private",
-                  f"{N_PUBS} publications", f"{N_JOURNAL} journal DOIs"],
         "hub": "HUB",
         "map_t": f"Study map: {N_STUDIES} repositories in {N_FAMILIES} families",
         "map_s": "Each card is one study repository (Stream 1). Label = real GitHub visibility.",
@@ -83,8 +82,6 @@ T = {
         "kicker": "ПЕРСПЕКТИВНЫЕ НАУЧНО-ИССЛЕДОВАТЕЛЬСКИЕ РАЗРАБОТКИ",
         "title": "Научный хаб",
         "sub": "Одна совокупность исследований ASRP, связанная через три потока",
-        "chips": [f"{N_STUDIES} исследований", f"{N_PUBLIC} публичных · {N_PRIVATE} приватных",
-                  f"публикаций: {N_PUBS}", f"DOI журнала: {N_JOURNAL}"],
         "hub": "ХАБ",
         "map_t": f"Карта исследований: {N_STUDIES} репозиториев в {N_FAMILIES} семействах",
         "map_s": "Каждая карточка — один репозиторий исследования (Поток 1). Метка — реальная видимость на GitHub.",
@@ -178,43 +175,239 @@ def footer(h, lang) -> str:
 
 
 # ------------------------------------------------------------------ hero banner
-def hero(lang: str) -> str:
-    t, h = T[lang], 300
-    o = [head(h, f'ASRP {t["title"]}', f'{N_STUDIES} studies, three streams converging on one registry hub.')]
-    cx, cy = 175, 150
-    o.append(f'<circle cx="{cx}" cy="{cy}" r="118" fill="{C["panel"]}" opacity=".55"/>')
-    nodes = [(cx - 95, cy - 70, C["verified"], "1"), (cx - 115, cy + 40, C["planned"], "2"),
-             (cx + 20, cy + 105, C["accent2"], "3")]
-    for i, (x, y, col, label) in enumerate(nodes):
-        d = f"M{x},{y} L{cx},{cy}"
-        dash = ' stroke-dasharray="4 4"' if label == "2" else ""
-        o.append(f'<path d="{d}" stroke="{C["border"]}" stroke-width="1.8" fill="none"{dash}/>')
-        o.append(f'<circle cx="{x}" cy="{y}" r="17" fill="{C["panel_hi"]}" stroke="{col}" stroke-width="2"/>')
-        o.append(txt(x, y + 5, label, 15, "middle", 700, col, mono=True))
-        if label != "2":  # Stream 2 is planned: no traffic drawn
-            o.append(pulse(d, col, 2.8, begin=i * 0.7))
-    for k, (dx, dy) in enumerate([(70, -80), (95, -20), (85, 50)]):  # studies orbiting the hub
-        o.append(f'<circle cx="{cx + dx}" cy="{cy + dy}" r="6" fill="{C["panel_hi"]}" stroke="{C["accent"]}" stroke-width="1.2"/>')
-    o.append(f'<circle cx="{cx}" cy="{cy}" r="30" fill="{C["panel_hi"]}" stroke="{C["accent"]}" stroke-width="2.4" filter="url(#glow)">'
-             f'<animate class="anim" attributeName="r" values="29;33;29" dur="2.6s" repeatCount="indefinite"/></circle>')
-    o.append(txt(cx, cy + 5, t["hub"], 14, "middle", 700, C["text"], mono=True))
-    x0 = 340
-    o.append(txt(x0, 78, t["kicker"], 14, weight=700, fill=C["accent2"], extra='letter-spacing="1.5"'))
-    o.append(txt(x0, 134, t["title"], 50, weight=700))
-    for i, line in enumerate(wrap(t["sub"], 16, W - x0 - 30)):
-        o.append(txt(x0, 166 + i * 21, line, 16, fill=C["muted"]))
-    x, y = x0, 212
-    cols = [C["accent"], C["verified"], C["implemented"], C["accent2"]]
-    for i, chip in enumerate(t["chips"]):
-        wc = est(chip, 14, True) + 26
-        if x + wc > W - 24:
-            x, y = x0, y + 44
-        o.append(f'<rect x="{x:.0f}" y="{y}" width="{wc:.0f}" height="32" rx="16" fill="{C["bg"]}" stroke="{cols[i]}" stroke-width="1.6"/>')
-        o.append(txt(x + wc / 2, y + 21, chip, 14, "middle", 700, cols[i]))
+# A data-driven constellation: one cluster per study family, one node per study (public = filled cyan, private =
+# dashed hollow ring, never named), and around each study the marks of what is linked to it in metadata.yaml
+# (publications by kind, patent applications as triangles). Outputs linked to no study orbit the hub itself.
+# The mark vocabulary is the one of the page figures (tools/build_hub_figures.py: glyph(), node()).
+FAM_ORDER = [f["id"] for f in FAMILIES if any(s["family"] == f["id"] for s in STUDIES)]
+OUT_KIND = {"journal-article": "journal", "preprint": "preprint", "self-published": "asrp_science",
+            "technical-report": "report"}
+for _p in PUBLICATIONS:
+    if _p.get("kind") not in OUT_KIND:
+        sys.exit(f"build_visuals: publication {_p.get('id')!r} needs kind in {sorted(OUT_KIND)} to be drawn honestly")
+OUTPUTS = ([{"kind": OUT_KIND[p["kind"]], "studies": list(p.get("studies") or [])} for p in PUBLICATIONS]
+           + [{"kind": "patent", "studies": list(p.get("studies") or [])} for p in PATENTS])
+KIND_COL = {"journal": C["accent"], "preprint": C["text"], "asrp_science": C["implemented"], "report": C["planned"],
+            "patent": C["accent2"]}
+HT = {
+    "en": {"public": f"{N_PUBLIC} public", "private": f"{N_PRIVATE} private · not yet published",
+           "pubs": f"{N_PUBS} publications", "patents": f"{N_PATENTS} patent applications",
+           "stream": "Stream",
+           "kinds": {"journal": "journal articles (external DOI)", "preprint": "preprint (not peer-reviewed)",
+                     "asrp_science": "self-published on asrp.science (ASRP's own imprint)",
+                     "report": "technical report (no DOI)", "patent": "patent applications (filings, not granted)"},
+           "fam": lambda name, n, pub: (f"{name}: {n} {'study' if n == 1 else 'studies'} "
+                                        f"({'public' if pub == n else 'private' if pub == 0 else f'{pub} public'})"),
+           "lead": f"{N_STUDIES} studies in {N_FAMILIES} families",
+           "drawn": ("Each study is a node (public: filled cyan; private: dashed ring, not yet published), grouped "
+                     "by family; around it, the publications and patent applications linked to it in metadata.yaml"),
+           "free": lambda n: f"{n} linked to no study orbit the hub",
+           "streams": "Three stream badges sit on the hub: 1 GitHub studies (active), 2 ResearchGate (planned), "
+                      "3 asrp.science (active)"},
+    "ru": {"public": f"{N_PUBLIC} публичных", "private": f"{N_PRIVATE} приватных · ещё не опубликовано",
+           "pubs": f"публикаций: {N_PUBS}", "patents": f"патентных заявок: {N_PATENTS}",
+           "stream": "Поток",
+           "kinds": {"journal": "статьи в журналах (внешний DOI)", "preprint": "препринт (без рецензирования)",
+                     "asrp_science": "самоизданные на asrp.science (собственный импринт ASRP)",
+                     "report": "технический отчёт (без DOI)", "patent": "патентные заявки (поданы, не выданы)"},
+           "fam": lambda name, n, pub: (f"{name}: исследований — {n} "
+                                        f"({'публичные' if pub == n else 'приватные' if pub == 0 else f'публичных — {pub}'})"),
+           "lead": f"{N_STUDIES} исследований в {N_FAMILIES} семействах",
+           "drawn": ("Каждое исследование — узел (публичное: залитый голубой; приватное: пунктирное кольцо, ещё не "
+                     "опубликовано), сгруппированы по семействам; вокруг — публикации и патентные заявки, "
+                     "связанные с ним в metadata.yaml"),
+           "free": lambda n: f"не связанные с исследованием ({n}) — на орбите хаба",
+           "streams": "На хабе три значка потоков: 1 GitHub-исследования (активен), 2 ResearchGate (запланирован), "
+                      "3 asrp.science (активен)"},
+}
+
+
+def glyph(kind: str, x: float, y: float, r: float = 5.0) -> str:
+    c = KIND_COL[kind]
+    if kind == "journal":
+        return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c}"/>'
+    if kind == "preprint":       # hollow: not peer-reviewed
+        return f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r - 1:.1f}" fill="{C["bg"]}" stroke="{c}" stroke-width="1.8"/>'
+    if kind == "asrp_science":   # diamond: ASRP's own imprint
+        return (f'<path d="M{x:.1f} {y - r * 1.25:.1f}L{x + r * 1.25:.1f} {y:.1f}L{x:.1f} {y + r * 1.25:.1f}'
+                f'L{x - r * 1.25:.1f} {y:.1f}Z" fill="{c}"/>')
+    if kind == "report":
+        return f'<rect x="{x - r:.1f}" y="{y - r:.1f}" width="{2 * r:.1f}" height="{2 * r:.1f}" rx="1.5" fill="{c}"/>'
+    return (f'<path d="M{x:.1f} {y - r * 1.2:.1f}L{x + r * 1.15:.1f} {y + r * 0.9:.1f}'      # patent application
+            f'L{x - r * 1.15:.1f} {y + r * 0.9:.1f}Z" fill="{c}"/>')
+
+
+def study_dot(public: bool, x: float, y: float, r: float = 7.0) -> str:
+    if public:
+        return (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r + 5:.1f}" fill="{C["accent"]}" opacity=".16"/>'
+                f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{C["accent"]}" stroke="#BAE6FD" stroke-width="1.2"/>')
+    return (f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r - 1:.1f}" fill="{C["bg"]}" stroke="{C["planned"]}" '
+            f'stroke-width="1.6" stroke-dasharray="3 2.4" opacity=".8"/>')
+
+
+def constellation(lang: str, centres: list, hub: tuple, label_above: list, anim: bool, label_size: int = 13) -> list[str]:
+    """Family clusters at `centres` (one per FAM_ORDER entry), links to the hub, outputs around their studies."""
+    o, hx, hy = [], *hub
+    spos, cen, cen_above = {}, {}, {}
+    for f, (fx, fy), above in zip(FAM_ORDER, centres, label_above):
+        mem = sorted((s for s in STUDIES if s["family"] == f), key=lambda s: s["visibility"] != "public")
+        r = 0 if len(mem) == 1 else 12 + 4 * len(mem)
+        cen[f], cen_above[f] = (fx, fy, r), above
+        d = math.hypot(fx - hx, fy - hy)
+        ex, ey = fx - (fx - hx) * (r + 16) / d, fy - (fy - hy) * (r + 16) / d
+        o.append(f'<path d="M{hx:.1f},{hy:.1f} L{ex:.1f},{ey:.1f}" stroke="{C["accent"]}" stroke-width="1.2" '
+                 f'stroke-dasharray="2 4" opacity=".45"/>')
+        if anim:
+            o.append(pulse(f"M{hx:.1f},{hy:.1f} L{ex:.1f},{ey:.1f}", C["accent"], 3.2,
+                           begin=round(0.4 * FAM_ORDER.index(f), 1), r=2.2))
+        o.append(f'<circle cx="{fx:.1f}" cy="{fy:.1f}" r="{r + 16}" fill="{C["panel"]}" opacity=".7" '
+                 f'stroke="{C["border"]}" stroke-width="1"/>')
+        for i, s in enumerate(mem):
+            th = -math.pi / 2 + 2 * math.pi * i / len(mem)
+            spos[s["slug"]] = (fx + r * math.cos(th), fy + r * math.sin(th))
+        name = FAMILY_NAMES[f][0 if lang == "en" else 1]
+        ly = fy - r - 24 if above else fy + r + 34
+        o.append(txt(fx, ly, name, label_size, "middle", 700, C["muted"]))
+    # Outputs sit on the rim of their family's halo, in the direction of the study (or studies) they rest on;
+    # a single-study family puts them on the side away from its label. Marks of one direction fan out along the rim.
+    fam_of = {s["slug"]: s["family"] for s in STUDIES}
+    groups: dict = OrderedDict()
+    for ob in OUTPUTS:
+        if ob["studies"]:
+            groups.setdefault((fam_of[ob["studies"][0]], tuple(ob["studies"])), []).append(ob)
+    marks = []
+    for (f, slugs), obs in groups.items():
+        fx, fy, r = cen[f]
+        mx = sum(spos[s][0] for s in slugs) / len(slugs)
+        my = sum(spos[s][1] for s in slugs) / len(slugs)
+        base = (math.atan2(my - fy, mx - fx) if math.hypot(mx - fx, my - fy) > 4
+                else (math.pi / 2 if cen_above[f] else -math.pi / 2) if r == 0 else math.pi * 0.75)
+        rim = r + 16
+        step = 15 / rim
+        for k, ob in enumerate(obs):
+            th = base + (k - (len(obs) - 1) / 2) * step
+            px, py = fx + rim * math.cos(th), fy + rim * math.sin(th)
+            for s in slugs:
+                o.append(f'<line x1="{spos[s][0]:.1f}" y1="{spos[s][1]:.1f}" x2="{px:.1f}" y2="{py:.1f}" '
+                         f'stroke="{KIND_COL[ob["kind"]]}" stroke-width="1" opacity=".55"/>')
+            marks.append(glyph(ob["kind"], px, py, 4.6))
+    for s in STUDIES:
+        o.append(study_dot(s["visibility"] == "public", *spos[s["slug"]], 6.5))
+    o += marks
+    free = [ob for ob in OUTPUTS if not ob["studies"]]          # orbit the hub, upper arc
+    for i, ob in enumerate(free):
+        th = math.radians(-150 + 120 * (i + 0.5) / len(free))
+        o.append(glyph(ob["kind"], hx + 42 * math.cos(th), hy + 42 * math.sin(th), 4.6))
+    o.append(f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="42" fill="none" stroke="{C["border"]}" stroke-width="1" stroke-dasharray="1 4"/>')
+    o.append(f'<circle cx="{hx:.1f}" cy="{hy:.1f}" r="25" fill="{C["panel_hi"]}" stroke="{C["accent"]}" stroke-width="2.2" '
+             f'filter="url(#glow)">' + ('<animate class="anim" attributeName="r" values="24;27;24" dur="2.6s" '
+                                         'repeatCount="indefinite"/>' if anim else "") + '</circle>')
+    o.append(txt(hx, hy + 5, T[lang]["hub"], label_size, "middle", 700, C["text"], mono=True))
+    keys = ["stream_1_study_repos", "stream_2_researchgate", "stream_3_journal"]
+    for i, mk in enumerate(keys):                             # stream badges, lower arc
+        th = math.radians(135 - 45 * i)
+        bx, by = hx + 42 * math.cos(th), hy + 42 * math.sin(th)
+        active = STREAMS[mk]["status"].lower() == "active"
+        col = (C["accent"], C["planned"], C["implemented"])[i] if active else C["planned"]
+        dash = "" if active else ' stroke-dasharray="2.5 2"'
+        o.append(f'<circle cx="{bx:.1f}" cy="{by:.1f}" r="10" fill="{C["panel_hi"]}" stroke="{col}" stroke-width="1.5"{dash}/>')
+        o.append(txt(bx, by + 4.5, str(i + 1), label_size, "middle", 700, col, mono=True))
+    return o
+
+
+def legend_chips(lang: str, x0: float, y: float, maxx: float) -> tuple[list[str], float]:
+    """The figure's legend doubles as its key numbers: every chip carries its mark."""
+    h = HT[lang]
+    items = [("public", h["public"], C["accent"]), ("pubs", h["pubs"], C["text"]),
+             ("private", h["private"], C["planned"]), ("patent", h["patents"], C["accent2"])]
+    o, x = [], x0
+    for k, label, col in items:
+        wc = est(label, 14, True) * 1.06 + 44
+        if x > x0 and x + wc > maxx:
+            x, y = x0, y + 40
+        o.append(f'<rect x="{x:.0f}" y="{y:.0f}" width="{wc:.0f}" height="30" rx="15" fill="{C["bg"]}" '
+                 f'stroke="{col}" stroke-opacity=".65" stroke-width="1.4"/>')
+        gx, gy = x + 17, y + 15
+        o.append({"public": study_dot(True, gx, gy, 5), "private": study_dot(False, gx, gy, 6.5),
+                  "pubs": glyph("journal", gx - 4, gy, 3.4) + glyph("asrp_science", gx + 4, gy, 3.4),
+                  "patent": glyph("patent", gx, gy, 5)}[k])
+        o.append(txt(x + 30, y + 20, label, 14, weight=700, fill=col))
         x += wc + 10
+    return o, y + 30
+
+
+def hero_desc(lang: str) -> str:
+    t, h = T[lang], HT[lang]
+    fams = []
+    for f in FAM_ORDER:
+        mem = [s for s in STUDIES if s["family"] == f]
+        fams.append(h["fam"](FAMILY_NAMES[f][0 if lang == "en" else 1], len(mem),
+                             sum(1 for s in mem if s["visibility"] == "public")))
+    kinds = OrderedDict()
+    for ob in OUTPUTS:
+        kinds[ob["kind"]] = kinds.get(ob["kind"], 0) + 1
+    outs = "; ".join(f"{n} {h['kinds'][k]}" for k, n in sorted(kinds.items(), key=lambda kv: list(KIND_COL).index(kv[0])))
+    free = sum(1 for ob in OUTPUTS if not ob["studies"])
+    return (f'{t["kicker"]}. ASRP {t["title"]}. {t["sub"]}. {h["lead"]}: ' + "; ".join(fams) + f'. {h["drawn"]}: {outs}; '
+            f'{h["free"](free)}. {h["streams"]}. ' + "; ".join((h["public"], h["private"], h["pubs"], h["patents"])) + ".")
+
+
+def hero(lang: str) -> str:
+    t = T[lang]
+    o = []
+    n = len(FAM_ORDER)
+    cols = -(-n // 2)
+    left, right = 85, 495
+    centres, above = [], []
+    for i in range(n):
+        row, col = divmod(i, cols)
+        x = left + (right - left) * (col / max(cols - 1, 1)) + (14 if row else 0)
+        y = (100 if row == 0 else 254) + (14 if col % 2 else -10) * (1 if row == 0 else -1)
+        centres.append((x, y))
+        above.append(row == 0)
+    o += constellation(lang, centres, (290, 180), above, anim=True)
+    x0 = 588
+    kicker_w = lambda line: est_label(line, 14) + 1.5 * len(line)
+    y = 64
+    for ln in wrap(t["kicker"].replace(" · ", "\u00a7·\u00a7"), 14, W - x0 - 24, True, kicker_w):
+        o.append(txt(x0, y, ln.replace("\u00a7", " "), 14, weight=700, fill=C["accent2"], extra='letter-spacing="1.5"'))
+        y += 20
+    o.append(txt(x0, y + 34, t["title"], 46, weight=700))
+    y += 64
+    for line in wrap(t["sub"], 16, W - x0 - 28):
+        o.append(txt(x0, y, line, 16, fill=C["muted"]))
+        y += 21
+    f, y = legend_chips(lang, x0, y + 6, W - 24)
+    o += f
     o.append(txt(W - 28, 40, "ASRP" if lang == "en" else "ПНИР", 15, "end", 700, C["accent"]))
-    o.append("</svg>")
-    return "".join(o)
+    h = max(340, int(y) + 26)
+    return head(h, f'ASRP {t["title"]}', hero_desc(lang)) + "".join(o) + "</svg>"
+
+
+def hero_mobile(lang: str) -> str:
+    t = T[lang]
+    o = [txt(MW - MPAD, 36, "ASRP" if lang == "en" else "ПНИР", 15, "end", 700, C["accent"])]
+    n = len(FAM_ORDER)
+    rows = -(-n // 2)
+    centres, above = [], []
+    for i in range(n):                      # two columns; the hub gets its own band halfway down
+        row, col = divmod(i, 2)
+        centres.append((112 + 216 * col, 112 + 122 * row + (84 if row >= rows / 2 else 0) + (10 if col else 0)))
+        above.append(True)
+    mid = -(-rows // 2)
+    hy = (centres[2 * mid - 1][1] + centres[min(2 * mid, n - 1)][1]) / 2 - 22
+    o += constellation(lang, centres, (MW / 2, hy), above, anim=False, label_size=14)
+    y = centres[-1][1] + 70
+    kicker_w = lambda line: est_label(line, 14) + 1.5 * len(line)
+    for ln in wrap(t["kicker"].replace(" · ", "\u00a7·\u00a7"), 14, MW - 2 * MPAD - 60, True, kicker_w):
+        o.append(txt(MPAD, y, ln.replace("\u00a7", " "), 14, weight=700, fill=C["accent2"], extra='letter-spacing="1.5"'))
+        y += 20
+    o.append(txt(MPAD, y + 30, t["title"], 44, weight=700))
+    f, y = mblock(MPAD, y + 64, t["sub"], 16, MW - 2 * MPAD, 22, fill=C["muted"])
+    o += f
+    f, y = legend_chips(lang, MPAD, y + 4, MW - MPAD)
+    o += f
+    return mfinish(y + 24, f'ASRP {t["title"]}', hero_desc(lang), o)
 
 
 # The study map is drawn by tools/build_hub_figures.py (slot study-map), with the other page figures.
@@ -294,44 +487,6 @@ def mfooter(y, lang) -> tuple[list, float]:
 
 def mfinish(h, title, desc, body) -> str:
     return head(int(h), title, desc, MW) + "".join(body) + "</svg>"
-
-
-def hero_mobile(lang: str) -> str:
-    t = T[lang]
-    o = [txt(MW - MPAD, 36, "ASRP" if lang == "en" else "ПНИР", 15, "end", 700, C["accent"])]
-    cx, cy, k = MW / 2, 150, 0.8          # the desktop emblem, scaled to 80 % and centred
-    o.append(f'<circle cx="{cx:.0f}" cy="{cy}" r="{118 * k:.1f}" fill="{C["panel"]}" opacity=".55"/>')
-    nodes = [(-95, -70, C["verified"], "1"), (-115, 40, C["planned"], "2"), (20, 105, C["accent2"], "3")]
-    for dx, dy, col, label in nodes:
-        x, y = cx + dx * k, cy + dy * k
-        dash = ' stroke-dasharray="4 4"' if label == "2" else ""
-        o.append(f'<path d="M{x:.1f},{y:.1f} L{cx:.1f},{cy}" stroke="{C["border"]}" stroke-width="1.8" fill="none"{dash}/>')
-        o.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="15" fill="{C["panel_hi"]}" stroke="{col}" stroke-width="2"/>')
-        o.append(txt(x, y + 5, label, 15, "middle", 700, col, mono=True))
-    for dx, dy in [(70, -80), (95, -20), (85, 50)]:
-        o.append(f'<circle cx="{cx + dx * k:.1f}" cy="{cy + dy * k:.1f}" r="5" fill="{C["panel_hi"]}" stroke="{C["accent"]}" stroke-width="1.2"/>')
-    o.append(f'<circle cx="{cx:.0f}" cy="{cy}" r="27" fill="{C["panel_hi"]}" stroke="{C["accent"]}" stroke-width="2.4" filter="url(#glow)"/>')
-    o.append(txt(cx, cy + 5, t["hub"], 14, "middle", 700, C["text"], mono=True))
-    y = 272
-    kicker_w = lambda line: est_label(line, 14) + 1.5 * len(line)          # capitals + letter-spacing="1.5"
-    for ln in wrap(t["kicker"].replace(" · ", "\u00a7·\u00a7"), 14, MW - 2 * MPAD - 60, True, kicker_w):  # keep "· ASRP" on one line
-        o.append(txt(MPAD, y, ln.replace("\u00a7", " "), 14, weight=700, fill=C["accent2"], extra='letter-spacing="1.5"'))
-        y += 20
-    o.append(txt(MPAD, y + 30, t["title"], 44, weight=700))
-    f, y = mblock(MPAD, y + 64, t["sub"], 16, MW - 2 * MPAD, 22, fill=C["muted"])
-    o += f
-    x, y = MPAD, y + 4
-    cols = [C["accent"], C["verified"], C["implemented"], C["accent2"]]
-    for i, chip in enumerate(t["chips"]):
-        wc = est(chip, 14, True) + 26
-        if x + wc > MW - MPAD:
-            x, y = MPAD, y + 42
-        o.append(f'<rect x="{x:.0f}" y="{y:.0f}" width="{wc:.0f}" height="32" rx="16" fill="{C["bg"]}" stroke="{cols[i]}" stroke-width="1.6"/>')
-        o.append(txt(x + wc / 2, y + 21, chip, 14, "middle", 700, cols[i]))
-        x += wc + 10
-    h = y + 32 + 24
-    desc = f'{t["kicker"]}. ASRP {t["title"]}. {t["sub"]}. ' + "; ".join(t["chips"]) + "."
-    return mfinish(h, f'ASRP {t["title"]}', desc, o)
 
 
 def streams_mobile(lang: str) -> str:
