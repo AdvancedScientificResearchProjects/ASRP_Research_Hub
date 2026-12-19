@@ -13,7 +13,7 @@ ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of AS
 </div>
 
 <!-- asrp.memory:passport -->
-> **Passport:** `asrp.research-hub` · status `active` · classification `INTERNAL` · mounted in [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) at `sources/research-hub` · machine-readable: [`metadata.yaml`](./metadata.yaml)
+> **Passport:** `ASRP_Research_Hub` · status `active` · classification `INTERNAL` · mounted in [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory) at `sources/research-hub` · machine-readable: [`metadata.yaml`](./metadata.yaml)
 
 **A registry hub that cross-references one body of ASRP scientific work across three parallel surfaces — a multi-stream research registry.**
 
@@ -23,7 +23,7 @@ ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of AS
 
 | Repository | Status |
 |---|---|
-| `asrp.research-hub` | ACTIVE |
+| `ASRP_Research_Hub` | ACTIVE |
 
 **Organization:** Advanced Scientific Research Projects (ASRP)
 
@@ -262,6 +262,7 @@ only, and no `researchgate/` infrastructure exists in this repository yet.
 | Name | Role | Responsibilities |
 |---|---|---|
 | **Denis Banchenko** | Program Director, Author of Research Methodology & Technology | Project coordination, methodology design |
+| **Valeria Ovseannicova** | CBE (Chief Biomedical Engineer), Founder of ASRP | Biomedical engineering |
 | **Ivan Savelyev** | Science Director & Editor-in-Chief of ASRP.science | Scientific methodology, peer review |
 | **Mykhailo Kapustin** | CTO & Director of AI and IT Department | AI infrastructure, IT systems |
 
@@ -272,7 +273,7 @@ only, and no `researchgate/` infrastructure exists in this repository yet.
 ## Structure
 
 ```
-asrp.research-hub/
+ASRP_Research_Hub/
 │
 ├── README.md                         # Hub entry point (English)
 ├── README.ru.md                      # Hub entry point (Russian)

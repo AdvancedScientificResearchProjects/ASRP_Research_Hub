@@ -1,11 +1,11 @@
 schema: asrp.project_bootstrap.v1
 # Machine-independent: no absolute paths, no generation time. Paths are relative to the repository
-# root of a checkout at <workspace>/asrp.research-hub, with the control-plane repositories as siblings.
+# root of a checkout at <workspace>/ASRP_Research_Hub, with the control-plane repositories as siblings.
 project:
-  name: asrp.research-hub
-  repository_name: asrp.research-hub
-  repository_id: asrp.research-hub
-  github: https://github.com/AdvancedScientificResearchProjects/asrp.research-hub
+  name: ASRP_Research_Hub
+  repository_name: ASRP_Research_Hub
+  repository_id: ASRP_Research_Hub
+  github: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   level: research
   role: registry hub — cross-references ASRP studies (Stream 1), ResearchGate (Stream 2) and the asrp.science journal (Stream 3); holds no study code
 control_plane:
@@ -35,7 +35,7 @@ project_agent_profile:
   verified_binding: NOT_VERIFIED
   runtime_readiness: NOT_PROBED
 related:
-  memory: https://github.com/AdvancedScientificResearchProjects/asrp.memory  # mounted at sources/research-hub
+  memory: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory  # mounted at sources/research-hub
   registry_metadata: metadata.yaml
 runtime_bootstrap_files:
   AGENTS.md: true
