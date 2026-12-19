@@ -32,7 +32,7 @@ In each, the light and the dark theme.
   stacked in one cell, in the same order as the column names in the header. They fit the screen with no sideways
   scroll.
 - **Long names.** Long repository names in the fact sheets of study and patent pages wrap inside the cell.
-- **Links.** The "Start here" table of the README leads to the index pages; every generated page opens with the section bar (an icon and a label per section; it wraps onto two or three lines, the page does not scroll sideways) and breadcrumbs, and ends with previous/next links and "Back to top · ASRP Research Hub · Site map".
+- **Links.** The "Start here" table of the README leads to the index pages; every generated page opens with the section bar (one label per section; it wraps between labels onto two or three lines, never inside a label, and the page does not scroll sideways) and breadcrumbs, and ends with previous/next links and "Back to top · ASRP Research Hub · Site map".
 
 ## Known in advance
 
