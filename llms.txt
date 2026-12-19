@@ -13,8 +13,9 @@
 - [How to read this repository](docs/agents/READING.md)
 
 ## Caveats
-- Results are preliminary; most are not peer reviewed.
-- Papers are published under ASRP's own imprint (asrp.science), not an independent journal.
+- Results are preliminary.
+- Works with DOI prefix 10.66082 appear in asrp.science, ASRP's own imprint; peer review is not documented
+  there. Other works appeared in external venues; see each publication page.
 - Patent entries are applications, not granted patents.
 - No claim here is clinically validated; nothing is medical advice.
 - Licence: CC BY 4.0 for text, MIT for code in tools/ and tests/; see LICENSE, LICENSE-CODE, NOTICE.
