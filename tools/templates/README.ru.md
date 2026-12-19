@@ -1,6 +1,6 @@
-# Научный хаб ASRP
+**[English](README.md) | Русский**
 
-**[English](README.md) | Русская версия**
+# Научный хаб ASRP
 
 {{GEN}}
 
@@ -23,14 +23,18 @@
 
 <a id="навигация"></a>
 
-| Раздел | Что внутри |
-|---|---|
-| **[Исследования](docs/studies/README.ru.md)** | Все исследования: по семействам, статусу, видимости репозитория, А–Я |
-| **[Семейства исследований](docs/families/README.ru.md)** | Страница каждого семейства: исследования, статьи, патентные заявки |
-| **[Публикации](docs/publications/README.ru.md)** | Статьи и отчёты по годам, ключ — DOI, с оговорками |
-| **[Патентные заявки](docs/patents/README.ru.md)** | Заявки и исследования, на которые они опираются |
-| **[Потоки](docs/streams/README.ru.md)** | GitHub-исследования, ResearchGate, журнал asrp.science |
-| **[Карта сайта](docs/README.ru.md)** | Все страницы хаба; машиночитаемый реестр |
+|   | Раздел |
+|:-:|---|
+| <img src="docs/assets/visuals/icons/studies.svg" width="44" height="44" alt=""> | **[Исследования](docs/studies/README.ru.md)**<br>Все исследования: по семействам, статусу, видимости репозитория, А–Я |
+| <img src="docs/assets/visuals/icons/families.svg" width="44" height="44" alt=""> | **[Семейства исследований](docs/families/README.ru.md)**<br>Страница каждого семейства: исследования, статьи, патентные заявки |
+| <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" alt=""> | **[Публикации](docs/publications/README.ru.md)**<br>Статьи и отчёты по годам, ключ — DOI, с оговорками |
+| <img src="docs/assets/visuals/icons/patent.svg" width="44" height="44" alt=""> | **[Патентные заявки](docs/patents/README.ru.md)**<br>Заявки (не выданные патенты) и исследования, на которые они опираются |
+| <img src="docs/assets/visuals/icons/streams.svg" width="44" height="44" alt=""> | **[Потоки](docs/streams/README.ru.md)**<br>GitHub-исследования, ResearchGate, журнал asrp.science |
+| <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Представления знаний](docs/knowledge/README.ru.md)**<br>Находки, противоречия и уровни доказательности по всем исследованиям |
+| <img src="docs/assets/visuals/icons/structure.svg" width="44" height="44" alt=""> | **[Карта сайта](docs/README.ru.md)**<br>Все страницы хаба; машиночитаемый реестр |
+| <img src="docs/assets/visuals/icons/overview.svg" width="44" height="44" alt=""> | **[Для агентов и сопровождающих](docs/agents/READING.ru.md)**<br>Как читать реестр и как его менять; агенты начинают с <code>AGENTS.md</code> |
+
+**На этой странице:** [Обзор](#обзор) · [Семейства](#семейства-исследований) · [Исследования](#реестр-исследований) · [Публикации](#реестр-публикаций-и-отчётов) · [Потоки](#потоки-1--2--3) · [Команда](#исследовательская-команда) · [Структура](#структура) · [Безопасность](#безопасность) · [Патентные заявки](#патентные-заявки) · [Контакты](#контактная-информация) · [Отказ от ответственности](#отказ-от-ответственности)
 
 {{COUNTS}}
 
