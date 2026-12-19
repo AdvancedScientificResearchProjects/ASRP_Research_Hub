@@ -1,5 +1,7 @@
 # Working with the registry — ASRP_Research_Hub
 
+🌐 English · [Русский](MAINTAINING.ru.md)
+
 [↑ AGENTS.md](../../AGENTS.md) · the other mission: [Reading the registry](READING.md)
 
 How to **change** this repository: add or update a study, a publication row, a report; keep the two
@@ -41,6 +43,14 @@ The **Research registry — publications and reports** table (`README.md`) and *
 отчётов** (`README.ru.md`) have columns:
 `# | Canonical work | DOI / journal | RG ID (ref.) | Date | Stream 1 · Report`
 
+To fit a phone screen, the two registry tables (studies, publications) are drawn in two cells per row: `#` on the
+left, the other columns stacked in the right cell in the header's order (joined with `<br>` / `·`, labelled where a
+value is bare). A new row keeps that form. A name or path that has no break point and would not fit a 390 px
+column gets zero-width spaces written as `&#8203;` (after each `_` of a repository name in the link text, after each `/`
+of a path inside `<code>…</code>`); the link URL stays untouched. Don't use `<wbr>`: GitHub's sanitizer strips it.
+Every other table keeps its normal columns and may scroll inside its own box on a phone; a new wide table is declared
+in `tests/test_mobile.py` (`SCROLLING_TABLES`). See [`docs/PHONE_CHECK.md`](../PHONE_CHECK.md).
+
 - **DOI**: verify it against the actual paper/journal page, not a citation aggregator's guess — this
   repo has a documented history of misattributed DOIs (see the **DOI provenance note** under the
   table). If two studies could plausibly share a similar DOI or title, double-check you're not
@@ -73,8 +83,9 @@ equivalent. Don't create it silently as a side effect of registering a study.
 
 Documentation follows the ASRP bilingual standard (language isolation): `README.md` is English only,
 `README.ru.md` is Russian only, each opens with a link to the other. Don't mix languages inside a
-sentence, heading or table cell. `SECURITY.md` and `CONTRIBUTING.md` are single files with a full
-Russian part followed by a full English part. Reference:
+sentence, heading or table cell. Every new page is a pair: `X.md` (English) and a complete twin `X.ru.md`
+(Russian), each starting with a language-switch line. `SECURITY.md` and `CONTRIBUTING.md` are still single
+files with a Russian part and an English part; they are scheduled to be split into pairs. Reference:
 `ASRP_Agents_Hierarchy/docs/style/BILINGUAL_STANDARD.md`.
 
 ## Validate before committing
@@ -85,6 +96,13 @@ Russian part followed by a full English part. Reference:
 - Check that every relative link in both READMEs resolves to an existing path.
 - If you changed `metadata.yaml` (studies, streams, reports, journal papers, patents), regenerate the README
   visuals: `python3 tools/build_visuals.py`, then `python3 tools/build_visuals.py --check` must pass. Never edit
-  the SVGs in `docs/assets/visuals/` by hand — fix the generator instead.
+  the SVGs in `docs/assets/visuals/` by hand — fix the generator instead. The generator also writes the portrait
+  phone twin `NAME-mobile.<lang>.svg` of each README figure.
+- After changing a figure or a README, run `python3 tools/mobile_pictures.py` (offers the phone twin through
+  `<picture>` and writes the folded figure description), then `python3 -m unittest discover -s tests` must pass.
+- Knowledge views (ADR-0006, knowledge standard `asrp-knowledge/1.0` in ASRP_All_Memory `rules/`): after a
+  study's `knowledge/` changed (submodule bump) or the hub's own `knowledge/` changed, run
+  `python3 tools/build_knowledge_views.py`, then `--check` must pass. Never edit `docs/knowledge/` by hand.
+  Visibility is one flag, `.asrp/knowledge-views.yaml` → `hub_public`; set it to `true` before the hub goes public.
 - Commit messages follow Conventional Commits (`feat|fix|docs|chore|refactor|…(scope): subject`).
 - Only commit when explicitly asked to.
