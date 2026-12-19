@@ -238,7 +238,7 @@ Central neurointegration platform; the BCI/neural-interface technical review (re
 
 <details><summary>Figure description</summary>
 
-Three streams, one registry. The hub links the same work on three surfaces. DOI is the primary key. Stream 1, GitHub study repositories: 14 repos: 7 public, 7 private (active); Stream 2, ResearchGate profiles: RG blocks bots (HTTP 403) (planned · not built); Stream 3, asrp.science journal: 2 active DOI articles (10.66082) (active). Every stream points to the hub asrp.research-hub (registry, not a content store); the hub leads to: Studies registry (14 rows · studies/); Publications registry (DOI-keyed seed); Reports (7 works · reports/).
+Three streams, one registry. The hub links the same work on three surfaces. DOI is the primary key. Stream 1, GitHub study repositories: 14 repos: 7 public, 7 private (active); Stream 2, ResearchGate profiles: RG blocks bots (HTTP 403) (planned · not built); Stream 3, asrp.science journal: 2 active DOI articles (10.66082) (active). Every stream points to the hub ASRP\_Research\_Hub (registry, not a content store); the hub leads to: Studies registry (14 rows · studies/); Publications registry (DOI-keyed seed); Reports (7 works · reports/).
 
 </details>
 
