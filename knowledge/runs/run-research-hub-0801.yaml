@@ -1,0 +1,32 @@
+standard: asrp-knowledge/1.1
+run_id: run-research-hub-0801
+date: '2026-12-07'
+corner: research-hub
+step: sources
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-sources/1.1
+inputs:
+- path: knowledge/sources.yaml
+  sha256: null
+- path: knowledge/findings.yaml
+  sha256: null
+- path: knowledge/argument.yaml
+  sha256: null
+outputs:
+- path: knowledge/sources.yaml
+  sha256: null
+- path: knowledge/findings.yaml
+  sha256: null
+- path: knowledge/argument.yaml
+  sha256: null
+counts:
+  sources_appraised: 10
+  basis_full_text: 6
+  basis_abstract: 3
+  basis_metadata: 1
+  followups_level2: 4
+  findings_upgraded_to_source_text: 2
+  thesis_context_for: 4
+  thesis_context_against: 4
+notes: 'Core findings (57) rest on 10 sources. Own publications and the stored Reimann text were read from knowledge/files; Cardena and Bem by abstract (OpenAlex, Crossref); Mossbridge by metadata only (closed, no abstract found). No new text file was stored: the three external closed or unread sources have no open PDF obtained, and the hub keeps PDFs only in reports/. Evidence from the Cardena and Bem abstracts was added to two findings with non-path locators (K4 warning). OpenAlex returned "Rate limit exceeded" during level 2/3, so follow-up and thesis context were completed with Europe PMC and Crossref and are partial; no workaround was attempted. record_status was not changed.'

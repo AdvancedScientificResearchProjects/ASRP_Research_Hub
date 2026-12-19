@@ -145,6 +145,17 @@ same pair form. Reference:
 - Knowledge views (ADR-0006, knowledge standard `asrp-knowledge/1.0` in ASRP_All_Memory `rules/`): after a
   study's `knowledge/` changed (submodule bump) or the hub's own `knowledge/` changed, run
   `python3 tools/build_knowledge_views.py`, then `--check` must pass. Never edit `docs/knowledge/` by hand.
-  Visibility is one flag, `.asrp/knowledge-views.yaml` → `hub_public`; set it to `true` before the hub goes public.
+  Visibility is one flag, `.asrp/knowledge-views.yaml` → `hub_public`; it is `true` (ADR-0007 D9) and must stay
+  `true` in every commit: a non-public study is then a name-only stub. Hub claims with a member in a non-public study
+  go to the closed module (`private/knowledge/claims.yaml`), not to `knowledge/claims.yaml`. Full texts in
+  `knowledge/files/` only for CC0/CC-BY sources (ADR-0007 D10); anything else goes to `private/`.
+  Local query index (ADR-0007 D5): `python3 tools/build_knowledge_index.py` → `build/knowledge.sqlite` (git-ignored);
+  search with `--q "<words>"`. Never commit the index.
+  Knowledge graph: `python3 tools/build_knowledge_graph.py` builds the viewer into `build/site/knowledge/graph/`
+  (git-ignored) and writes `docs/knowledge/graph/summary.json`; commit only the summary, then `--check` must pass.
+  Edit the viewer only in `docs/knowledge/graph/viewer_template.html`; libraries are vendored once in
+  `docs/knowledge/graph/libs/` with their MIT notices (`THIRD_PARTY_LICENSES.md`). Never commit the built HTML or a
+  Kumu JSON. Before the graph or views are hosted, the owner decides the host, and they are checked for personal data
+  of private individuals (names of participants, donors, percipients or private contacts must not appear).
 - Commit messages follow Conventional Commits (`feat|fix|docs|chore|refactor|…(scope): subject`).
 - Only commit when explicitly asked to.

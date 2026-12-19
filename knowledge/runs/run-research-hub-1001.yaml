@@ -1,0 +1,30 @@
+standard: asrp-knowledge/1.1
+run_id: run-research-hub-1001
+date: '2026-12-07'
+corner: research-hub
+step: sources
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-sources/1.1
+inputs:
+- path: knowledge/sources.yaml
+  sha256: 7e133ffc7bd1812d4d6810d3a688ebd38a6f6ce9eaa71e5fa4697bb736ed7325
+- path: knowledge/findings.yaml
+  sha256: 0a51911a2f328fbe395d346a8550774ad35e53fd3ac04b0c9c7ed742d563a1e5
+outputs:
+- path: knowledge/sources.yaml
+  sha256: bcb9b2f3a10b7456423e73b8b8a35bf300d6ebad14dc2485c9f28fb80086d988
+- path: knowledge/findings.yaml
+  sha256: bdd41c6f2145fc55972b1bd2dfc9c16ae5d5a1d1c6feb4765dd14db02b64f56b
+- path: knowledge/files/bem-2015-feeling-future-meta/paper.txt
+  sha256: 66fbf2263281b88c6970747a507752bbd2572aca2e5dd2242d3b0dd5c69df43f
+counts:
+  new_full_texts_stored: 1
+  reappraised_full_text: 1
+  newly_appraised: 1
+  followups_added: 1
+  findings_upgraded_to_source_text: 0
+  evidence_items_added: 2
+  level_changes: 1
+  fidelity_changes: 1
+notes: 'Bem et al. 2015 stored as text (version 2, CC-BY, two e-mail addresses replaced) and re-appraised from the full text: level E1 to E2, fidelity matches to misreported (the study cites Bayes factor 1.4e9 from version 1; the authors corrected it to 5.1e9 in version 2). Two evidence items added to f-p3-forecasting-bem-meta-report (basis was already source-text; record_status unchanged). Holzinger and Mayer 2020 was already stored as text; appraised from the full text as a theoretical perspective, E1, fidelity matches. BCI review follow-up: OpenAlex answered 429, the report has no DOI, Europe PMC and Crossref title searches found no record; status unknown.'

@@ -1,0 +1,28 @@
+standard: asrp-knowledge/1.0
+run_id: run-research-hub-0005
+date: '2026-12-07'
+corner: research-hub
+step: spot-check
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-spot-check/1.0
+inputs:
+- path: knowledge/findings.yaml
+  sha256: a5bd8213d3fecd31a9a9291c477d724f95824be592683f244b26aec6111aaf31
+- path: knowledge/argument.yaml
+  sha256: 3b96545c7da197122d5dc1bd170bae97c134f91e24f7934dd9906942c08bcbc4
+- path: knowledge/sources.yaml
+  sha256: 5775b6fc001385f9db0b21fef5522733354b592f8d5095a845dbb3c9b3dc6781
+outputs:
+- path: knowledge/spot-check.md
+  sha256: 283ffa87f2efeb02f6a045e6da0ae013d72f5c84c84d6a7744b61aeef48cb419
+- path: knowledge/signoff-queue.md
+  sha256: e1696acfae50cfb99da74af564e3814fbf2e593507ec85ed4a14d66657cf6548
+counts:
+  sources: 0
+  findings: 344
+notes: Checker 0 errors 0 warnings. Spot-check sample 34 of 341 semantic-pass findings
+  (seed 20261207). Sign-off queue lists candidates only; none ready for E3/E4/external.
+  No _parts, no scratch scripts, no personal data found. Removed author contact e-mail
+  addresses from 27 stored paper.txt files (replaced with "[email removed]"; line
+  numbers unchanged) and updated their sha256 in sources.yaml.

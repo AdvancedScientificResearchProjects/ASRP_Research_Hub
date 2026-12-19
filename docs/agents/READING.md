@@ -19,6 +19,7 @@ it, and fix it only as a separate task under [MAINTAINING.md](MAINTAINING.md).
 | The three streams and what is built | `metadata.yaml` → `streams:` | [`docs/streams/`](../streams/README.md) |
 | Patents linked to studies | `metadata.yaml` → `patents:` | [`docs/patents/`](../patents/README.md) |
 | Who is on the team | README **Research team** | per-paper author lists in `reports/<slug>/metadata.yaml` |
+| What the studies' knowledge says: findings, evidence levels, contradictions, cross-study claims | [`docs/knowledge/README.md`](../knowledge/README.md) (generated views) | the corner files: hub `knowledge/*.yaml`, a study's `studies/<slug>/knowledge/`; the graph is built locally (`tools/build_knowledge_graph.py`) |
 | The study's own data, code, results | the study repo itself (`studies/<slug>/`, see below) | — |
 | Anything about ASRP beyond this hub (people, money, history, how the work connects) | the company memory, `ASRP_All_Memory` → `START.md` (this hub is mounted there as `sources/research-hub`) | — |
 
@@ -70,3 +71,5 @@ Private studies stay private. The hub's own visibility and classification are in
 [`.asrp/project.yaml`](../../.asrp/project.yaml) (the hub is going public soon, so don't assume either way). Do not copy
 content of private studies into anything meant for outside use. Author lists in `reports/<slug>/metadata.yaml` are public bylines;
 never add or repeat contact or other personal data (see [`SECURITY.md`](../../SECURITY.md)).
+The knowledge views are built with `hub_public: true`: a non-public study appears there by name only. Its findings
+and the cross-study claims it takes part in are in the closed module `private/` — do not reconstruct them.

@@ -1,0 +1,26 @@
+standard: asrp-knowledge/1.1
+run_id: run-research-hub-1002
+date: '2026-12-07'
+corner: research-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.1
+inputs:
+- path: knowledge/sources.yaml
+  sha256: bcb9b2f3a10b7456423e73b8b8a35bf300d6ebad14dc2485c9f28fb80086d988
+- path: knowledge/findings.yaml
+  sha256: bdd41c6f2145fc55972b1bd2dfc9c16ae5d5a1d1c6feb4765dd14db02b64f56b
+outputs:
+- path: knowledge/sources.yaml
+  sha256: 825761fd68330200e17bad97b04d0e007c90427ed4d7c7cbb3afaae59b6b4499
+- path: knowledge/findings.yaml
+  sha256: bdd41c6f2145fc55972b1bd2dfc9c16ae5d5a1d1c6feb4765dd14db02b64f56b
+counts:
+  checked_appraisals: 2
+  checked_evidence_items: 2
+  checked_followups: 1
+  corrected: 1
+  findings_upgraded_to_source_text: 0
+  record_status_raised: 0
+notes: 'Default-reject check of run 1001. Both appraisals (Bem 2015, Holzinger 2020) were checked against stored paper.txt: design, n, level, fidelity and the Bayes factor correction (5.1e9 in abstract of version 2, reviewer and author reply at paper.txt:2119 and :2173) hold. Both new evidence quotes are verbatim at the stated lines and state the finding figures (one supports, one qualifies). One correction: the note said eight selection-bias tests and a disagreement on PET; the authors reply says nine tests and the reviewer later called PET possibly too conservative; note text fixed in EN and RU. BCI follow-up (status unknown, empty items) kept; it states the search limits. No finding was raised to proven: the only source-text finding touched already had its status, and no E3/E4 change was made.'

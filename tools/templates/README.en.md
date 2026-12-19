@@ -108,6 +108,8 @@ ASRP_Research_Hub/
 ├── metadata.yaml             source of truth: families, studies, publications, patents
 ├── docs/                     generated pages: studies/, families/, publications/, patents/, streams/, data/
 ├── docs/agents/              how to read and how to change the registry
+├── docs/knowledge/           knowledge views (generated); the graph is built by tools/build_knowledge_graph.py
+├── knowledge/                the hub's knowledge corner: sources, findings, argument, cross-study claims
 ├── studies/                  Stream 1 — study repositories as git submodules
 ├── reports/                  standalone PDFs of works with no dedicated study repository
 ├── journal/documents/        Stream 3 — journal mirror (private submodule)

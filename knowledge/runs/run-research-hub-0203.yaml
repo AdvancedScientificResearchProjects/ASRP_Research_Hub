@@ -1,0 +1,17 @@
+standard: asrp-knowledge/1.0
+run_id: run-research-hub-0203
+date: '2026-12-07'
+corner: research-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/files/forecasting-banchenko-technology/paper.txt
+  sha256: 14465c5cf565ac2dcc2e5980dcf0db153164167d3d98b7561009a4cf68165d5d
+outputs:
+- path: knowledge/_parts/p3-forecasting.yaml
+  sha256: 0b0a5736dbcff08e0a3b254c4ec2109e204c2de03340703a5724d746b6ace95d
+counts:
+  findings: 36
+notes: 'Mechanical 36/36 pass. Semantic 33 pass, 2 fail, 1 pending. Two wording fixes.'

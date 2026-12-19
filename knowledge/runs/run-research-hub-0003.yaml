@@ -1,0 +1,33 @@
+standard: asrp-knowledge/1.0
+run_id: run-research-hub-0003
+date: '2026-12-07'
+corner: research-hub
+step: argument
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-argument/1.0
+inputs:
+- path: knowledge/_parts/p1-dream-sync-nft.yaml
+  sha256: 353265b5dc560bfe196b1460295b521a768f3df2d9ff6bcce2123a428ca47a28
+- path: knowledge/_parts/p2-lucid-stress.yaml
+  sha256: 35c5b77c31fd678e61d995dfd1a18425f308533084aaecdbcea2001a75bdde93
+- path: knowledge/_parts/p3-forecasting.yaml
+  sha256: 0b0a5736dbcff08e0a3b254c4ec2109e204c2de03340703a5724d746b6ace95d
+- path: knowledge/_parts/p4-gms-gfs.yaml
+  sha256: 555b622a4df32c20e83ace4456b2526c040e98841a344028c33fdafa7cfcfeed
+- path: knowledge/_parts/p5-bci-review.yaml
+  sha256: ff5041192240ec3b584f27b65d796501ba36985306ac9f87ae4dbeafb2bb22fd
+outputs:
+- path: knowledge/findings.yaml
+  sha256: 47894cc19878cae91e4a4a4c415804d649691ef07e0eef11de66e2821bc5177f
+- path: knowledge/argument.yaml
+  sha256: 3b96545c7da197122d5dc1bd170bae97c134f91e24f7934dd9906942c08bcbc4
+counts:
+  sources: 0
+  findings: 341
+notes: 'Merged 5 part files (66+94+36+64+81 = 341 findings, 0 near-duplicates merged: all ids unique, no two findings share
+  claim and source). Filled K8 fields for 7 findings by hand (lucid no-eeg-limitation, pwb-questionnaire-unreported, dropout-11-of-18,
+  blood-tests-did-not-reflect-results, gms-gfs no-objective-mapping, raw-data-not-state, no-theory-of-consciousness) and added
+  an assumption to griv-algorithm-validated-claim. Fixed one non-verbatim quote (forecasting own-admit-coincidence, hyphen-split
+  word). Argument: 1 thesis, 8 premises (4 critical). No cross-corner references. 14 findings remain contested (semantic fail
+  11, pending 3). No finding above E1.'
