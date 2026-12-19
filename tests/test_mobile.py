@@ -69,17 +69,16 @@ class MobileTest(unittest.TestCase):
             self.assertNotIn("<animate", raw, name + " is animated")
 
     def test_study_map_twin_carries_every_study_and_patent(self):
-        import yaml
-        meta = yaml.safe_load(read(os.path.join(ROOT, "metadata.yaml")))
-        import build_visuals as bv
+        import build_visuals as bv                      # studies with the patent numbers of patents[].studies
+        self.assertTrue(any(s.get("patent") for s in bv.STUDIES))
         for li, lang in enumerate(("en", "ru")):
             text = svg_text(read(os.path.join(VISUALS, f"study-map-mobile.{lang}.svg")))
-            for s in meta["studies"]:
+            for s in bv.STUDIES:
                 self.assertIn(bv.NAMES[s["slug"]][li].split()[0], text, s["slug"])
                 if s.get("patent"):
                     self.assertIn(s["patent"].split()[-1], text, s["patent"])
             desc = mobile_pictures.svg_desc(os.path.join(VISUALS, f"study-map-mobile.{lang}.svg"))
-            for s in meta["studies"]:
+            for s in bv.STUDIES:
                 self.assertIn(bv.NAMES[s["slug"]][li], desc)
                 if s.get("patent"):
                     self.assertIn(s["patent"], desc)
@@ -99,7 +98,7 @@ class MobileTest(unittest.TestCase):
             labels = {bv.T[lang]["pub"], bv.T[lang]["priv"].split(" · ")[0]}
             found = re.findall(r'<text x="([0-9.]+)"[^>]*text-anchor="(\w+)"[^>]*>(%s)</text>' % "|".join(labels), raw)
             found = [f for f in found if float(f[0]) > bv.MW / 2]           # the legend at the top is left-aligned
-            self.assertEqual(len(found), 14, lang)
+            self.assertEqual(len(found), len(bv.STUDIES), lang)
             for x, anchor, _ in found:
                 self.assertEqual(anchor, "end", lang)
                 self.assertEqual(float(x), bv.MW - bv.MPAD - 12 - 12, lang)   # panel padding 12, row padding 12
