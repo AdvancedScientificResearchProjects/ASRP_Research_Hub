@@ -1,6 +1,8 @@
-# Reading the registry — ASRP_Research_Hub
+**English | [Русский](READING.ru.md)**
 
-🌐 English · [Русский](READING.ru.md)
+[ASRP Research Hub](../../README.md) › [Site map](../README.md) › **Reading the registry**
+
+# Reading the registry — ASRP_Research_Hub
 
 [↑ AGENTS.md](../../AGENTS.md) · the other mission: [Working with the registry](MAINTAINING.md)
 
