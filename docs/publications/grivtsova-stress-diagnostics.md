@@ -6,7 +6,7 @@
 
 # Grivtsova stress diagnostics
 
-**Grivtsova stress diagnostics** is a journal article (2024-08) in the ASRP Research Hub registry, in the [Dream research](../families/dream-research.md) family.
+**Grivtsova stress diagnostics** is a journal article (2024-09) in the ASRP Research Hub registry, in the [Dream research](../families/dream-research.md) family.
 
 > ⚠ **Caveat.** CC BY 4.0-licensed journal paper; Grivtsova is a named co-author. EEG/stress figures are already public via the cited DOI, not internal data. Clinical findings as reported in the paper, not independently re-verified by ASRP.
 
@@ -16,7 +16,7 @@
 |---|---|
 | Type | journal article |
 | Venue | American Journal of Medical and Clinical Research & Reviews |
-| Date | 2024-08 |
+| Date | 2024-09 |
 | Authors (as printed on the paper) | Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelyev, Sofya Mykhailovna Reshetnyak |
 | DOI | [`10.58372/2835-6276.1206`](https://doi.org/10.58372/2835-6276.1206) |
 | OSF | [`osf.io/trbq5`](https://osf.io/trbq5) |
@@ -32,7 +32,7 @@
 ## How to cite this page
 
 ```text
-Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelyev, Sofya Mykhailovna Reshetnyak. Grivtsova stress diagnostics (2024-08). American Journal of Medical and Clinical Research & Reviews. https://doi.org/10.58372/2835-6276.1206
+Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelyev, Sofya Mykhailovna Reshetnyak. Grivtsova stress diagnostics (2024-09). American Journal of Medical and Clinical Research & Reviews. https://doi.org/10.58372/2835-6276.1206
 ```
 
 > All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.

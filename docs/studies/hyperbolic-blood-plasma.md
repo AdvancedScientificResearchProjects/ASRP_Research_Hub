@@ -23,9 +23,7 @@
 
 ## What this study is
 
-A summary of this study has not been written into the registry yet; it will be taken from the study's own repository.
-
-Family context: Field studies of the "Hyperbolic Field" hypothesis across biological substrates — plant/seed growth, blood-plasma coagulation, yeast, crystal structure.
+An exploratory pilot in which plasma from 7 donors was split into an untreated control and two hyperbolic-field emitter settings and photographed (101 photographs), then scored by computer vision and vision models. The study calls its best computer-vision result "suggestive but inconclusive" and does not measure clotting parameters. The linked patent application KZ 2025/1095.1 is an application, not a granted patent.
 
 ## Knowledge views
 

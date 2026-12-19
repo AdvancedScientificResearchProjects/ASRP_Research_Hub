@@ -39,7 +39,7 @@
   - [Реинкарнация как объект междисциплинарного исследования](publications/reincarnation-interdisciplinary-research.ru.md) ⚠ — 2026
   - [Обзор BCI-систем и нейроинтерфейсов (технологический обзор)](publications/bci-systems-and-neural-interfaces-review.ru.md) — 2025-10
   - [Архитектурный whitepaper GMS/GFS](publications/gms-gfs-architectural-whitepaper.ru.md) ⚠ — 2025-01
-  - [Диагностика стресса по методу Гривцовой](publications/grivtsova-stress-diagnostics.ru.md) ⚠ — 2024-08
+  - [Диагностика стресса по методу Гривцовой](publications/grivtsova-stress-diagnostics.ru.md) ⚠ — 2024-09
   - [Прогнозирование по «Banchenko-Technology»](publications/forecasting-banchenko-technology.ru.md) ⚠ — 2024-07
   - [Бизнес-модель Банченко (NFT-финансирование)](publications/banchenko-business-model-nft.ru.md) — 2024-06
   - [Методология синхронизации сновидений](publications/banchenko-dream-synchronization.ru.md) — 2024-01
