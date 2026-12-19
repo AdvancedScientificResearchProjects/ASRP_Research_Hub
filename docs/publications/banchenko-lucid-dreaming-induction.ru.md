@@ -20,6 +20,7 @@
 | Авторы (как напечатано в статье) | Denis Yurievich Banchenko, Tatyana Viktorovna Burilova, L.V. Saveliev, Lev Konstantinovich Shishkin |
 | DOI | [`10.15761/JBN.1000134`](https://doi.org/10.15761/JBN.1000134) |
 | ID ResearchGate (только справочно) | `370913525` |
+| Лицензия | CC BY (версия не указана) ([источник](https://www.oatext.com/research-on-methods-of-inducing-lucid-dreaming-in-the-framework-of-banchenko-algorithm.php)) |
 | Полный текст | [PDF](../../reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf) |
 | Папка отчёта | [`reports/banchenko-lucid-dreaming-induction/`](../../reports/banchenko-lucid-dreaming-induction) |
 | Исследования | [Исследование сновидений](../studies/banchenko-dream-research.ru.md) |

@@ -19,6 +19,7 @@
 | Authors (as printed on the paper) | Denis Banchenko, Valeria Ovseannicova, Ivan Savelyev |
 | DOI | no DOI |
 | ResearchGate ID (reference only) | `396126506` |
+| License | not verified: the owner has to confirm the terms (see the report folder) |
 | Full text | [PDF](../../reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf) |
 | Report folder | [`reports/bci-systems-and-neural-interfaces-review/`](../../reports/bci-systems-and-neural-interfaces-review) |
 | Studies | [ASRP.drift](../studies/asrp-drift.md) |

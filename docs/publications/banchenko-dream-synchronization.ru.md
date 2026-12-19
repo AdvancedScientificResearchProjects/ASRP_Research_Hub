@@ -21,6 +21,7 @@
 | DOI | [`10.33140/iimj.02.01.06`](https://doi.org/10.33140/iimj.02.01.06) |
 | OSF | [`osf.io/mgpxn`](https://osf.io/mgpxn) |
 | ID ResearchGate (только справочно) | `378492219` |
+| Лицензия | CC BY (версия не указана) ([источник](https://doi.org/10.33140/iimj.02.01.06)) |
 | Полный текст | [PDF](../../reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf) |
 | Папка отчёта | [`reports/banchenko-dream-synchronization/`](../../reports/banchenko-dream-synchronization) |
 | Исследования | [Исследование сновидений](../studies/banchenko-dream-research.ru.md) |

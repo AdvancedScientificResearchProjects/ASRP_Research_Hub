@@ -10,10 +10,8 @@ Advanced Scientific Research Projects (октябрь 2025, отчёт №1). О
 экспериментов и перспективы развития BCI/нейроинтерфейсов с применением в медицине, образовании,
 гейминге и научных исследованиях.
 
-**EN:** No dedicated study repository in this hub — the PDF is stored here as the established
-exception to "the hub stores no PDF" (see `CLAUDE.md`). No DOI (technical report).
-**RU:** Отдельного репозитория-исследования в этом хабе нет — PDF хранится здесь как установленное
-исключение из правила «хаб не хранит PDF» (см. `CLAUDE.md`). Без DOI (технический отчёт).
+**EN:** The report's PDF is kept in this folder; the report has no DOI. **Licence: not verified.** The PDF carries no licence statement and may include third-party product images, so the owner has to confirm the terms before reuse.
+**RU:** PDF отчёта хранится в этой папке; DOI у отчёта нет. **Лицензия: не подтверждена.** В PDF нет указания лицензии, в нём могут быть изображения продуктов третьих лиц, поэтому условия повторного использования должен подтвердить владелец.
 
 - **File / Файл:** [`bci-systems-and-neural-interfaces-review.pdf`](bci-systems-and-neural-interfaces-review.pdf)
 - **Metadata / Метаданные:** [`metadata.yaml`](metadata.yaml)

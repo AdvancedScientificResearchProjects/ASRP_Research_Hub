@@ -21,6 +21,7 @@
 | DOI | [`10.33140/iimj.02.01.06`](https://doi.org/10.33140/iimj.02.01.06) |
 | OSF | [`osf.io/mgpxn`](https://osf.io/mgpxn) |
 | ResearchGate ID (reference only) | `378492219` |
+| License | CC BY (version not stated) ([source](https://doi.org/10.33140/iimj.02.01.06)) |
 | Full text | [PDF](../../reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf) |
 | Report folder | [`reports/banchenko-dream-synchronization/`](../../reports/banchenko-dream-synchronization) |
 | Studies | [Dream research](../studies/banchenko-dream-research.md) |

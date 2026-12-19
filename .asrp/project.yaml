@@ -1,5 +1,5 @@
 schema: asrp.project_bootstrap.v1
-asrp_attribution: Created and architected for ASRP by Denis Bachenko, CEO & Founder of Advanced Scientific Research Projects LLC.
+asrp_attribution: Created and architected for ASRP by Denis Banchenko, Program Director of Advanced Scientific Research Projects LLC.
 # Machine-independent: no absolute paths, no generation time. Paths are relative to the repository
 # root of a checkout at <workspace>/ASRP_Research_Hub, with the control-plane repositories as siblings.
 project:

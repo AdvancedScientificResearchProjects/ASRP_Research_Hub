@@ -38,6 +38,6 @@ GMS / GFS: 2 исследования · 0 публичных · 2 приват�
 
 ---
 
-← Назад: [Искусство и сознание](art-consciousness.ru.md) · ↑ [Семейства исследований](README.ru.md) · Дальше: [Дыхание, клиника](respiratory-clinical.ru.md) →
+← Назад: [Искусство и сознание](art-consciousness.ru.md) · ↑ [Семейства исследований](README.ru.md) · Дальше: [Анализ дыхания](respiratory-clinical.ru.md) →
 
 [↑ Наверх](#) · [Научный хаб ASRP](../../README.ru.md) · [Карта сайта](../README.ru.md)

@@ -4,7 +4,8 @@ title: "ASRP Research Hub: registry of Advanced Scientific Research Projects stu
 type: dataset
 authors:
   - name: "Advanced Scientific Research Projects LLC"
-    ror: "https://ror.org/03v7hjb52"
+    alias: "Advanced Scientific Research Projects (ASRP)"
+    website: "https://asrp.tech"
 repository-code: "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"
 url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"
 license: CC-BY-4.0
@@ -12,4 +13,5 @@ version: "2026.12"
 date-released: 2026-12-19
 abstract: >-
   A registry that cross-references ASRP studies, publications, reports and patent applications.
-  Records are preliminary and published under ASRP's own imprint.
+  Records are preliminary. Only the items with DOI prefix 10.66082 are published under ASRP's own
+  imprint (ASRP Science); the others are third-party journal articles, a preprint and a technical report.

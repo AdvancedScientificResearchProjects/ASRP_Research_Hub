@@ -4,17 +4,17 @@
 
 **[Studies](README.md)** · [Study families](../families/README.md) · [Publications](../publications/README.md) · [Patent applications](../patents/README.md) · [Where published](../streams/README.md) · [Knowledge views](../knowledge/README.md) · [Site map](../README.md)
 
-[ASRP Research Hub](../../README.md) › [Studies](README.md) › [Respiratory, clinical](../families/respiratory-clinical.md) › **Inspira-X (respiratory analysis)**
+[ASRP Research Hub](../../README.md) › [Studies](README.md) › [Respiratory analysis](../families/respiratory-clinical.md) › **Inspira-X (respiratory analysis)**
 
 # Inspira-X (respiratory analysis)
 
-**Inspira-X (respiratory analysis)** is a research study of ASRP (Advanced Scientific Research Projects) in the **Respiratory, clinical** family. Its repository is not yet published.
+**Inspira-X (respiratory analysis)** is a research study of ASRP (Advanced Scientific Research Projects) in the **Respiratory analysis** family. Its repository is not yet published.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-inspira-x-mobile.en.svg"><img src="../assets/visuals/study-inspira-x.en.svg" width="100%" alt="Inspira-X (respiratory analysis)"></picture>
 
 <details><summary>Figure description</summary>
 
-Inspira-X — Respiratory, clinical. PRIVATE · not yet published; Planned; repository not yet published. Patent application KZ 2025/0914.1 — not granted. Linked outputs: “Clinical Validation of Inspira-X” (title) (own imprint, 2026); Inspira-X — KZ 2025/0914.1 (patent application, 2025)
+Inspira-X — Respiratory analysis. PRIVATE · not yet published; Planned; repository not yet published. Patent application KZ 2025/0914.1 — not granted. Linked outputs: “Clinical Validation of Inspira-X” (title) (own imprint, 2026); Inspira-X — KZ 2025/0914.1 (patent application, 2025)
 
 </details>
 
@@ -22,7 +22,7 @@ Inspira-X — Respiratory, clinical. PRIVATE · not yet published; Planned; repo
 
 | Field | Value |
 |---|---|
-| Family | [Respiratory, clinical](../families/respiratory-clinical.md) |
+| Family | [Respiratory analysis](../families/respiratory-clinical.md) |
 | Status | Planned |
 | Repository | not yet published (no public link) |
 | Patent application | [KZ 2025/0914.1](../patents/README.md#kz-2025-0914-1) |
@@ -31,7 +31,7 @@ Inspira-X — Respiratory, clinical. PRIVATE · not yet published; Planned; repo
 
 ## What this study is
 
-A planned study on respiratory analysis (Inspira-X). Linked are patent application KZ 2025/0914.1, an application rather than a granted patent, and the paper "Clinical Validation of Inspira-X", published via ASRP's own imprint; it is not independent clinical validation. The study repository is not yet public.
+A planned study on respiratory analysis (Inspira-X). Linked are patent application KZ 2025/0914.1, an application rather than a granted patent, and the paper "Clinical Validation of Inspira-X", self-published via ASRP's own imprint and not independently reviewed; it is not a clinical validation in the regulatory sense. The study repository is not yet public.
 
 ## Publications linked to this study
 

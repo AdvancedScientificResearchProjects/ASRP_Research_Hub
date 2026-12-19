@@ -118,23 +118,25 @@ families:
       «правополушарных технологий» на биологических носителях сознания, ИИ, квантовых вычислениях и блокчейне
       (концептуально, не развёрнуто).
   - id: respiratory-clinical
-    name_en: Respiratory, clinical
-    name_ru: Дыхание, клиника
+    name_en: Respiratory analysis   # id kept as respiratory-clinical: it is a permanent page URL
+    name_ru: Анализ дыхания
     summary_en: >-
-      Respiratory-analysis work (Inspira-X). The "Clinical Validation" paper is published via ASRP's own
-      imprint; it is not independent validation.
+      Respiratory-analysis work (Inspira-X). The "Clinical Validation" paper is self-published via ASRP's own
+      imprint and has not been independently reviewed; it is not a clinical validation in the regulatory sense.
     summary_ru: >-
-      Работа по анализу дыхания (Inspira-X). Статья «Clinical Validation» издана через собственный импринт
-      ASRP; это не независимая валидация.
+      Работа по анализу дыхания (Inspira-X). Статья «Clinical Validation» издана самостоятельно через собственный
+      импринт ASRP и независимо не рецензировалась; это не клиническая валидация в регуляторном смысле.
   - id: dream-research
     name_en: Dream research
     name_ru: Сновидения
     summary_en: >-
       Lucid-dream induction, mnemonic dream synchronisation, and the economics of transcendental-state
-      markets — the empirical foundation beneath GFS/GMS.
+      markets. These are small studies and conceptual papers by the authors, who use them as the starting
+      point for the GFS/GMS concepts; none has been independently replicated.
     summary_ru: >-
       Индукция осознанных сновидений, мнемоническая синхронизация сновидений и экономика рынков
-      трансцендентальных состояний — эмпирический фундамент под GFS/GMS.
+      трансцендентальных состояний. Это небольшие исследования и концептуальные статьи авторов, которые служат им
+      исходной точкой для концепций GFS/GMS; ни одно из них независимо не воспроизводилось.
   - id: neurointegration
     name_en: Neurointegration
     name_ru: Нейроинтеграция
@@ -186,12 +188,12 @@ studies:
     short_ru: Плазма крови
     # source: README of the public study repo (gh api, 2026-12-19), "At a glance"
     summary_en: >-
-      An exploratory pilot in which plasma from 7 donors was split into an untreated control and two
+      An exploratory laboratory pilot, not a clinical study, in which plasma from 7 donors was split into an untreated control and two
       hyperbolic-field emitter settings and photographed (101 photographs), then scored by computer vision
       and vision models. The study calls its best computer-vision result "suggestive but inconclusive" and does not measure clotting parameters. The linked patent application KZ 2025/1095.1 is an application, not a
       granted patent.
     summary_ru: >-
-      Поисковый пилот: плазму 7 доноров разделили на контроль и две настройки излучателя гиперболического
+      Поисковый лабораторный пилот, не клиническое исследование: плазму 7 доноров разделили на контроль и две настройки излучателя гиперболического
       поля и сфотографировали (101 снимок), затем оценили методами компьютерного зрения и vision-моделей.
       Само исследование называет свой лучший результат компьютерного зрения «наводящим, но неубедительным»; параметры свёртываемости в нём не измерялись. Связанная патентная заявка KZ 2025/1095.1 — заявка, а не
       выданный патент.
@@ -388,12 +390,14 @@ studies:
     summary_en: >-
       A planned study on respiratory analysis (Inspira-X). Linked are patent application KZ 2025/0914.1,
       an application rather than a granted patent, and the paper "Clinical Validation of Inspira-X",
-      published via ASRP's own imprint; it is not independent clinical validation. The study repository is
+      self-published via ASRP's own imprint and not independently reviewed; it is not a clinical validation
+      in the regulatory sense. The study repository is
       not yet public.
     summary_ru: >-
       Планируемое исследование по анализу дыхания (Inspira-X). С ним связаны патентная заявка KZ
       2025/0914.1 — заявка, а не выданный патент, — и статья «Clinical Validation of Inspira-X», изданная
-      через собственный импринт ASRP; это не независимая клиническая валидация. Репозиторий исследования
+      самостоятельно через собственный импринт ASRP и независимо не рецензировавшаяся; это не клиническая
+      валидация в регуляторном смысле. Репозиторий исследования
       пока не опубликован.
   - slug: banchenko-dream-research
     repo: Banchenko_Dream_Research_Study
@@ -453,11 +457,11 @@ publications:
     studies: [inspira-x]
     journal_document: journal/documents/documents/inspira-x
     caveat_en: >-
-      Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not
-      independent validation; the title does not mean that independent clinical validation exists.
+      Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher; not
+      independently reviewed. It is not a clinical validation in the regulatory sense, whatever its title says.
     caveat_ru: >-
-      Издано через собственный Crossref-импринт ASRP (10.66082) — аффилированного с основателем издателя, это
-      не независимая валидация; название не означает, что независимая клиническая валидация существует.
+      Издано самостоятельно через собственный Crossref-импринт ASRP (10.66082) — аффилированного с основателем
+      издателя; независимо не рецензировалось. Несмотря на название, это не клиническая валидация в регуляторном смысле.
   - id: bci-systems-and-neural-interfaces-review
     kind: technical-report
     title_en: BCI Systems & Neural Interfaces — Technological Review
@@ -495,13 +499,15 @@ publications:
     report: reports/grivtsova-stress-diagnostics/
     file: grivtsova-stress-diagnostics.pdf
     caveat_en: >-
-      CC BY 4.0-licensed journal paper; Grivtsova is a named co-author. EEG/stress figures
-      are already public via the cited DOI, not internal data. Clinical findings as reported in
-      the paper, not independently re-verified by ASRP.
+      Not a medical diagnostic tool and not medical advice. Journal article (AJMCRR, DOI
+      10.58372/2835-6276.1206, CC BY 4.0); Grivtsova is a named co-author. The EEG/stress figures are
+      already public via the DOI. The findings are preliminary results that the authors interpret as a
+      possible benefit; ASRP has not verified them.
     caveat_ru: >-
-      Журнальная статья под лицензией CC BY 4.0; Гривцова — названный соавтор. Рисунки по ЭЭГ/стрессу уже
-      публичны через указанный DOI, это не внутренние данные. Клинические выводы приведены так, как в статье, и
-      не перепроверялись ASRP независимо.
+      Это не инструмент медицинской диагностики и не медицинская рекомендация. Журнальная статья (AJMCRR, DOI
+      10.58372/2835-6276.1206, CC BY 4.0); Гривцова — названный соавтор. Рисунки по ЭЭГ/стрессу уже
+      публичны через DOI. Результаты предварительные, авторы трактуют их как возможную пользу; ASRP их не
+      проверял.
   - id: forecasting-banchenko-technology
     kind: journal-article
     title_en: Forecasting via Banchenko-Technology
@@ -512,8 +518,8 @@ publications:
     studies: [global-forecasting-system]
     report: reports/forecasting-banchenko-technology/
     file: forecasting-banchenko-technology.pdf
-    caveat_en: BlackRock attribution is as presented in the cited paper; not independently verified.
-    caveat_ru: Атрибуция BlackRock приведена как в цитируемой статье; независимо не проверена.
+    caveat_en: The paper compares its concept with BlackRock's Aladdin; BlackRock is not involved.
+    caveat_ru: Статья сравнивает свою концепцию с платформой Aladdin компании BlackRock; BlackRock к работе не причастна.
   - id: banchenko-dream-synchronization
     kind: journal-article
     title_en: Dream-synchronisation methodology

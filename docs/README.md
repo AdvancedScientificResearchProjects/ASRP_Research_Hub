@@ -33,7 +33,7 @@ Every page of the hub, generated from [`metadata.yaml`](../metadata.yaml).
   - [Quantum sensors](families/quantum-sensors.md)
   - [Art & consciousness](families/art-consciousness.md)
   - [GMS / GFS](families/gms-gfs.md)
-  - [Respiratory, clinical](families/respiratory-clinical.md)
+  - [Respiratory analysis](families/respiratory-clinical.md)
   - [Dream research](families/dream-research.md)
   - [Neurointegration](families/neurointegration.md)
 - <img src="assets/visuals/icons/publications.svg" width="20" height="20" alt=""> **[Publications](publications/README.md)** (11)

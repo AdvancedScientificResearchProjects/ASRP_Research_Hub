@@ -10,7 +10,7 @@
 
 The **Dream research** family groups 1 ASRP study.
 
-Lucid-dream induction, mnemonic dream synchronisation, and the economics of transcendental-state markets — the empirical foundation beneath GFS/GMS.
+Lucid-dream induction, mnemonic dream synchronisation, and the economics of transcendental-state markets. These are small studies and conceptual papers by the authors, who use them as the starting point for the GFS/GMS concepts; none has been independently replicated.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-dream-research-mobile.en.svg"><img src="../assets/visuals/family-dream-research.en.svg" width="100%" alt="Dream research"></picture>
 
@@ -35,6 +35,6 @@ Dream research: 1 study · 0 public · 1 private · 4 linked outputs. Dream rese
 
 ---
 
-← Previous: [Respiratory, clinical](respiratory-clinical.md) · ↑ [Study families](README.md) · Next: [Neurointegration](neurointegration.md) →
+← Previous: [Respiratory analysis](respiratory-clinical.md) · ↑ [Study families](README.md) · Next: [Neurointegration](neurointegration.md) →
 
 [↑ Back to top](#) · [ASRP Research Hub](../../README.md) · [Site map](../README.md)

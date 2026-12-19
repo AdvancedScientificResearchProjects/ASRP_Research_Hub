@@ -10,7 +10,7 @@
 
 **Forecasting via Banchenko-Technology** is a journal article (2024-07) in the ASRP Research Hub registry, linked to the study [Global Forecasting System (GFS)](../studies/global-forecasting-system.md).
 
-> ⚠ **Caveat.** BlackRock attribution is as presented in the cited paper; not independently verified.
+> ⚠ **Caveat.** The paper compares its concept with BlackRock's Aladdin; BlackRock is not involved.
 
 ## Fact sheet
 
@@ -22,6 +22,7 @@
 | Authors (as printed on the paper) | Denis Banchenko, Vlada Bilovodenko, Tatyana Viktorovna Burilova, Olena Mutsalkhanova-Yushchenko, Mykhailo Mykhailovich Kapustin, Ivan Savelyev, Ilya Blokhin, Igor Nikolaevich Siberia Nekhaev, Lev Konstantinovich Shishkin, Vadim Stanislavovich Kazakov, Tatiana Krestianinova, Anna Sergeevna Budanova, Irina Grivtsova, Irina Nikolaevna Bukach |
 | DOI | [`10.33425/2690-8077.1119`](https://doi.org/10.33425/2690-8077.1119) |
 | ResearchGate ID (reference only) | `381995064` |
+| License | CC BY 4.0 ([source](https://doi.org/10.33425/2690-8077.1119)) |
 | Full text | [PDF](../../reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf) |
 | Report folder | [`reports/forecasting-banchenko-technology/`](../../reports/forecasting-banchenko-technology) |
 | Studies | [Global Forecasting System](../studies/global-forecasting-system.md) |

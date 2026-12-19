@@ -4,19 +4,19 @@
 
 [Studies](../studies/README.md) · **[Study families](README.md)** · [Publications](../publications/README.md) · [Patent applications](../patents/README.md) · [Where published](../streams/README.md) · [Knowledge views](../knowledge/README.md) · [Site map](../README.md)
 
-[ASRP Research Hub](../../README.md) › [Study families](README.md) › **Respiratory, clinical**
+[ASRP Research Hub](../../README.md) › [Study families](README.md) › **Respiratory analysis**
 
-# Respiratory, clinical
+# Respiratory analysis
 
-The **Respiratory, clinical** family groups 1 ASRP study.
+The **Respiratory analysis** family groups 1 ASRP study.
 
-Respiratory-analysis work (Inspira-X). The "Clinical Validation" paper is published via ASRP's own imprint; it is not independent validation.
+Respiratory-analysis work (Inspira-X). The "Clinical Validation" paper is self-published via ASRP's own imprint and has not been independently reviewed; it is not a clinical validation in the regulatory sense.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-respiratory-clinical-mobile.en.svg"><img src="../assets/visuals/family-respiratory-clinical.en.svg" width="100%" alt="Respiratory, clinical"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-respiratory-clinical-mobile.en.svg"><img src="../assets/visuals/family-respiratory-clinical.en.svg" width="100%" alt="Respiratory analysis"></picture>
 
 <details><summary>Figure description</summary>
 
-Respiratory, clinical: 1 study · 0 public · 1 private · 2 linked outputs. Inspira-X (PRIVATE · not yet published, Planned)
+Respiratory analysis: 1 study · 0 public · 1 private · 2 linked outputs. Inspira-X (PRIVATE · not yet published, Planned)
 
 </details>
 
