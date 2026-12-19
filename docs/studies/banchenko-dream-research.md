@@ -10,7 +10,13 @@
 
 **Banchenko Dream Research (foundation of GFS/GMS)** is a research study of ASRP (Advanced Scientific Research Projects) in the **Dream research** family. Its repository is not yet published.
 
-<!-- figure-slot: study-banchenko-dream-research — add docs/assets/visuals/study-banchenko-dream-research.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-banchenko-dream-research-mobile.en.svg"><img src="../assets/visuals/study-banchenko-dream-research.en.svg" width="100%" alt="Banchenko Dream Research (foundation of GFS/GMS)"></picture>
+
+<details><summary>Figure description</summary>
+
+Dream research — Dream research. PRIVATE · not yet published; Planned; repository not yet published. Linked outputs: Dream-synchronisation methodology (journal, 2024); Banchenko-Market funding (blockchain/NFT) (journal, 2023); Lucid dreaming induction (Banchenko Algorithm) (journal, 2023)
+
+</details>
 
 ## Fact sheet
 

@@ -44,8 +44,9 @@ In each, the light and the dark theme.
 
 ## For maintainers
 
-- Figures are generated: `python3 tools/build_visuals.py` writes both the desktop figure `NAME.<lang>.svg` and its
-  portrait twin `NAME-mobile.<lang>.svg`. Never edit the SVGs by hand.
+- Figures are generated: `python3 tools/build_visuals.py` (banner, streams, icons) and `python3 tools/build_hub_figures.py`
+  (study map, outputs by family, timeline, family and study headers) write both the desktop figure `NAME.<lang>.svg`
+  and its portrait twin `NAME-mobile.<lang>.svg`. Never edit the SVGs by hand.
 - `python3 tools/mobile_pictures.py` wraps every figure that has a twin in `<picture>` and writes the folded figure
   description; `--check` fails if a page is out of date.
 - A new row of a registry table keeps its two-cell form. A name or path with no break point that would not fit a

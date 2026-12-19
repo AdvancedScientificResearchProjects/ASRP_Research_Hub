@@ -10,7 +10,13 @@
 
 **Hyperbolic Field — Blood Plasma** is a research study of ASRP (Advanced Scientific Research Projects) in the **Hyperbolic Field** family. Its repository is public.
 
-<!-- figure-slot: study-hyperbolic-blood-plasma — add docs/assets/visuals/study-hyperbolic-blood-plasma.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-hyperbolic-blood-plasma-mobile.en.svg"><img src="../assets/visuals/study-hyperbolic-blood-plasma.en.svg" width="100%" alt="Hyperbolic Field — Blood Plasma"></picture>
+
+<details><summary>Figure description</summary>
+
+Blood plasma — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_BloodPlasma\_Study. Linked outputs: No outputs linked in metadata.yaml yet.
+
+</details>
 
 ## Fact sheet
 

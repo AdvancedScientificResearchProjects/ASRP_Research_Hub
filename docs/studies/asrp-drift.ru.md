@@ -10,7 +10,13 @@
 
 **ASRP.drift (ядро нейроинтеграции)** — исследование ASRP (Перспективные научно-исследовательские разработки) в семействе **Нейроинтеграция**. Его репозиторий ещё не опубликован.
 
-<!-- figure-slot: study-asrp-drift — add docs/assets/visuals/study-asrp-drift.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-asrp-drift-mobile.ru.svg"><img src="../assets/visuals/study-asrp-drift.ru.svg" width="100%" alt="ASRP.drift (ядро нейроинтеграции)"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+ASRP.drift — Нейроинтеграция. ПРИВАТНЫЙ · ещё не опубликован; Запланировано; репозиторий ещё не опубликован. Патентная заявка KZ 2026/0347.1 — патент не выдан. Связанные результаты: Обзор BCI-систем и нейроинтерфейсов (технологический обзор) (отчёт, 2025); ПНИР.дрифт — KZ 2026/0347.1 (патентная заявка, 2026)
+
+</details>
 
 ## Паспорт
 

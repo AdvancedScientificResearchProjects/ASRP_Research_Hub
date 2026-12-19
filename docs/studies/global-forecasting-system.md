@@ -10,7 +10,13 @@
 
 **Global Forecasting System (GFS)** is a research study of ASRP (Advanced Scientific Research Projects) in the **GMS / GFS** family. Its repository is not yet published.
 
-<!-- figure-slot: study-global-forecasting-system — add docs/assets/visuals/study-global-forecasting-system.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-global-forecasting-system-mobile.en.svg"><img src="../assets/visuals/study-global-forecasting-system.en.svg" width="100%" alt="Global Forecasting System (GFS)"></picture>
+
+<details><summary>Figure description</summary>
+
+Global Forecasting System — GMS / GFS. PRIVATE · not yet published; Planned; repository not yet published. Patent application KZ 2025/1096.1 — not granted. Linked outputs: GMS/GFS architectural whitepaper (journal, 2025); Forecasting via Banchenko-Technology (journal, 2024); GFS — KZ 2025/1096.1 (patent application, 2025)
+
+</details>
 
 ## Fact sheet
 

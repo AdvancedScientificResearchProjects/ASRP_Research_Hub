@@ -95,6 +95,10 @@ L = {
         agents="Guides for agents and maintainers", reading="Reading the registry", maintaining="Working with the registry",
         phone="Checking on a phone", machine="Machine-readable", sections="Sections",
         hub_link="ASRP Research Hub",
+        fig_map="Study map: every study repository by family, with its visibility, status and linked outputs",
+        fig_overview="Outputs by family: which study families produced which kinds of output",
+        fig_timeline="Publications timeline: papers, preprints, reports and patent applications by date",
+        fig_evidence="Evidence strength: findings of public studies by evidence level",
         count_line="{n} studies ({p} public, {q} not yet published) · {pb} publications · {pt} patent applications",
         orig_lang="",
     ),
@@ -141,6 +145,10 @@ L = {
         agents="Руководства для агентов и сопровождающих", reading="Как читать реестр", maintaining="Как работать с реестром",
         phone="Проверка на телефоне", machine="Машиночитаемо", sections="Разделы",
         hub_link="Научный хаб ASRP",
+        fig_map="Карта исследований: все репозитории по семействам, с видимостью, статусом и связанными результатами",
+        fig_overview="Результаты по семействам: какие семейства исследований дали какие результаты",
+        fig_timeline="Хронология публикаций: статьи, препринты, отчёты и патентные заявки по датам",
+        fig_evidence="Сила доказательств: выводы публичных исследований по уровню доказательности",
         count_line="Исследований: {n} (публичных: {p}, ещё не опубликованы: {q}) · публикаций: {pb} · патентных заявок: {pt}",
         orig_lang=" (на языке оригинала)",
     ),
@@ -317,7 +325,7 @@ class Page:
         """
         svg = f"docs/assets/visuals/{slot}.{self.lang}.svg"
         if not (self.root / svg).exists():
-            return [f"<!-- figure-slot: {slot} — add {svg} (and its -mobile twin) to show a figure here -->", ""]
+            return [f"<!-- figure-slot: {slot} — no {svg} yet; page figures are written by tools/build_hub_figures.py -->", ""]
         return [f'<img src="{rel(self.path, svg)}" width="100%" alt="{alt}">', ""]
 
     def facts(self, rows: list[tuple[str, str]]) -> list[str]:
@@ -407,8 +415,8 @@ def studies_index(m, root, lang):
     t, S = p.t, m["studies"]
     o = p.head([("README", t["hub"])], t["studies"])
     o += [counts(m, lang), ""]
-    o += p.figure("study-map", "Study map: study repositories by family, with visibility" if lang == "en"
-                  else "Карта исследований: репозитории по семействам, с видимостью")
+    o += p.figure("study-map", t["fig_map"])
+    o += p.figure("hub-overview", t["fig_overview"])
     views = [t["by_family"], t["by_status"], t["by_vis"], t["az"]]
     o += [" · ".join(f"[{v}](#{gh_slug(v)})" for v in views), ""]
     o += [f"## {t['by_family']}", "", f"| # | {t['studies']} · {t['family']} · {t['visibility']} · {t['status']} |", "|---|---|"]
@@ -517,7 +525,7 @@ def pubs_index(m, root, lang):
     p = Page(root, "docs/publications/README", lang)
     t = p.t
     o = p.head([("README", t["hub"])], t["pubs"])
-    o += p.figure("publications-timeline", t["pubs"])
+    o += p.figure("publications-timeline", t["fig_timeline"])
     o += [f"## {t['pubs_by_year']}", ""]
     years: dict[str, list] = {}
     for q in m["pubs"]:
@@ -609,7 +617,9 @@ def landing(m, root, lang):
         "NFAM": len(m["families"]), "GEN": GEN, "GLANCE": "\n".join(glance), "COUNTS": counts(m, lang),
         "LATEST": "\n".join(f"- {pub_line(p, q)}" for q in m["pubs"][:5]),
         "HUB_VISIBILITY": hub.get("visibility", "private"), "HUB_STATUS": str(hub.get("status", "")).lower(),
-        "OVERVIEW_FIG": "\n".join(p.figure("hub-overview", t["hub"])).strip(),
+        "OVERVIEW_FIG": "\n".join(p.figure("hub-overview", t["fig_overview"])).strip(),
+        "STUDY_MAP": "\n".join(p.figure("study-map", t["fig_map"])).strip(),
+        "EVIDENCE_FIG": "\n".join(p.figure("evidence-strip", t["fig_evidence"])).strip(),
         "HERO": "\n".join(p.figure("hero-banner", (f"ASRP Research Hub: {len(S)} studies, three streams, one registry" if lang == "en"
                                                    else f"Научный хаб ASRP: исследований — {len(S)}, три потока, один реестр"))).strip(),
     }

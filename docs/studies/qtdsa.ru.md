@@ -10,7 +10,13 @@
 
 **Квантовый массив сенсоров отклонения времени (QTDSA)** — исследование ASRP (Перспективные научно-исследовательские разработки) в семействе **Квантовые сенсоры**. Его репозиторий публичный.
 
-<!-- figure-slot: study-qtdsa — add docs/assets/visuals/study-qtdsa.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-qtdsa-mobile.ru.svg"><img src="../assets/visuals/study-qtdsa.ru.svg" width="100%" alt="Квантовый массив сенсоров отклонения времени (QTDSA)"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Массив сенсоров QTDSA — Квантовые сенсоры. ПУБЛИЧНЫЙ; Доступно; ASRP\_Quantum-Grade\_Time\_Deviation\_Sensor\_Array-QTDSA. Связанные результаты: В metadata.yaml пока нет связанных результатов.
+
+</details>
 
 ## Паспорт
 

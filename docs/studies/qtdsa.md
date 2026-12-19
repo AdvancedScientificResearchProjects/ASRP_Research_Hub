@@ -10,7 +10,13 @@
 
 **Quantum-Grade Time Deviation Sensor Array (QTDSA)** is a research study of ASRP (Advanced Scientific Research Projects) in the **Quantum sensors** family. Its repository is public.
 
-<!-- figure-slot: study-qtdsa — add docs/assets/visuals/study-qtdsa.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-qtdsa-mobile.en.svg"><img src="../assets/visuals/study-qtdsa.en.svg" width="100%" alt="Quantum-Grade Time Deviation Sensor Array (QTDSA)"></picture>
+
+<details><summary>Figure description</summary>
+
+QTDSA sensor array — Quantum sensors. PUBLIC; Available; ASRP\_Quantum-Grade\_Time\_Deviation\_Sensor\_Array-QTDSA. Linked outputs: No outputs linked in metadata.yaml yet.
+
+</details>
 
 ## Fact sheet
 

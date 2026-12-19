@@ -10,7 +10,13 @@
 
 **Hyperbolic Field — Agricultural** is a research study of ASRP (Advanced Scientific Research Projects) in the **Hyperbolic Field** family. Its repository is public.
 
-<!-- figure-slot: study-hyperbolic-agricultural — add docs/assets/visuals/study-hyperbolic-agricultural.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-hyperbolic-agricultural-mobile.en.svg"><img src="../assets/visuals/study-hyperbolic-agricultural.en.svg" width="100%" alt="Hyperbolic Field — Agricultural"></picture>
+
+<details><summary>Figure description</summary>
+
+Agricultural — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_Agricultural\_Study. Linked outputs: No outputs linked in metadata.yaml yet.
+
+</details>
 
 ## Fact sheet
 

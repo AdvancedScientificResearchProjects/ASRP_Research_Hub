@@ -10,7 +10,13 @@
 
 **Hyperbolic Field — Saccharomyces cerevisiae** is a research study of ASRP (Advanced Scientific Research Projects) in the **Hyperbolic Field** family. Its repository is public.
 
-<!-- figure-slot: study-hyperbolic-saccharomyces — add docs/assets/visuals/study-hyperbolic-saccharomyces.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-hyperbolic-saccharomyces-mobile.en.svg"><img src="../assets/visuals/study-hyperbolic-saccharomyces.en.svg" width="100%" alt="Hyperbolic Field — Saccharomyces cerevisiae"></picture>
+
+<details><summary>Figure description</summary>
+
+Yeast (S. cerevisiae) — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_SaccharomycesCerevisiae\_Study. Linked outputs: No outputs linked in metadata.yaml yet.
+
+</details>
 
 ## Fact sheet
 

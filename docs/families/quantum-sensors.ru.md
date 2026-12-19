@@ -12,7 +12,13 @@
 
 Прецизионное измерение времени и частоты. Единственное исследование семейства на сегодня, QTDSA, — концепция и спецификация массива разнородных осцилляторов; оборудование не построено, измерений нет.
 
-<!-- figure-slot: family-quantum-sensors — add docs/assets/visuals/family-quantum-sensors.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-quantum-sensors-mobile.ru.svg"><img src="../assets/visuals/family-quantum-sensors.ru.svg" width="100%" alt="Квантовые сенсоры"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Квантовые сенсоры: 1 исследование · 1 публичное · 0 приватных · 0 связанных результатов. Массив сенсоров QTDSA (ПУБЛИЧНЫЙ, Доступно)
+
+</details>
 
 ## Исследования семейства
 

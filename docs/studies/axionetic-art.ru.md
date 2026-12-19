@@ -10,7 +10,13 @@
 
 **Искусство и сознание (ASRP.art)** — исследование ASRP (Перспективные научно-исследовательские разработки) в семействе **Искусство и сознание**. Его репозиторий ещё не опубликован.
 
-<!-- figure-slot: study-axionetic-art — add docs/assets/visuals/study-axionetic-art.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-axionetic-art-mobile.ru.svg"><img src="../assets/visuals/study-axionetic-art.ru.svg" width="100%" alt="Искусство и сознание (ASRP.art)"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+ASRP.art — Искусство и сознание. ПРИВАТНЫЙ · ещё не опубликован; репозиторий ещё не опубликован. Патентная заявка KZ 2025/0592.1 — патент не выдан. Связанные результаты: ПНИР.искусство — KZ 2025/0592.1 (патентная заявка, 2025)
+
+</details>
 
 ## Паспорт
 

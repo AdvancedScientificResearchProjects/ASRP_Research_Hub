@@ -12,7 +12,13 @@ The **Dream research** family groups 1 ASRP study.
 
 Lucid-dream induction, mnemonic dream synchronisation, and the economics of transcendental-state markets — the empirical foundation beneath GFS/GMS.
 
-<!-- figure-slot: family-dream-research — add docs/assets/visuals/family-dream-research.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-dream-research-mobile.en.svg"><img src="../assets/visuals/family-dream-research.en.svg" width="100%" alt="Dream research"></picture>
+
+<details><summary>Figure description</summary>
+
+Dream research: 1 study · 0 public · 1 private · 4 linked outputs. Dream research (PRIVATE · not yet published, Planned)
+
+</details>
 
 ## Studies in this family
 

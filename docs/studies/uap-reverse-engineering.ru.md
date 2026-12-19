@@ -10,7 +10,13 @@
 
 **Реверс-инжиниринг UAP** — исследование ASRP (Перспективные научно-исследовательские разработки) в семействе **UAP / кибернетика**. Его репозиторий публичный.
 
-<!-- figure-slot: study-uap-reverse-engineering — add docs/assets/visuals/study-uap-reverse-engineering.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-uap-reverse-engineering-mobile.ru.svg"><img src="../assets/visuals/study-uap-reverse-engineering.ru.svg" width="100%" alt="Реверс-инжиниринг UAP"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Реверс-инжиниринг UAP — UAP / кибернетика. ПУБЛИЧНЫЙ; Доступно; ASRP\_UAP\_Reverse\_Engineering\_Study. Связанные результаты: В metadata.yaml пока нет связанных результатов.
+
+</details>
 
 ## Паспорт
 

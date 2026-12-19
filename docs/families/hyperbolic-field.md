@@ -12,7 +12,13 @@ The **Hyperbolic Field** family groups 6 ASRP studies.
 
 Field studies of the "Hyperbolic Field" hypothesis across biological substrates — plant/seed growth, blood-plasma coagulation, yeast, crystal structure.
 
-<!-- figure-slot: family-hyperbolic-field — add docs/assets/visuals/family-hyperbolic-field.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-hyperbolic-field-mobile.en.svg"><img src="../assets/visuals/family-hyperbolic-field.en.svg" width="100%" alt="Hyperbolic Field"></picture>
+
+<details><summary>Figure description</summary>
+
+Hyperbolic Field: 6 studies · 3 public · 3 private · 0 linked outputs. Agricultural (PUBLIC, Available); Blood plasma (PUBLIC, Available); Yeast (S. cerevisiae) (PUBLIC, Available); DAAT crystal (PRIVATE · not yet published); Emitter programs (PRIVATE · not yet published, Planned); Platform (umbrella) (PRIVATE · not yet published, Planned)
+
+</details>
 
 ## Studies in this family
 

@@ -12,7 +12,13 @@ The **Respiratory, clinical** family groups 1 ASRP study.
 
 Respiratory-analysis work (Inspira-X). The "Clinical Validation" paper is published via ASRP's own imprint; it is not independent validation.
 
-<!-- figure-slot: family-respiratory-clinical — add docs/assets/visuals/family-respiratory-clinical.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-respiratory-clinical-mobile.en.svg"><img src="../assets/visuals/family-respiratory-clinical.en.svg" width="100%" alt="Respiratory, clinical"></picture>
+
+<details><summary>Figure description</summary>
+
+Respiratory, clinical: 1 study · 0 public · 1 private · 2 linked outputs. Inspira-X (PRIVATE · not yet published, Planned)
+
+</details>
 
 ## Studies in this family
 

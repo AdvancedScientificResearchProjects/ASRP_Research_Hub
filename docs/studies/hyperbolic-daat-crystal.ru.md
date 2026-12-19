@@ -10,7 +10,13 @@
 
 **Hyperbolic Field — кристалл DAAT** — исследование ASRP (Перспективные научно-исследовательские разработки) в семействе **Hyperbolic Field**. Его репозиторий ещё не опубликован.
 
-<!-- figure-slot: study-hyperbolic-daat-crystal — add docs/assets/visuals/study-hyperbolic-daat-crystal.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-hyperbolic-daat-crystal-mobile.ru.svg"><img src="../assets/visuals/study-hyperbolic-daat-crystal.ru.svg" width="100%" alt="Hyperbolic Field — кристалл DAAT"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Кристалл DAAT — Hyperbolic Field. ПРИВАТНЫЙ · ещё не опубликован; репозиторий ещё не опубликован. Связанные результаты: В metadata.yaml пока нет связанных результатов.
+
+</details>
 
 ## Паспорт
 

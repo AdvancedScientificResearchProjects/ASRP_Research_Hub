@@ -10,7 +10,13 @@
 
 **Глобальная система прогнозирования (GFS)** — исследование ASRP (Перспективные научно-исследовательские разработки) в семействе **GMS / GFS**. Его репозиторий ещё не опубликован.
 
-<!-- figure-slot: study-global-forecasting-system — add docs/assets/visuals/study-global-forecasting-system.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-global-forecasting-system-mobile.ru.svg"><img src="../assets/visuals/study-global-forecasting-system.ru.svg" width="100%" alt="Глобальная система прогнозирования (GFS)"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Система прогнозирования — GMS / GFS. ПРИВАТНЫЙ · ещё не опубликован; Запланировано; репозиторий ещё не опубликован. Патентная заявка KZ 2025/1096.1 — патент не выдан. Связанные результаты: Архитектурный whitepaper GMS/GFS (журнал, 2025); Прогнозирование по «Banchenko-Technology» (журнал, 2024); ГСП — KZ 2025/1096.1 (патентная заявка, 2025)
+
+</details>
 
 ## Паспорт
 

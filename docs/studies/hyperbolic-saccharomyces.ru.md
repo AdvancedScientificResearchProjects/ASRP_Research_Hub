@@ -10,7 +10,13 @@
 
 **Hyperbolic Field — дрожжи Saccharomyces cerevisiae** — исследование ASRP (Перспективные научно-исследовательские разработки) в семействе **Hyperbolic Field**. Его репозиторий публичный.
 
-<!-- figure-slot: study-hyperbolic-saccharomyces — add docs/assets/visuals/study-hyperbolic-saccharomyces.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-hyperbolic-saccharomyces-mobile.ru.svg"><img src="../assets/visuals/study-hyperbolic-saccharomyces.ru.svg" width="100%" alt="Hyperbolic Field — дрожжи Saccharomyces cerevisiae"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Дрожжи (S. cerevisiae) — Hyperbolic Field. ПУБЛИЧНЫЙ; Доступно; ASRP\_Hyperbolic\_Field\_SaccharomycesCerevisiae\_Study. Связанные результаты: В metadata.yaml пока нет связанных результатов.
+
+</details>
 
 ## Паспорт
 

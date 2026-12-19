@@ -10,7 +10,13 @@
 
 **Inspira-X (респираторный анализ)** — исследование ASRP (Перспективные научно-исследовательские разработки) в семействе **Дыхание, клиника**. Его репозиторий ещё не опубликован.
 
-<!-- figure-slot: study-inspira-x — add docs/assets/visuals/study-inspira-x.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-inspira-x-mobile.ru.svg"><img src="../assets/visuals/study-inspira-x.ru.svg" width="100%" alt="Inspira-X (респираторный анализ)"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Inspira-X — Дыхание, клиника. ПРИВАТНЫЙ · ещё не опубликован; Запланировано; репозиторий ещё не опубликован. Патентная заявка KZ 2025/0914.1 — патент не выдан. Связанные результаты: «Клиническая валидация Inspira-X» (название) (самоиздано, 2026); Inspira-X — KZ 2025/0914.1 (патентная заявка, 2025)
+
+</details>
 
 ## Паспорт
 

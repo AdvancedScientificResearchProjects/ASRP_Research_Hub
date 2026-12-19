@@ -10,7 +10,13 @@
 
 **Global Mental System (GMS)** is a research study of ASRP (Advanced Scientific Research Projects) in the **GMS / GFS** family. Its repository is not yet published.
 
-<!-- figure-slot: study-gms — add docs/assets/visuals/study-gms.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-gms-mobile.en.svg"><img src="../assets/visuals/study-gms.en.svg" width="100%" alt="Global Mental System (GMS)"></picture>
+
+<details><summary>Figure description</summary>
+
+Global Mental System — GMS / GFS. PRIVATE · not yet published; Planned; repository not yet published. Linked outputs: GMS/GFS architectural whitepaper (journal, 2025)
+
+</details>
 
 ## Fact sheet
 

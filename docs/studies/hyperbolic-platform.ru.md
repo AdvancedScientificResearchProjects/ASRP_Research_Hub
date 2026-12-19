@@ -10,7 +10,13 @@
 
 **Hyperbolic Field — платформа (теоретический зонтик)** — исследование ASRP (Перспективные научно-исследовательские разработки) в семействе **Hyperbolic Field**. Его репозиторий ещё не опубликован.
 
-<!-- figure-slot: study-hyperbolic-platform — add docs/assets/visuals/study-hyperbolic-platform.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-hyperbolic-platform-mobile.ru.svg"><img src="../assets/visuals/study-hyperbolic-platform.ru.svg" width="100%" alt="Hyperbolic Field — платформа (теоретический зонтик)"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Платформа (зонтик) — Hyperbolic Field. ПРИВАТНЫЙ · ещё не опубликован; Запланировано; репозиторий ещё не опубликован. Связанные результаты: В metadata.yaml пока нет связанных результатов.
+
+</details>
 
 ## Паспорт
 

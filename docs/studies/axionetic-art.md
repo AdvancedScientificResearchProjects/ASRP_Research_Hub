@@ -10,7 +10,13 @@
 
 **Axionetic Sensing Reactions Platform in Art (ASRP.art)** is a research study of ASRP (Advanced Scientific Research Projects) in the **Art & consciousness** family. Its repository is not yet published.
 
-<!-- figure-slot: study-axionetic-art — add docs/assets/visuals/study-axionetic-art.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-axionetic-art-mobile.en.svg"><img src="../assets/visuals/study-axionetic-art.en.svg" width="100%" alt="Axionetic Sensing Reactions Platform in Art (ASRP.art)"></picture>
+
+<details><summary>Figure description</summary>
+
+ASRP.art — Art &amp; consciousness. PRIVATE · not yet published; repository not yet published. Patent application KZ 2025/0592.1 — not granted. Linked outputs: ASRP.art — KZ 2025/0592.1 (patent application, 2025)
+
+</details>
 
 ## Fact sheet
 
