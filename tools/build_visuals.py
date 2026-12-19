@@ -62,7 +62,7 @@ T = {
     "en": {
         "kicker": "ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP",
         "title": "Research Hub",
-        "sub": "One body of ASRP research, cross-referenced across three streams",
+        "sub": "One body of ASRP research, linked across three publishing channels",
         "hub": "HUB",
         "map_t": f"Study map: {N_STUDIES} repositories in {N_FAMILIES} families",
         "map_s": "Each card is one study repository (Stream 1). Label = real GitHub visibility.",
@@ -81,7 +81,7 @@ T = {
     "ru": {
         "kicker": "ПЕРСПЕКТИВНЫЕ НАУЧНО-ИССЛЕДОВАТЕЛЬСКИЕ РАЗРАБОТКИ",
         "title": "Научный хаб",
-        "sub": "Одна совокупность исследований ASRP, связанная через три потока",
+        "sub": "Одна совокупность исследований ASRP, связанная через три канала публикации",
         "hub": "ХАБ",
         "map_t": f"Карта исследований: {N_STUDIES} репозиториев в {N_FAMILIES} семействах",
         "map_s": "Каждая карточка — один репозиторий исследования (Поток 1). Метка — реальная видимость на GitHub.",
@@ -202,7 +202,7 @@ HT = {
            "drawn": ("Each study is a node (public: filled cyan; private: dashed ring, not yet published), grouped "
                      "by family; around it, the publications and patent applications linked to it in metadata.yaml"),
            "free": lambda n: f"{n} linked to no study orbit the hub",
-           "streams": "Three stream badges sit on the hub: 1 GitHub studies (active), 2 ResearchGate (planned), "
+           "streams": "Three publishing-channel badges sit on the hub: 1 GitHub studies (active), 2 ResearchGate (planned), "
                       "3 asrp.science (active)"},
     "ru": {"public": f"{N_PUBLIC} публичных", "private": f"{N_PRIVATE} приватных · ещё не опубликовано",
            "pubs": f"публикаций: {N_PUBS}", "patents": f"патентных заявок: {N_PATENTS}",
@@ -217,7 +217,7 @@ HT = {
                      "опубликовано), сгруппированы по семействам; вокруг — публикации и патентные заявки, "
                      "связанные с ним в metadata.yaml"),
            "free": lambda n: f"не связанные с исследованием ({n}) — на орбите хаба",
-           "streams": "На хабе три значка потоков: 1 GitHub-исследования (активен), 2 ResearchGate (запланирован), "
+           "streams": "На хабе три значка каналов публикации: 1 GitHub-исследования (активен), 2 ResearchGate (запланирован), "
                       "3 asrp.science (активен)"},
 }
 
