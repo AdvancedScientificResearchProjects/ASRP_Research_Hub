@@ -8,6 +8,8 @@
 
 The **UAP / cybernetics** family groups 1 ASRP study.
 
+Work on unidentified anomalous phenomena. The family's one study so far, UAP Reverse Engineering, is an exploratory multi-track hub: its single experiment is descriptive and not a validation, its archives record claims without validating them, and it has no patent filing.
+
 <!-- figure-slot: family-uap-cybernetics — add docs/assets/visuals/family-uap-cybernetics.en.svg (and its -mobile twin) to show a figure here -->
 
 ## Studies in this family

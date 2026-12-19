@@ -23,9 +23,7 @@
 
 ## What this study is
 
-A summary of this study has not been written into the registry yet; it will be taken from the study's own repository.
-
-Family context: Field studies of the "Hyperbolic Field" hypothesis across biological substrates — plant/seed growth, blood-plasma coagulation, yeast, crystal structure.
+The study describes a planned randomized trial of hyperbolic-field exposure on seed germination and plant growth (13 groups, 6 crops, 15,600 seeds). No RCT results exist yet: the pilot material (among it 23 tray photos and one germination experiment without a result) is preliminary and the study itself says no effect is established. The related patent application KZ 2025/1095.1 is an application, not a granted patent.
 
 ## Knowledge views
 

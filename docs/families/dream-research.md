@@ -18,7 +18,7 @@ Lucid-dream induction, mnemonic dream synchronisation, and the economics of tran
 
 ## Publications
 
-- [Grivtsova stress diagnostics](../publications/grivtsova-stress-diagnostics.md) ⚠ — 2024-08
+- [Grivtsova stress diagnostics](../publications/grivtsova-stress-diagnostics.md) ⚠ — 2024-09
 - [Dream-synchronisation methodology](../publications/banchenko-dream-synchronization.md) — 2024-01
 - [Banchenko-Market funding (blockchain/NFT)](../publications/banchenko-market-nft-funding.md) ⚠ — 2023-08
 - [Lucid dreaming induction (Banchenko Algorithm)](../publications/banchenko-lucid-dreaming-induction.md) — 2023-03

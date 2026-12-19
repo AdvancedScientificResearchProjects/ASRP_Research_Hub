@@ -78,7 +78,7 @@ The DOI-keyed registry, with one page per work, the caveats and the DOI provenan
 - [Reincarnation as an Object of Interdisciplinary Research](docs/publications/reincarnation-interdisciplinary-research.md) ⚠ — 2026
 - [BCI Systems & Neural Interfaces — Technological Review](docs/publications/bci-systems-and-neural-interfaces-review.md) — 2025-10
 - [GMS/GFS architectural whitepaper](docs/publications/gms-gfs-architectural-whitepaper.md) ⚠ — 2025-01
-- [Grivtsova stress diagnostics](docs/publications/grivtsova-stress-diagnostics.md) ⚠ — 2024-08
+- [Grivtsova stress diagnostics](docs/publications/grivtsova-stress-diagnostics.md) ⚠ — 2024-09
 
 ## Streams (1 · 2 · 3)
 

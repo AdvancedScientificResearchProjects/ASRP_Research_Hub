@@ -68,8 +68,7 @@ streams:
 # Study families / Семейства исследований. `studies[].family` refers to `id`. name_* is the display name used by
 # every page and figure (taken from the former FAMILY_NAMES of tools/build_visuals.py); summary_* is copied from the
 # family sections of README.md / README.ru.md. Order = reading order of the pages.
-# TODO(owner): summary_en/summary_ru for uap-cybernetics, quantum-sensors and art-consciousness — the README never
-# had a family text for them (they were listed under "Other studies"); left empty rather than invented.
+# summary_* of uap-cybernetics, quantum-sensors and art-consciousness: agent-drafted 2026-12-19 from each study's README / registry (see `# source:`), Opus-reviewed.
 families:
   - id: hyperbolic-field
     name_en: Hyperbolic Field
@@ -89,12 +88,35 @@ families:
   - id: uap-cybernetics
     name_en: UAP / cybernetics
     name_ru: UAP / кибернетика
+    # source: registry: study uap-reverse-engineering and its public README (gh api, 2026-12-19)
+    summary_en: >-
+      Work on unidentified anomalous phenomena. The family's one study so far, UAP Reverse Engineering, is an exploratory multi-track hub: its single experiment is descriptive and not a validation, its archives record claims without validating them, and it has no patent filing.
+    summary_ru: >-
+      Работа по неопознанным аномальным явлениям. Единственное исследование семейства на сегодня, UAP
+      Reverse Engineering, — поисковый многотрековый хаб: его единственный эксперимент описателен и не является валидацией, архивы фиксируют утверждения, не подтверждая их; патентной заявки нет.
   - id: quantum-sensors
     name_en: Quantum sensors
     name_ru: Квантовые сенсоры
+    # source: registry: study qtdsa and its public README (gh api, 2026-12-19)
+    summary_en: >-
+      Precision time and frequency measurement. The family's one study so far, QTDSA, is a concept and
+      specification for an array of heterogeneous oscillators; no hardware has been built and no
+      measurements exist.
+    summary_ru: >-
+      Прецизионное измерение времени и частоты. Единственное исследование семейства на сегодня, QTDSA, —
+      концепция и спецификация массива разнородных осцилляторов; оборудование не построено, измерений нет.
   - id: art-consciousness
     name_en: Art & consciousness
     name_ru: Искусство и сознание
+    # source: registry: study axionetic-art (private repo; title and patent application KZ 2025/0592.1 only)
+    summary_en: >-
+      Work on art and consciousness. The family's one study so far, ASRP.art (Axionetic Sensing Reactions
+      Platform in Art), is linked to patent application KZ 2025/0592.1, an application rather than a
+      granted patent; its repository is not yet public and no results are claimed.
+    summary_ru: >-
+      Работа на стыке искусства и сознания. Единственное исследование семейства на сегодня, ASRP.art
+      (Axionetic Sensing Reactions Platform in Art), связано с патентной заявкой KZ 2025/0592.1 — заявкой,
+      а не выданным патентом; его репозиторий пока не опубликован, результатов не заявляется.
   - id: gms-gfs
     name_en: GMS / GFS
     name_ru: GMS / GFS
@@ -140,8 +162,7 @@ families:
 # на GitHub (проверено 2026-12-19); приватные ещё не опубликованы.
 # title_* = the study's name in the registry tables of README.md / README.ru.md; short_* = the short label of the
 # figures (former NAMES of tools/build_visuals.py). Patent applications are linked from `patents[].studies`.
-# TODO(owner): summary_en/summary_ru per study (one or two sentences, taken from each study's own repository and
-# checked with ASRP_All_Memory tools/check.py). Not filled here on purpose: the hub must not invent them.
+# summary_*: agent-drafted 2026-12-19 from the study's own public README (private studies: only what the hub already shows), Opus-reviewed; `# source:` per entry.
 studies:
   - slug: hyperbolic-agricultural
     repo: ASRP_Hyperbolic_Field_Agricultural_Study
@@ -153,6 +174,17 @@ studies:
     title_ru: Hyperbolic Field — сельскохозяйственное
     short_en: Agricultural
     short_ru: Сельское хозяйство
+    # source: README of the public study repo (gh api, 2026-12-19), "At a glance"; the study itself states no RCT results exist
+    summary_en: >-
+      The study describes a planned randomized trial of hyperbolic-field exposure on seed germination and
+      plant growth (13 groups, 6 crops, 15,600 seeds). No RCT results exist yet: the pilot material (among it 23 tray photos and one germination experiment without a result) is preliminary and the study itself says no effect is
+      established. The related patent application KZ 2025/1095.1 is an application, not a granted patent.
+    summary_ru: >-
+      Исследование описывает запланированное рандомизированное испытание воздействия гиперболического поля
+      на всхожесть семян и рост растений (13 групп, 6 культур, 15 600 семян). Результатов RCT пока нет:
+      пилотные материалы (в том числе 23 фото лотков и один эксперимент по всхожести без результата) предварительны, и само
+      исследование указывает, что эффект не установлен. Связанная патентная заявка KZ 2025/1095.1 —
+      заявка, а не выданный патент.
   - slug: hyperbolic-blood-plasma
     repo: ASRP_Hyperbolic_Field_BloodPlasma_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
@@ -163,6 +195,17 @@ studies:
     title_ru: Hyperbolic Field — плазма крови
     short_en: Blood plasma
     short_ru: Плазма крови
+    # source: README of the public study repo (gh api, 2026-12-19), "At a glance"
+    summary_en: >-
+      An exploratory pilot in which plasma from 7 donors was split into an untreated control and two
+      hyperbolic-field emitter settings and photographed (101 photographs), then scored by computer vision
+      and vision models. The study calls its best computer-vision result "suggestive but inconclusive" and does not measure clotting parameters. The linked patent application KZ 2025/1095.1 is an application, not a
+      granted patent.
+    summary_ru: >-
+      Поисковый пилот: плазму 7 доноров разделили на контроль и две настройки излучателя гиперболического
+      поля и сфотографировали (101 снимок), затем оценили методами компьютерного зрения и vision-моделей.
+      Само исследование называет свой лучший результат компьютерного зрения «наводящим, но неубедительным»; параметры свёртываемости в нём не измерялись. Связанная патентная заявка KZ 2025/1095.1 — заявка, а не
+      выданный патент.
     gitlink_size: 948 MB
     note: gitlink-only, ~948 MB, update=none (bytes not cloned)
   - slug: hyperbolic-saccharomyces
@@ -175,6 +218,19 @@ studies:
     title_ru: Hyperbolic Field — дрожжи Saccharomyces cerevisiae
     short_en: Yeast (S. cerevisiae)
     short_ru: Дрожжи (S. cerevisiae)
+    # source: README of the public study repo (gh api, 2026-12-19), "At a glance"
+    summary_en: >-
+      The study asks whether exposure to the ASRP hyperbolic-field emitter (channels CH17, CH19, CH21
+      against a control) changes how Saccharomyces cerevisiae divides and ferments. Its data are 990
+      microscopy images in 3 cycles, which give cell density only; in two cycles CH17 shows more cells
+      than control, in one cycle the order reverses, and the study itself calls this not yet a
+      reproducible effect. Fermentation kinetics and viability are not shown.
+    summary_ru: >-
+      Исследование спрашивает, меняет ли воздействие эмиттера гиперболического поля ASRP (каналы CH17,
+      CH19, CH21 против контроля) деление и брожение Saccharomyces cerevisiae. Данные — 990
+      микроскопических снимков в 3 циклах, они дают только плотность клеток; в двух циклах у CH17 клеток
+      больше, чем в контроле, в одном порядок обратный, и само исследование называет это пока не
+      воспроизводимым эффектом. Кинетика брожения и жизнеспособность не показаны.
     gitlink_size: 2.4 GB
     note: gitlink-only, ~2.4 GB, update=none (bytes not cloned)
   - slug: hyperbolic-daat-crystal
@@ -187,6 +243,14 @@ studies:
     title_ru: Hyperbolic Field — кристалл DAAT
     short_en: DAAT crystal
     short_ru: Кристалл DAAT
+    # source: hub registry only (private study repo): title, family; no internal content used
+    summary_en: >-
+      A study in the Hyperbolic Field family on the DAAT crystal. Its repository is not yet public, so the
+      hub records only its title and place in the family. No results are claimed here.
+    summary_ru: >-
+      Исследование в семействе Hyperbolic Field, посвящённое кристаллу DAAT. Его репозиторий пока не
+      опубликован, поэтому хаб фиксирует лишь название и место в семействе. Никаких результатов здесь не
+      заявляется.
   - slug: uap-reverse-engineering
     repo: ASRP_UAP_Reverse_Engineering_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
@@ -197,6 +261,19 @@ studies:
     title_ru: Реверс-инжиниринг UAP
     short_en: UAP reverse engineering
     short_ru: Реверс-инжиниринг UAP
+    # source: README of the public study repo (gh api, 2026-12-19), "At a glance"
+    summary_en: >-
+      A multi-track research hub (11 tracks) that asks whether an unusual object can be studied by
+      combining percipient reports, machine vision and archives, and which UAP origin narratives survive
+      an evidence filter. Its one experiment is a single session with 3 percipients with blinding
+      compromised for 2 of 3, and the study itself says the results are descriptive and not a validation.
+      The study has no patent filing.
+    summary_ru: >-
+      Многотрековый исследовательский хаб (11 треков), который спрашивает, можно ли изучать необычный
+      объект, сочетая отчёты перципиентов, машинное зрение и архивы, и какие нарративы о происхождении UAP
+      выдерживают проверку на доказательность. Единственный эксперимент — одна сессия с 3 перципиентами, у
+      2 из 3 ослеплённость нарушена; само исследование говорит, что результаты описательны и не являются
+      валидацией. Патентной заявки по исследованию нет.
   - slug: qtdsa
     repo: ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
@@ -207,6 +284,17 @@ studies:
     title_ru: Квантовый массив сенсоров отклонения времени (QTDSA)
     short_en: QTDSA sensor array
     short_ru: Массив сенсоров QTDSA
+    # source: README of the public study repo (gh api, 2026-12-19), "At a glance" (QTDSA); status badge "Concept / Design Stage"
+    summary_en: >-
+      The study proposes a multi-channel system for measuring time and frequency deviations using arrays
+      of heterogeneous oscillators. It is at concept and design stage: the repository holds a
+      specification and roadmap only, with no hardware built, no firmware and no measurement data. Numbers
+      in it are design targets, not measurements.
+    summary_ru: >-
+      Исследование предлагает многоканальную систему измерения отклонений времени и частоты на массивах
+      разнородных осцилляторов. Оно находится на стадии концепции и проекта: в репозитории только
+      спецификация и дорожная карта, оборудование не построено, прошивки и измерительных данных нет.
+      Приведённые числа — проектные цели, а не измерения.
   - slug: axionetic-art
     repo: ASRP_Axionetic_Sensing_Reactions_Platform_in_Art
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art
@@ -217,6 +305,15 @@ studies:
     title_ru: Искусство и сознание (ASRP.art)
     short_en: ASRP.art
     short_ru: ASRP.art
+    # source: hub registry only (private study repo): title, family and linked patent application KZ 2025/0592.1; no internal content used
+    summary_en: >-
+      A study in the Art & consciousness family on the Axionetic Sensing Reactions Platform in Art
+      (ASRP.art). Its repository is not yet public; the hub links it to patent application KZ 2025/0592.1,
+      an application rather than a granted patent. No results are claimed here.
+    summary_ru: >-
+      Исследование в семействе «Искусство и сознание» о платформе Axionetic Sensing Reactions Platform in
+      Art (ASRP.art). Его репозиторий пока не опубликован; хаб связывает его с патентной заявкой KZ
+      2025/0592.1 — заявкой, а не выданным патентом. Никаких результатов здесь не заявляется.
   - slug: hyperbolic-emitter-programs
     repo: ASRP_Hyperbolic_Field_Emitter_Programs
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs
@@ -227,6 +324,14 @@ studies:
     title_ru: Hyperbolic Field — программы эмиттера
     short_en: Emitter programs
     short_ru: Программы эмиттера
+    # source: hub registry only (private study repo): title, family, status Planned; no internal content used
+    summary_en: >-
+      A planned study in the Hyperbolic Field family on emitter programs. Its repository is not yet
+      public, so the hub records only its title and planned status. No results are claimed here.
+    summary_ru: >-
+      Планируемое исследование в семействе Hyperbolic Field о программах излучателя. Его репозиторий пока
+      не опубликован, поэтому хаб фиксирует лишь название и статус «запланировано». Никаких результатов
+      здесь не заявляется.
   - slug: hyperbolic-platform
     repo: ASRP_Hyperbolic_Field_Platform_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study
@@ -237,6 +342,14 @@ studies:
     title_ru: Hyperbolic Field — платформа (теоретический зонтик)
     short_en: Platform (umbrella)
     short_ru: Платформа (зонтик)
+    # source: hub registry only (private study repo): title, family, status Planned and the existing registry note; no internal content used
+    summary_en: >-
+      A planned theoretical umbrella over the Hyperbolic Field studies; per the registry it does not
+      duplicate the sub-studies' data. Its repository is not yet public. No results are claimed here.
+    summary_ru: >-
+      Планируемый теоретический «зонтик» над исследованиями Hyperbolic Field; по данным реестра он не
+      дублирует данные подисследований. Его репозиторий пока не опубликован. Никаких результатов здесь не
+      заявляется.
     note: theoretical umbrella over the hyperbolic-* family; does not duplicate sub-study data
   - slug: global-forecasting-system
     repo: Global_Forecasting_System_Study
@@ -248,6 +361,13 @@ studies:
     title_ru: Глобальная система прогнозирования (GFS)
     short_en: Global Forecasting System
     short_ru: Система прогнозирования
+    # source: hub registry only (private study repo): title, family, status Planned, patent application KZ 2025/1096.1, whitepaper row 3; no internal content used
+    summary_en: >-
+      A planned study of the Global Forecasting System (GFS), part of the GMS / GFS architecture, which the hub lists as proposed and conceptual, not deployed. The hub links it to patent application KZ
+      2025/1096.1, an application rather than a granted patent. Its repository is not yet public.
+    summary_ru: >-
+      Планируемое исследование Глобальной системы прогнозирования (GFS), части архитектуры GMS / GFS, которую хаб указывает как предлагаемую и концептуальную, не развёрнутую. Хаб связывает его с патентной
+      заявкой KZ 2025/1096.1 — заявкой, а не выданным патентом. Его репозиторий пока не опубликован.
   - slug: gms
     repo: Global_Mental_System_Study
     url: https://github.com/AdvancedScientificResearchProjects/Global_Mental_System_Study
@@ -258,6 +378,13 @@ studies:
     title_ru: Глобальная ментальная система (GMS)
     short_en: Global Mental System
     short_ru: Ментальная система
+    # source: hub registry only (private study repo): title, family, status Planned, whitepaper row 3; no internal content used
+    summary_en: >-
+      A planned study of the Global Mental System (GMS), part of the GMS / GFS architecture, which the hub lists as proposed and conceptual, not deployed. Its repository is not yet public. No
+      results are claimed here.
+    summary_ru: >-
+      Планируемое исследование Глобальной ментальной системы (GMS), части архитектуры GMS / GFS, которую хаб указывает как предлагаемую и концептуальную, не развёрнутую. Его репозиторий пока не
+      опубликован. Никаких результатов здесь не заявляется.
   - slug: inspira-x
     repo: Inspira-X_Study
     url: https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study
@@ -268,6 +395,17 @@ studies:
     title_ru: Inspira-X (респираторный анализ)
     short_en: Inspira-X
     short_ru: Inspira-X
+    # source: hub registry only (private study repo): title, family, patent application KZ 2025/0914.1, publication row 1 (ASRP Science, DOI 10.66082/asrp-2026-001); no internal content used
+    summary_en: >-
+      A planned study on respiratory analysis (Inspira-X). Linked are patent application KZ 2025/0914.1,
+      an application rather than a granted patent, and the paper "Clinical Validation of Inspira-X",
+      published via ASRP's own imprint; it is not independent clinical validation. The study repository is
+      not yet public.
+    summary_ru: >-
+      Планируемое исследование по анализу дыхания (Inspira-X). С ним связаны патентная заявка KZ
+      2025/0914.1 — заявка, а не выданный патент, — и статья «Clinical Validation of Inspira-X», изданная
+      через собственный импринт ASRP; это не независимая клиническая валидация. Репозиторий исследования
+      пока не опубликован.
   - slug: banchenko-dream-research
     repo: Banchenko_Dream_Research_Study
     url: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study
@@ -278,6 +416,12 @@ studies:
     title_ru: Исследование сновидений Банченко (фундамент GFS/GMS)
     short_en: Dream research
     short_ru: Исследование сновидений
+    # source: hub registry only (private study repo): title, family, status Planned, linked publication rows 5-9 (titles only); no internal content used
+    summary_en: >-
+      A planned study that the registry describes as the foundation of GFS / GMS, its linked publications deal with lucid-dream induction and dream synchronisation. Its
+      repository is not yet public, and no results are claimed here.
+    summary_ru: >-
+      Планируемое исследование, которое реестр описывает как основу GFS / GMS; связанные с ним публикации посвящены индукции осознанных сновидений и синхронизации снов. Его репозиторий пока не опубликован, результатов здесь не заявляется.
   - slug: asrp-drift
     repo: ASRP_Drift_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study
@@ -288,6 +432,16 @@ studies:
     title_ru: ASRP.drift (ядро нейроинтеграции)
     short_en: ASRP.drift
     short_ru: ASRP.drift
+    # source: hub registry only (private study repo): title, family, patent application KZ 2026/0347.1, publication row 2 (BCI review); no internal content used
+    summary_en: >-
+      A planned study of ASRP.drift, the central neurointegration platform; the BCI / neural-interface
+      technical review is written around it. The hub links patent application KZ 2026/0347.1, an
+      application whose status after the 2026-08-18 reply deadline is unconfirmed. Its repository is not
+      yet public.
+    summary_ru: >-
+      Планируемое исследование ASRP.drift — центральной платформы нейроинтеграции; технический обзор BCI /
+      нейроинтерфейсов написан вокруг неё. Хаб связывает с ним патентную заявку KZ 2026/0347.1, статус
+      которой после срока ответа 2026-08-18 не подтверждён. Его репозиторий пока не опубликован.
 
 # Publications and reports / Публикации и отчёты — ONE list (replaces the former `reports:` and
 # `asrp_science_papers:`), in the order of the README "publications and reports" table (row N = N-th entry).
@@ -344,7 +498,7 @@ publications:
     doi: 10.58372/2835-6276.1206
     osf: osf.io/trbq5
     rg_id: 394039715
-    date: 2024-08   # TODO(owner): reports/grivtsova-stress-diagnostics/metadata.yaml says 2024-09 (published 2024-09-05)
+    date: 2024-09   # resolved 2026-12-19: PDF p.1 "Published: 05 Sep 2024", AJMCRR 2024; 3(9); Crossref gives year 2024 only
     license: CC BY 4.0
     family: dream-research
     report: reports/grivtsova-stress-diagnostics/
@@ -416,7 +570,7 @@ publications:
   # README row 10 — was in both READMEs but missing from this file until schema v2.
   - id: banchenko-business-model-nft
     schema_org: CreativeWork
-    kind: null   # TODO(owner): the README row names no type, venue or DOI for this OSF record
+    kind: null   # type resolved 2026-12-19 via api.osf.io/v2/preprints/3k7tn: an OSF Preprint (provider osf; preprint DOI 10.31219/osf.io/3k7tn; published 2024-06-27; not peer-reviewed); set kind to a 'preprint' once build_pages.py supports it
     title_en: Banchenko Business Model (NFT-funding)
     title_ru: Бизнес-модель Банченко (NFT-финансирование)
     osf: osf.io/3k7tn
