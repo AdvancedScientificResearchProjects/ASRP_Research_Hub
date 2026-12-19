@@ -25,6 +25,8 @@
 
 A summary of this study has not been written into the registry yet; it will be taken from the study's own repository.
 
+Family context: Work on art and consciousness. The family's one study so far, ASRP.art (Axionetic Sensing Reactions Platform in Art), is linked to patent application KZ 2025/0592.1, an application rather than a granted patent; its repository is not yet public and no results are claimed.
+
 ## Patent applications
 
 - [KZ 2025/0592.1](../patents/README.md#kz-2025-0592-1) — ASRP.art (Axionetic Sensing Reactions Platform in Art)

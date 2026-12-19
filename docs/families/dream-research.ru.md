@@ -18,7 +18,7 @@
 
 ## Публикации
 
-- [Диагностика стресса по методу Гривцовой](../publications/grivtsova-stress-diagnostics.ru.md) ⚠ — 2024-08
+- [Диагностика стресса по методу Гривцовой](../publications/grivtsova-stress-diagnostics.ru.md) ⚠ — 2024-09
 - [Методология синхронизации сновидений](../publications/banchenko-dream-synchronization.ru.md) — 2024-01
 - [Финансирование через блокчейн/NFT («Banchenko-Market»)](../publications/banchenko-market-nft-funding.ru.md) ⚠ — 2023-08
 - [Индукция осознанных сновидений (алгоритм Банченко)](../publications/banchenko-lucid-dreaming-induction.ru.md) — 2023-03

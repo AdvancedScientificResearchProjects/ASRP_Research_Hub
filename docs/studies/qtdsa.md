@@ -23,7 +23,7 @@
 
 ## What this study is
 
-A summary of this study has not been written into the registry yet; it will be taken from the study's own repository.
+The study proposes a multi-channel system for measuring time and frequency deviations using arrays of heterogeneous oscillators. It is at concept and design stage: the repository holds a specification and roadmap only, with no hardware built, no firmware and no measurement data. Numbers in it are design targets, not measurements.
 
 ## Knowledge views
 

@@ -39,7 +39,7 @@ Every page of the hub, generated from [`metadata.yaml`](../metadata.yaml).
   - [Reincarnation as an Object of Interdisciplinary Research](publications/reincarnation-interdisciplinary-research.md) ⚠ — 2026
   - [BCI Systems & Neural Interfaces — Technological Review](publications/bci-systems-and-neural-interfaces-review.md) — 2025-10
   - [GMS/GFS architectural whitepaper](publications/gms-gfs-architectural-whitepaper.md) ⚠ — 2025-01
-  - [Grivtsova stress diagnostics](publications/grivtsova-stress-diagnostics.md) ⚠ — 2024-08
+  - [Grivtsova stress diagnostics](publications/grivtsova-stress-diagnostics.md) ⚠ — 2024-09
   - [Forecasting via Banchenko-Technology](publications/forecasting-banchenko-technology.md) ⚠ — 2024-07
   - [Banchenko Business Model (NFT-funding)](publications/banchenko-business-model-nft.md) — 2024-06
   - [Dream-synchronisation methodology](publications/banchenko-dream-synchronization.md) — 2024-01
