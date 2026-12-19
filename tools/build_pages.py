@@ -98,6 +98,7 @@ L = {
         hub_link="ASRP Research Hub",
         fig_map="Study map: every study repository by family, with its visibility, status and linked outputs",
         fig_overview="Outputs by family: which study families produced which kinds of output",
+        fig_streams="Three publishing channels linked by the registry hub: GitHub study repositories (active), ResearchGate (planned), asrp.science journal (active); DOI is the key",
         fig_timeline="Publications timeline: papers, preprints, reports and patent applications by date",
         fig_evidence="Evidence strength: findings of public studies by evidence level",
         count_line="{n} studies ({p} public, {q} not yet published) · {pb} publications · {pt} patent applications",
@@ -148,6 +149,7 @@ L = {
         hub_link="Научный хаб ASRP",
         fig_map="Карта исследований: все репозитории по семействам, с видимостью, статусом и связанными результатами",
         fig_overview="Результаты по семействам: какие семейства исследований дали какие результаты",
+        fig_streams="Три канала публикации, связанные хабом-реестром: GitHub-исследования (активен), ResearchGate (запланирован), журнал asrp.science (активен); ключ — DOI",
         fig_timeline="Хронология публикаций: статьи, препринты, отчёты и патентные заявки по датам",
         fig_evidence="Сила доказательств: выводы публичных исследований по уровню доказательности",
         count_line="Исследований: {n} (публичных: {p}, ещё не опубликованы: {q}) · публикаций: {pb} · патентных заявок: {pt}",
@@ -569,7 +571,7 @@ def streams_page(m, root, lang):
     p = Page(root, "docs/streams/README", lang)
     t = p.t
     o = p.head([("README", t["hub"])], t["streams"])
-    o += p.figure("streams", "Three publication channels linked by the registry hub" if lang == "en" else "Три канала публикации, связанные хабом-реестром")
+    o += p.figure("streams", t["fig_streams"])
     for s in m["meta"]["streams"].values():
         o += [f"## {s['name_' + lang]}", "", f"**{t['stream_status']}:** {STREAM_ST[lang][s['status']]}", "",
               flat(s.get(f"note_{lang}")), ""]
@@ -621,6 +623,7 @@ def landing(m, root, lang):
         "LATEST": "\n".join(f"- {pub_line(p, q)}" for q in m["pubs"][:5]),
         "HUB_VISIBILITY": hub.get("visibility", "private"), "HUB_STATUS": str(hub.get("status", "")).lower(),
         "OVERVIEW_FIG": "\n".join(p.figure("hub-overview", t["fig_overview"])).strip(),
+        "STREAMS_FIG": "\n".join(p.figure("streams", t["fig_streams"])).strip(),
         "STUDY_MAP": "\n".join(p.figure("study-map", t["fig_map"])).strip(),
         "EVIDENCE_FIG": "\n".join(p.figure("evidence-strip", t["fig_evidence"])).strip(),
         "HERO": "\n".join(p.figure("hero-banner", (

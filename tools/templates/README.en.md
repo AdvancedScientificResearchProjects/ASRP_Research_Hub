@@ -74,14 +74,16 @@ The DOI-keyed registry, with one page per work, the caveats and the DOI provenan
 
 ## Where ASRP research is published
 
-ASRP research appears in three places (earlier called "streams"). The same work can be in several of them; the
+ASRP research appears in three channels (earlier called "streams"). The same work can be in several of them; the
 hub links them and uses the DOI as the key.
 
-| # | Channel · What is there · Status · Link |
-|:-:|---|
-| 1 | **GitHub study repositories**<br>Code, data and method for each study<br>Status: {{NPUB}} public of {{N}}<br>[Studies](docs/studies/README.md) |
-| 2 | **ResearchGate**<br>Author profiles and papers<br>Status: planned, not connected |
-| 3 | **asrp.science journal**<br>ASRP's own imprint, DOI prefix `10.66082`<br>Status: {{NJOURNAL}} articles with DOI; peer review not documented<br>[Details](docs/streams/README.md) |
+{{STREAMS_FIG}}
+
+- **1 · [GitHub study repositories](docs/studies/README.md)** — code, data and method for each study.
+  *Active:* {{NPUB}} public of {{N}}.
+- **2 · ResearchGate** — author profiles and papers. *Planned:* not connected yet.
+- **3 · [asrp.science journal](docs/streams/README.md)** — ASRP's own imprint, DOI prefix `10.66082`. *Active:* {{NJOURNAL}} articles with DOI;
+  peer review not documented.
 
 More: **[Where published](docs/streams/README.md)**.
 
