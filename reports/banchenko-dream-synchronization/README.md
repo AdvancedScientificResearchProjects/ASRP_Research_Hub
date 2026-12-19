@@ -32,8 +32,9 @@
   featuring the group or its members grew 2.5× (21→55), and the share of dreamers who saw the whole
   group grew from 1/6 to 8/30.
 - **Conclusion:** waking synchronisation affects dream content (memes/tag-memes) but does not
-  increase lucid-dream frequency without additional induction practices; the computational model
-  handles object identification well, but emotions/actions still need manual review.
+  increase lucid-dream frequency without additional induction practices; the authors report that the
+  computational model identifies objects well (n=8, no external validation), but emotions/actions still
+  need manual review.
 
 **RU:**
 - **Дизайн:** 8 участников (2 муж./6 жен., 22–56 лет; Россия, Германия, Швейцария, Мексика,
@@ -48,7 +49,8 @@
   с 1/6 до 8/30.
 - **Вывод:** синхронизация в бодрствовании влияет на содержание снов (мемы/tag-мемы), но не
   увеличивает частоту осознанных сновидений без дополнительных практик их индукции; вычислительная
-  модель хорошо справляется с идентификацией объектов, но для эмоций/действий пока нужна ручная
+  модель, по сообщению авторов, хорошо справляется с идентификацией объектов (n=8, без внешней
+  валидации), но для эмоций/действий пока нужна ручная
   проверка.
 
 > ⚠ **Claim caveat / Оговорка к утверждениям:** The figures above are **results as

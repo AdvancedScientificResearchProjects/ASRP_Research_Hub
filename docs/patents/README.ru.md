@@ -18,7 +18,7 @@
 |---|---|
 | Заявка | `KZ 2026/0347.1` |
 | Примечание | Входящий номер KZ 413554. Статус после срока ответа 2026-08-18 не подтверждён. |
-| Основание | [ASRP.drift (ядро нейроинтеграции)](../studies/asrp-drift.ru.md) |
+| Связанное исследование (по заявлению заявителя) | [ASRP.drift (ядро нейроинтеграции)](../studies/asrp-drift.ru.md) |
 | Репозиторий | [Kazpatent_&#8203;Advanced_&#8203;Synchro_&#8203;Resonance_&#8203;Platform_&#8203;For_&#8203;Deep_&#8203;Resonant_&#8203;Patent](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
 
 <a id="kz-2025-1096-1"></a>
@@ -28,7 +28,7 @@
 | Поле | Значение |
 |---|---|
 | Заявка | `KZ 2025/1096.1` |
-| Основание | [Глобальная система прогнозирования (GFS)](../studies/global-forecasting-system.ru.md) |
+| Связанное исследование (по заявлению заявителя) | [Глобальная система прогнозирования (GFS)](../studies/global-forecasting-system.ru.md) |
 | Репозиторий | [Kazpatent_&#8203;Global_&#8203;Forecasting_&#8203;System_&#8203;Patent](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
 
 <a id="kz-2025-0592-1"></a>
@@ -39,7 +39,7 @@
 |---|---|
 | Заявка | `KZ 2025/0592.1` |
 | Примечание | PCT/KZ2026/000010 признана отозванной 2026-05-12 (пошлины не оплачены). |
-| Основание | [Искусство и сознание (ASRP.art)](../studies/axionetic-art.ru.md) |
+| Связанное исследование (по заявлению заявителя) | [Искусство и сознание (ASRP.art)](../studies/axionetic-art.ru.md) |
 | Репозиторий | [Kazpatent_&#8203;Axionetic_&#8203;Sensing_&#8203;Reactions_&#8203;Platform_&#8203;in_&#8203;Art_&#8203;Patent](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
 
 <a id="kz-2025-0914-1"></a>
@@ -49,7 +49,7 @@
 | Поле | Значение |
 |---|---|
 | Заявка | `KZ 2025/0914.1` |
-| Основание | [Inspira-X (респираторный анализ)](../studies/inspira-x.ru.md) |
+| Связанное исследование (по заявлению заявителя) | [Inspira-X (респираторный анализ)](../studies/inspira-x.ru.md) |
 | Репозиторий | [Kazpatent_&#8203;Inspira-X_&#8203;Respiratory_&#8203;Analysis_&#8203;Patent](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
 
 <a id="kz-2025-1095-1"></a>
@@ -60,7 +60,7 @@
 |---|---|
 | Заявка | `KZ 2025/1095.1` |
 | Примечание | Подана 2025-11-08; формальная экспертиза пройдена 2026-03-18, на 2026-07-14 — экспертиза по существу. Текст заявки не упоминает плазму крови, дрожжи или кристаллы; связь с этими исследованиями — утверждение самих заявителей. |
-| Основание | [Hyperbolic Field — сельскохозяйственное](../studies/hyperbolic-agricultural.ru.md), [Hyperbolic Field — плазма крови](../studies/hyperbolic-blood-plasma.ru.md), [Hyperbolic Field — дрожжи Saccharomyces cerevisiae](../studies/hyperbolic-saccharomyces.ru.md), [Hyperbolic Field — кристалл DAAT](../studies/hyperbolic-daat-crystal.ru.md), [Hyperbolic Field — платформа (теоретический зонтик)](../studies/hyperbolic-platform.ru.md) |
+| Связанное исследование (по заявлению заявителя) | [Hyperbolic Field — сельскохозяйственное](../studies/hyperbolic-agricultural.ru.md), [Hyperbolic Field — плазма крови](../studies/hyperbolic-blood-plasma.ru.md), [Hyperbolic Field — дрожжи Saccharomyces cerevisiae](../studies/hyperbolic-saccharomyces.ru.md), [Hyperbolic Field — кристалл DAAT](../studies/hyperbolic-daat-crystal.ru.md), [Hyperbolic Field — платформа (теоретический зонтик)](../studies/hyperbolic-platform.ru.md) |
 | Репозиторий | [Kazpatent_&#8203;Fractal_&#8203;Biomedical_&#8203;System_&#8203;Patent](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
 
 <a id="kz-2025-1097-1"></a>
@@ -70,7 +70,7 @@
 | Поле | Значение |
 |---|---|
 | Заявка | `KZ 2025/1097.1` |
-| Основание | Линия BCI / ЭЭГ-диагностики |
+| Связанное исследование (по заявлению заявителя) | Линия BCI / ЭЭГ-диагностики |
 | Репозиторий | [Kazpatent_&#8203;Biophotonic_&#8203;Neurodiagnostic_&#8203;System_&#8203;Patent](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
 
 

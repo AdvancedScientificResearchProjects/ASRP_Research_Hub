@@ -27,10 +27,10 @@
 Banchenko Business Model (NFT-funding) (2024-06-27). OSF Preprints. https://doi.org/10.31219/osf.io/3k7tn
 ```
 
-> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 
-← Previous: [Forecasting via Banchenko-Technology](forecasting-banchenko-technology.md) · ↑ [Publications](README.md) · Next: [Dream-synchronisation methodology](banchenko-dream-synchronization.md) →
+← Previous: [Forecasting via Banchenko-Technology](forecasting-banchenko-technology.md) · ↑ [Publications](README.md) · Next: [Dream-synchronization methodology](banchenko-dream-synchronization.md) →
 
 [↑ Back to top](#) · [ASRP Research Hub](../../README.md) · [Site map](../README.md)

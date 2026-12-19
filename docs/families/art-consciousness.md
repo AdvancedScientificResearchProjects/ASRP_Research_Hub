@@ -10,7 +10,7 @@
 
 The **Art & consciousness** family groups 1 ASRP study.
 
-Work on art and consciousness. The family's one study so far, ASRP.art (Axionetic Sensing Reactions Platform in Art), is linked to patent application KZ 2025/0592.1, an application rather than a granted patent; its repository is not yet public and no results are claimed.
+Work on art and consciousness. The family's one study so far, ASRP.art (Axionetic Sensing Reactions Platform in Art), is linked to patent application KZ 2025/0592.1, an application rather than a granted patent; its repository is not yet published and no results are claimed.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-art-consciousness-mobile.en.svg"><img src="../assets/visuals/family-art-consciousness.en.svg" width="100%" alt="Art & consciousness"></picture>
 
@@ -28,7 +28,7 @@ Art &amp; consciousness: 1 study · 0 public · 1 private · 1 linked output. AS
 
 - [KZ 2025/0592.1](../patents/README.md#kz-2025-0592-1) — ASRP.art (Axionetic Sensing Reactions Platform in Art)
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

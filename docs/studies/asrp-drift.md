@@ -31,7 +31,7 @@ ASRP.drift — Neurointegration. PRIVATE · not yet published; Planned; reposito
 
 ## What this study is
 
-A planned study of ASRP.drift, the central neurointegration platform; the BCI / neural-interface technical review is written around it. The hub links patent application KZ 2026/0347.1, an application whose status after the 2026-08-18 reply deadline is unconfirmed. Its repository is not yet public.
+A planned study of ASRP.drift, a planned neurointegration platform; no data in the hub. The BCI / neural-interface technical review is written around it. The hub links patent application KZ 2026/0347.1, an application whose status after the 2026-08-18 reply deadline is unconfirmed. Its repository is not yet published.
 
 ## Publications linked to this study
 
@@ -45,7 +45,7 @@ A planned study of ASRP.drift, the central neurointegration platform; the BCI / 
 
 ## Knowledge views
 
-Findings, contradictions and evidence levels across studies: [Knowledge views](../knowledge/README.md).
+Planned: no findings recorded yet.
 
 ## How to cite this page
 
@@ -53,7 +53,7 @@ Findings, contradictions and evidence levels across studies: [Knowledge views](.
 ASRP Research Hub. ASRP.drift (neurointegration core) (asrp-drift). https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/asrp-drift.md
 ```
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

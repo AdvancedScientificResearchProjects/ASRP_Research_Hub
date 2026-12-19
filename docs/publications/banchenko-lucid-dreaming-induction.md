@@ -8,7 +8,7 @@
 
 # Lucid dreaming induction (Banchenko Algorithm)
 
-**Lucid dreaming induction (Banchenko Algorithm)** is a journal article (2023-03) in the ASRP Research Hub registry, linked to the study [Banchenko Dream Research (foundation of GFS/GMS)](../studies/banchenko-dream-research.md).
+**Lucid dreaming induction (Banchenko Algorithm)** is a journal article (2023-03) in the ASRP Research Hub registry, linked to the study [Banchenko Dream Research (proposed input to GFS/GMS)](../studies/banchenko-dream-research.md).
 
 ## Fact sheet
 
@@ -35,7 +35,7 @@
 Denis Yurievich Banchenko, Tatyana Viktorovna Burilova, L.V. Saveliev, Lev Konstantinovich Shishkin. Lucid dreaming induction (Banchenko Algorithm) (2023-03). Brain and Nerves. https://doi.org/10.15761/JBN.1000134
 ```
 
-> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

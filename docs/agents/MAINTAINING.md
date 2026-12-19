@@ -12,7 +12,7 @@ for what the repository is and where its data lives — this page assumes it.
 
 ## Adding a new study/publication to the registry
 
-First figure out what actually exists for this study — the two streams are independent and a study
+First figure out what actually exists for this study — the two channels are independent and a study
 can have either, both, or neither yet:
 
 1. **Does it have its own GitHub repo** (code, data, or a dedicated study repository)?
@@ -56,7 +56,7 @@ in `tests/test_mobile.py` (`SCROLLING_TABLES`). See [`docs/PHONE_CHECK.md`](../P
   duplicating or crossing wires with an existing row.
 - **RG ID**: only fill in if the user gives it to you or it's already documented elsewhere in this
   repo — don't try to fetch it from ResearchGate (it 403s bots).
-- **Stream 1 · Report**: link to the `studies/<slug>` folder if connected, or the target repo name
+- **Channel 1 · Report**: link to the `studies/<slug>` folder if connected, or the target repo name
   with a note like "not connected" if it exists but isn't a submodule yet, or `—` if there's no
   dedicated repo at all. Add the `reports/<slug>/` link when a PDF is stored here.
 - If the study has no DOI yet (e.g. a technical report), write `no DOI (<type>)` in `README.md` and
@@ -66,11 +66,11 @@ in `tests/test_mobile.py` (`SCROLLING_TABLES`). See [`docs/PHONE_CHECK.md`](../P
   the row by its number; the same caveat goes into the entry's `caveat_en`/`caveat_ru` in `metadata.yaml` `publications[]`.
   Renumbering rows means re-checking every row number in that note.
 
-### Don't build out Stream 2 infrastructure speculatively
+### Don't build out Channel 2 infrastructure speculatively
 
-Stream 2 (ResearchGate) is **planned, not built** (README section **Where ASRP research is published**). Don't create a
+Channel 2 (ResearchGate) is **planned, not built** (README section **Where ASRP research is published**). Don't create a
 `researchgate/` folder or submodule unless the user explicitly asks — a registry row with just a
-DOI/RG ID reference is sufficient until that stream is actually built out.
+DOI/RG ID reference is sufficient until that channel is actually built out.
 
 ### Publication channels: maintainer notes
 
@@ -78,8 +78,9 @@ Readers do not see these on `docs/streams/`, but they matter when working on the
 
 - ResearchGate blocks bots (HTTP 403); profile snapshots are taken manually by the owner, RG ID is reference-only.
 - The asrp.science journal was connected 2026-07-19 as the private submodule `journal/documents`. Its documents
-  database is genuinely thin: 9 rows, 2 of them active articles with DOI; confirmed against the live site and the
-  public GraphQL API (`asrp.science/public-graphql`). No extraction pipeline is needed.
+  database is genuinely thin; its active articles with DOI are the `kind: self-published` entries of
+  `metadata.yaml` (the README count is generated from them), checked against the live site and the public GraphQL API
+  (`asrp.science/public-graphql`). No extraction pipeline is needed.
 - Two very large repositories (`hyperbolic-blood-plasma` 948 MB, `hyperbolic-saccharomyces` 2.4 GB) are linked
   by gitlink pointer only, nothing cloned.
 
@@ -104,14 +105,14 @@ no repository name or link); publishing it changes only its `visibility:`. Slugs
 do not rename them. The page generator and the link checker never read `private/`. A figure for a page is added by
 dropping `docs/assets/visuals/<slot>.<lang>.svg` (+ `-mobile` twin); the slots are marked `<!-- figure-slot: … -->` in
 the pages. The page figures (`study-map`, `hub-overview`, `publications-timeline`, `evidence-strip`, `family-<id>`,
-`study-<slug>`) are written by `tools/build_hub_figures.py`; the banner, the streams diagram and the navigation icons
+`study-<slug>`) are written by `tools/build_hub_figures.py`; the banner, the channels diagram and the navigation icons
 by `tools/build_visuals.py`. `evidence-strip` draws public studies only and is not written while none has a finding.
 
 ## Closed module `private/`
 
 `private/` is the git submodule `ASRP_Research_Hub_Sensitive` (private repository; access for ASRP members only)
 (RESTRICTED, never published). It holds private-study knowledge, third-party full texts under NC or unclear
-licences, documents with unresolved image rights, and raw self-audit data. `.gitmodules` sets `update = none`,
+licenses, documents with unresolved image rights, and raw self-audit data. `.gitmodules` sets `update = none`,
 so a public clone does not fetch it; people with access run `git submodule update --init private`. Public
 generators (visuals, knowledge views, the Pages build) must not read `private/`; only an internal build may.
 One home per item: move content there in a pair of PRs (add there, remove here).
@@ -131,7 +132,7 @@ same pair form. Reference:
   `.gitmodules`, and/or a new `studies/<slug>` submodule entry).
 - If you touched `.gitmodules`, run `git submodule status` to confirm the new entry resolves correctly.
 - Check that every relative link in both READMEs resolves to an existing path.
-- If you changed `metadata.yaml` (studies, streams, reports, journal papers, patents), regenerate the README
+- If you changed `metadata.yaml` (studies, channels, reports, journal papers, patents), regenerate the README
   visuals: `python3 tools/build_visuals.py`, then `python3 tools/build_visuals.py --check` must pass. Never edit
   the SVGs in `docs/assets/visuals/` by hand — fix the generator instead. The generator also writes the portrait
   phone twin `NAME-mobile.<lang>.svg` of each README figure. Then the page figures: `python3 tools/build_hub_figures.py`,

@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-UAP reverse engineering — UAP / cybernetics. PUBLIC; Available; ASRP\_UAP\_Reverse\_Engineering\_Study. Linked outputs: No linked publications or patent applications yet.
+UAP reverse engineering — UAP / cybernetics. PUBLIC; Planned, no results; ASRP\_UAP\_Reverse\_Engineering\_Study. Linked outputs: No linked publications or patent applications yet.
 
 </details>
 
@@ -23,7 +23,7 @@ UAP reverse engineering — UAP / cybernetics. PUBLIC; Available; ASRP\_UAP\_Rev
 | Field | Value |
 |---|---|
 | Family | [UAP / cybernetics](../families/uap-cybernetics.md) |
-| Status | Available |
+| Status | Planned, no results |
 | Repository | public repository [ASRP_&#8203;UAP_&#8203;Reverse_&#8203;Engineering_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study) |
 | Patent application | none |
 | Publications | none |
@@ -35,7 +35,7 @@ A multi-track research hub (11 tracks) that asks whether an unusual object can b
 
 ## Knowledge views
 
-Findings, contradictions and evidence levels across studies: [Knowledge views](../knowledge/README.md).
+Planned: no findings recorded yet.
 
 ## How to cite this page
 
@@ -43,7 +43,7 @@ Findings, contradictions and evidence levels across studies: [Knowledge views](.
 ASRP Research Hub. UAP Reverse Engineering (uap-reverse-engineering). https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/uap-reverse-engineering.md
 ```
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

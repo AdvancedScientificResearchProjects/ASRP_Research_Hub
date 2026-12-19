@@ -41,11 +41,11 @@
 
 ## Представления знаний
 
-Находки, противоречия и уровни доказательности по всем исследованиям: [Представления знаний](../knowledge/README.ru.md).
+Выводы пока не записаны.
 
 ## Другие исследования семейства
 
-- [Hyperbolic Field — сельскохозяйственное](hyperbolic-agricultural.ru.md) — Публичное · Доступно
+- [Hyperbolic Field — сельскохозяйственное](hyperbolic-agricultural.ru.md) — Публичное · Запланировано, результатов нет
 - [Hyperbolic Field — плазма крови](hyperbolic-blood-plasma.ru.md) — Публичное · Доступно
 - [Hyperbolic Field — дрожжи Saccharomyces cerevisiae](hyperbolic-saccharomyces.ru.md) — Публичное · Доступно
 - [Hyperbolic Field — программы эмиттера](hyperbolic-emitter-programs.ru.md) — Приватное — ещё не опубликовано · Запланировано
@@ -57,7 +57,7 @@
 Научный хаб ASRP. Hyperbolic Field — кристалл DAAT (hyperbolic-daat-crystal). https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.ru.md
 ```
 
-> **Оговорка.** Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный импринт ASRP, рецензирование в его репозитории не документировано; патенты — заявки, а не выданные патенты; клинической валидации нет.
+> **Оговорка.** Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный импринт ASRP, рецензирование не описано; патенты — заявки, а не выданные патенты; клинической валидации нет.
 
 ---
 

@@ -45,11 +45,11 @@ The study asks whether exposure to the ASRP hyperbolic-field emitter (channels C
 
 ## Knowledge views
 
-Findings, contradictions and evidence levels across studies: [Knowledge views](../knowledge/README.md).
+No findings recorded yet.
 
 ## Other studies in this family
 
-- [Hyperbolic Field — Agricultural](hyperbolic-agricultural.md) — Public · Available
+- [Hyperbolic Field — Agricultural](hyperbolic-agricultural.md) — Public · Planned, no results
 - [Hyperbolic Field — Blood Plasma](hyperbolic-blood-plasma.md) — Public · Available
 - [Hyperbolic Field — DAAT Crystal](hyperbolic-daat-crystal.md) — Private — not yet published
 - [Hyperbolic Field — Emitter Programs](hyperbolic-emitter-programs.md) — Private — not yet published · Planned
@@ -61,7 +61,7 @@ Findings, contradictions and evidence levels across studies: [Knowledge views](.
 ASRP Research Hub. Hyperbolic Field — Saccharomyces cerevisiae (hyperbolic-saccharomyces). https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md
 ```
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

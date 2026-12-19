@@ -24,7 +24,7 @@ Quantum sensors: 1 study · 1 public · 0 private · 0 linked outputs. QTDSA sen
 
 - [Quantum-Grade Time Deviation Sensor Array (QTDSA)](../studies/qtdsa.md) — Public · Available
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

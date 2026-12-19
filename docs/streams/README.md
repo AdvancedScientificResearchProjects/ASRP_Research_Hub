@@ -16,19 +16,19 @@ Where ASRP research is published. Channel 1, GitHub study repositories (active):
 
 </details>
 
-## GitHub study repositories (stream 1)
+## GitHub study repositories (channel 1)
 
 **Status:** Active
 
 Each study has its own repository with the code, data and method. The hub links them under studies/; some are public, the rest are private and not yet published. Two very large ones are linked by pointer only.
 
-## ResearchGate (stream 2)
+## ResearchGate (channel 2)
 
 **Status:** Planned — not built
 
 Author profiles and papers on ResearchGate. Planned, not connected yet; nothing from it is shown in the hub.
 
-## asrp.science journal (stream 3)
+## asrp.science journal (channel 3)
 
 **Status:** Active
 

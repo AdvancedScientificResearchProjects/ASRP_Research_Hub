@@ -20,23 +20,23 @@ Reading changes no files. A mistake found while reading becomes a separate **wor
 ## What this repo is (and isn't)
 
 This is a **registry**, not a content store. It cross-references the same body of ASRP work across
-three parallel surfaces ("streams" / «потоки»):
+three parallel surfaces ("channels", earlier called "streams" / «каналы»):
 
-1. **Stream 1** — study repositories with actual code/data, connected as git submodules under `studies/`.
-2. **Stream 2** — ResearchGate profiles (Banchenko/Kapustin/Grivtsova) — manual snapshot only; RG
+1. **Channel 1** — study repositories with actual code/data, connected as git submodules under `studies/`.
+2. **Channel 2** — ResearchGate profiles (Banchenko/Kapustin/Grivtsova) — manual snapshot only; RG
    blocks automated requests (403).
-3. **Stream 3** — articles published in the asrp.science journal (DOI prefix `10.66082`, ASRP is its
+3. **Channel 3** — articles published in the asrp.science journal (DOI prefix `10.66082`, ASRP is its
    own Crossref publisher), connected as the `journal/documents` submodule.
 
 By default the hub does **not** duplicate a study's code — that lives in the study's own repo
-(Stream 1). This hub holds:
+(Channel 1). This hub holds:
 
 - `README.md` (English) and `README.ru.md` (Russian) — the landing page, and `docs/` — one page per study,
   family and publication; all generated from `metadata.yaml` by `tools/build_pages.py` (never edited by hand).
 - `metadata.yaml` — machine-readable source of truth for the registry (schema v2).
 - `studies/<slug>/` — git submodules pointing at `../<RepoName>.git` (relative URL, sibling repo on
   the same host/org).
-- `reports/` — standalone PDFs for works that have **no dedicated study repo** (Stream 1 = `—`, or a
+- `reports/` — standalone PDFs for works that have **no dedicated study repo** (Channel 1 = `—`, or a
   repo that exists but isn't connected / is out of scope for this hub). Precedent:
   `reports/bci-systems-and-neural-interfaces-review/` (publications row 2) and
   `reports/gms-gfs-architectural-whitepaper/` (row 3). This is the established place for a work's own

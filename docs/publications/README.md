@@ -12,7 +12,7 @@
 
 <details><summary>Figure description</summary>
 
-17 dated outputs, 2023–2026. 2023-03 journal: Lucid dreaming induction (Banchenko Algorithm); 2023-08 journal: Banchenko-Market funding (blockchain/NFT); 2024-01 journal: Dream-synchronisation methodology; 2024-06 preprint: Banchenko Business Model (NFT-funding); 2024-07 journal: Forecasting via Banchenko-Technology; 2024-09 journal: Grivtsova stress diagnostics; 2025-01 journal: GMS/GFS architectural whitepaper; 2025 patent application: ASRP.art — KZ 2025/0592.1; 2025 patent application: Inspira-X — KZ 2025/0914.1; 2025 patent application: FBHFS — KZ 2025/1095.1; 2025 patent application: GFS — KZ 2025/1096.1; 2025 patent application: Biophotonic Neurodiagnostic System — KZ 2025/1097.1; 2025-10 report: BCI Systems &amp; Neural Interfaces — Technological Review; 2026 patent application: ASRP.drift — KZ 2026/0347.1; 2026 own imprint: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants; 2026 own imprint: “Clinical Validation of Inspira-X” (title); 2026 own imprint: Reincarnation as an Object of Interdisciplinary Research
+17 dated outputs, 2023–2026. 2023-03 journal: Lucid dreaming induction (Banchenko Algorithm); 2023-08 proposal: Banchenko-Market funding (blockchain/NFT); 2024-01 journal: Dream-synchronization methodology; 2024-06 preprint: Banchenko Business Model (NFT-funding); 2024-07 journal: Forecasting via Banchenko-Technology; 2024-09 journal: Grivtsova stress diagnostics; 2025-01 proposal: GMS/GFS architectural whitepaper; 2025 patent application: ASRP.art — KZ 2025/0592.1; 2025 patent application: Inspira-X — KZ 2025/0914.1; 2025 patent application: FBHFS — KZ 2025/1095.1; 2025 patent application: GFS — KZ 2025/1096.1; 2025 patent application: Biophotonic Neurodiagnostic System — KZ 2025/1097.1; 2025-10 report: BCI Systems &amp; Neural Interfaces — Technological Review; 2026 patent application: ASRP.drift — KZ 2026/0347.1; 2026 own imprint: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants; 2026 own imprint: “Clinical Validation of Inspira-X” (title); 2026 own imprint: Reincarnation as an Object of Interdisciplinary Research
 
 </details>
 
@@ -27,18 +27,18 @@
 ### 2025
 
 - [BCI Systems & Neural Interfaces — Technological Review](bci-systems-and-neural-interfaces-review.md) — technical report · 2025-10
-- [GMS/GFS architectural whitepaper](gms-gfs-architectural-whitepaper.md) ⚠ — journal article · 2025-01 · [`10.33140/JIBF.03.01.03`](https://doi.org/10.33140/JIBF.03.01.03)
+- [GMS/GFS architectural whitepaper](gms-gfs-architectural-whitepaper.md) ⚠ — proposal or whitepaper (published in a journal; not a research article) · 2025-01 · [`10.33140/JIBF.03.01.03`](https://doi.org/10.33140/JIBF.03.01.03)
 
 ### 2024
 
 - [Grivtsova stress diagnostics](grivtsova-stress-diagnostics.md) ⚠ — journal article · 2024-09 · [`10.58372/2835-6276.1206`](https://doi.org/10.58372/2835-6276.1206)
 - [Forecasting via Banchenko-Technology](forecasting-banchenko-technology.md) ⚠ — journal article · 2024-07 · [`10.33425/2690-8077.1119`](https://doi.org/10.33425/2690-8077.1119)
 - [Banchenko Business Model (NFT-funding)](banchenko-business-model-nft.md) — preprint (not peer-reviewed) · 2024-06-27 · [`10.31219/osf.io/3k7tn`](https://doi.org/10.31219/osf.io/3k7tn)
-- [Dream-synchronisation methodology](banchenko-dream-synchronization.md) — journal article · 2024-01 · [`10.33140/iimj.02.01.06`](https://doi.org/10.33140/iimj.02.01.06)
+- [Dream-synchronization methodology](banchenko-dream-synchronization.md) — journal article · 2024-01 · [`10.33140/iimj.02.01.06`](https://doi.org/10.33140/iimj.02.01.06)
 
 ### 2023
 
-- [Banchenko-Market funding (blockchain/NFT)](banchenko-market-nft-funding.md) ⚠ — journal article · 2023-08 · [`10.55186/2413046X_2023_8_8_414`](https://doi.org/10.55186/2413046X_2023_8_8_414)
+- [Banchenko-Market funding (blockchain/NFT)](banchenko-market-nft-funding.md) ⚠ — proposal or whitepaper (published in a journal; not a research article) · 2023-08 · [`10.55186/2413046X_2023_8_8_414`](https://doi.org/10.55186/2413046X_2023_8_8_414)
 - [Lucid dreaming induction (Banchenko Algorithm)](banchenko-lucid-dreaming-induction.md) — journal article · 2023-03 · [`10.15761/JBN.1000134`](https://doi.org/10.15761/JBN.1000134)
 
 ## Caveats (label, don't assert)

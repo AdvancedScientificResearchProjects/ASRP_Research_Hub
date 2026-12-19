@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-Agricultural — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_Agricultural\_Study. Patent application KZ 2025/1095.1 — not granted. Linked outputs: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (own imprint, 2026); FBHFS — KZ 2025/1095.1 (patent application, 2025)
+Agricultural — Hyperbolic Field. PUBLIC; Planned, no results; ASRP\_Hyperbolic\_Field\_Agricultural\_Study. Patent application KZ 2025/1095.1 — not granted. Linked outputs: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (own imprint, 2026); FBHFS — KZ 2025/1095.1 (patent application, 2025)
 
 </details>
 
@@ -23,7 +23,7 @@ Agricultural — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_A
 | Field | Value |
 |---|---|
 | Family | [Hyperbolic Field](../families/hyperbolic-field.md) |
-| Status | Available |
+| Status | Planned, no results |
 | Repository | public repository [ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;Agricultural_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study) |
 | Patent application | [KZ 2025/1095.1](../patents/README.md#kz-2025-1095-1) |
 | Publications | 1 |
@@ -45,7 +45,7 @@ The study describes a planned randomized trial of hyperbolic-field exposure on s
 
 ## Knowledge views
 
-Findings, contradictions and evidence levels across studies: [Knowledge views](../knowledge/README.md).
+Planned: no findings recorded yet.
 
 ## Other studies in this family
 
@@ -61,7 +61,7 @@ Findings, contradictions and evidence levels across studies: [Knowledge views](.
 ASRP Research Hub. Hyperbolic Field — Agricultural (hyperbolic-agricultural). https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md
 ```
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

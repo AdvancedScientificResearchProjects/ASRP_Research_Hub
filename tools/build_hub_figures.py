@@ -12,7 +12,7 @@ Figures (slots are the <!-- figure-slot --> names of tools/build_pages.py; each 
 phone twin <slot>-mobile.<lang>.svg):
   study-map              families as panels, studies as nodes (area = linked outputs + 1)
   hub-overview           Sankey: study families -> kinds of output (phone: the same counts as a matrix)
-  publications-timeline  journal / preprint / self-published / report / patent application, by date
+  publications-timeline  journal / proposal / preprint / self-published / report / patent application, by date
   evidence-strip         findings per knowledge corner by evidence level E0..E4 (ADR-0006) — PUBLIC studies only;
                          not written while no public study has a finding (the page keeps its slot)
   family-<id>            family page header
@@ -169,8 +169,8 @@ class Canvas:
 # patents[].name / name_ru. Filled by load(); a missing one fails loudly.
 NAMES: dict = {}
 FAMILY_NAMES: dict = {}
-KINDS = ["journal", "preprint", "asrp_science", "report", "patent"]
-PUB_KIND = {"journal-article": "journal", "preprint": "preprint", "self-published": "asrp_science",
+KINDS = ["journal", "proposal", "preprint", "asrp_science", "report", "patent"]
+PUB_KIND = {"journal-article": "journal", "proposal": "proposal", "preprint": "preprint", "self-published": "asrp_science",
             "technical-report": "report"}
 # A self-published title that names a validation is quoted and marked "(title)": the title is not a finding.
 QUOTED_TITLES = {"inspira-x-clinical-validation"}
@@ -179,22 +179,26 @@ T = {
     "en": {
         "kicker": "ASRP RESEARCH HUB",
         "pub": "PUBLIC", "priv": "PRIVATE · not yet published",
-        "status": {"Available": "Available", "Planned": "Planned", "Not yet published": "Not yet published"},
+        "status": {"Available": "Available", "Planned, no results": "Planned, no results", "Planned": "Planned",
+                   "Not yet published": "Not yet published"},
         "kind": {"journal": "Journal article · external DOI",
+                 "proposal": "Proposal / whitepaper · journal DOI",
                  "preprint": "Preprint · not peer-reviewed",
                  "asrp_science": "Self-published · ASRP's own imprint",
                  "report": "Technical report · no DOI",
                  "patent": "Patent application · not granted"},
-        "kind_short": {"journal": "journal", "preprint": "preprint", "asrp_science": "own imprint",
+        "kind_short": {"journal": "journal", "proposal": "proposal", "preprint": "preprint", "asrp_science": "own imprint",
                        "report": "report", "patent": "patent application"},
         "studies": lambda n: f"{n} {'study' if n == 1 else 'studies'}",
         "outputs": lambda n: f"{n} linked {'output' if n == 1 else 'outputs'}",
+        "fam_only": lambda n: f"{n} linked to the family only",
+        "free_n": lambda n: f"{n} linked to no study or family",
         "families": lambda n: f"{n} {'family' if n == 1 else 'families'}",
         "public_n": lambda n: f"{n} public", "private_n": lambda n: f"{n} private",
         "findings": lambda n: f"{n} {'finding' if n == 1 else 'findings'}",
         "map_k": "PROGRAM MAP",
         "map_t": lambda s, f: f"{s} studies in {f} families",
-        "map_s": ("Each node is one study repository (Stream 1). Node area grows with the number of "
+        "map_s": ("Each node is one study repository (channel 1). Node area grows with the number of "
                   "outputs linked to it in metadata.yaml — not with quality or validation. "
                   "Visibility is always written out."),
         "no_out": "no linked outputs yet",
@@ -210,12 +214,12 @@ T = {
         "fl_t": "Which study families produced which kinds of output",
         "fl_s": ("Band width = number of outputs linked to a family (an output linked to two families "
                  "counts once in each). Families with no linked output are shown, not hidden."),
-        "fl_none": "No study repository",
+        "fl_none": "No study or family",
         "fl_s_m": ("Number = outputs linked to a family, by kind (an output linked to two families counts "
                    "once in each). Families with no linked output are shown, not hidden."),
         "fl_zero": "0 linked outputs",
-        "fl_rg": "Stream 2 · ResearchGate — planned, not built: no flows yet",
-        "fl_left": "STUDY FAMILY (Stream 1)", "fl_right": "KIND OF OUTPUT",
+        "fl_rg": "Channel 2 · ResearchGate — planned, not built: no flows yet",
+        "fl_left": "STUDY FAMILY (channel 1)", "fl_right": "KIND OF OUTPUT",
         "ev_k": "EVIDENCE STRENGTH",
         "ev_t": lambda n, c: f"{n} recorded findings in {c} knowledge corners, by evidence level",
         "ev_s": ("Counts of findings by the level of support recorded for them (ADR-0006). This is a "
@@ -244,23 +248,27 @@ T = {
     "ru": {
         "kicker": "НАУЧНЫЙ ХАБ ASRP",
         "pub": "ПУБЛИЧНЫЙ", "priv": "ПРИВАТНЫЙ · ещё не опубликован",
-        "status": {"Available": "Доступно", "Planned": "Запланировано", "Not yet published": "Ещё не опубликовано"},
+        "status": {"Available": "Доступно", "Planned, no results": "Запланировано, результатов нет",
+                   "Planned": "Запланировано", "Not yet published": "Ещё не опубликовано"},
         "kind": {"journal": "Статья в журнале · внешний DOI",
+                 "proposal": "Предложение / концепция · DOI журнала",
                  "preprint": "Препринт · без рецензирования",
                  "asrp_science": "Самоиздано · собственный импринт ASRP",
                  "report": "Технический отчёт · без DOI",
                  "patent": "Патентная заявка · патент не выдан"},
-        "kind_short": {"journal": "журнал", "preprint": "препринт", "asrp_science": "собственный импринт",
+        "kind_short": {"journal": "журнал", "proposal": "предложение", "preprint": "препринт", "asrp_science": "собственный импринт",
                        "report": "отчёт", "patent": "патентная заявка"},
         "studies": lambda n: f"{n} {plural_ru(n, 'исследование', 'исследования', 'исследований')}",
         "outputs": lambda n: f"{n} {plural_ru(n, 'связанный результат', 'связанных результата', 'связанных результатов')}",
+        "fam_only": lambda n: f"из них только с семейством: {n}",
+        "free_n": lambda n: f"не связаны ни с исследованием, ни с семейством: {n}",
         "families": lambda n: f"{n} {plural_ru(n, 'семейство', 'семейства', 'семейств')}",
         "public_n": lambda n: f"{n} {plural_ru(n, 'публичное', 'публичных', 'публичных')}",
         "private_n": lambda n: f"{n} {plural_ru(n, 'приватное', 'приватных', 'приватных')}",
         "findings": lambda n: f"{n} {plural_ru(n, 'вывод', 'вывода', 'выводов')}",
         "map_k": "КАРТА ПРОГРАММЫ",
         "map_t": lambda s, f: f"{s} {plural_ru(s, 'исследование', 'исследования', 'исследований')} в {f} {plural_ru(f, 'семействе', 'семействах', 'семействах')}",
-        "map_s": ("Каждый узел — один репозиторий исследования (Поток 1). Площадь узла растёт с числом "
+        "map_s": ("Каждый узел — один репозиторий исследования (канал 1). Площадь узла растёт с числом "
                   "связанных с ним результатов в metadata.yaml — не с качеством и не с подтверждением. "
                   "Видимость всегда написана словом."),
         "no_out": "связанных результатов пока нет",
@@ -276,12 +284,12 @@ T = {
         "fl_t": "Какие семейства исследований дали какие результаты",
         "fl_s": ("Ширина ленты = число результатов, связанных с семейством (результат, связанный с двумя "
                  "семействами, учтён в каждом). Семейства без результатов показаны, а не скрыты."),
-        "fl_none": "Без репозитория исследования",
+        "fl_none": "Без исследования и семейства",
         "fl_s_m": ("Число = результаты, связанные с семейством, по видам (результат, связанный с двумя "
                    "семействами, учтён в каждом). Семейства без результатов показаны, а не скрыты."),
         "fl_zero": "0 связанных результатов",
-        "fl_rg": "Поток 2 · ResearchGate — запланирован, не построен: связей пока нет",
-        "fl_left": "СЕМЕЙСТВО (Поток 1)", "fl_right": "ВИД РЕЗУЛЬТАТА",
+        "fl_rg": "Канал 2 · ResearchGate — запланирован, не построен: связей пока нет",
+        "fl_left": "СЕМЕЙСТВО (канал 1)", "fl_right": "ВИД РЕЗУЛЬТАТА",
         "ev_k": "СИЛА ДОКАЗАТЕЛЬСТВ",
         "ev_t": lambda n, c: f"{n} {plural_ru(n, 'вывод', 'вывода', 'выводов')} в {c} {plural_ru(c, 'уголке', 'уголках', 'уголках')} знаний по уровню доказательности",
         "ev_s": ("Число выводов по уровню подтверждения, записанному для них (ADR-0006). Это карта того, "
@@ -377,7 +385,7 @@ def load(root: Path, views: Path | None) -> dict:
 
 # -------------------------------------------------------------------------------------- shapes
 def kind_color(C, k):
-    return {"journal": C["accent"], "preprint": C["text"], "asrp_science": C["implemented"],
+    return {"journal": C["accent"], "proposal": C["accent"], "preprint": C["text"], "asrp_science": C["implemented"],
             "report": C["planned"], "patent": C["accent2"]}[k]
 
 
@@ -389,6 +397,9 @@ def glyph(cv: Canvas, kind: str, x: float, y: float, r: float = 6) -> None:
     c = kind_color(cv.C, kind)
     if kind == "journal":
         cv.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r:.1f}" fill="{c}"/>')
+    elif kind == "proposal":         # ring with a centre dot: a proposal or whitepaper in a journal, not a research article
+        cv.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r - 1:.1f}" fill="none" stroke="{c}" stroke-width="2"/>'
+               f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r * 0.35:.1f}" fill="{c}"/>')
     elif kind == "preprint":         # hollow circle: an article, not peer-reviewed
         cv.add(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="{r - 1:.1f}" fill="none" stroke="{c}" stroke-width="2"/>')
     elif kind == "asrp_science":
@@ -482,7 +493,8 @@ def program_map(d: dict, lang: str, w: int) -> str:
     t, cv = T[lang], Canvas(w, d["theme"])
     C, studies = cv.C, d["studies"]
     n_pub = sum(s["visibility"] == "public" for s in studies)
-    n_out = len(d["outs"])
+    n_out = sum(1 for o in d["outs"] if o["fams"])          # linked to a study or (with no study) to a family
+    n_free = len(d["outs"]) - n_out
     y = header(cv, lang, t["map_k"], t["map_t"](len(studies), len(d["families"])), t["map_s"])
     pad = 28 if w == DESKTOP_W else 20
     y = vis_legend(cv, lang, pad, y + 14, w - 2 * pad)
@@ -503,7 +515,7 @@ def program_map(d: dict, lang: str, w: int) -> str:
                               colw - 72)
             rows.append((s, name_lines, meta_lines, 18 + 19 * len(name_lines) + 18 * len(meta_lines)))
         fam_name = FAMILY_NAMES[fam][lang == "ru"]
-        cnt = f'{t["studies"](len(mem))} · {t["outputs"](sum(fam in o["fams"] for o in d["outs"]))}'
+        cnt = f'{t["studies"](len(mem))} · {fam_count(d, fam, t)}'
         head_lines = wrap(cnt, 13, colw - 32)
         fam_lines = wrap(fam_name, 17, colw - 32, True)
         ph = 46 + 22 * (len(fam_lines) - 1) + 18 * len(head_lines) + sum(r[3] for r in rows) + 6
@@ -543,14 +555,20 @@ def program_map(d: dict, lang: str, w: int) -> str:
         tops[col] = y0 + ph + gap
     y = footer(cv, lang, max(tops) + 4, d)
     desc = (f'{t["map_t"](len(studies), len(d["families"]))}; {t["public_n"](n_pub)}, '
-            f'{t["private_n"](len(studies) - n_pub)}; {t["outputs"](n_out)}. ' +
-            "; ".join(f'{FAMILY_NAMES[f][lang == "ru"]}: ' + ", ".join(
+            f'{t["private_n"](len(studies) - n_pub)}; {t["outputs"](n_out)}; {t["free_n"](n_free)}. ' +
+            "; ".join(f'{FAMILY_NAMES[f][lang == "ru"]} ({fam_count(d, f, t)}): ' + ", ".join(
                 f'{NAMES[s["slug"]][lang == "ru"]} ({vis_status(t, s, ", ")}, '
                 f'{t["outputs"](len(d["by_study"][s["slug"]]))}'
                 + (f', {t["patent_app"](s["patent"])}' if s.get("patent") else "") + ")"
                 for s in studies if s["family"] == f)
                 for f in d["families"]))
     return cv.svg(y, f'{t["kicker"]} — {t["map_k"]}', desc)
+
+
+def fam_count(d: dict, fam: str, t: dict) -> str:
+    """Outputs linked to a family: through its studies, plus those linked to the family with no study named."""
+    only = sum(1 for o in d["outs"] if fam in o["fams"] and not o["studies"])
+    return t["outputs"](sum(fam in o["fams"] for o in d["outs"])) + (f', {t["fam_only"](only)}' if only else "")
 
 
 # ---------------------------------------------------------------------------- F2 timeline
@@ -759,7 +777,7 @@ def outputs_flow(d: dict, lang: str, w: int) -> str:
             ty += lsz + 4
         cv.text(rlab_l + 18, ty - 2, f"n = {rval[k]}", lsz - 2, fill=C["muted"])
     y = max(lbottom, rbottom) + 6
-    # Stream 2: present as a planned, empty surface
+    # Channel 2: present as a planned, empty surface
     rg = wrap(t["fl_rg"], 13, w - 2 * pad - 40)
     bh = 20 + 18 * len(rg)
     cv.add(f'<rect x="{pad}" y="{y:.1f}" width="{w - 2 * pad}" height="{bh}" rx="10" fill="none" '

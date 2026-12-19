@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-14 studies in 8 families; 5 public, 9 private; 17 linked outputs. Hyperbolic Field: Agricultural (PUBLIC, Available, 2 linked outputs, Patent application KZ 2025/1095.1 — not granted), Blood plasma (PUBLIC, Available, 2 linked outputs, Patent application KZ 2025/1095.1 — not granted), Yeast (S. cerevisiae) (PUBLIC, Available, 2 linked outputs, Patent application KZ 2025/1095.1 — not granted), DAAT crystal (PRIVATE · not yet published, 1 linked output, Patent application KZ 2025/1095.1 — not granted), Emitter programs (PRIVATE · not yet published, Planned, 0 linked outputs), Platform (umbrella) (PRIVATE · not yet published, Planned, 1 linked output, Patent application KZ 2025/1095.1 — not granted); UAP / cybernetics: UAP reverse engineering (PUBLIC, Available, 0 linked outputs); Quantum sensors: QTDSA sensor array (PUBLIC, Available, 0 linked outputs); Art &amp; consciousness: ASRP.art (PRIVATE · not yet published, 1 linked output, Patent application KZ 2025/0592.1 — not granted); GMS / GFS: Global Forecasting System (PRIVATE · not yet published, Planned, 3 linked outputs, Patent application KZ 2025/1096.1 — not granted), Global Mental System (PRIVATE · not yet published, Planned, 1 linked output); Respiratory analysis: Inspira-X (PRIVATE · not yet published, Planned, 2 linked outputs, Patent application KZ 2025/0914.1 — not granted); Dream research: Dream research (PRIVATE · not yet published, Planned, 3 linked outputs); Neurointegration: ASRP.drift (PRIVATE · not yet published, Planned, 2 linked outputs, Patent application KZ 2026/0347.1 — not granted)
+14 studies in 8 families; 5 public, 9 private; 14 linked outputs; 3 linked to no study or family. Hyperbolic Field (2 linked outputs): Agricultural (PUBLIC, Planned, no results, 2 linked outputs, Patent application KZ 2025/1095.1 — not granted), Blood plasma (PUBLIC, Available, 2 linked outputs, Patent application KZ 2025/1095.1 — not granted), Yeast (S. cerevisiae) (PUBLIC, Available, 2 linked outputs, Patent application KZ 2025/1095.1 — not granted), DAAT crystal (PRIVATE · not yet published, 1 linked output, Patent application KZ 2025/1095.1 — not granted), Emitter programs (PRIVATE · not yet published, Planned, 0 linked outputs), Platform (umbrella) (PRIVATE · not yet published, Planned, 1 linked output, Patent application KZ 2025/1095.1 — not granted); UAP / cybernetics (0 linked outputs): UAP reverse engineering (PUBLIC, Planned, no results, 0 linked outputs); Quantum sensors (0 linked outputs): QTDSA sensor array (PUBLIC, Available, 0 linked outputs); Art &amp; consciousness (1 linked output): ASRP.art (PRIVATE · not yet published, 1 linked output, Patent application KZ 2025/0592.1 — not granted); GMS / GFS (3 linked outputs): Global Forecasting System (PRIVATE · not yet published, Planned, 3 linked outputs, Patent application KZ 2025/1096.1 — not granted), Global Mental System (PRIVATE · not yet published, Planned, 1 linked output); Respiratory analysis (2 linked outputs): Inspira-X (PRIVATE · not yet published, Planned, 2 linked outputs, Patent application KZ 2025/0914.1 — not granted); Dream research (4 linked outputs, 1 linked to the family only): Dream research (PRIVATE · not yet published, Planned, 3 linked outputs); Neurointegration (2 linked outputs): ASRP.drift (PRIVATE · not yet published, Planned, 2 linked outputs, Patent application KZ 2026/0347.1 — not granted)
 
 </details>
 
@@ -22,7 +22,7 @@
 
 <details><summary>Figure description</summary>
 
-Which study families produced which kinds of output. Hyperbolic Field → own imprint 1, patent application 1; UAP / cybernetics → 0; Quantum sensors → 0; Art &amp; consciousness → patent application 1; GMS / GFS → journal 2, patent application 1; Respiratory analysis → own imprint 1, patent application 1; Dream research → journal 4; Neurointegration → report 1, patent application 1; No study repository → preprint 1, own imprint 1, patent application 1. Stream 2 · ResearchGate — planned, not built: no flows yet
+Which study families produced which kinds of output. Hyperbolic Field → own imprint 1, patent application 1; UAP / cybernetics → 0; Quantum sensors → 0; Art &amp; consciousness → patent application 1; GMS / GFS → journal 1, proposal 1, patent application 1; Respiratory analysis → own imprint 1, patent application 1; Dream research → journal 3, proposal 1; Neurointegration → report 1, patent application 1; No study or family → preprint 1, own imprint 1, patent application 1. Channel 2 · ResearchGate — planned, not built: no flows yet
 
 </details>
 
@@ -32,26 +32,27 @@ Which study families produced which kinds of output. Hyperbolic Field → own im
 
 | # | Studies · Family · Repository · Status |
 |---|---|
-| 1 | [Hyperbolic Field — Agricultural](hyperbolic-agricultural.md)<br>[Hyperbolic Field](../families/hyperbolic-field.md) · Public · Available |
+| 1 | [Hyperbolic Field — Agricultural](hyperbolic-agricultural.md)<br>[Hyperbolic Field](../families/hyperbolic-field.md) · Public · Planned, no results |
 | 2 | [Hyperbolic Field — Blood Plasma](hyperbolic-blood-plasma.md)<br>[Hyperbolic Field](../families/hyperbolic-field.md) · Public · Available |
 | 3 | [Hyperbolic Field — Saccharomyces cerevisiae](hyperbolic-saccharomyces.md)<br>[Hyperbolic Field](../families/hyperbolic-field.md) · Public · Available |
 | 4 | [Hyperbolic Field — DAAT Crystal](hyperbolic-daat-crystal.md)<br>[Hyperbolic Field](../families/hyperbolic-field.md) · Private — not yet published |
 | 5 | [Hyperbolic Field — Emitter Programs](hyperbolic-emitter-programs.md)<br>[Hyperbolic Field](../families/hyperbolic-field.md) · Private — not yet published · Planned |
 | 6 | [Hyperbolic Field — Platform (theoretical umbrella)](hyperbolic-platform.md)<br>[Hyperbolic Field](../families/hyperbolic-field.md) · Private — not yet published · Planned |
-| 7 | [UAP Reverse Engineering](uap-reverse-engineering.md)<br>[UAP / cybernetics](../families/uap-cybernetics.md) · Public · Available |
+| 7 | [UAP Reverse Engineering](uap-reverse-engineering.md)<br>[UAP / cybernetics](../families/uap-cybernetics.md) · Public · Planned, no results |
 | 8 | [Quantum-Grade Time Deviation Sensor Array (QTDSA)](qtdsa.md)<br>[Quantum sensors](../families/quantum-sensors.md) · Public · Available |
 | 9 | [Axionetic Sensing Reactions Platform in Art (ASRP.art)](axionetic-art.md)<br>[Art & consciousness](../families/art-consciousness.md) · Private — not yet published |
 | 10 | [Global Forecasting System (GFS)](global-forecasting-system.md)<br>[GMS / GFS](../families/gms-gfs.md) · Private — not yet published · Planned |
 | 11 | [Global Mental System (GMS)](gms.md)<br>[GMS / GFS](../families/gms-gfs.md) · Private — not yet published · Planned |
 | 12 | [Inspira-X (respiratory analysis)](inspira-x.md)<br>[Respiratory analysis](../families/respiratory-clinical.md) · Private — not yet published · Planned |
-| 13 | [Banchenko Dream Research (foundation of GFS/GMS)](banchenko-dream-research.md)<br>[Dream research](../families/dream-research.md) · Private — not yet published · Planned |
+| 13 | [Banchenko Dream Research (proposed input to GFS/GMS)](banchenko-dream-research.md)<br>[Dream research](../families/dream-research.md) · Private — not yet published · Planned |
 | 14 | [ASRP.drift (neurointegration core)](asrp-drift.md)<br>[Neurointegration](../families/neurointegration.md) · Private — not yet published · Planned |
 
 ## By status
 
-- **Available** (5): [Agricultural](hyperbolic-agricultural.md), [Blood plasma](hyperbolic-blood-plasma.md), [Yeast (S. cerevisiae)](hyperbolic-saccharomyces.md), [UAP reverse engineering](uap-reverse-engineering.md), [QTDSA sensor array](qtdsa.md)
-- **Not yet published** (2): [DAAT crystal](hyperbolic-daat-crystal.md), [ASRP.art](axionetic-art.md)
+- **Available** (3): [Blood plasma](hyperbolic-blood-plasma.md), [Yeast (S. cerevisiae)](hyperbolic-saccharomyces.md), [QTDSA sensor array](qtdsa.md)
+- **Planned, no results** (2): [Agricultural](hyperbolic-agricultural.md), [UAP reverse engineering](uap-reverse-engineering.md)
 - **Planned** (7): [Emitter programs](hyperbolic-emitter-programs.md), [Platform (umbrella)](hyperbolic-platform.md), [Global Forecasting System](global-forecasting-system.md), [Global Mental System](gms.md), [Inspira-X](inspira-x.md), [Dream research](banchenko-dream-research.md), [ASRP.drift](asrp-drift.md)
+- **Not yet published** (2): [DAAT crystal](hyperbolic-daat-crystal.md), [ASRP.art](axionetic-art.md)
 
 ## By repository visibility
 
@@ -62,7 +63,7 @@ Which study families produced which kinds of output. Hyperbolic Field → own im
 
 - [ASRP.drift (neurointegration core)](asrp-drift.md)
 - [Axionetic Sensing Reactions Platform in Art (ASRP.art)](axionetic-art.md)
-- [Banchenko Dream Research (foundation of GFS/GMS)](banchenko-dream-research.md)
+- [Banchenko Dream Research (proposed input to GFS/GMS)](banchenko-dream-research.md)
 - [Global Forecasting System (GFS)](global-forecasting-system.md)
 - [Global Mental System (GMS)](gms.md)
 - [Hyperbolic Field — Agricultural](hyperbolic-agricultural.md)
@@ -75,7 +76,7 @@ Which study families produced which kinds of output. Hyperbolic Field → own im
 - [Quantum-Grade Time Deviation Sensor Array (QTDSA)](qtdsa.md)
 - [UAP Reverse Engineering](uap-reverse-engineering.md)
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 
