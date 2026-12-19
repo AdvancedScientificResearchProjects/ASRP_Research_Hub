@@ -79,6 +79,15 @@ That's a shared/hard-to-reverse action (new remote repo, visibility settings, or
 confirm the repo name, visibility, and org/owner with the user before running `gh repo create` or
 equivalent. Don't create it silently as a side effect of registering a study.
 
+## Closed module `private/`
+
+`private/` is the git submodule [`ASRP_Research_Hub_Sensitive`](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub_Sensitive)
+(RESTRICTED, never published). It holds private-study knowledge, third-party full texts under NC or unclear
+licences, documents with unresolved image rights, and raw self-audit data. `.gitmodules` sets `update = none`,
+so a public clone does not fetch it; people with access run `git submodule update --init private`. Public
+generators (visuals, knowledge views, the Pages build) must not read `private/`; only an internal build may.
+One home per item: move content there in a pair of PRs (add there, remove here).
+
 ## Language rule
 
 Documentation follows the ASRP bilingual standard (language isolation): `README.md` is English only,

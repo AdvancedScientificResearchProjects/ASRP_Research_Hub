@@ -285,6 +285,7 @@ ASRP_Research_Hub/
 ├── metadata.yaml                     # Machine-readable source of truth
 ├── .asrp/project.yaml                # ASRP ecosystem links (control plane, standard)
 ├── .gitmodules                       # Stream 1 & 3 submodule pointers
+├── private/                          → ASRP_Research_Hub_Sensitive (closed module, PRIVATE; never published)
 │
 ├── archive/                          # Byte-identical copies of files before a rewording pass
 │
