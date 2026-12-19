@@ -622,8 +622,11 @@ def landing(m, root, lang):
         "OVERVIEW_FIG": "\n".join(p.figure("hub-overview", t["fig_overview"])).strip(),
         "STUDY_MAP": "\n".join(p.figure("study-map", t["fig_map"])).strip(),
         "EVIDENCE_FIG": "\n".join(p.figure("evidence-strip", t["fig_evidence"])).strip(),
-        "HERO": "\n".join(p.figure("hero-banner", (f"ASRP Research Hub: {len(S)} studies, three streams, one registry" if lang == "en"
-                                                   else f"Научный хаб ASRP: исследований — {len(S)}, три потока, один реестр"))).strip(),
+        "HERO": "\n".join(p.figure("hero-banner", (
+            f"ASRP Research Hub: {len(S)} studies in {len(m['families'])} families ({npub} public), with "
+            f"{len(m['pubs'])} publications and {len(m['patents'])} patent applications linked to them" if lang == "en"
+            else f"Научный хаб ASRP: исследований — {len(S)} в {len(m['families'])} семействах (публичных — {npub}), "
+                 f"публикаций — {len(m['pubs'])}, патентных заявок — {len(m['patents'])}"))).strip(),
     }
     out = re.sub(r"\{\{(\w+)\}\}", lambda mm: str(vals[mm.group(1)]), tpl)
     return p.path, out.split("\n")
