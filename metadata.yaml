@@ -437,7 +437,8 @@ patents:
   - id: kz-2025-0592-1
     name: ASRP.art (Axionetic Sensing Reactions Platform in Art)
     name_ru: ПНИР.искусство (ASRP.art)
-    application: KZ 2025/0592.1 + PCT
+    application: KZ 2025/0592.1
+    note: PCT/KZ2026/000010 deemed withdrawn 2026-05-12 (fees not paid)   # ASRP_All_Memory brain/facts/patent-portfolio.yaml
     url: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent
     studies: [axionetic-art]
   - id: kz-2025-0914-1
@@ -467,4 +468,4 @@ description: "Publication registry keyed by DOI, 14 study repositories (studies/
 description_ru: "Реестр публикаций по DOI, 14 study-репозиториев (studies/), отдельные PDF-отчёты (reports/), журнал."
 language: [en, ru]
 memory_path: sources/research-hub
-last_updated: "2026-11-19"
+last_updated: "2026-12-19"
