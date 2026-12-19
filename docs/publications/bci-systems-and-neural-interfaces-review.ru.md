@@ -37,6 +37,6 @@ Denis Banchenko, Valeria Ovseannicova, Ivan Savelyev. Обзор BCI-систе�
 
 ---
 
-← Назад: [Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях](chrono-regulatory-hyperbolic-field.ru.md) · ↑ [Публикации](README.ru.md) · Дальше: [Архитектурный whitepaper GMS/GFS](gms-gfs-architectural-whitepaper.ru.md) →
+← Назад: [Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях (Сводный отчёт по трём экспериментальным исследованиям)](chrono-regulatory-hyperbolic-field.ru.md) · ↑ [Публикации](README.ru.md) · Дальше: [Архитектурный whitepaper GMS/GFS](gms-gfs-architectural-whitepaper.ru.md) →
 
 [↑ Наверх](#) · [Научный хаб ASRP](../../README.ru.md) · [Карта сайта](../README.ru.md)

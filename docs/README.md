@@ -39,7 +39,7 @@ Every page of the hub, generated from [`metadata.yaml`](../metadata.yaml).
 - <img src="assets/visuals/icons/publications.svg" width="20" height="20" alt=""> **[Publications](publications/README.md)** (11)
   - [Clinical Validation of Inspira-X](publications/inspira-x-clinical-validation.md) ⚠ — 2026
   - [Reincarnation as an Object of Interdisciplinary Research](publications/reincarnation-interdisciplinary-research.md) ⚠ — 2026
-  - [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](publications/chrono-regulatory-hyperbolic-field.md) ⚠ — 2026
+  - [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)](publications/chrono-regulatory-hyperbolic-field.md) ⚠ — 2026
   - [BCI Systems & Neural Interfaces — Technological Review](publications/bci-systems-and-neural-interfaces-review.md) — 2025-10
   - [GMS/GFS architectural whitepaper](publications/gms-gfs-architectural-whitepaper.md) ⚠ — 2025-01
   - [Grivtsova stress diagnostics](publications/grivtsova-stress-diagnostics.md) ⚠ — 2024-09

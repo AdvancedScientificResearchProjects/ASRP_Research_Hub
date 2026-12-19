@@ -22,7 +22,7 @@
 
 - [Clinical Validation of Inspira-X](inspira-x-clinical-validation.md) ⚠ — self-published article (ASRP Science) · 2026 · [`10.66082/asrp-2026-001`](https://doi.org/10.66082/asrp-2026-001)
 - [Reincarnation as an Object of Interdisciplinary Research](reincarnation-interdisciplinary-research.md) ⚠ — self-published article (ASRP Science) · 2026 · [`10.66082/asrp-2026-002`](https://doi.org/10.66082/asrp-2026-002)
-- [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](chrono-regulatory-hyperbolic-field.md) ⚠ — self-published article (ASRP Science) · 2026 · [`10.66082/asrp-2026-003`](https://doi.org/10.66082/asrp-2026-003)
+- [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)](chrono-regulatory-hyperbolic-field.md) ⚠ — self-published article (ASRP Science) · 2026 · [`10.66082/asrp-2026-003`](https://doi.org/10.66082/asrp-2026-003)
 
 ### 2025
 
@@ -45,7 +45,7 @@
 
 - ⚠ [Clinical Validation of Inspira-X](inspira-x-clinical-validation.md): Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation; the title does not mean that independent clinical validation exists.
 - ⚠ [Reincarnation as an Object of Interdisciplinary Research](reincarnation-interdisciplinary-research.md): Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation.
-- ⚠ [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](chrono-regulatory-hyperbolic-field.md): Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation. The text itself calls its result preliminary.
+- ⚠ [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)](chrono-regulatory-hyperbolic-field.md): Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation. The text itself calls its result preliminary.
 - ⚠ [GMS/GFS architectural whitepaper](gms-gfs-architectural-whitepaper.md): Proposed/conceptual architecture (founder-disclosed), not deployed.
 - ⚠ [Grivtsova stress diagnostics](grivtsova-stress-diagnostics.md): CC BY 4.0-licensed journal paper; Grivtsova is a named co-author. EEG/stress figures are already public via the cited DOI, not internal data. Clinical findings as reported in the paper, not independently re-verified by ASRP.
 - ⚠ [Forecasting via Banchenko-Technology](forecasting-banchenko-technology.md): BlackRock attribution is as presented in the cited paper; not independently verified.

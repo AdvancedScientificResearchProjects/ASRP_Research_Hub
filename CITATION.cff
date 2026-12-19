@@ -8,6 +8,8 @@ authors:
 repository-code: "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"
 url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"
 license: CC-BY-4.0
+version: "2026.12"
+date-released: 2026-12-19
 abstract: >-
   A registry that cross-references ASRP studies, publications, reports and patent applications.
   Records are preliminary and published under ASRP's own imprint.
