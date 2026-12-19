@@ -1,11 +1,11 @@
-# metadata.yaml — asrp.research-hub
+# metadata.yaml — ASRP_Research_Hub
 # Machine-readable source of truth / Машиночитаемый источник истины.
 # Keep in sync with README.md (EN) and README.ru.md (RU). DOI is the PRIMARY key; RG ID is reference-only
 # (ResearchGate blocks automated verification — HTTP 403).
 # Видимость (visibility) управляется владельцем репозитория и не выводится из этого файла.
 
 hub:
-  name: asrp.research-hub
+  name: ASRP_Research_Hub
   title_en: ASRP Research Hub
   title_ru: Научный хаб ASRP
   type: registry-hub           # navigation index, not a content store / навигационный индекс, не хранилище
@@ -246,7 +246,7 @@ patents:
     grounds: BCI / neural-interface and EEG diagnostics line
 
 # --- asrp.memory uniform passport (common keys; see asrp.memory index.md § Источники) ---
-id: asrp.research-hub
+id: ASRP_Research_Hub
 title: "ASRP Research Hub"
 title_ru: "Исследовательский хаб ASRP"
 organization: AdvancedScientificResearchProjects

@@ -7,7 +7,7 @@
 </div>
 
 <!-- asrp.memory:passport -->
-> **Паспорт:** `asrp.research-hub` · статус `active` · классификация `INTERNAL` · подключён в [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) как `sources/research-hub` · машиночитаемый файл: [`metadata.yaml`](./metadata.yaml)
+> **Паспорт:** `ASRP_Research_Hub` · статус `active` · классификация `INTERNAL` · подключён в [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory) как `sources/research-hub` · машиночитаемый файл: [`metadata.yaml`](./metadata.yaml)
 
 **Хаб-реестр, сшивающий одну совокупность научных работ ASRP на трёх параллельных поверхностях, — многопоточный реестр исследований.**
 
@@ -17,7 +17,7 @@
 
 | Репозиторий | Статус |
 |---|---|
-| `asrp.research-hub` | АКТИВЕН |
+| `ASRP_Research_Hub` | АКТИВЕН |
 
 **Организация:** Advanced Scientific Research Projects (ASRP)
 
@@ -257,7 +257,7 @@ Inspira-X.
 ## Структура
 
 ```
-asrp.research-hub/
+ASRP_Research_Hub/
 │
 ├── README.md                         # Точка входа в хаб (английский)
 ├── README.ru.md                      # Точка входа в хаб (русский)
