@@ -73,8 +73,8 @@
    "@type": "CreativeWorkSeries",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/respiratory-clinical.md",
    "identifier": "respiratory-clinical",
-   "name": "Respiratory, clinical",
-   "alternateName": "Дыхание, клиника",
+   "name": "Respiratory analysis",
+   "alternateName": "Анализ дыхания",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub#hub"
    }
@@ -120,7 +120,7 @@
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md"
    },
-   "description": "An exploratory pilot in which plasma from 7 donors was split into an untreated control and two hyperbolic-field emitter settings and photographed (101 photographs), then scored by computer vision and vision models. The study calls its best computer-vision result \"suggestive but inconclusive\" and does not measure clotting parameters. The linked patent application KZ 2025/1095.1 is an application, not a granted patent.",
+   "description": "An exploratory laboratory pilot, not a clinical study, in which plasma from 7 donors was split into an untreated control and two hyperbolic-field emitter settings and photographed (101 photographs), then scored by computer vision and vision models. The study calls its best computer-vision result \"suggestive but inconclusive\" and does not measure clotting parameters. The linked patent application KZ 2025/1095.1 is an application, not a granted patent.",
    "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"
   },
   {
@@ -234,7 +234,7 @@
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/respiratory-clinical.md"
    },
-   "description": "A planned study on respiratory analysis (Inspira-X). Linked are patent application KZ 2025/0914.1, an application rather than a granted patent, and the paper \"Clinical Validation of Inspira-X\", published via ASRP's own imprint; it is not independent clinical validation. The study repository is not yet public."
+   "description": "A planned study on respiratory analysis (Inspira-X). Linked are patent application KZ 2025/0914.1, an application rather than a granted patent, and the paper \"Clinical Validation of Inspira-X\", self-published via ASRP's own imprint and not independently reviewed; it is not a clinical validation in the regulatory sense. The study repository is not yet public."
   },
   {
    "@type": "ResearchProject",
@@ -299,7 +299,7 @@
    "sameAs": "https://doi.org/10.66082/asrp-2026-001",
    "publisher": {
     "@type": "Organization",
-    "name": "ASRP LLC",
+    "name": "Advanced Scientific Research Projects LLC",
     "url": "https://asrp.tech",
     "sameAs": "https://ror.org/03v7hjb52"
    },
@@ -308,7 +308,7 @@
     "@type": "Periodical",
     "name": "ASRP Science"
    },
-   "comment": "Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation; the title does not mean that independent clinical validation exists."
+   "comment": "Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher; not independently reviewed. It is not a clinical validation in the regulatory sense, whatever its title says."
   },
   {
    "@type": "ScholarlyArticle",
@@ -351,7 +351,7 @@
    "sameAs": "https://doi.org/10.66082/asrp-2026-002",
    "publisher": {
     "@type": "Organization",
-    "name": "ASRP LLC",
+    "name": "Advanced Scientific Research Projects LLC",
     "url": "https://asrp.tech",
     "sameAs": "https://ror.org/03v7hjb52"
    },
@@ -401,7 +401,7 @@
    "sameAs": "https://doi.org/10.66082/asrp-2026-003",
    "publisher": {
     "@type": "Organization",
-    "name": "ASRP LLC",
+    "name": "Advanced Scientific Research Projects LLC",
     "url": "https://asrp.tech",
     "sameAs": "https://ror.org/03v7hjb52"
    },
@@ -522,7 +522,7 @@
     "@type": "Periodical",
     "name": "American Journal of Medical and Clinical Research & Reviews"
    },
-   "comment": "CC BY 4.0-licensed journal paper; Grivtsova is a named co-author. EEG/stress figures are already public via the cited DOI, not internal data. Clinical findings as reported in the paper, not independently re-verified by ASRP."
+   "comment": "Not a medical diagnostic tool and not medical advice. Journal article (AJMCRR, DOI 10.58372/2835-6276.1206, CC BY 4.0); Grivtsova is a named co-author. The EEG/stress figures are already public via the DOI. The findings are preliminary results that the authors interpret as a possible benefit; ASRP has not verified them."
   },
   {
    "@type": "ScholarlyArticle",
@@ -599,7 +599,7 @@
     "@type": "Periodical",
     "name": "Japan Journal of Research"
    },
-   "comment": "BlackRock attribution is as presented in the cited paper; not independently verified."
+   "comment": "The paper compares its concept with BlackRock's Aladdin; BlackRock is not involved."
   },
   {
    "@type": "ScholarlyArticle",

@@ -22,6 +22,7 @@
 | Авторы (как напечатано в статье) | Denis Banchenko, Igor Nikolaevich Siberia Nekhaev, Olena Mutsalkhanova-Yushchenko, Tatyana Viktorovna Burilova, Lev Konstantinovich Shishkin, Prokofieva Olga Viktorovna |
 | DOI | [`10.55186/2413046X_2023_8_8_414`](https://doi.org/10.55186/2413046X_2023_8_8_414) |
 | ID ResearchGate (только справочно) | `378492156` |
+| Лицензия | не подтверждена: условия должен подтвердить владелец (см. папку отчёта) ([источник](http://ecience.ru/en/nauka/article/88774/view)) |
 | Полный текст | PDF в этом репозитории не хранится |
 | Папка отчёта | [`reports/banchenko-market-nft-funding/`](../../reports/banchenko-market-nft-funding) |
 | Исследования | [Исследование сновидений](../studies/banchenko-dream-research.ru.md) |

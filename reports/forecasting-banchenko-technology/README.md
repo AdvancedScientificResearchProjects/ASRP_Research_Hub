@@ -6,24 +6,22 @@
 **EN:** A paper on the interference between the subjective experience of lucid dreams and objectively
 observable processes held to depend on collective consciousness. It proposes a concept of structures
 that use such phenomena for economic/political decision-making, investment management and social
-transformation, and describes a digital event/market-trend forecasting system attributed to BlackRock.
+transformation. The paper compares its concept with BlackRock's Aladdin platform; BlackRock is not involved.
 
 **RU:** Статья об интерференции субъективного опыта осознанных сновидений и объективно наблюдаемых
 процессов, зависящих от коллективного сознания. Предлагается концепция структур, использующих такие
 феномены для принятия экономико-политических решений, управления инвестициями и формирования
-социальных трансформаций; описана цифровая система прогнозирования событий и рыночных трендов,
-приписываемая BlackRock.
+социальных трансформаций. Статья сравнивает свою концепцию с платформой Aladdin компании BlackRock; BlackRock к
+работе не причастна.
 
-> ⚠ **Claim caveat / Оговорка к утверждениям (spec B2):** The BlackRock attribution is **as presented
-> in the cited paper and is not independently verified** by ASRP. The forecasting concept is
-> **founder-disclosed and not a deployed product.** / Приписывание системе BlackRock приведено **как в
-> цитируемой статье и независимо не проверено** ASRP. Концепция прогнозирования **озвучена основателем
-> и не является развёрнутым продуктом.**
+> ⚠ **Claim caveat / Оговорка к утверждениям:** The paper compares its concept with BlackRock's
+> Aladdin; **BlackRock is not involved** in this work. The forecasting concept is **founder-disclosed
+> and not a deployed product.** / Статья сравнивает свою концепцию с платформой Aladdin компании
+> BlackRock; **BlackRock к работе не причастна.** Концепция прогнозирования **озвучена основателем и не
+> является развёрнутым продуктом.**
 
-**EN:** No dedicated study repository in this hub — the PDF is stored here as the established
-exception to "the hub stores no PDF" (see `CLAUDE.md`).
-**RU:** Отдельного репозитория-исследования в этом хабе нет — PDF хранится здесь как установленное
-исключение из правила «хаб не хранит PDF» (см. `CLAUDE.md`).
+**EN:** The paper's PDF is kept in this folder because the study has no repository of its own. **Licence:** CC BY 4.0, as stated on p. 1 of the publisher's PDF (https://doi.org/10.33425/2690-8077.1119).
+**RU:** PDF статьи хранится в этой папке, потому что у исследования нет собственного репозитория. **Лицензия:** CC BY 4.0, как указано на стр. 1 PDF издателя (https://doi.org/10.33425/2690-8077.1119).
 
 - **File / Файл:** [`forecasting-banchenko-technology.pdf`](forecasting-banchenko-technology.pdf)
 - **Metadata / Метаданные:** [`metadata.yaml`](metadata.yaml)

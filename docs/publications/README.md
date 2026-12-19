@@ -43,12 +43,12 @@
 
 ## Caveats (label, don't assert)
 
-- ⚠ [Clinical Validation of Inspira-X](inspira-x-clinical-validation.md): Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation; the title does not mean that independent clinical validation exists.
+- ⚠ [Clinical Validation of Inspira-X](inspira-x-clinical-validation.md): Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher; not independently reviewed. It is not a clinical validation in the regulatory sense, whatever its title says.
 - ⚠ [Reincarnation as an Object of Interdisciplinary Research](reincarnation-interdisciplinary-research.md): Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation.
 - ⚠ [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)](chrono-regulatory-hyperbolic-field.md): Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation. The text itself calls its result preliminary.
 - ⚠ [GMS/GFS architectural whitepaper](gms-gfs-architectural-whitepaper.md): Proposed/conceptual architecture (founder-disclosed), not deployed.
-- ⚠ [Grivtsova stress diagnostics](grivtsova-stress-diagnostics.md): CC BY 4.0-licensed journal paper; Grivtsova is a named co-author. EEG/stress figures are already public via the cited DOI, not internal data. Clinical findings as reported in the paper, not independently re-verified by ASRP.
-- ⚠ [Forecasting via Banchenko-Technology](forecasting-banchenko-technology.md): BlackRock attribution is as presented in the cited paper; not independently verified.
+- ⚠ [Grivtsova stress diagnostics](grivtsova-stress-diagnostics.md): Not a medical diagnostic tool and not medical advice. Journal article (AJMCRR, DOI 10.58372/2835-6276.1206, CC BY 4.0); Grivtsova is a named co-author. The EEG/stress figures are already public via the DOI. The findings are preliminary results that the authors interpret as a possible benefit; ASRP has not verified them.
+- ⚠ [Forecasting via Banchenko-Technology](forecasting-banchenko-technology.md): The paper compares its concept with BlackRock's Aladdin; BlackRock is not involved.
 - ⚠ [Banchenko-Market funding (blockchain/NFT)](banchenko-market-nft-funding.md): Proposed NFT-funding business model; PDF not yet stored in this repo.
 
 **DOI provenance note.** This registry has a documented history of misattributed DOIs; `10.17605/OSF.IO/P9KHU` is an OSF project DOI, not the GMS/GFS paper (`10.33140/JIBF.03.01.03`); `10.33425/2690-8077.1119` belongs to the Forecasting paper, not to Inspira-X.

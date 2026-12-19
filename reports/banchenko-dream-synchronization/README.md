@@ -10,10 +10,8 @@
   Kapustin, Irina Bukach, Anna Budanova, Tatyana Burilova, Olena Mutsalkhanova-Yushchenko, Ilya
   Blokhin, Lev Shishkin.
 
-**EN:** No dedicated study repository in this hub — the PDF is stored here as the established
-exception to "the hub stores no PDF" (see `CLAUDE.md`).
-**RU:** Отдельного репозитория-исследования в этом хабе нет — PDF хранится здесь как установленное
-исключение из правила «хаб не хранит PDF» (см. `CLAUDE.md`).
+**EN:** The paper's PDF is kept in this folder because the study has no repository of its own. **Licence:** CC BY (the article's notice says Creative Commons Attribution License, version not stated). Evidence: the copyright notice in the publisher's PDF at https://doi.org/10.33140/iimj.02.01.06 (p. 18).
+**RU:** PDF статьи хранится в этой папке, потому что у исследования нет собственного репозитория. **Лицензия:** CC BY (в уведомлении статьи — Creative Commons Attribution License, версия не указана). Подтверждение: уведомление об авторском праве в PDF издателя по ссылке https://doi.org/10.33140/iimj.02.01.06 (стр. 18).
 
 - **File / Файл:** [`banchenko-dream-synchronization.pdf`](banchenko-dream-synchronization.pdf)
 - **Metadata / Метаданные:** [`metadata.yaml`](metadata.yaml)
@@ -53,6 +51,6 @@ exception to "the hub stores no PDF" (see `CLAUDE.md`).
   модель хорошо справляется с идентификацией объектов, но для эмоций/действий пока нужна ручная
   проверка.
 
-> ⚠ **Claim caveat / Оговорка к утверждениям (spec B2):** The figures above are **results as
+> ⚠ **Claim caveat / Оговорка к утверждениям:** The figures above are **results as
 > reported in the cited paper**, not independently re-verified by ASRP. / Приведённые цифры —
 > **результаты, как сообщается в цитируемой статье**, а не независимо перепроверенные ASRP.

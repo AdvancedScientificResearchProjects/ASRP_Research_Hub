@@ -10,7 +10,7 @@
 
 **Grivtsova stress diagnostics** is a journal article (2024-09) in the ASRP Research Hub registry, in the [Dream research](../families/dream-research.md) family.
 
-> ⚠ **Caveat.** CC BY 4.0-licensed journal paper; Grivtsova is a named co-author. EEG/stress figures are already public via the cited DOI, not internal data. Clinical findings as reported in the paper, not independently re-verified by ASRP.
+> ⚠ **Caveat.** Not a medical diagnostic tool and not medical advice. Journal article (AJMCRR, DOI 10.58372/2835-6276.1206, CC BY 4.0); Grivtsova is a named co-author. The EEG/stress figures are already public via the DOI. The findings are preliminary results that the authors interpret as a possible benefit; ASRP has not verified them.
 
 ## Fact sheet
 
@@ -23,13 +23,13 @@
 | DOI | [`10.58372/2835-6276.1206`](https://doi.org/10.58372/2835-6276.1206) |
 | OSF | [`osf.io/trbq5`](https://osf.io/trbq5) |
 | ResearchGate ID (reference only) | `394039715` |
-| License | CC BY 4.0 |
+| License | CC BY 4.0 ([source](https://ajmcrr.com/index.php/pub/article/view/229)) |
 | Full text | [PDF](../../reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf) |
 | Report folder | [`reports/grivtsova-stress-diagnostics/`](../../reports/grivtsova-stress-diagnostics) |
 | Family | [Dream research](../families/dream-research.md) |
 | ID | `grivtsova-stress-diagnostics` |
 
-**Full title**: The methodology for diagnosing and managing stress developed by Grivtsova, as an independent method and as part of the preparation for inducing lucid dreams within the framework of the "Bancheko Extended Algorithm," and its application in the "Global Forecasting System," serves as a means of transferring transcendental states of consciousness within the "Bancheko-Technology Set"
+**Full title**: The methodology for diagnosing and managing stress developed by Grivtsova, as an independent method and as part of the preparation for inducing lucid dreams within the framework of the "Bancheko [sic] Extended Algorithm," and its application in the "Global Forecasting System," serves as a means of transferring transcendental states of consciousness within the "Bancheko [sic]-Technology Set"
 
 ## How to cite this page
 

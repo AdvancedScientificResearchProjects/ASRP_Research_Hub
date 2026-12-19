@@ -7,12 +7,8 @@
 - **Corresponding author / Автор для связи:** Denis Yurievich Banchenko. **Co-authors / Соавторы:**
   Tatyana Viktorovna Burilova, L.V. Saveliev, Lev Konstantinovich Shishkin.
 
-**EN:** Stream 1 for this row is the `lucid-dreams-course` (not connected as a submodule; not
-research code/data), so the paper PDF is stored here as the established exception to "the hub stores
-no PDF" (see `CLAUDE.md`), as for the other paper-only rows.
-**RU:** Поток 1 для этой строки — курс `lucid-dreams-course` (не подключён как submodule, не
-исследовательский код/данные), поэтому PDF статьи хранится здесь как установленное исключение из
-правила «хаб не хранит PDF» (см. `CLAUDE.md`), аналогично другим строкам только-статья.
+**EN:** The registry links this paper to the `lucid-dreams-course` (a course, not research code or data, and not connected here), so the paper's PDF is kept in this folder. **Licence:** CC BY (the article's notice says Creative Commons Attribution License, version not stated). Evidence: the publisher's article page (https://www.oatext.com/research-on-methods-of-inducing-lucid-dreaming-in-the-framework-of-banchenko-algorithm.php) and the notice on p. 8 of the PDF.
+**RU:** Реестр связывает эту статью с курсом `lucid-dreams-course` (это курс, а не исследовательский код или данные, и здесь он не подключён), поэтому PDF статьи хранится в этой папке. **Лицензия:** CC BY (в уведомлении статьи — Creative Commons Attribution License, версия не указана). Подтверждение: страница статьи у издателя (https://www.oatext.com/research-on-methods-of-inducing-lucid-dreaming-in-the-framework-of-banchenko-algorithm.php) и уведомление на стр. 8 PDF.
 
 - **File / Файл:** [`banchenko-lucid-dreaming-induction.pdf`](banchenko-lucid-dreaming-induction.pdf)
 - **Metadata / Метаданные:** [`metadata.yaml`](metadata.yaml)
@@ -56,7 +52,7 @@ no PDF" (see `CLAUDE.md`), as for the other paper-only rows.
   Пик активности практик — декабрь, когда участники осознали значимость техник. Состояния
   осознанного сна статистически значимо совпадают с моментами самооценки PWB выше среднего.
 
-> ⚠ **Claim caveat / Оговорка к утверждениям (spec B2):** Results are **as reported in the cited
+> ⚠ **Claim caveat / Оговорка к утверждениям:** Results are **as reported in the cited
 > paper**, not independently re-verified by ASRP; no EEG was used to confirm lucid-dream states. /
 > Результаты — **как сообщается в цитируемой статье**, а не независимо перепроверенные ASRP;
 > подтверждения осознанных снов по ЭЭГ не проводилось.

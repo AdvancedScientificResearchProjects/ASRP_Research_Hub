@@ -8,10 +8,8 @@
   Mutsalkhanova-Yushchenko, Tatyana Viktorovna Burilova, Lev Konstantinovich Shishkin, Prokofieva
   Olga Viktorovna.
 
-**EN:** The paper's PDF is **not yet stored** in this repository — only its figures are kept here
-(see `metadata.yaml` → `file: null`). Stream 1 for this row is `—` (no dedicated repository/code).
-**RU:** PDF статьи **пока не сохранён** в этом репозитории — здесь хранятся только рисунки (см.
-`metadata.yaml` → `file: null`). Поток 1 для этой строки — `—` (нет отдельного репозитория/кода).
+**EN:** The paper's PDF is not stored in this repository; only two of its figures are kept here. The study has no repository of its own. **Licence: not verified.** Neither the publisher's page (http://ecience.ru/en/nauka/article/88774/view) nor Crossref states a licence, so the owner has to confirm that the figures may be reproduced.
+**RU:** PDF статьи в этом репозитории не хранится; здесь лежат только два её рисунка. Собственного репозитория у исследования нет. **Лицензия: не подтверждена.** Ни страница издателя (http://ecience.ru/en/nauka/article/88774/view), ни Crossref лицензию не указывают, поэтому право воспроизводить рисунки должен подтвердить владелец.
 
 - **Metadata / Метаданные:** [`metadata.yaml`](metadata.yaml)
 - **Figures / Рисунки:** [`images/`](images/) — fig-01 (NFT value chain / цепочка создания стоимости NFT), fig-02 (NFT business model / бизнес-модель NFT)
@@ -43,7 +41,7 @@
   токенами, (3) компания с proprietary NFT (fan tokens), (4) компьютерная игра с продажей NFT. В
   статье используется модель (2) — финансирование через продажу авторских NFT-токенов.
 
-> ⚠ **Claim caveat / Оговорка к утверждениям (spec B2):** The "Banchenko-Market" is a **proposed**
+> ⚠ **Claim caveat / Оговорка к утверждениям:** The "Banchenko-Market" is a **proposed**
 > business model described in the cited paper — **founder-disclosed, not a deployed marketplace or a
 > financial product.** / «Banchenko-Market» — **предлагаемая** бизнес-модель, описанная в цитируемой
 > статье; **озвучена основателем, не является развёрнутым рынком или финансовым продуктом.**

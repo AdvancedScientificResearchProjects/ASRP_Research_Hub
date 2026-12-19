@@ -38,6 +38,6 @@ GMS / GFS: 2 studies · 0 public · 2 private · 3 linked outputs. Global Foreca
 
 ---
 
-← Previous: [Art & consciousness](art-consciousness.md) · ↑ [Study families](README.md) · Next: [Respiratory, clinical](respiratory-clinical.md) →
+← Previous: [Art & consciousness](art-consciousness.md) · ↑ [Study families](README.md) · Next: [Respiratory analysis](respiratory-clinical.md) →
 
 [↑ Back to top](#) · [ASRP Research Hub](../../README.md) · [Site map](../README.md)
