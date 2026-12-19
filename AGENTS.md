@@ -128,5 +128,9 @@ Russian part followed by a full English part. Reference:
   phone twin `NAME-mobile.<lang>.svg` of each README figure.
 - After changing a figure or a README, run `python3 tools/mobile_pictures.py` (offers the phone twin through
   `<picture>` and writes the folded figure description), then `python3 -m unittest discover -s tests` must pass.
+- Knowledge views (ADR-0006, knowledge standard `asrp-knowledge/1.0` in ASRP_All_Memory `rules/`): after a
+  study's `knowledge/` changed (submodule bump) or the hub's own `knowledge/` changed, run
+  `python3 tools/build_knowledge_views.py`, then `--check` must pass. Never edit `docs/knowledge/` by hand.
+  Visibility is one flag, `.asrp/knowledge-views.yaml` → `hub_public`; set it to `true` before the hub goes public.
 - Commit messages follow Conventional Commits (`feat|fix|docs|chore|refactor|…(scope): subject`).
 - Only commit when explicitly asked to.

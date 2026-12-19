@@ -290,6 +290,8 @@ ASRP_Research_Hub/
 │
 ├── docs/assets/visuals/              # README visuals (EN/RU SVG), generated from metadata.yaml
 ├── tools/build_visuals.py            # Generator of the visuals; theme in tools/theme/asrp-dark.json
+├── docs/knowledge/                   # Knowledge views (graph, contradictions, evidence map…), generated
+├── tools/build_knowledge_views.py    # Generator of the knowledge views; visibility flag in .asrp/knowledge-views.yaml
 │
 ├── journal/
 │   └── documents/                    → asrp.science-documents (STREAM 3, PRIVATE; 2 active DOI-bearing articles)

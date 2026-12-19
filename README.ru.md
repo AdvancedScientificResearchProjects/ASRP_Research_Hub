@@ -293,6 +293,8 @@ ASRP_Research_Hub/
 │
 ├── docs/assets/visuals/              # Визуалы README (EN/RU SVG), генерируются из metadata.yaml
 ├── tools/build_visuals.py            # Генератор визуалов; тема в tools/theme/asrp-dark.json
+├── docs/knowledge/                   # Виды знаний (граф, противоречия, карта доказательств…), генерируются
+├── tools/build_knowledge_views.py    # Генератор видов знаний; флаг видимости в .asrp/knowledge-views.yaml
 │
 ├── journal/
 │   └── documents/                    → asrp.science-documents (ПОТОК 3, ПРИВАТНОЕ; 2 активные статьи с DOI)
