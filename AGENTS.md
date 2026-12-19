@@ -42,7 +42,6 @@ By default the hub does **not** duplicate a study's code — that lives in the s
   `reports/gms-gfs-architectural-whitepaper/` (row 3). This is the established place for a work's own
   paper file when there's nowhere else in this hub for it to live — use it, don't invent a different
   location or punt the file to an unrelated repo.
-- `archive/` — byte-identical copies of files taken before a rewording pass. Never edit them.
 
 **DOI is the primary key**, not RG ID — RG ID is reference-only since ResearchGate can't be queried
 automatically.
