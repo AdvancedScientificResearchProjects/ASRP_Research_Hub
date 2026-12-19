@@ -280,7 +280,7 @@ ASRP_Research_Hub/
 │
 ├── README.md                         # Точка входа в хаб (английский)
 ├── README.ru.md                      # Точка входа в хаб (русский)
-├── AGENTS.md                         # Правила сопровождения для любого агента (механика реестра)
+├── AGENTS.md                         # Точка входа для агента: что такое хаб; чтение или работа → docs/agents/
 ├── CLAUDE.md                         # Тонкий загрузчик Claude Code → AGENTS.md
 ├── CONTRIBUTING.md                   # Как предложить изменение
 ├── LICENSE                           # Все права защищены; материалы третьих лиц — на своих условиях
@@ -291,6 +291,7 @@ ASRP_Research_Hub/
 │
 ├── archive/                          # Байт-в-байт копии файлов до правки формулировок
 │
+├── docs/agents/                      # READING.md (ответы по реестру) · MAINTAINING.md (изменения реестра)
 ├── docs/assets/visuals/              # Визуалы README (EN/RU SVG), генерируются из metadata.yaml
 ├── tools/build_visuals.py            # Генератор визуалов; тема в tools/theme/asrp-dark.json
 ├── docs/knowledge/                   # Виды знаний (граф, противоречия, карта доказательств…), генерируются
