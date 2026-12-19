@@ -279,20 +279,22 @@ class Page:
         return f'<img src="{rel(self.path, f"docs/assets/visuals/icons/{name}.svg")}" width="20" height="20" alt="">'
 
     def bar(self) -> str:
-        """Section bar shown on every generated page: one icon + label per top-level section; the current one is bold.
+        """Section bar shown on every generated page: one label per top-level section; the current one is bold.
 
-        Same order and icons as the "Start here" table of the landing page, so a reader meets one navigation scheme.
+        Same order as the icon "Start here" table of the landing page. Text only: Chrome may wrap a line right after an
+        inline <img> even before a no-break space, so on a phone an icon would end up apart from its label (checked in
+        Chromium with github-markdown-css, 2026-12-19). The icons stay in the landing table and the site map.
         """
         items = []
-        for stem, key, icon in SECTIONS:
+        for stem, key, _icon in SECTIONS:
             if not (self.root / md(stem, self.lang)).exists() and stem not in ALWAYS:
                 continue
-            label = self.t[key]
+            label = self.t[key].replace(" ", "\u00a0")                     # a label never splits across lines
             inside = stem != "docs/README" and self.stem.startswith(stem.rsplit("/", 1)[0] + "/")
-            if self.stem == stem:                 # the index itself: bold, no link to itself
-                items.append(f"{self.icon(icon)}&nbsp;**{label}**")
-            else:                                 # a page inside the section: its index link is bold
-                items.append(f"{self.icon(icon)}&nbsp;" + (f"**{self.link(stem, label)}**" if inside else self.link(stem, label)))
+            if self.stem == stem:
+                items.append(f"**{label}**")
+            else:
+                items.append(f"**{self.link(stem, label)}**" if inside else self.link(stem, label))
         return " · ".join(items)
 
     def head(self, crumbs: list[tuple[str, str]], title: str) -> list[str]:

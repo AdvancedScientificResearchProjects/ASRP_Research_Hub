@@ -681,6 +681,33 @@
   },
   {
    "@type": "CreativeWork",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-1095-1",
+   "identifier": "KZ 2025/1095.1",
+   "name": "FBHFS (Fractal Biomedical Hyperbolic Field System)",
+   "alternateName": "ФБСГП (Фрактальная биомедицинская система гиперболических полей)",
+   "url": "https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent",
+   "additionalType": "patent application (not a granted patent)",
+   "about": [
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md"
+    },
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md"
+    },
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md"
+    },
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.md"
+    },
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-platform.md"
+    }
+   ],
+   "comment": "Filed 2025-11-08; formal examination passed 2026-03-18, substantive examination as of 2026-07-14. The application text does not mention blood plasma, yeast or crystals; the link to these studies is the applicants' own statement."
+  },
+  {
+   "@type": "CreativeWork",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-1097-1",
    "identifier": "KZ 2025/1097.1",
    "name": "Biophotonic Neurodiagnostic System",

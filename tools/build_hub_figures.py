@@ -185,7 +185,7 @@ T = {
                  "asrp_science": "Self-published · ASRP's own imprint",
                  "report": "Technical report · no DOI",
                  "patent": "Patent application · not granted"},
-        "kind_short": {"journal": "journal", "preprint": "preprint", "asrp_science": "self-published",
+        "kind_short": {"journal": "journal", "preprint": "preprint", "asrp_science": "own imprint",
                        "report": "report", "patent": "patent application"},
         "studies": lambda n: f"{n} {'study' if n == 1 else 'studies'}",
         "outputs": lambda n: f"{n} linked {'output' if n == 1 else 'outputs'}",
@@ -230,7 +230,7 @@ T = {
         "fam_k": "STUDY FAMILY",
         "study_k": "STUDY",
         "card_out": "Linked outputs",
-        "card_none": "No outputs linked in metadata.yaml yet.",
+        "card_none": "No linked publications or patent applications yet.",
         "card_more": lambda n: f"+ {n} more",
         "card_ev": "Knowledge corner",
         "card_ev_none": "Knowledge corner: not started.",
@@ -249,7 +249,7 @@ T = {
                  "asrp_science": "Самоиздано · собственный импринт ASRP",
                  "report": "Технический отчёт · без DOI",
                  "patent": "Патентная заявка · патент не выдан"},
-        "kind_short": {"journal": "журнал", "preprint": "препринт", "asrp_science": "самоиздано",
+        "kind_short": {"journal": "журнал", "preprint": "препринт", "asrp_science": "собственный импринт",
                        "report": "отчёт", "patent": "патентная заявка"},
         "studies": lambda n: f"{n} {plural_ru(n, 'исследование', 'исследования', 'исследований')}",
         "outputs": lambda n: f"{n} {plural_ru(n, 'связанный результат', 'связанных результата', 'связанных результатов')}",
@@ -295,7 +295,7 @@ T = {
         "fam_k": "СЕМЕЙСТВО ИССЛЕДОВАНИЙ",
         "study_k": "ИССЛЕДОВАНИЕ",
         "card_out": "Связанные результаты",
-        "card_none": "В metadata.yaml пока нет связанных результатов.",
+        "card_none": "Связанных публикаций и патентных заявок пока нет.",
         "card_more": lambda n: f"+ ещё {n}",
         "card_ev": "Уголок знаний",
         "card_ev_none": "Уголок знаний: не начат.",
@@ -976,26 +976,25 @@ def study_card(d: dict, s: dict, lang: str, w: int) -> str:
             cx += cw + 10
             wrapped = False
     y += 12 if wrapped else 30
-    # right column (desktop) or continuation (phone): outputs
-    if desktop:
-        ox, oy, ow = 620, 40, w - pad - 620
-        cv.add(f'<line x1="598" y1="28" x2="598" y2="{max(y, 200) - 8:.1f}" stroke="{C["border"]}"/>')
-    else:
-        ox, oy, ow = pad, y + 6, w - 2 * pad
-    cv.text(ox, oy, f'{t["card_out"]} ({len(outs)})', 13, weight=700, fill=C["accent"], maxw=ow)
-    oy += 26
-    shown = outs[:5]
-    if not outs:
-        oy = cv.para(ox, oy, t["card_none"], 14, ow, 19, fill=C["muted"])
-    for o in shown:
-        glyph(cv, o["kind"], ox + 7, oy - 5, 6)
-        oy = cv.para(ox + 22, oy, _label(o, lang), 14, ow - 22, 19, weight=700)
-        when = f'{o["year"]}-{o["month"]:02d}' if o["year"] and o["month"] else str(o["year"] or "—")
-        oy = cv.para(ox + 22, oy - 1, f'{when} · {t["kind_short"][o["kind"]]}', 13, ow - 22, 18,
-                     fill=C["muted"]) + 6
-    if len(outs) > len(shown):
-        oy = cv.para(ox + 22, oy, t["card_more"](len(outs) - len(shown)), 13, ow - 22, 18, fill=C["muted"])
-    y = max(y, oy) + 4 if desktop else oy + 4
+    # right column (desktop) or continuation (phone): outputs — drawn only when there are some
+    if outs:
+        if desktop:
+            ox, oy, ow = 620, 40, w - pad - 620
+            cv.add(f'<line x1="598" y1="28" x2="598" y2="{max(y, 200) - 8:.1f}" stroke="{C["border"]}"/>')
+        else:
+            ox, oy, ow = pad, y + 6, w - 2 * pad
+        cv.text(ox, oy, f'{t["card_out"]} ({len(outs)})', 13, weight=700, fill=C["accent"], maxw=ow)
+        oy += 26
+        shown = outs[:5]
+        for o in shown:
+            glyph(cv, o["kind"], ox + 7, oy - 5, 6)
+            oy = cv.para(ox + 22, oy, _label(o, lang), 14, ow - 22, 19, weight=700)
+            when = f'{o["year"]}-{o["month"]:02d}' if o["year"] and o["month"] else str(o["year"] or "—")
+            oy = cv.para(ox + 22, oy - 1, f'{when} · {t["kind_short"][o["kind"]]}', 13, ow - 22, 18,
+                         fill=C["muted"]) + 6
+        if len(outs) > len(shown):
+            oy = cv.para(ox + 22, oy, t["card_more"](len(outs) - len(shown)), 13, ow - 22, 18, fill=C["muted"])
+        y = max(y, oy) + 4 if desktop else oy + 4
     ev = d["ev"].get(s["slug"])
     if d["ev"]:
         cv.add(f'<line x1="{pad}" y1="{y:.1f}" x2="{w - pad}" y2="{y:.1f}" stroke="{C["border"]}" '
