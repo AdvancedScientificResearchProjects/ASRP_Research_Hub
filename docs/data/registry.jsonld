@@ -13,7 +13,9 @@
    ],
    "creator": {
     "@type": "Organization",
-    "name": "Advanced Scientific Research Projects (ASRP)",
+    "@id": "https://ror.org/03v7hjb52",
+    "name": "Advanced Scientific Research Projects LLC",
+    "alternateName": "ASRP",
     "url": "https://asrp.tech",
     "identifier": "https://ror.org/03v7hjb52",
     "sameAs": "https://ror.org/03v7hjb52"
@@ -298,10 +300,7 @@
    "datePublished": "2026",
    "sameAs": "https://doi.org/10.66082/asrp-2026-001",
    "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "sameAs": "https://ror.org/03v7hjb52"
+    "@id": "https://ror.org/03v7hjb52"
    },
    "additionalType": "self-published (publisher's own imprint; not independent validation)",
    "isPartOf": {
@@ -350,10 +349,7 @@
    "datePublished": "2026",
    "sameAs": "https://doi.org/10.66082/asrp-2026-002",
    "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "sameAs": "https://ror.org/03v7hjb52"
+    "@id": "https://ror.org/03v7hjb52"
    },
    "additionalType": "self-published (publisher's own imprint; not independent validation)",
    "isPartOf": {
@@ -400,10 +396,7 @@
    "datePublished": "2026",
    "sameAs": "https://doi.org/10.66082/asrp-2026-003",
    "publisher": {
-    "@type": "Organization",
-    "name": "Advanced Scientific Research Projects LLC",
-    "url": "https://asrp.tech",
-    "sameAs": "https://ror.org/03v7hjb52"
+    "@id": "https://ror.org/03v7hjb52"
    },
    "additionalType": "self-published (publisher's own imprint; not independent validation)",
    "isPartOf": {
