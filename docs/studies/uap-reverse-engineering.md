@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-UAP reverse engineering — UAP / cybernetics. PUBLIC; Available; ASRP\_UAP\_Reverse\_Engineering\_Study. Linked outputs: No linked publications or patent applications yet.
+UAP reverse engineering — UAP / cybernetics. PUBLIC; Available; ASRP\_UAP\_Reverse\_Engineering\_Study. Linked outputs: No linked publications or patent applications yet.. Knowledge corner: E0 216 · E1 312 · E2 6 · E3 0 · E4 0
 
 </details>
 

@@ -1,0 +1,31 @@
+standard: asrp-knowledge/1.1
+run_id: run-research-hub-0802
+date: '2026-12-07'
+corner: research-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.1
+inputs:
+- path: knowledge/sources.yaml
+  sha256: null
+- path: knowledge/findings.yaml
+  sha256: null
+- path: knowledge/argument.yaml
+  sha256: null
+outputs:
+- path: knowledge/sources.yaml
+  sha256: null
+- path: knowledge/findings.yaml
+  sha256: null
+- path: knowledge/argument.yaml
+  sha256: null
+counts:
+  sources_checked: 10
+  appraisals_corrected: 3
+  followup_items_removed: 5
+  followup_statuses_kept: 4
+  thesis_context_items_removed: 1
+  thesis_context_relations_corrected: 1
+  findings_set_to_proven: 2
+notes: 'Default-reject check of the 0801 appraisals, follow-up and thesis context. Levels of three own papers raised from E0 to E1 (they show data). Follow-up: removed the items that do not test the source (works that pre-date it, an update of a different paper, a human-cortex paper that does not test the 11+1-dimension claim, an unread comment). Thesis context: removed one item about a different paper, fixed one relation. Cardena and Bem abstract quotes compared with the Europe PMC and Crossref abstracts; the two findings set to proven. Appraisal text, fidelity and basis otherwise confirmed. OpenAlex was at its daily limit; no workaround.'

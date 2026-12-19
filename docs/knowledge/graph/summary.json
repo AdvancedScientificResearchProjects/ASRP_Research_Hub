@@ -1,0 +1,52 @@
+{
+ "counts": {
+  "claims_by_verdict": {
+   "contested": 2,
+   "supported": 6
+  },
+  "edges": 2252,
+  "edges_by_type": {
+   "cites": 894,
+   "contains": 623,
+   "hypothesis_source": 18,
+   "premise": 62,
+   "qualifies": 156,
+   "same": 10,
+   "supports": 364,
+   "thesis": 6,
+   "undermines": 119
+  },
+  "nodes": 869,
+  "nodes_by_layer": {
+   "claim": 8,
+   "finding": 623,
+   "premise": 62,
+   "source": 155,
+   "study": 15,
+   "thesis": 6
+  },
+  "nodes_by_topic": {
+   "Art & consciousness": 1,
+   "Cross-study": 8,
+   "Dream research": 1,
+   "GMS / GFS": 2,
+   "Hub reports": 108,
+   "Hyperbolic Field": 446,
+   "Neurointegration": 1,
+   "Quantum sensors": 62,
+   "Respiratory, clinical": 1,
+   "UAP / cybernetics": 239
+  }
+ },
+ "hub_public": true,
+ "sha256": {
+  "data": "62de2e610e0ab7f55d9d91ce5b505141e2c672812c993ac859ecd82fb404a949",
+  "libs": {
+   "cose-base.js": "7cae9509bd36235a63a85e71c8d9fa2cd0bc1d0c1ecc5b5a737976f39d040ddf",
+   "cytoscape-fcose.js": "4b1cab218d74996aa59cd8473f9239cc6398b8c1774d84d7e59ad9a68959cb57",
+   "cytoscape.min.js": "f75bb1eb6f4175334a6af069a75f6a031510091b9bbcb08a73fc9ec475743c6d",
+   "layout-base.js": "ec15ab5df9af3f20708f4faab994accf91cda71848cd5bb10a23432cc50b6745"
+  },
+  "viewer_template": "3f45a918de663ec9f592a9330fb7038eebb551ae1e3ddc01210ce23be133d191"
+ }
+}
