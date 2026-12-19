@@ -13,11 +13,11 @@ All results are preliminary: the asrp.science journal is ASRP's own imprint and 
 its repository, patents are applications, not grants, and no clinical validation exists.
 
 <div align="center">
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP Research Hub: 14 studies, three streams, one registry"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP Research Hub: 14 studies in 8 families (5 public), with 10 publications and 6 patent applications linked to them"></picture>
 
 <details><summary>Figure description</summary>
 
-ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of ASRP research, cross-referenced across three streams. 14 studies; 5 public · 9 private; 10 publications; 2 journal DOIs.
+ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of ASRP research, cross-referenced across three streams. 14 studies in 8 families: Hyperbolic Field: 6 studies (3 public); UAP / cybernetics: 1 study (public); Quantum sensors: 1 study (public); Art &amp; consciousness: 1 study (private); GMS / GFS: 2 studies (private); Respiratory, clinical: 1 study (private); Dream research: 1 study (private); Neurointegration: 1 study (private). Each study is a node (public: filled cyan; private: dashed ring, not yet published), grouped by family; around it, the publications and patent applications linked to it in metadata.yaml: 6 journal articles (external DOI); 1 preprint (not peer-reviewed); 2 self-published on asrp.science (ASRP's own imprint); 1 technical report (no DOI); 6 patent applications (filings, not granted); 4 linked to no study orbit the hub. Three stream badges sit on the hub: 1 GitHub studies (active), 2 ResearchGate (planned), 3 asrp.science (active). 5 public; 9 private · not yet published; 10 publications; 6 patent applications.
 
 </details>
 </div>
