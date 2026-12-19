@@ -120,7 +120,9 @@ ASRP_Research_Hub/
 
 <a id="классификация-данных"></a>
 
-Как сообщить о проблеме и что никогда не попадает в репозиторий: [`SECURITY.md`](SECURITY.md).
+Как сообщить о проблеме и что никогда не попадает в репозиторий: [`SECURITY.ru.md`](SECURITY.ru.md).
+
+**Лицензия:** текст: CC BY 4.0 ([`LICENSE`](LICENSE)) · код в `tools/` и `tests/`: MIT ([`LICENSE-CODE`](LICENSE-CODE)) · материалы третьих лиц: [`NOTICE`](NOTICE).
 
 ## Экосистема ASRP
 
@@ -143,7 +145,7 @@ ASRP_Research_Hub/
 | **Организация** | Advanced Scientific Research Projects LLC (ASRP LLC), Флорида, США |
 | **В Казахстане** | ТОО «Перспективные Научно-Исследовательские Разработки» (ТОО ПНИР) |
 | **Веб-сайт** | [asrp.tech](https://asrp.tech) |
-| **Эл. почта** | info@asrp.tech — вопросы безопасности: см. [`SECURITY.md`](SECURITY.md) |
+| **Эл. почта** | info@asrp.tech — вопросы безопасности: см. [`SECURITY.ru.md`](SECURITY.ru.md) |
 
 ## Отказ от ответственности
 

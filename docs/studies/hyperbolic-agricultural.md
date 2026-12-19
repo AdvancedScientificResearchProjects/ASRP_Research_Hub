@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-Agricultural — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_Agricultural\_Study. Patent application KZ 2025/1095.1 — not granted. Linked outputs: FBHFS — KZ 2025/1095.1 (patent application, 2025)
+Agricultural — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_Agricultural\_Study. Patent application KZ 2025/1095.1 — not granted. Linked outputs: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (own imprint, 2026); FBHFS — KZ 2025/1095.1 (patent application, 2025)
 
 </details>
 
@@ -26,12 +26,16 @@ Agricultural — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_A
 | Status | Available |
 | Repository | public repository [ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;Agricultural_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study) |
 | Patent application | [KZ 2025/1095.1](../patents/README.md#kz-2025-1095-1) |
-| Publications | none |
+| Publications | 1 |
 | ID | `hyperbolic-agricultural` |
 
 ## What this study is
 
 The study describes a planned randomized trial of hyperbolic-field exposure on seed germination and plant growth (13 groups, 6 crops, 15,600 seeds). No RCT results exist yet: the pilot material (among it 23 tray photos and one germination experiment without a result) is preliminary and the study itself says no effect is established. The related patent application KZ 2025/1095.1 is an application, not a granted patent.
+
+## Publications linked to this study
+
+- [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](../publications/chrono-regulatory-hyperbolic-field.md) ⚠ — 2026 · [`10.66082/asrp-2026-003`](https://doi.org/10.66082/asrp-2026-003)
 
 ## Patent applications
 

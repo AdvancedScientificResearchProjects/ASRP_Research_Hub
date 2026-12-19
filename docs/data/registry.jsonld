@@ -289,6 +289,37 @@
    "comment": "Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation."
   },
   {
+   "@type": "ScholarlyArticle",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/chrono-regulatory-hyperbolic-field.md",
+   "identifier": "chrono-regulatory-hyperbolic-field",
+   "name": "Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants",
+   "alternateName": "Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях",
+   "about": [
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md"
+    },
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-blood-plasma.md"
+    },
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md"
+    }
+   ],
+   "datePublished": "2026",
+   "sameAs": "https://doi.org/10.66082/asrp-2026-003",
+   "publisher": {
+    "@type": "Organization",
+    "name": "ASRP LLC",
+    "url": "https://asrp.tech"
+   },
+   "additionalType": "self-published (publisher's own imprint; not independent validation)",
+   "isPartOf": {
+    "@type": "Periodical",
+    "name": "ASRP Science"
+   },
+   "comment": "Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation. The text itself calls its result preliminary."
+  },
+  {
    "@type": "Report",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/bci-systems-and-neural-interfaces-review.md",
    "identifier": "bci-systems-and-neural-interfaces-review",

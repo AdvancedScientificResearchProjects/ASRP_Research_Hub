@@ -12,7 +12,7 @@
 
 <details><summary>Figure description</summary>
 
-16 dated outputs, 2023–2026. 2023-03 journal: Lucid dreaming induction (Banchenko Algorithm); 2023-08 journal: Banchenko-Market funding (blockchain/NFT); 2024-01 journal: Dream-synchronisation methodology; 2024-06 preprint: Banchenko Business Model (NFT-funding); 2024-07 journal: Forecasting via Banchenko-Technology; 2024-09 journal: Grivtsova stress diagnostics; 2025-01 journal: GMS/GFS architectural whitepaper; 2025 patent application: ASRP.art — KZ 2025/0592.1; 2025 patent application: Inspira-X — KZ 2025/0914.1; 2025 patent application: FBHFS — KZ 2025/1095.1; 2025 patent application: GFS — KZ 2025/1096.1; 2025 patent application: Biophotonic Neurodiagnostic System — KZ 2025/1097.1; 2025-10 report: BCI Systems &amp; Neural Interfaces — Technological Review; 2026 patent application: ASRP.drift — KZ 2026/0347.1; 2026 own imprint: “Clinical Validation of Inspira-X” (title); 2026 own imprint: Reincarnation as an Object of Interdisciplinary Research
+17 dated outputs, 2023–2026. 2023-03 journal: Lucid dreaming induction (Banchenko Algorithm); 2023-08 journal: Banchenko-Market funding (blockchain/NFT); 2024-01 journal: Dream-synchronisation methodology; 2024-06 preprint: Banchenko Business Model (NFT-funding); 2024-07 journal: Forecasting via Banchenko-Technology; 2024-09 journal: Grivtsova stress diagnostics; 2025-01 journal: GMS/GFS architectural whitepaper; 2025 patent application: ASRP.art — KZ 2025/0592.1; 2025 patent application: Inspira-X — KZ 2025/0914.1; 2025 patent application: FBHFS — KZ 2025/1095.1; 2025 patent application: GFS — KZ 2025/1096.1; 2025 patent application: Biophotonic Neurodiagnostic System — KZ 2025/1097.1; 2025-10 report: BCI Systems &amp; Neural Interfaces — Technological Review; 2026 patent application: ASRP.drift — KZ 2026/0347.1; 2026 own imprint: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants; 2026 own imprint: “Clinical Validation of Inspira-X” (title); 2026 own imprint: Reincarnation as an Object of Interdisciplinary Research
 
 </details>
 
@@ -22,6 +22,7 @@
 
 - [Clinical Validation of Inspira-X](inspira-x-clinical-validation.md) ⚠ — self-published article (ASRP Science) · 2026 · [`10.66082/asrp-2026-001`](https://doi.org/10.66082/asrp-2026-001)
 - [Reincarnation as an Object of Interdisciplinary Research](reincarnation-interdisciplinary-research.md) ⚠ — self-published article (ASRP Science) · 2026 · [`10.66082/asrp-2026-002`](https://doi.org/10.66082/asrp-2026-002)
+- [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](chrono-regulatory-hyperbolic-field.md) ⚠ — self-published article (ASRP Science) · 2026 · [`10.66082/asrp-2026-003`](https://doi.org/10.66082/asrp-2026-003)
 
 ### 2025
 
@@ -44,6 +45,7 @@
 
 - ⚠ [Clinical Validation of Inspira-X](inspira-x-clinical-validation.md): Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation; the title does not mean that independent clinical validation exists.
 - ⚠ [Reincarnation as an Object of Interdisciplinary Research](reincarnation-interdisciplinary-research.md): Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation.
+- ⚠ [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](chrono-regulatory-hyperbolic-field.md): Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation. The text itself calls its result preliminary.
 - ⚠ [GMS/GFS architectural whitepaper](gms-gfs-architectural-whitepaper.md): Proposed/conceptual architecture (founder-disclosed), not deployed.
 - ⚠ [Grivtsova stress diagnostics](grivtsova-stress-diagnostics.md): CC BY 4.0-licensed journal paper; Grivtsova is a named co-author. EEG/stress figures are already public via the cited DOI, not internal data. Clinical findings as reported in the paper, not independently re-verified by ASRP.
 - ⚠ [Forecasting via Banchenko-Technology](forecasting-banchenko-technology.md): BlackRock attribution is as presented in the cited paper; not independently verified.
