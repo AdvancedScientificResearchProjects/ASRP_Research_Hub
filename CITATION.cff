@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this registry, please cite it as below."
+title: "ASRP Research Hub: registry of Advanced Scientific Research Projects studies and publications"
+type: dataset
+authors:
+  - name: "Advanced Scientific Research Projects LLC"
+    ror: "https://ror.org/03v7hjb52"
+repository-code: "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"
+url: "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"
+license: CC-BY-4.0
+abstract: >-
+  A registry that cross-references ASRP studies, publications, reports and patent applications.
+  Records are preliminary and published under ASRP's own imprint.
