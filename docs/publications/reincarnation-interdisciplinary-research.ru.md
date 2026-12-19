@@ -33,6 +33,6 @@
 
 ---
 
-← Назад: [Клиническая валидация Inspira-X (Clinical Validation of Inspira-X)](inspira-x-clinical-validation.ru.md) · ↑ [Публикации](README.ru.md) · Дальше: [Обзор BCI-систем и нейроинтерфейсов (технологический обзор)](bci-systems-and-neural-interfaces-review.ru.md) →
+← Назад: [Клиническая валидация Inspira-X (Clinical Validation of Inspira-X)](inspira-x-clinical-validation.ru.md) · ↑ [Публикации](README.ru.md) · Дальше: [Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях](chrono-regulatory-hyperbolic-field.ru.md) →
 
 [↑ Наверх](#) · [Научный хаб ASRP](../../README.ru.md) · [Карта сайта](../README.ru.md)

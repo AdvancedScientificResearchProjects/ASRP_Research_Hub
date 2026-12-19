@@ -6,18 +6,18 @@
 
 **ASRP Research Hub is the registry of research by Advanced Scientific Research Projects (ASRP).**
 It lists 14 study repositories (5 public, 9 not yet published) in 8 families,
-10 publications and reports, and 6 patent applications, with one page per study, family and
+11 publications and reports, and 6 patent applications, with one page per study, family and
 publication. The hub holds no study code; each study lives in its own repository.
 
 All results are preliminary: the asrp.science journal is ASRP's own imprint and peer review is not documented in
 its repository, patents are applications, not grants, and no clinical validation exists.
 
 <div align="center">
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP Research Hub: 14 studies in 8 families (5 public), with 10 publications and 6 patent applications linked to them"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP Research Hub: 14 studies in 8 families (5 public), with 11 publications and 6 patent applications linked to them"></picture>
 
 <details><summary>Figure description</summary>
 
-ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of ASRP research, linked across three publishing channels. 14 studies in 8 families: Hyperbolic Field: 6 studies (3 public); UAP / cybernetics: 1 study (public); Quantum sensors: 1 study (public); Art &amp; consciousness: 1 study (private); GMS / GFS: 2 studies (private); Respiratory, clinical: 1 study (private); Dream research: 1 study (private); Neurointegration: 1 study (private). Each study is a node (public: filled cyan; private: dashed ring, not yet published), grouped by family; around it, the publications and patent applications linked to it in metadata.yaml: 6 journal articles (external DOI); 1 preprint (not peer-reviewed); 2 self-published on asrp.science (ASRP's own imprint); 1 technical report (no DOI); 6 patent applications (filings, not granted); 4 linked to no study orbit the hub. Three publishing-channel badges sit on the hub: 1 GitHub studies (active), 2 ResearchGate (planned), 3 asrp.science (active). 5 public; 9 private · not yet published; 10 publications; 6 patent applications.
+ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of ASRP research, linked across three publishing channels. 14 studies in 8 families: Hyperbolic Field: 6 studies (3 public); UAP / cybernetics: 1 study (public); Quantum sensors: 1 study (public); Art &amp; consciousness: 1 study (private); GMS / GFS: 2 studies (private); Respiratory, clinical: 1 study (private); Dream research: 1 study (private); Neurointegration: 1 study (private). Each study is a node (public: filled cyan; private: dashed ring, not yet published), grouped by family; around it, the publications and patent applications linked to it in metadata.yaml: 6 journal articles (external DOI); 1 preprint (not peer-reviewed); 3 self-published on asrp.science (ASRP's own imprint); 1 technical report (no DOI); 6 patent applications (filings, not granted); 4 linked to no study orbit the hub. Three publishing-channel badges sit on the hub: 1 GitHub studies (active), 2 ResearchGate (planned), 3 asrp.science (active). 5 public; 9 private · not yet published; 11 publications; 6 patent applications.
 
 </details>
 </div>
@@ -42,13 +42,13 @@ ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of AS
 
 **On this page:** [Overview](#overview) · [Study families](#study-families) · [Studies](#research-registry--studies) · [Publications](#research-registry--publications-and-reports) · [Where published](#where-asrp-research-is-published) · [Team](#research-team) · [Structure](#structure) · [Security](#security) · [Patent applications](#patent-applications) · [Contact](#contact-information) · [Disclaimer](#disclaimer)
 
-14 studies (5 public, 9 not yet published) · 10 publications · 6 patent applications
+14 studies (5 public, 9 not yet published) · 11 publications · 6 patent applications
 
 <picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hub-overview-mobile.en.svg"><img src="docs/assets/visuals/hub-overview.en.svg" width="100%" alt="Outputs by family: which study families produced which kinds of output"></picture>
 
 <details><summary>Figure description</summary>
 
-Which study families produced which kinds of output. Hyperbolic Field → patent application 1; UAP / cybernetics → 0; Quantum sensors → 0; Art &amp; consciousness → patent application 1; GMS / GFS → journal 2, patent application 1; Respiratory, clinical → own imprint 1, patent application 1; Dream research → journal 4; Neurointegration → report 1, patent application 1; No study repository → preprint 1, own imprint 1, patent application 1. Stream 2 · ResearchGate — planned, not built: no flows yet
+Which study families produced which kinds of output. Hyperbolic Field → own imprint 1, patent application 1; UAP / cybernetics → 0; Quantum sensors → 0; Art &amp; consciousness → patent application 1; GMS / GFS → journal 2, patent application 1; Respiratory, clinical → own imprint 1, patent application 1; Dream research → journal 4; Neurointegration → report 1, patent application 1; No study repository → preprint 1, own imprint 1, patent application 1. Stream 2 · ResearchGate — planned, not built: no flows yet
 
 </details>
 
@@ -68,7 +68,7 @@ The hub links them and uses the DOI as the key. Details: [Where published](docs/
 
 <details><summary>Figure description</summary>
 
-14 studies in 8 families; 5 public, 9 private; 16 linked outputs. Hyperbolic Field: Agricultural (PUBLIC, Available, 1 linked output, Patent application KZ 2025/1095.1 — not granted), Blood plasma (PUBLIC, Available, 1 linked output, Patent application KZ 2025/1095.1 — not granted), Yeast (S. cerevisiae) (PUBLIC, Available, 1 linked output, Patent application KZ 2025/1095.1 — not granted), DAAT crystal (PRIVATE · not yet published, 1 linked output, Patent application KZ 2025/1095.1 — not granted), Emitter programs (PRIVATE · not yet published, Planned, 0 linked outputs), Platform (umbrella) (PRIVATE · not yet published, Planned, 1 linked output, Patent application KZ 2025/1095.1 — not granted); UAP / cybernetics: UAP reverse engineering (PUBLIC, Available, 0 linked outputs); Quantum sensors: QTDSA sensor array (PUBLIC, Available, 0 linked outputs); Art &amp; consciousness: ASRP.art (PRIVATE · not yet published, 1 linked output, Patent application KZ 2025/0592.1 — not granted); GMS / GFS: Global Forecasting System (PRIVATE · not yet published, Planned, 3 linked outputs, Patent application KZ 2025/1096.1 — not granted), Global Mental System (PRIVATE · not yet published, Planned, 1 linked output); Respiratory, clinical: Inspira-X (PRIVATE · not yet published, Planned, 2 linked outputs, Patent application KZ 2025/0914.1 — not granted); Dream research: Dream research (PRIVATE · not yet published, Planned, 3 linked outputs); Neurointegration: ASRP.drift (PRIVATE · not yet published, Planned, 2 linked outputs, Patent application KZ 2026/0347.1 — not granted)
+14 studies in 8 families; 5 public, 9 private; 17 linked outputs. Hyperbolic Field: Agricultural (PUBLIC, Available, 2 linked outputs, Patent application KZ 2025/1095.1 — not granted), Blood plasma (PUBLIC, Available, 2 linked outputs, Patent application KZ 2025/1095.1 — not granted), Yeast (S. cerevisiae) (PUBLIC, Available, 2 linked outputs, Patent application KZ 2025/1095.1 — not granted), DAAT crystal (PRIVATE · not yet published, 1 linked output, Patent application KZ 2025/1095.1 — not granted), Emitter programs (PRIVATE · not yet published, Planned, 0 linked outputs), Platform (umbrella) (PRIVATE · not yet published, Planned, 1 linked output, Patent application KZ 2025/1095.1 — not granted); UAP / cybernetics: UAP reverse engineering (PUBLIC, Available, 0 linked outputs); Quantum sensors: QTDSA sensor array (PUBLIC, Available, 0 linked outputs); Art &amp; consciousness: ASRP.art (PRIVATE · not yet published, 1 linked output, Patent application KZ 2025/0592.1 — not granted); GMS / GFS: Global Forecasting System (PRIVATE · not yet published, Planned, 3 linked outputs, Patent application KZ 2025/1096.1 — not granted), Global Mental System (PRIVATE · not yet published, Planned, 1 linked output); Respiratory, clinical: Inspira-X (PRIVATE · not yet published, Planned, 2 linked outputs, Patent application KZ 2025/0914.1 — not granted); Dream research: Dream research (PRIVATE · not yet published, Planned, 3 linked outputs); Neurointegration: ASRP.drift (PRIVATE · not yet published, Planned, 2 linked outputs, Patent application KZ 2026/0347.1 — not granted)
 
 </details>
 
@@ -95,9 +95,9 @@ The DOI-keyed registry, with one page per work, the caveats and the DOI provenan
 
 - [Clinical Validation of Inspira-X](docs/publications/inspira-x-clinical-validation.md) ⚠ — 2026
 - [Reincarnation as an Object of Interdisciplinary Research](docs/publications/reincarnation-interdisciplinary-research.md) ⚠ — 2026
+- [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](docs/publications/chrono-regulatory-hyperbolic-field.md) ⚠ — 2026
 - [BCI Systems & Neural Interfaces — Technological Review](docs/publications/bci-systems-and-neural-interfaces-review.md) — 2025-10
 - [GMS/GFS architectural whitepaper](docs/publications/gms-gfs-architectural-whitepaper.md) ⚠ — 2025-01
-- [Grivtsova stress diagnostics](docs/publications/grivtsova-stress-diagnostics.md) ⚠ — 2024-09
 
 <a id="streams-1--2--3"></a>
 
@@ -110,7 +110,7 @@ hub links them and uses the DOI as the key.
 |:-:|---|
 | 1 | **GitHub study repositories**<br>Code, data and method for each study<br>Status: 5 public of 14<br>[Studies](docs/studies/README.md) |
 | 2 | **ResearchGate**<br>Author profiles and papers<br>Status: planned, not connected |
-| 3 | **asrp.science journal**<br>ASRP's own imprint, DOI prefix `10.66082`<br>Status: 2 articles with DOI; peer review not documented<br>[Details](docs/streams/README.md) |
+| 3 | **asrp.science journal**<br>ASRP's own imprint, DOI prefix `10.66082`<br>Status: 3 articles with DOI; peer review not documented<br>[Details](docs/streams/README.md) |
 
 More: **[Where published](docs/streams/README.md)**.
 
@@ -150,6 +150,8 @@ them by hand. Agents start at [`AGENTS.md`](AGENTS.md).
 <a id="data-classification"></a>
 
 How to report a problem and what never enters this repository: [`SECURITY.md`](SECURITY.md).
+
+**Licence:** text: CC BY 4.0 ([`LICENSE`](LICENSE)) · code in `tools/` and `tests/`: MIT ([`LICENSE-CODE`](LICENSE-CODE)) · third-party material: [`NOTICE`](NOTICE).
 
 ## ASRP ecosystem
 

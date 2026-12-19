@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-Blood plasma — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_BloodPlasma\_Study. Patent application KZ 2025/1095.1 — not granted. Linked outputs: FBHFS — KZ 2025/1095.1 (patent application, 2025)
+Blood plasma — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_BloodPlasma\_Study. Patent application KZ 2025/1095.1 — not granted. Linked outputs: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (own imprint, 2026); FBHFS — KZ 2025/1095.1 (patent application, 2025)
 
 </details>
 
@@ -26,12 +26,16 @@ Blood plasma — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_B
 | Status | Available |
 | Repository | public repository [ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;BloodPlasma_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study) · gitlink-only, 948 MB |
 | Patent application | [KZ 2025/1095.1](../patents/README.md#kz-2025-1095-1) |
-| Publications | none |
+| Publications | 1 |
 | ID | `hyperbolic-blood-plasma` |
 
 ## What this study is
 
 An exploratory pilot in which plasma from 7 donors was split into an untreated control and two hyperbolic-field emitter settings and photographed (101 photographs), then scored by computer vision and vision models. The study calls its best computer-vision result "suggestive but inconclusive" and does not measure clotting parameters. The linked patent application KZ 2025/1095.1 is an application, not a granted patent.
+
+## Publications linked to this study
+
+- [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](../publications/chrono-regulatory-hyperbolic-field.md) ⚠ — 2026 · [`10.66082/asrp-2026-003`](https://doi.org/10.66082/asrp-2026-003)
 
 ## Patent applications
 
