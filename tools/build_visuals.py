@@ -29,42 +29,32 @@ THEME = json.loads((ROOT / "tools" / "theme" / "asrp-dark.json").read_text(encod
 C, FONTS = THEME["colors"], THEME["fonts"]
 META = yaml.safe_load((ROOT / "metadata.yaml").read_text(encoding="utf-8"))
 
-STUDIES = META["studies"]
+FAMILIES = META["families"]
+PATENTS = META["patents"]
+PUBLICATIONS = META["publications"]
+_PATENT_OF: dict = {}
+for _p in PATENTS:
+    for _slug in _p.get("studies") or []:
+        _PATENT_OF.setdefault(_slug, []).append(_p["application"])
+# Each study carries the application number(s) it rests on, taken from patents[].studies (one source).
+STUDIES = [{**s, "patent": ", ".join(_PATENT_OF[s["slug"]])} if s["slug"] in _PATENT_OF else dict(s)
+           for s in META["studies"]]
 N_STUDIES = len(STUDIES)
 N_PUBLIC = sum(1 for s in STUDIES if s["visibility"] == "public")
 N_PRIVATE = N_STUDIES - N_PUBLIC
-N_REPORTS = len(META["reports"])
-N_JOURNAL = len(META["asrp_science_papers"])
-N_PATENTS = len(META["patents"])
+N_FAMILIES = len({s["family"] for s in STUDIES})
+N_REPORTS = sum(1 for p in PUBLICATIONS if p.get("report"))
+N_JOURNAL = sum(1 for p in PUBLICATIONS if p.get("kind") == "self-published")
+N_PATENTS = len(PATENTS)
 STREAMS = META["streams"]
 
-# Display names only (data stays in metadata.yaml). Keyed by slug; a missing slug fails loudly.
-NAMES = {
-    "hyperbolic-agricultural": ("Agricultural", "Сельское хозяйство"),
-    "hyperbolic-blood-plasma": ("Blood plasma", "Плазма крови"),
-    "hyperbolic-saccharomyces": ("Yeast (S. cerevisiae)", "Дрожжи (S. cerevisiae)"),
-    "hyperbolic-daat-crystal": ("DAAT crystal", "Кристалл DAAT"),
-    "hyperbolic-emitter-programs": ("Emitter programs", "Программы эмиттера"),
-    "hyperbolic-platform": ("Platform (umbrella)", "Платформа (зонтик)"),
-    "uap-reverse-engineering": ("UAP reverse engineering", "Реверс-инжиниринг UAP"),
-    "qtdsa": ("QTDSA sensor array", "Массив сенсоров QTDSA"),
-    "axionetic-art": ("ASRP.art", "ASRP.art"),
-    "global-forecasting-system": ("Global Forecasting System", "Система прогнозирования"),
-    "gms": ("Global Mental System", "Ментальная система"),
-    "inspira-x": ("Inspira-X", "Inspira-X"),
-    "banchenko-dream-research": ("Dream research", "Исследование сновидений"),
-    "asrp-drift": ("ASRP.drift", "ASRP.drift"),
-}
-FAMILY_NAMES = {
-    "Hyperbolic Field": ("Hyperbolic Field", "Hyperbolic Field"),
-    "UAP / Cybernetics": ("UAP / cybernetics", "UAP / кибернетика"),
-    "Quantum / Sensors": ("Quantum sensors", "Квантовые сенсоры"),
-    "Art & Consciousness": ("Art & consciousness", "Искусство и сознание"),
-    "GMS / GFS": ("GMS / GFS", "GMS / GFS"),
-    "Respiratory / Clinical": ("Respiratory, clinical", "Дыхание, клиника"),
-    "Dream research (foundation of GFS/GMS)": ("Dream research", "Сновидения"),
-    "Neurointegration core": ("Neurointegration", "Нейроинтеграция"),
-}
+# Display names come from metadata.yaml (studies[].short_*, families[].name_*); a missing one fails loudly.
+NAMES = {s["slug"]: (s.get("short_en"), s.get("short_ru")) for s in STUDIES}
+FAMILY_NAMES = {f["id"]: (f.get("name_en"), f.get("name_ru")) for f in FAMILIES}
+for _s in STUDIES:
+    if not all(NAMES[_s["slug"]]) or not all(FAMILY_NAMES.get(_s["family"], (None,))):
+        sys.exit(f"build_visuals: metadata.yaml needs short_en/short_ru for {_s['slug']!r} and family "
+                 f"{_s['family']!r} with name_en/name_ru in families")
 
 T = {
     "en": {
@@ -74,7 +64,7 @@ T = {
         "chips": [f"{N_STUDIES} studies", f"{N_PUBLIC} public · {N_PRIVATE} private",
                   f"{N_REPORTS} reports", f"{N_JOURNAL} journal DOIs"],
         "hub": "HUB",
-        "map_t": "Study map: 14 repositories in 8 families",
+        "map_t": f"Study map: {N_STUDIES} repositories in {N_FAMILIES} families",
         "map_s": "Each card is one study repository (Stream 1). Label = real GitHub visibility.",
         "pub": "PUBLIC", "priv": "PRIVATE · not yet published", "pat": "patent",
         "st_t": "Three streams, one registry",
@@ -95,7 +85,7 @@ T = {
         "chips": [f"{N_STUDIES} исследований", f"{N_PUBLIC} публичных · {N_PRIVATE} приватных",
                   f"{N_REPORTS} отчётов", f"{N_JOURNAL} DOI журнала"],
         "hub": "ХАБ",
-        "map_t": "Карта исследований: 14 репозиториев в 8 семействах",
+        "map_t": f"Карта исследований: {N_STUDIES} репозиториев в {N_FAMILIES} семействах",
         "map_s": "Каждая карточка — один репозиторий исследования (Поток 1). Метка — реальная видимость на GitHub.",
         "pub": "ПУБЛИЧНОЕ", "priv": "ПРИВАТНОЕ · ещё не опубликовано", "pat": "патент",
         "st_t": "Три потока, один реестр",
@@ -243,8 +233,6 @@ def study_map(lang: str) -> str:
     t = T[lang]
     fams: "OrderedDict[str, list]" = OrderedDict()
     for s in STUDIES:
-        if s["slug"] not in NAMES or s["family"] not in FAMILY_NAMES:
-            sys.exit(f"build_visuals: add a display name for {s['slug']!r} / family {s['family']!r}")
         fams.setdefault(s["family"], []).append(s)
     big = max(fams, key=lambda f: len(fams[f]))
     rest = [f for f in fams if f != big]

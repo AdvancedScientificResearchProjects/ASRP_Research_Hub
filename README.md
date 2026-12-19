@@ -109,7 +109,7 @@ scope of the program is visible, not to imply they are available. Heavy studies 
 
 <details><summary>Figure description</summary>
 
-Study map: 14 repositories in 8 families. Hyperbolic Field: Agricultural (public), Blood plasma (public), Yeast (S. cerevisiae) (public), DAAT crystal (private · not yet published), Emitter programs (private · not yet published), Platform (umbrella) (private · not yet published); UAP / cybernetics: UAP reverse engineering (public); Quantum sensors: QTDSA sensor array (public); Art &amp; consciousness: ASRP.art (private · not yet published, patent KZ 2025/0592.1 + PCT); GMS / GFS: Global Forecasting System (private · not yet published, patent KZ 2025/1096.1), Global Mental System (private · not yet published); Respiratory, clinical: Inspira-X (private · not yet published, patent KZ 2025/0914.1); Dream research: Dream research (private · not yet published); Neurointegration: ASRP.drift (private · not yet published, patent KZ 413554).
+Study map: 14 repositories in 8 families. Hyperbolic Field: Agricultural (public), Blood plasma (public), Yeast (S. cerevisiae) (public), DAAT crystal (private · not yet published), Emitter programs (private · not yet published), Platform (umbrella) (private · not yet published); UAP / cybernetics: UAP reverse engineering (public); Quantum sensors: QTDSA sensor array (public); Art &amp; consciousness: ASRP.art (private · not yet published, patent KZ 2025/0592.1); GMS / GFS: Global Forecasting System (private · not yet published, patent KZ 2025/1096.1), Global Mental System (private · not yet published); Respiratory, clinical: Inspira-X (private · not yet published, patent KZ 2025/0914.1); Dream research: Dream research (private · not yet published); Neurointegration: ASRP.drift (private · not yet published, patent KZ 413554).
 
 </details>
 
@@ -377,7 +377,7 @@ Machine-readable links to the ASRP control plane (agent hierarchy, model vault) 
 |---|---|---|---|
 | **ASRP.drift** | KZ 413554 | `studies/asrp-drift` | [View](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
 | **GFS** | KZ 2025/1096.1 | `studies/global-forecasting-system` | [View](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
-| **ASRP.art** | KZ 2025/0592.1 + PCT | `studies/axionetic-art` | [View](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
+| **ASRP.art** | KZ 2025/0592.1 | `studies/axionetic-art` | [View](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
 | **Inspira-X** | KZ 2025/0914.1 | `studies/inspira-x` | [View](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
 | **Biophotonic Neurodiagnostic System** | KZ 2025/1097.1 | BCI / EEG diagnostics line | [View](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
 

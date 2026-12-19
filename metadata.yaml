@@ -1,6 +1,8 @@
 # metadata.yaml — ASRP_Research_Hub
 # Machine-readable source of truth / Машиночитаемый источник истины.
-# Keep in sync with README.md (EN) and README.ru.md (RU). DOI is the PRIMARY key; RG ID is reference-only
+schema: asrp.research_hub/2
+# Schema v2 (2026-12-19): families, study titles, publications <-> studies and patents <-> studies live here,
+# once; tools/build_visuals.py (and the page generator) read them. DOI is the PRIMARY key; RG ID is reference-only
 # (ResearchGate blocks automated verification — HTTP 403).
 # Видимость (visibility) управляется владельцем репозитория и не выводится из этого файла.
 
@@ -10,6 +12,7 @@ hub:
   title_ru: Научный хаб ASRP
   type: registry-hub           # navigation index, not a content store / навигационный индекс, не хранилище
   status: Active               # hub maintenance status; stream statuses are per-stream below
+  visibility: private          # real GitHub visibility of THIS repository (2026-12-19); the owner flips it when the hub is published
   version: 1.0
   organization: Advanced Scientific Research Projects (ASRP)
   website: https://asrp.tech
@@ -61,189 +64,397 @@ streams:
       подтверждают то же самое. ASRP — собственный Crossref-издатель, DOI-префикс 10.66082
       («ASRP Science»).
 
+
+# Study families / Семейства исследований. `studies[].family` refers to `id`. name_* is the display name used by
+# every page and figure (taken from the former FAMILY_NAMES of tools/build_visuals.py); summary_* is copied from the
+# family sections of README.md / README.ru.md. Order = reading order of the pages.
+# TODO(owner): summary_en/summary_ru for uap-cybernetics, quantum-sensors and art-consciousness — the README never
+# had a family text for them (they were listed under "Other studies"); left empty rather than invented.
+families:
+  - id: hyperbolic-field
+    name_en: Hyperbolic Field
+    name_ru: Hyperbolic Field
+    summary_en: >-
+      Field studies of the "Hyperbolic Field" hypothesis across biological substrates — plant/seed growth,
+      blood-plasma coagulation, yeast, crystal structure.
+    summary_ru: >-
+      Полевые исследования гипотезы «Hyperbolic Field» на биологических субстратах — рост растений/семян,
+      свёртываемость плазмы крови, дрожжи, структура кристалла.
+    planned_en:
+      - Hyperbolic Field Plants Study — pre-registration on OSF declared for 2026-04-22
+      - Hyperbolic Field Fish Caviar Study — pre-registration on OSF declared for 2026-04-22
+    planned_ru:
+      - Исследование растений (Hyperbolic Field Plants Study) — пререгистрация на OSF заявлена на 2026-04-22
+      - Исследование рыбьей икры (Hyperbolic Field Fish Caviar Study) — пререгистрация на OSF заявлена на 2026-04-22
+  - id: uap-cybernetics
+    name_en: UAP / cybernetics
+    name_ru: UAP / кибернетика
+  - id: quantum-sensors
+    name_en: Quantum sensors
+    name_ru: Квантовые сенсоры
+  - id: art-consciousness
+    name_en: Art & consciousness
+    name_ru: Искусство и сознание
+  - id: gms-gfs
+    name_en: GMS / GFS
+    name_ru: GMS / GFS
+    summary_en: >-
+      Global Mental System and Global Forecasting System — a proposed architecture for "right-brain
+      technologies" built on biological consciousness carriers, AI, quantum computing and blockchain
+      (conceptual, not deployed).
+    summary_ru: >-
+      Глобальная ментальная система и Глобальная система прогнозирования — предлагаемая архитектура
+      «правополушарных технологий» на биологических носителях сознания, ИИ, квантовых вычислениях и блокчейне
+      (концептуально, не развёрнуто).
+  - id: respiratory-clinical
+    name_en: Respiratory, clinical
+    name_ru: Дыхание, клиника
+    summary_en: >-
+      Respiratory-analysis work (Inspira-X). The "Clinical Validation" paper is published via ASRP's own
+      imprint; it is not independent validation.
+    summary_ru: >-
+      Работа по анализу дыхания (Inspira-X). Статья «Clinical Validation» издана через собственный импринт
+      ASRP; это не независимая валидация.
+  - id: dream-research
+    name_en: Dream research
+    name_ru: Сновидения
+    summary_en: >-
+      Lucid-dream induction, mnemonic dream synchronisation, and the economics of transcendental-state
+      markets — the empirical foundation beneath GFS/GMS.
+    summary_ru: >-
+      Индукция осознанных сновидений, мнемоническая синхронизация сновидений и экономика рынков
+      трансцендентальных состояний — эмпирический фундамент под GFS/GMS.
+  - id: neurointegration
+    name_en: Neurointegration
+    name_ru: Нейроинтеграция
+    summary_en: >-
+      Central neurointegration platform (ASRP.drift); the BCI/neural-interface technical review is written
+      around it.
+    summary_ru: >-
+      Центральная платформа нейроинтеграции (ASRP.drift); технический обзор BCI/нейроинтерфейсов написан
+      вокруг неё.
+
 # Stream 1 — study submodules under studies/. Visibility is the REAL, current GitHub
 # visibility of each study repo (verified 2026-12-19) — private entries are NOT yet published.
 # Поток 1 — исследования в studies/. Видимость — реальная текущая видимость репозитория
 # на GitHub (проверено 2026-12-19); приватные ещё не опубликованы.
+# title_* = the study's name in the registry tables of README.md / README.ru.md; short_* = the short label of the
+# figures (former NAMES of tools/build_visuals.py). Patent applications are linked from `patents[].studies`.
+# TODO(owner): summary_en/summary_ru per study (one or two sentences, taken from each study's own repository and
+# checked with ASRP_All_Memory tools/check.py). Not filled here on purpose: the hub must not invent them.
 studies:
   - slug: hyperbolic-agricultural
     repo: ASRP_Hyperbolic_Field_Agricultural_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
     visibility: public
     status: Available
-    family: Hyperbolic Field
+    family: hyperbolic-field
+    title_en: Hyperbolic Field — Agricultural
+    title_ru: Hyperbolic Field — сельскохозяйственное
+    short_en: Agricultural
+    short_ru: Сельское хозяйство
   - slug: hyperbolic-blood-plasma
     repo: ASRP_Hyperbolic_Field_BloodPlasma_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study
     visibility: public
     status: Available
-    family: Hyperbolic Field
+    family: hyperbolic-field
+    title_en: Hyperbolic Field — Blood Plasma
+    title_ru: Hyperbolic Field — плазма крови
+    short_en: Blood plasma
+    short_ru: Плазма крови
+    gitlink_size: 948 MB
     note: gitlink-only, ~948 MB, update=none (bytes not cloned)
   - slug: hyperbolic-saccharomyces
     repo: ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study
     visibility: public
     status: Available
-    family: Hyperbolic Field
+    family: hyperbolic-field
+    title_en: Hyperbolic Field — Saccharomyces cerevisiae
+    title_ru: Hyperbolic Field — дрожжи Saccharomyces cerevisiae
+    short_en: Yeast (S. cerevisiae)
+    short_ru: Дрожжи (S. cerevisiae)
+    gitlink_size: 2.4 GB
     note: gitlink-only, ~2.4 GB, update=none (bytes not cloned)
   - slug: hyperbolic-daat-crystal
     repo: ASRP_Hyperbolic_Field_DAAT_Crystal_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study
     visibility: private   # not yet published / ещё не опубликован
     status: Available
-    family: Hyperbolic Field
+    family: hyperbolic-field
+    title_en: Hyperbolic Field — DAAT Crystal
+    title_ru: Hyperbolic Field — кристалл DAAT
+    short_en: DAAT crystal
+    short_ru: Кристалл DAAT
   - slug: uap-reverse-engineering
     repo: ASRP_UAP_Reverse_Engineering_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
     visibility: public
     status: Available
-    family: UAP / Cybernetics
+    family: uap-cybernetics
+    title_en: UAP Reverse Engineering
+    title_ru: Реверс-инжиниринг UAP
+    short_en: UAP reverse engineering
+    short_ru: Реверс-инжиниринг UAP
   - slug: qtdsa
     repo: ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA
     visibility: public
     status: Available
-    family: Quantum / Sensors
+    family: quantum-sensors
+    title_en: Quantum-Grade Time Deviation Sensor Array (QTDSA)
+    title_ru: Квантовый массив сенсоров отклонения времени (QTDSA)
+    short_en: QTDSA sensor array
+    short_ru: Массив сенсоров QTDSA
   - slug: axionetic-art
     repo: ASRP_Axionetic_Sensing_Reactions_Platform_in_Art
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art
     visibility: private   # not yet published / ещё не опубликован
     status: Available
-    family: Art & Consciousness
-    patent: KZ 2025/0592.1 + PCT
+    family: art-consciousness
+    title_en: Axionetic Sensing Reactions Platform in Art (ASRP.art)
+    title_ru: Искусство и сознание (ASRP.art)
+    short_en: ASRP.art
+    short_ru: ASRP.art
   - slug: hyperbolic-emitter-programs
     repo: ASRP_Hyperbolic_Field_Emitter_Programs
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs
     visibility: private   # not yet published / ещё не опубликован
     status: Planned
-    family: Hyperbolic Field
+    family: hyperbolic-field
+    title_en: Hyperbolic Field — Emitter Programs
+    title_ru: Hyperbolic Field — программы эмиттера
+    short_en: Emitter programs
+    short_ru: Программы эмиттера
   - slug: hyperbolic-platform
     repo: ASRP_Hyperbolic_Field_Platform_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study
     visibility: private   # not yet published / ещё не опубликован
     status: Planned
-    family: Hyperbolic Field
+    family: hyperbolic-field
+    title_en: Hyperbolic Field — Platform (theoretical umbrella)
+    title_ru: Hyperbolic Field — платформа (теоретический зонтик)
+    short_en: Platform (umbrella)
+    short_ru: Платформа (зонтик)
     note: theoretical umbrella over the hyperbolic-* family; does not duplicate sub-study data
   - slug: global-forecasting-system
     repo: Global_Forecasting_System_Study
     url: https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study
     visibility: private   # not yet published / ещё не опубликован
     status: Planned
-    family: GMS / GFS
-    patent: KZ 2025/1096.1
+    family: gms-gfs
+    title_en: Global Forecasting System (GFS)
+    title_ru: Глобальная система прогнозирования (GFS)
+    short_en: Global Forecasting System
+    short_ru: Система прогнозирования
   - slug: gms
     repo: Global_Mental_System_Study
     url: https://github.com/AdvancedScientificResearchProjects/Global_Mental_System_Study
     visibility: private   # not yet published / ещё не опубликован
     status: Planned
-    family: GMS / GFS
+    family: gms-gfs
+    title_en: Global Mental System (GMS)
+    title_ru: Глобальная ментальная система (GMS)
+    short_en: Global Mental System
+    short_ru: Ментальная система
   - slug: inspira-x
     repo: Inspira-X_Study
     url: https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study
     visibility: private   # not yet published / ещё не опубликован
     status: Planned
-    family: Respiratory / Clinical
-    patent: KZ 2025/0914.1
+    family: respiratory-clinical
+    title_en: Inspira-X (respiratory analysis)
+    title_ru: Inspira-X (респираторный анализ)
+    short_en: Inspira-X
+    short_ru: Inspira-X
   - slug: banchenko-dream-research
     repo: Banchenko_Dream_Research_Study
     url: https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study
     visibility: private   # not yet published / ещё не опубликован
     status: Planned
-    family: Dream research (foundation of GFS/GMS)
+    family: dream-research
+    title_en: Banchenko Dream Research (foundation of GFS/GMS)
+    title_ru: Исследование сновидений Банченко (фундамент GFS/GMS)
+    short_en: Dream research
+    short_ru: Исследование сновидений
   - slug: asrp-drift
     repo: ASRP_Drift_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study
     visibility: private   # not yet published / ещё не опубликован
     status: Planned
-    family: Neurointegration core
-    patent: KZ 413554
+    family: neurointegration
+    title_en: ASRP.drift (neurointegration core)
+    title_ru: ASRP.drift (ядро нейроинтеграции)
+    short_en: ASRP.drift
+    short_ru: ASRP.drift
 
-# Standalone reports under reports/ — PDFs for works that have NO dedicated study repo
-# (Stream 1 = —). These are the established exception to "the hub stores no PDF".
-reports:
-  - slug: bci-systems-and-neural-interfaces-review
-    file: bci-systems-and-neural-interfaces-review.pdf
+# Publications and reports / Публикации и отчёты — ONE list (replaces the former `reports:` and
+# `asrp_science_papers:`), in the order of the README "publications and reports" table (row N = N-th entry).
+#   kind:   journal-article | self-published (ASRP's own Crossref imprint 10.66082) | technical-report
+#   studies: study slugs the work belongs to (the README "Stream 1" column); family: only when no study is named
+#   report: folder under reports/ that holds this work's files; file: its PDF there (null = PDF not stored)
+#   journal_document: path inside the private journal/documents submodule (Stream 3)
+#   Venue and full title of a stored report come from reports/<id>/metadata.yaml.
+publications:
+  - id: inspira-x-clinical-validation
+    kind: self-published
+    title_en: Clinical Validation of Inspira-X
+    title_ru: Клиническая валидация Inspira-X (Clinical Validation of Inspira-X)
+    venue: ASRP Science
+    doi: 10.66082/asrp-2026-001
+    date: 2026
+    studies: [inspira-x]
+    journal_document: journal/documents/documents/inspira-x
+    caveat_en: >-
+      Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not
+      independent validation; the title does not mean that independent clinical validation exists.
+    caveat_ru: >-
+      Издано через собственный Crossref-импринт ASRP (10.66082) — аффилированного с основателем издателя, это
+      не независимая валидация; название не означает, что независимая клиническая валидация существует.
+  - id: bci-systems-and-neural-interfaces-review
+    kind: technical-report
+    title_en: BCI Systems & Neural Interfaces — Technological Review
+    title_ru: Обзор BCI-систем и нейроинтерфейсов (технологический обзор)
     doi: null
-    type: technical-report
+    rg_id: 396126506
     date: 2025-10
-  - slug: grivtsova-stress-diagnostics
-    file: grivtsova-stress-diagnostics.pdf
-    doi: 10.58372/2835-6276.1206
-    osf: osf.io/trbq5
-    rg_id: 394039715
-    date: 2024-08
-    license: CC BY 4.0
-    caveat: >-
-      Peer-reviewed, CC BY 4.0-licensed paper; Grivtsova is a named co-author. EEG/stress figures
-      are already public via the cited DOI, not internal data. Clinical findings as reported in
-      the paper, not independently re-verified by ASRP.
-  - slug: gms-gfs-architectural-whitepaper
-    file: gms-gfs-architectural-whitepaper.pdf
+    studies: [asrp-drift]
+    report: reports/bci-systems-and-neural-interfaces-review/
+    file: bci-systems-and-neural-interfaces-review.pdf
+  - id: gms-gfs-architectural-whitepaper
+    kind: journal-article
+    title_en: GMS/GFS architectural whitepaper
+    title_ru: Архитектурный whitepaper GMS/GFS
     doi: 10.33140/JIBF.03.01.03
     osf: osf.io/yq5wt
     rg_id: 388438082
     date: 2025-01
-    caveat: Proposed/conceptual architecture (founder-disclosed), not deployed.
-  - slug: forecasting-banchenko-technology
-    file: forecasting-banchenko-technology.pdf
+    studies: [global-forecasting-system, gms]
+    report: reports/gms-gfs-architectural-whitepaper/
+    file: gms-gfs-architectural-whitepaper.pdf
+    caveat_en: Proposed/conceptual architecture (founder-disclosed), not deployed.
+    caveat_ru: Предлагаемая/концептуальная архитектура (раскрыта основателем), не развёрнута.
+  - id: grivtsova-stress-diagnostics
+    kind: journal-article
+    title_en: Grivtsova stress diagnostics
+    title_ru: Диагностика стресса по методу Гривцовой
+    doi: 10.58372/2835-6276.1206
+    osf: osf.io/trbq5
+    rg_id: 394039715
+    date: 2024-08   # TODO(owner): reports/grivtsova-stress-diagnostics/metadata.yaml says 2024-09 (published 2024-09-05)
+    license: CC BY 4.0
+    family: dream-research
+    report: reports/grivtsova-stress-diagnostics/
+    file: grivtsova-stress-diagnostics.pdf
+    caveat_en: >-
+      CC BY 4.0-licensed journal paper; Grivtsova is a named co-author. EEG/stress figures
+      are already public via the cited DOI, not internal data. Clinical findings as reported in
+      the paper, not independently re-verified by ASRP.
+    caveat_ru: >-
+      Журнальная статья под лицензией CC BY 4.0; Гривцова — названный соавтор. Рисунки по ЭЭГ/стрессу уже
+      публичны через указанный DOI, это не внутренние данные. Клинические выводы приведены так, как в статье, и
+      не перепроверялись ASRP независимо.
+  - id: forecasting-banchenko-technology
+    kind: journal-article
+    title_en: Forecasting via Banchenko-Technology
+    title_ru: Прогнозирование по «Banchenko-Technology»
     doi: 10.33425/2690-8077.1119
     rg_id: 381995064
     date: 2024-07
-    caveat: BlackRock attribution is as presented in the cited paper; not independently verified.
-  - slug: banchenko-dream-synchronization
-    file: banchenko-dream-synchronization.pdf
+    studies: [global-forecasting-system]
+    report: reports/forecasting-banchenko-technology/
+    file: forecasting-banchenko-technology.pdf
+    caveat_en: BlackRock attribution is as presented in the cited paper; not independently verified.
+    caveat_ru: Атрибуция BlackRock приведена как в цитируемой статье; независимо не проверена.
+  - id: banchenko-dream-synchronization
+    kind: journal-article
+    title_en: Dream-synchronisation methodology
+    title_ru: Методология синхронизации сновидений
     doi: 10.33140/iimj.02.01.06
     osf: osf.io/mgpxn
     rg_id: 378492219
     date: 2024-01
-  - slug: banchenko-market-nft-funding
-    file: null
+    studies: [banchenko-dream-research]
+    report: reports/banchenko-dream-synchronization/
+    file: banchenko-dream-synchronization.pdf
+  - id: banchenko-market-nft-funding
+    kind: journal-article
+    title_en: Banchenko-Market funding (blockchain/NFT)
+    title_ru: Финансирование через блокчейн/NFT («Banchenko-Market»)
     doi: 10.55186/2413046X_2023_8_8_414
     rg_id: 378492156
     date: 2023-08
-    caveat: Proposed NFT-funding business model; PDF not yet stored in this repo.
-  - slug: banchenko-lucid-dreaming-induction
-    file: banchenko-lucid-dreaming-induction.pdf
+    studies: [banchenko-dream-research]
+    report: reports/banchenko-market-nft-funding/
+    file: null
+    caveat_en: Proposed NFT-funding business model; PDF not yet stored in this repo.
+    caveat_ru: Предлагаемая бизнес-модель NFT-финансирования; PDF в этом репозитории пока не хранится.
+  - id: banchenko-lucid-dreaming-induction
+    kind: journal-article
+    title_en: Lucid dreaming induction (Banchenko Algorithm)
+    title_ru: Индукция осознанных сновидений (алгоритм Банченко)
     doi: 10.15761/JBN.1000134
     rg_id: 370913525
     date: 2023-03
-
-# ASRP Science (self-published) — listed, founder-affiliated publisher; not independent validation.
-asrp_science_papers:
-  - title: Clinical Validation of Inspira-X
-    doi: 10.66082/asrp-2026-001
-    year: 2026
-    caveat: Self-published via ASRP's own Crossref imprint; Inspira-X study repo is private.
-    journal_document_slug: journal/documents/documents/inspira-x
-  - title: Reincarnation as an Object of Interdisciplinary Research
+    studies: [banchenko-dream-research]
+    report: reports/banchenko-lucid-dreaming-induction/
+    file: banchenko-lucid-dreaming-induction.pdf
+  - id: reincarnation-interdisciplinary-research
+    kind: self-published
+    title_en: Reincarnation as an Object of Interdisciplinary Research
+    title_ru: Реинкарнация как объект междисциплинарного исследования
+    venue: ASRP Science
     doi: 10.66082/asrp-2026-002
-    year: 2026
-    caveat: Self-published via ASRP's own Crossref imprint.
-    journal_document_slug: journal/documents/documents/reincarnation-interdisciplinary-research
+    date: 2026
+    journal_document: journal/documents/documents/reincarnation-interdisciplinary-research
+    caveat_en: Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation.
+    caveat_ru: Издано через собственный Crossref-импринт ASRP (10.66082) — аффилированного с основателем издателя, это не независимая валидация.
+  # README row 10 — was in both READMEs but missing from this file until schema v2.
+  - id: banchenko-business-model-nft
+    kind: null   # TODO(owner): the README row names no type, venue or DOI for this OSF record
+    title_en: Banchenko Business Model (NFT-funding)
+    title_ru: Бизнес-модель Банченко (NFT-финансирование)
+    osf: osf.io/3k7tn
+    date: 2024-06
 
-# Patents grounding studies in this hub. Application numbers are provisional/pending
+# Patent applications grounding studies in this hub. Application numbers are provisional/pending
 # unless shown as a granted serial; status should be confirmed in the linked Kazpatent repo.
+# `studies` links an application to the studies it rests on; `line_*` names a research line with no study repo.
 patents:
-  - name: ASRP.drift (Advanced Synchro-Resonance Platform)
+  - id: kz-413554
+    name: ASRP.drift (Advanced Synchro-Resonance Platform)
+    name_ru: ПНИР.дрифт (ASRP.drift)
     application: KZ 413554
     url: https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent
-    grounds: asrp-drift study
-  - name: GFS (Global Forecasting System)
+    studies: [asrp-drift]
+  - id: kz-2025-1096-1
+    name: GFS (Global Forecasting System)
+    name_ru: ГСП (GFS)
     application: KZ 2025/1096.1
     url: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent
-    grounds: global-forecasting-system study
-  - name: ASRP.art (Axionetic Sensing Reactions Platform in Art)
-    application: KZ 2025/0592.1 + PCT
+    studies: [global-forecasting-system]
+  - id: kz-2025-0592-1
+    name: ASRP.art (Axionetic Sensing Reactions Platform in Art)
+    name_ru: ПНИР.искусство (ASRP.art)
+    application: KZ 2025/0592.1
+    note: PCT/KZ2026/000010 deemed withdrawn 2026-05-12 (fees not paid)   # ASRP_All_Memory brain/facts/patent-portfolio.yaml
     url: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent
-    grounds: axionetic-art study
-  - name: Inspira-X (Respiratory Analysis)
+    studies: [axionetic-art]
+  - id: kz-2025-0914-1
+    name: Inspira-X (Respiratory Analysis)
+    name_ru: Inspira-X
     application: KZ 2025/0914.1
     url: https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent
-    grounds: inspira-x study
-  - name: Biophotonic Neurodiagnostic System
+    studies: [inspira-x]
+  - id: kz-2025-1097-1
+    name: Biophotonic Neurodiagnostic System
+    name_ru: Биофотонная нейродиагностическая система
     application: KZ 2025/1097.1
     url: https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent
-    grounds: BCI / neural-interface and EEG diagnostics line
+    studies: []
+    line_en: BCI / neural-interface and EEG diagnostics line
+    line_ru: Линия BCI / ЭЭГ-диагностики
 
 # --- asrp.memory uniform passport (common keys; see asrp.memory index.md § Источники) ---
 id: ASRP_Research_Hub
@@ -257,4 +468,4 @@ description: "Publication registry keyed by DOI, 14 study repositories (studies/
 description_ru: "Реестр публикаций по DOI, 14 study-репозиториев (studies/), отдельные PDF-отчёты (reports/), журнал."
 language: [en, ru]
 memory_path: sources/research-hub
-last_updated: "2026-11-19"
+last_updated: "2026-12-19"
