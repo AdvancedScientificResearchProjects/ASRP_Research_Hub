@@ -17,7 +17,7 @@ patents are applications, not grants, and no clinical validation exists.
 
 <details><summary>Figure description</summary>
 
-ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of ASRP research, linked across three publishing channels. 14 studies in 8 families: Hyperbolic Field: 6 studies (3 public); UAP / cybernetics: 1 study (public); Quantum sensors: 1 study (public); Art &amp; consciousness: 1 study (private); GMS / GFS: 2 studies (private); Respiratory analysis: 1 study (private); Dream research: 1 study (private); Neurointegration: 1 study (private). Each study is a node (public: filled cyan; private: dashed ring, not yet published), grouped by family; around it, the publications and patent applications linked to it in metadata.yaml: 4 journal articles (external DOI); 2 proposals/whitepapers (journal DOI, not research articles); 1 preprint (not peer-reviewed); 3 self-published on asrp.science (ASRP's own imprint); 1 technical report (no DOI); 6 patent applications (filings, not granted); 3 linked to no study or family orbit the hub. Three publishing-channel badges sit on the hub: 1 GitHub studies (active), 2 ResearchGate (planned), 3 asrp.science (active). 5 public; 9 private · not yet published; 11 publications; 6 patent applications.
+ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of ASRP research, linked across three publishing channels. 14 studies in 8 families: Hyperbolic Field: 6 studies (3 public); UAP / cybernetics: 1 study (public); Quantum sensors: 1 study (public); Art &amp; consciousness: 1 study (private); GMS / GFS: 2 studies (private); Respiratory analysis: 1 study (private); Dream research: 1 study (private); Neurointegration: 1 study (private). Each study is a node (public: filled cyan; private: dashed ring, not yet published), grouped by family; around it, the publications and patent applications linked to it in metadata.yaml: 4 journal articles (external DOI); 2 proposals/whitepapers (journal DOI, not research articles); 1 preprint (not peer-reviewed); 3 self-published on asrp.science (ASRP's own imprint); 1 technical report (no DOI); 6 patent applications (filings, not granted); 3 linked to no study or family orbit the hub. Three publishing-channel badges sit on the hub: 1 GitHub studies (active), 2 ResearchGate (not linked yet), 3 asrp.science (active). 5 public; 9 private · not yet published; 11 publications; 6 patent applications.
 
 </details>
 </div>
@@ -48,7 +48,7 @@ ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of AS
 
 <details><summary>Figure description</summary>
 
-Which study families produced which kinds of output. Hyperbolic Field → own imprint 1, patent application 1; UAP / cybernetics → 0; Quantum sensors → 0; Art &amp; consciousness → patent application 1; GMS / GFS → journal 1, proposal 1, patent application 1; Respiratory analysis → own imprint 1, patent application 1; Dream research → journal 3, proposal 1; Neurointegration → report 1, patent application 1; No study or family → preprint 1, own imprint 1, patent application 1. Channel 2 · ResearchGate — planned, not built: no flows yet
+Which study families produced which kinds of output. Hyperbolic Field → own imprint 1, patent application 1; UAP / cybernetics → 0; Quantum sensors → 0; Art &amp; consciousness → patent application 1; GMS / GFS → journal 1, proposal 1, patent application 1; Respiratory analysis → own imprint 1, patent application 1; Dream research → journal 3, proposal 1; Neurointegration → report 1, patent application 1; No study or family → preprint 1, own imprint 1, patent application 1. Channel 2 · ResearchGate — not linked yet: no flows
 
 </details>
 
@@ -57,7 +57,7 @@ Which study families produced which kinds of output. Hyperbolic Field → own im
 ## Overview
 
 This repository is a **registry hub**, not a content store. The same body of ASRP work is published in three
-places: GitHub study repositories, ResearchGate (planned) and the asrp.science journal (DOI prefix `10.66082`).
+places: GitHub study repositories, ResearchGate (not linked yet) and the asrp.science journal (DOI prefix `10.66082`).
 The hub links them and uses the DOI as the key. Details: [Where published](docs/streams/README.md).
 
 ## Study families
@@ -106,17 +106,17 @@ The DOI-keyed registry, with one page per work, the caveats and the DOI provenan
 ASRP research appears in three channels (earlier called "streams"). The same work can be in several of them; the
 hub links them and uses the DOI as the key.
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/streams-mobile.en.svg"><img src="docs/assets/visuals/streams.en.svg" width="100%" alt="Three publishing channels linked by the registry hub: GitHub study repositories (active), ResearchGate (planned), asrp.science journal (active); DOI is the key"></picture>
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/streams-mobile.en.svg"><img src="docs/assets/visuals/streams.en.svg" width="100%" alt="Three publishing channels linked by the registry hub: GitHub study repositories (active), ResearchGate (not linked yet), asrp.science journal (active); DOI is the key"></picture>
 
 <details><summary>Figure description</summary>
 
-Where ASRP research is published. Channel 1, GitHub study repositories (active): Code, data and method: one repository per study; 5 public of 14 repositories; 9 private · not yet published; Channel 2, ResearchGate (planned · not built): Author profiles and papers; not connected; not shown in the hub yet; Channel 3, asrp.science journal (active): ASRP's own imprint, DOI prefix 10.66082; 3 articles with DOI; peer review not documented. Channels 1 and 3 feed the hub; channel 2 is planned and not connected. The hub is ASRP\_Research\_Hub: registry that links the channels, not a content store; DOI = key; 14 studies · 11 publications, all venues · 7 PDF reports.
+Where ASRP research is published. Channel 1, GitHub study repositories (active): Code, data and method: one repository per study; 5 public of 14 repositories; 9 private · not yet published; Channel 2, ResearchGate (not linked yet): Author profiles, papers, lab page; not linked yet; none listed in the hub yet; Channel 3, asrp.science journal (active): ASRP's own imprint, DOI prefix 10.66082; 3 articles with DOI; peer review not documented. Channels 1 and 3 feed the hub; channel 2 exists but is not linked yet. The hub is ASRP\_Research\_Hub: registry that links the channels, not a content store; DOI = key; 14 studies · 11 publications, all venues · 7 PDF reports.
 
 </details>
 
 - **1 · [GitHub study repositories](docs/studies/README.md)** — code, data and method for each study.
   *Active:* 5 public of 14.
-- **2 · ResearchGate** — author profiles and publications. *Planned:* not connected yet.
+- **2 · ResearchGate** — author profiles, papers and a lab page exist. *Not linked yet:* the hub lists none of them yet.
 - **3 · [asrp.science journal](docs/streams/README.md)** — ASRP's own imprint, DOI prefix `10.66082`. *Active:* 3 articles with DOI;
   peer review not described.
 

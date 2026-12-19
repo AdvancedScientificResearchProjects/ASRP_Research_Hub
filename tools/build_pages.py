@@ -103,7 +103,7 @@ L = {
         hub_link="ASRP Research Hub",
         fig_map="Study map: every study repository by family, with its visibility, status and linked outputs",
         fig_overview="Outputs by family: which study families produced which kinds of output",
-        fig_streams="Three publishing channels linked by the registry hub: GitHub study repositories (active), ResearchGate (planned), asrp.science journal (active); DOI is the key",
+        fig_streams="Three publishing channels linked by the registry hub: GitHub study repositories (active), ResearchGate (not linked yet), asrp.science journal (active); DOI is the key",
         fig_timeline="Publications timeline: papers, preprints, reports and patent applications by date",
         fig_evidence="Evidence strength: findings of public studies by evidence level",
         count_line="{n} studies ({p} public, {q} not yet published) · {pb} publications · {pt} patent applications",
@@ -159,7 +159,7 @@ L = {
         hub_link="Научный хаб ASRP",
         fig_map="Карта исследований: все репозитории по семействам, с видимостью, статусом и связанными результатами",
         fig_overview="Результаты по семействам: какие семейства исследований дали какие результаты",
-        fig_streams="Три канала публикации, связанные хабом-реестром: GitHub-исследования (активен), ResearchGate (запланирован), журнал asrp.science (активен); ключ — DOI",
+        fig_streams="Три канала публикации, связанные хабом-реестром: GitHub-исследования (активен), ResearchGate (пока не подключён), журнал asrp.science (активен); ключ — DOI",
         fig_timeline="Хронология публикаций: статьи, препринты, отчёты и патентные заявки по датам",
         fig_evidence="Сила доказательств: выводы публичных исследований по уровню доказательности",
         count_line="Исследований: {n} (публичных: {p}, ещё не опубликованы: {q}) · публикаций: {pb} · патентных заявок: {pt}",
@@ -170,8 +170,8 @@ STATUS = {"en": {"Available": "Available", "Planned, no results": "Planned, no r
                  "Not yet published": "Not yet published"},
           "ru": {"Available": "Доступно", "Planned, no results": "Запланировано, результатов нет", "Planned": "Запланировано",
                  "Not yet published": "Ещё не опубликовано"}}
-STREAM_ST = {"en": {"Active": "Active", "Planned": "Planned — not built"},
-             "ru": {"Active": "Активен", "Planned": "Запланирован — не построен"}}
+STREAM_ST = {"en": {"Active": "Active", "Not linked yet": "Not linked yet"},
+             "ru": {"Active": "Активен", "Not linked yet": "Пока не подключён"}}
 
 
 # Top-level sections: (index page stem, wording key, icon in docs/assets/visuals/icons/, written by build_visuals.py).

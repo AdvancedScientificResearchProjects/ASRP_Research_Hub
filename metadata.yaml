@@ -62,9 +62,9 @@ streams:
   stream_2_researchgate:
     name_en: ResearchGate (channel 2)
     name_ru: ResearchGate (канал 2)
-    status: Planned             # reserved, not yet built
-    note_en: Author profiles and papers on ResearchGate. Planned, not connected yet; nothing from it is shown in the hub.
-    note_ru: Профили авторов и статьи на ResearchGate. Запланировано, пока не подключено; ничего из этого в хабе не показано.
+    status: Not linked yet     # exists on ResearchGate, but not yet linked into this registry
+    note_en: "ResearchGate: author profiles, papers and a lab page exist; not yet linked into this registry (the hub lists none of them yet)."
+    note_ru: "ResearchGate: профили авторов, статьи и страница лаборатории существуют; пока не подключены к этому реестру (хаб пока не перечисляет ничего из них)."
   stream_3_journal:
     name_en: asrp.science journal (channel 3)
     name_ru: Журнал asrp.science (канал 3)

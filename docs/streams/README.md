@@ -8,11 +8,11 @@
 
 # Where published
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/streams-mobile.en.svg"><img src="../assets/visuals/streams.en.svg" width="100%" alt="Three publishing channels linked by the registry hub: GitHub study repositories (active), ResearchGate (planned), asrp.science journal (active); DOI is the key"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/streams-mobile.en.svg"><img src="../assets/visuals/streams.en.svg" width="100%" alt="Three publishing channels linked by the registry hub: GitHub study repositories (active), ResearchGate (not linked yet), asrp.science journal (active); DOI is the key"></picture>
 
 <details><summary>Figure description</summary>
 
-Where ASRP research is published. Channel 1, GitHub study repositories (active): Code, data and method: one repository per study; 5 public of 14 repositories; 9 private · not yet published; Channel 2, ResearchGate (planned · not built): Author profiles and papers; not connected; not shown in the hub yet; Channel 3, asrp.science journal (active): ASRP's own imprint, DOI prefix 10.66082; 3 articles with DOI; peer review not documented. Channels 1 and 3 feed the hub; channel 2 is planned and not connected. The hub is ASRP\_Research\_Hub: registry that links the channels, not a content store; DOI = key; 14 studies · 11 publications, all venues · 7 PDF reports.
+Where ASRP research is published. Channel 1, GitHub study repositories (active): Code, data and method: one repository per study; 5 public of 14 repositories; 9 private · not yet published; Channel 2, ResearchGate (not linked yet): Author profiles, papers, lab page; not linked yet; none listed in the hub yet; Channel 3, asrp.science journal (active): ASRP's own imprint, DOI prefix 10.66082; 3 articles with DOI; peer review not documented. Channels 1 and 3 feed the hub; channel 2 exists but is not linked yet. The hub is ASRP\_Research\_Hub: registry that links the channels, not a content store; DOI = key; 14 studies · 11 publications, all venues · 7 PDF reports.
 
 </details>
 
@@ -24,9 +24,9 @@ Each study has its own repository with the code, data and method. The hub links 
 
 ## ResearchGate (channel 2)
 
-**Status:** Planned — not built
+**Status:** Not linked yet
 
-Author profiles and papers on ResearchGate. Planned, not connected yet; nothing from it is shown in the hub.
+ResearchGate: author profiles, papers and a lab page exist; not yet linked into this registry (the hub lists none of them yet).
 
 ## asrp.science journal (channel 3)
 

@@ -190,7 +190,7 @@ HT = {
            "drawn": ("Each study is a node (public: filled cyan; private: dashed ring, not yet published), grouped "
                      "by family; around it, the publications and patent applications linked to it in metadata.yaml"),
            "free": lambda n: f"{n} linked to no study or family orbit the hub",
-           "streams": "Three publishing-channel badges sit on the hub: 1 GitHub studies (active), 2 ResearchGate (planned), "
+           "streams": "Three publishing-channel badges sit on the hub: 1 GitHub studies (active), 2 ResearchGate (not linked yet), "
                       "3 asrp.science (active)"},
     "ru": {"public": f"{N_PUBLIC} публичных", "private": f"{N_PRIVATE} приватных · ещё не опубликовано",
            "pubs": f"публикаций: {N_PUBS}", "patents": f"патентных заявок: {N_PATENTS}",
@@ -206,7 +206,7 @@ HT = {
                      "опубликовано), сгруппированы по семействам; вокруг — публикации и патентные заявки, "
                      "связанные с ним в metadata.yaml"),
            "free": lambda n: f"не связанные ни с исследованием, ни с семейством ({n}) — на орбите хаба",
-           "streams": "На хабе три значка каналов публикации: 1 GitHub-исследования (активен), 2 ResearchGate (запланирован), "
+           "streams": "На хабе три значка каналов публикации: 1 GitHub-исследования (активен), 2 ResearchGate (пока не подключён), "
                       "3 asrp.science (активен)"},
 }
 
@@ -423,15 +423,15 @@ CH = {
         "cards": [
             ("GitHub study repositories", "Code, data and method: one repository per study",
              f"{N_PUBLIC}", f"public of {N_STUDIES} repositories", f"{N_PRIVATE} private · not yet published"),
-            ("ResearchGate", "Author profiles and papers", "", "not connected", "not shown in the hub yet"),
+            ("ResearchGate", "Author profiles, papers, lab page", "", "not linked yet", "none listed in the hub yet"),
             ("asrp.science journal", "ASRP's own imprint, DOI prefix 10.66082",
              f"{N_JOURNAL}", "articles with DOI", "peer review not documented"),
         ],
-        "active": "ACTIVE", "planned": "PLANNED · not built",
+        "active": "ACTIVE", "planned": "NOT LINKED YET",
         "hub": "ASRP_Research_Hub", "hub_s": "registry that links the channels, not a content store",
         "key": "DOI = key",
         "outs": f"{N_STUDIES} studies · {N_PUBS} publications, all venues · {N_REPORTS} PDF reports",
-        "desc_hub": lambda a, p: (f"Channels {a} feed the hub" + (f"; channel {p} is planned and not connected" if p else "")
+        "desc_hub": lambda a, p: (f"Channels {a} feed the hub" + (f"; channel {p} exists but is not linked yet" if p else "")
                                   + ". The hub is"), "channel": "Channel",
     },
     "ru": {
@@ -441,15 +441,15 @@ CH = {
              f"{N_PUBLIC}", f"{_ru_n(N_PUBLIC, 'публичный', 'публичных', 'публичных')} из {N_STUDIES} "
                             f"{_ru_n(N_STUDIES, 'репозитория', 'репозиториев', 'репозиториев')}",
              f"приватных: {N_PRIVATE} · ещё не опубликованы"),
-            ("ResearchGate", "Профили авторов и статьи", "", "не подключён", "в хабе пока не показан"),
+            ("ResearchGate", "Профили, статьи, страница лаборатории", "", "пока не подключён", "в хабе пока не перечислены"),
             ("Журнал asrp.science", "Собственный импринт ASRP, DOI-префикс 10.66082",
              f"{N_JOURNAL}", f"{_ru_n(N_JOURNAL, 'статья', 'статьи', 'статей')} с DOI", "рецензирование не описано"),
         ],
-        "active": "АКТИВЕН", "planned": "ЗАПЛАНИРОВАН · не построен",
+        "active": "АКТИВЕН", "planned": "ПОКА НЕ ПОДКЛЮЧЁН",
         "hub": "ASRP_Research_Hub", "hub_s": "реестр, который связывает каналы, а не хранилище",
         "key": "DOI = ключ",
         "outs": f"исследований: {N_STUDIES} · публикаций (все издания): {N_PUBS} · отчётов в PDF: {N_REPORTS}",
-        "desc_hub": lambda a, p: (f"Каналы {a} ведут в хаб" + (f"; канал {p} запланирован и не подключён" if p else "")
+        "desc_hub": lambda a, p: (f"Каналы {a} ведут в хаб" + (f"; канал {p} существует, но пока не подключён" if p else "")
                                   + ". Хаб —"), "channel": "Канал",
     },
 }

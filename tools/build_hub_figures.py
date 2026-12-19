@@ -218,7 +218,7 @@ T = {
         "fl_s_m": ("Number = outputs linked to a family, by kind (an output linked to two families counts "
                    "once in each). Families with no linked output are shown, not hidden."),
         "fl_zero": "0 linked outputs",
-        "fl_rg": "Channel 2 · ResearchGate — planned, not built: no flows yet",
+        "fl_rg": "Channel 2 · ResearchGate — not linked yet: no flows",
         "fl_left": "STUDY FAMILY (channel 1)", "fl_right": "KIND OF OUTPUT",
         "ev_k": "EVIDENCE STRENGTH",
         "ev_t": lambda n, c: f"{n} recorded findings in {c} knowledge corners, by evidence level",
@@ -288,7 +288,7 @@ T = {
         "fl_s_m": ("Число = результаты, связанные с семейством, по видам (результат, связанный с двумя "
                    "семействами, учтён в каждом). Семейства без результатов показаны, а не скрыты."),
         "fl_zero": "0 связанных результатов",
-        "fl_rg": "Канал 2 · ResearchGate — запланирован, не построен: связей пока нет",
+        "fl_rg": "Канал 2 · ResearchGate — пока не подключён: связей нет",
         "fl_left": "СЕМЕЙСТВО (канал 1)", "fl_right": "ВИД РЕЗУЛЬТАТА",
         "ev_k": "СИЛА ДОКАЗАТЕЛЬСТВ",
         "ev_t": lambda n, c: f"{n} {plural_ru(n, 'вывод', 'вывода', 'выводов')} в {c} {plural_ru(c, 'уголке', 'уголках', 'уголках')} знаний по уровню доказательности",
@@ -777,7 +777,7 @@ def outputs_flow(d: dict, lang: str, w: int) -> str:
             ty += lsz + 4
         cv.text(rlab_l + 18, ty - 2, f"n = {rval[k]}", lsz - 2, fill=C["muted"])
     y = max(lbottom, rbottom) + 6
-    # Channel 2: present as a planned, empty surface
+    # Channel 2: present as an existing but not yet linked, empty surface
     rg = wrap(t["fl_rg"], 13, w - 2 * pad - 40)
     bh = 20 + 18 * len(rg)
     cv.add(f'<rect x="{pad}" y="{y:.1f}" width="{w - 2 * pad}" height="{bh}" rx="10" fill="none" '
