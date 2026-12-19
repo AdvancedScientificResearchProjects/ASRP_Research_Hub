@@ -29,7 +29,7 @@
 | <img src="docs/assets/visuals/icons/families.svg" width="44" height="44" alt=""> | **[Семейства исследований](docs/families/README.ru.md)**<br>Страница каждого семейства: исследования, статьи, патентные заявки |
 | <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" alt=""> | **[Публикации](docs/publications/README.ru.md)**<br>Статьи и отчёты по годам, ключ — DOI, с оговорками |
 | <img src="docs/assets/visuals/icons/patent.svg" width="44" height="44" alt=""> | **[Патентные заявки](docs/patents/README.ru.md)**<br>Заявки (не выданные патенты) и исследования, на которые они опираются |
-| <img src="docs/assets/visuals/icons/streams.svg" width="44" height="44" alt=""> | **[Где публикуется](docs/streams/README.ru.md)**<br>Где выходят исследования ASRP: GitHub, ResearchGate, журнал asrp.science |
+| <img src="docs/assets/visuals/icons/streams.svg" width="44" height="44" alt=""> | **[Где публикуются исследования ASRP](docs/streams/README.ru.md)**<br>Где выходят исследования ASRP: GitHub, ResearchGate, журнал asrp.science |
 | <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Представления знаний](docs/knowledge/README.ru.md)**<br>Находки, противоречия и уровни доказательности по всем исследованиям |
 | <img src="docs/assets/visuals/icons/structure.svg" width="44" height="44" alt=""> | **[Карта сайта](docs/README.ru.md)**<br>Все страницы хаба; машиночитаемый реестр |
 | <img src="docs/assets/visuals/icons/overview.svg" width="44" height="44" alt=""> | **[Для агентов и сопровождающих](docs/agents/READING.ru.md)**<br>Как читать реестр и как его менять; агенты начинают с <code>AGENTS.md</code> |
@@ -46,7 +46,7 @@
 
 Этот репозиторий — **хаб-реестр**, а не хранилище содержимого. Одна и та же совокупность работ ASRP публикуется в трёх
 местах: GitHub-репозитории исследований, ResearchGate (запланирован) и журнал asrp.science (DOI-префикс `10.66082`).
-Хаб связывает их и использует DOI как ключ. Подробно: [Где публикуется](docs/streams/README.ru.md).
+Хаб связывает их и использует DOI как ключ. Подробно: [Где публикуются исследования ASRP](docs/streams/README.ru.md).
 
 ## Семейства исследований
 
@@ -83,7 +83,7 @@
 | 2 | **ResearchGate**<br>Профили авторов и статьи<br>Статус: запланировано, не подключено |
 | 3 | **Журнал asrp.science**<br>Собственное издание ASRP, DOI-префикс `10.66082`<br>Статус: статей с DOI: {{NJOURNAL}}; рецензирование не описано<br>[Подробнее](docs/streams/README.ru.md) |
 
-Подробнее: **[Где публикуется](docs/streams/README.ru.md)**.
+Подробнее: **[Где публикуются исследования ASRP](docs/streams/README.ru.md)**.
 
 ## Исследовательская команда
 

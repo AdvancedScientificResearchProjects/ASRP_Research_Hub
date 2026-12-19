@@ -39,8 +39,8 @@ Hyperbolic Field: 6 studies · 3 public · 3 private · 2 linked outputs. Agricu
 
 ## Planned, no repository yet
 
-- Hyperbolic Field Plants Study — pre-registration on OSF declared for 2026-04-22
-- Hyperbolic Field Fish Caviar Study — pre-registration on OSF declared for 2026-04-22
+- Hyperbolic Field Plants Study — OSF pre-registration was planned for 2026-04-22; its status is not recorded here
+- Hyperbolic Field Fish Caviar Study — OSF pre-registration was planned for 2026-04-22; its status is not recorded here
 
 > **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
 

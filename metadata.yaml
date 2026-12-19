@@ -69,11 +69,11 @@ families:
       Полевые исследования гипотезы «Hyperbolic Field» на биологических субстратах — рост растений/семян,
       свёртываемость плазмы крови, дрожжи, структура кристалла.
     planned_en:
-      - Hyperbolic Field Plants Study — pre-registration on OSF declared for 2026-04-22
-      - Hyperbolic Field Fish Caviar Study — pre-registration on OSF declared for 2026-04-22
+      - Hyperbolic Field Plants Study — OSF pre-registration was planned for 2026-04-22; its status is not recorded here
+      - Hyperbolic Field Fish Caviar Study — OSF pre-registration was planned for 2026-04-22; its status is not recorded here
     planned_ru:
-      - Исследование растений (Hyperbolic Field Plants Study) — пререгистрация на OSF заявлена на 2026-04-22
-      - Исследование рыбьей икры (Hyperbolic Field Fish Caviar Study) — пререгистрация на OSF заявлена на 2026-04-22
+      - Исследование растений (Hyperbolic Field Plants Study) — пререгистрация на OSF планировалась на 2026-04-22; её статус здесь не зафиксирован
+      - Исследование рыбьей икры (Hyperbolic Field Fish Caviar Study) — пререгистрация на OSF планировалась на 2026-04-22; её статус здесь не зафиксирован
   - id: uap-cybernetics
     name_en: UAP / cybernetics
     name_ru: UAP / кибернетика
@@ -447,6 +447,8 @@ publications:
     title_ru: Клиническая валидация Inspira-X (Clinical Validation of Inspira-X)
     venue: ASRP Science
     doi: 10.66082/asrp-2026-001
+    full_title: "Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback"
+    authors: ["Valeria Ovseannicova", "Alexandr Ovseannicov", "Galina Ovseannicova", "Denis Banchenko", "Ivan Savelev", "Mykhailo Kapustin"]
     date: 2026
     studies: [inspira-x]
     journal_document: journal/documents/documents/inspira-x
@@ -552,6 +554,8 @@ publications:
     title_ru: Реинкарнация как объект междисциплинарного исследования
     venue: ASRP Science
     doi: 10.66082/asrp-2026-002
+    full_title: "Reincarnation as an Object of Interdisciplinary Research and Its Legal, Social, and Political Implications: A Scientific Paradigm in the “Mirror” of Reincarnation — From Theoretical and Philosophical Concepts to Scientific Analysis, Research, and Verification"
+    authors: ["Denis Banchenko", "Valeria Ovseannicova", "Mykhailo Kapustin", "Kyryl Zmiienko", "Nikolai Khorev", "Ivan Savelev", "Uladzislau Semiletau"]
     date: 2026
     journal_document: journal/documents/documents/reincarnation-interdisciplinary-research
     caveat_en: Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation.
@@ -564,6 +568,8 @@ publications:
     short_title_ru: Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях
     venue: ASRP Science
     doi: 10.66082/asrp-2026-003
+    full_title: "Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)"
+    authors: ["Denis Banchenko", "Valeria Ovseannicova", "Mykhailo Kapustin", "Kyryl Zmiienko"]
     date: 2026
     studies: [hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces]
     journal_document: journal/documents/documents/chrono-regulatory-hyperbolic-field

@@ -31,9 +31,7 @@ ASRP.drift — Neurointegration. PRIVATE · not yet published; Planned; reposito
 
 ## What this study is
 
-A summary of this study has not been written into the registry yet; it will be taken from the study's own repository.
-
-Family context: Central neurointegration platform (ASRP.drift); the BCI/neural-interface technical review is written around it.
+A planned study of ASRP.drift, the central neurointegration platform; the BCI / neural-interface technical review is written around it. The hub links patent application KZ 2026/0347.1, an application whose status after the 2026-08-18 reply deadline is unconfirmed. Its repository is not yet public.
 
 ## Publications linked to this study
 
