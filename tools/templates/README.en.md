@@ -29,12 +29,12 @@ its repository, patents are applications, not grants, and no clinical validation
 | <img src="docs/assets/visuals/icons/families.svg" width="44" height="44" alt=""> | **[Study families](docs/families/README.md)**<br>One page per family with its studies, papers and patent applications |
 | <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" alt=""> | **[Publications](docs/publications/README.md)**<br>Papers and reports by year, DOI-keyed, with caveats |
 | <img src="docs/assets/visuals/icons/patent.svg" width="44" height="44" alt=""> | **[Patent applications](docs/patents/README.md)**<br>Applications (not granted patents) and the studies they rest on |
-| <img src="docs/assets/visuals/icons/streams.svg" width="44" height="44" alt=""> | **[Streams](docs/streams/README.md)**<br>GitHub studies, ResearchGate, the asrp.science journal |
+| <img src="docs/assets/visuals/icons/streams.svg" width="44" height="44" alt=""> | **[Where published](docs/streams/README.md)**<br>Where ASRP research appears: GitHub, ResearchGate, the asrp.science journal |
 | <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Knowledge views](docs/knowledge/README.md)**<br>Findings, contradictions and evidence levels across studies |
 | <img src="docs/assets/visuals/icons/structure.svg" width="44" height="44" alt=""> | **[Site map](docs/README.md)**<br>Every page of the hub; machine-readable registry |
 | <img src="docs/assets/visuals/icons/overview.svg" width="44" height="44" alt=""> | **[For agents and maintainers](docs/agents/READING.md)**<br>How to read the registry and how to change it; agents start at <code>AGENTS.md</code> |
 
-**On this page:** [Overview](#overview) · [Study families](#study-families) · [Studies](#research-registry--studies) · [Publications](#research-registry--publications-and-reports) · [Streams](#streams-1--2--3) · [Team](#research-team) · [Structure](#structure) · [Security](#security) · [Patent applications](#patent-applications) · [Contact](#contact-information) · [Disclaimer](#disclaimer)
+**On this page:** [Overview](#overview) · [Study families](#study-families) · [Studies](#research-registry--studies) · [Publications](#research-registry--publications-and-reports) · [Where published](#where-asrp-research-is-published) · [Team](#research-team) · [Structure](#structure) · [Security](#security) · [Patent applications](#patent-applications) · [Contact](#contact-information) · [Disclaimer](#disclaimer)
 
 {{COUNTS}}
 
@@ -44,10 +44,9 @@ its repository, patents are applications, not grants, and no clinical validation
 
 ## Overview
 
-This repository is a **registry hub**, not a content store. The same body of ASRP work lives on three surfaces
-(streams): GitHub study repositories (Stream 1, git submodules under `studies/`), ResearchGate profiles (Stream 2,
-planned, not built) and the self-published asrp.science journal (Stream 3, DOI prefix `10.66082`). The hub
-cross-references them; the DOI is the primary key. Details: [Streams](docs/streams/README.md).
+This repository is a **registry hub**, not a content store. The same body of ASRP work is published in three
+places: GitHub study repositories, ResearchGate (planned) and the asrp.science journal (DOI prefix `10.66082`).
+The hub links them and uses the DOI as the key. Details: [Where published](docs/streams/README.md).
 
 ## Study families
 
@@ -71,9 +70,20 @@ The DOI-keyed registry, with one page per work, the caveats and the DOI provenan
 
 {{LATEST}}
 
-## Streams (1 · 2 · 3)
+<a id="streams-1--2--3"></a>
 
-See **[Streams](docs/streams/README.md)**.
+## Where ASRP research is published
+
+ASRP research appears in three places (earlier called "streams"). The same work can be in several of them; the
+hub links them and uses the DOI as the key.
+
+| # | Channel · What is there · Status · Link |
+|:-:|---|
+| 1 | **GitHub study repositories**<br>Code, data and method for each study<br>Status: {{NPUB}} public of {{N}}<br>[Studies](docs/studies/README.md) |
+| 2 | **ResearchGate**<br>Author profiles and papers<br>Status: planned, not connected |
+| 3 | **asrp.science journal**<br>ASRP's own imprint, DOI prefix `10.66082`<br>Status: {{NJOURNAL}} articles with DOI; peer review not documented<br>[Details](docs/streams/README.md) |
+
+More: **[Where published](docs/streams/README.md)**.
 
 ## Research team
 
