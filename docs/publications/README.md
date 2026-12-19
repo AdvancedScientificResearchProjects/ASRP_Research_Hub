@@ -8,7 +8,13 @@
 
 # Publications
 
-<!-- figure-slot: publications-timeline — add docs/assets/visuals/publications-timeline.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/publications-timeline-mobile.en.svg"><img src="../assets/visuals/publications-timeline.en.svg" width="100%" alt="Publications timeline: papers, preprints, reports and patent applications by date"></picture>
+
+<details><summary>Figure description</summary>
+
+15 dated outputs, 2023–2026. 2023-03 journal: Lucid dreaming induction (Banchenko Algorithm); 2023-08 journal: Banchenko-Market funding (blockchain/NFT); 2024-01 journal: Dream-synchronisation methodology; 2024-06 preprint: Banchenko Business Model (NFT-funding); 2024-07 journal: Forecasting via Banchenko-Technology; 2024-09 journal: Grivtsova stress diagnostics; 2025-01 journal: GMS/GFS architectural whitepaper; 2025 patent application: ASRP.art — KZ 2025/0592.1; 2025 patent application: Inspira-X — KZ 2025/0914.1; 2025 patent application: GFS — KZ 2025/1096.1; 2025 patent application: Biophotonic Neurodiagnostic System — KZ 2025/1097.1; 2025-10 report: BCI Systems &amp; Neural Interfaces — Technological Review; 2026 patent application: ASRP.drift — KZ 2026/0347.1; 2026 self-published: “Clinical Validation of Inspira-X” (title); 2026 self-published: Reincarnation as an Object of Interdisciplinary Research
+
+</details>
 
 ## By year
 

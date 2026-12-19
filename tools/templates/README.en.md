@@ -40,6 +40,8 @@ its repository, patents are applications, not grants, and no clinical validation
 
 {{OVERVIEW_FIG}}
 
+{{EVIDENCE_FIG}}
+
 ## Overview
 
 This repository is a **registry hub**, not a content store. The same body of ASRP work lives on three surfaces
@@ -50,6 +52,8 @@ cross-references them; the DOI is the primary key. Details: [Streams](docs/strea
 ## Study families
 
 <a id="hyperbolic-field-family"></a><a id="dream-research-line-banchenko"></a><a id="gms--gfs"></a><a id="inspira-x"></a><a id="asrpdrift-neurointegration-core"></a><a id="other-studies"></a><a id="planned-no-repository-yet"></a>
+
+{{STUDY_MAP}}
 
 {{GLANCE}}
 

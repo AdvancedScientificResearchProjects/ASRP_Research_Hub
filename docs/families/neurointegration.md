@@ -12,7 +12,13 @@ The **Neurointegration** family groups 1 ASRP study.
 
 Central neurointegration platform (ASRP.drift); the BCI/neural-interface technical review is written around it.
 
-<!-- figure-slot: family-neurointegration — add docs/assets/visuals/family-neurointegration.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-neurointegration-mobile.en.svg"><img src="../assets/visuals/family-neurointegration.en.svg" width="100%" alt="Neurointegration"></picture>
+
+<details><summary>Figure description</summary>
+
+Neurointegration: 1 study · 0 public · 1 private · 2 linked outputs. ASRP.drift (PRIVATE · not yet published, Planned)
+
+</details>
 
 ## Studies in this family
 

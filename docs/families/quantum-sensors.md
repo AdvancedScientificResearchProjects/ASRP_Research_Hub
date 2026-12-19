@@ -12,7 +12,13 @@ The **Quantum sensors** family groups 1 ASRP study.
 
 Precision time and frequency measurement. The family's one study so far, QTDSA, is a concept and specification for an array of heterogeneous oscillators; no hardware has been built and no measurements exist.
 
-<!-- figure-slot: family-quantum-sensors — add docs/assets/visuals/family-quantum-sensors.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-quantum-sensors-mobile.en.svg"><img src="../assets/visuals/family-quantum-sensors.en.svg" width="100%" alt="Quantum sensors"></picture>
+
+<details><summary>Figure description</summary>
+
+Quantum sensors: 1 study · 1 public · 0 private · 0 linked outputs. QTDSA sensor array (PUBLIC, Available)
+
+</details>
 
 ## Studies in this family
 

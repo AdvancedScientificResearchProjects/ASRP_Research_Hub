@@ -10,7 +10,13 @@
 
 **Hyperbolic Field — плазма крови** — исследование ASRP (Перспективные научно-исследовательские разработки) в семействе **Hyperbolic Field**. Его репозиторий публичный.
 
-<!-- figure-slot: study-hyperbolic-blood-plasma — add docs/assets/visuals/study-hyperbolic-blood-plasma.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-hyperbolic-blood-plasma-mobile.ru.svg"><img src="../assets/visuals/study-hyperbolic-blood-plasma.ru.svg" width="100%" alt="Hyperbolic Field — плазма крови"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Плазма крови — Hyperbolic Field. ПУБЛИЧНЫЙ; Доступно; ASRP\_Hyperbolic\_Field\_BloodPlasma\_Study. Связанные результаты: В metadata.yaml пока нет связанных результатов.
+
+</details>
 
 ## Паспорт
 

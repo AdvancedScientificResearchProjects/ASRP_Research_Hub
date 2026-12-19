@@ -10,7 +10,13 @@
 
 **Глобальная ментальная система (GMS)** — исследование ASRP (Перспективные научно-исследовательские разработки) в семействе **GMS / GFS**. Его репозиторий ещё не опубликован.
 
-<!-- figure-slot: study-gms — add docs/assets/visuals/study-gms.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-gms-mobile.ru.svg"><img src="../assets/visuals/study-gms.ru.svg" width="100%" alt="Глобальная ментальная система (GMS)"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Ментальная система — GMS / GFS. ПРИВАТНЫЙ · ещё не опубликован; Запланировано; репозиторий ещё не опубликован. Связанные результаты: Архитектурный whitepaper GMS/GFS (журнал, 2025)
+
+</details>
 
 ## Паспорт
 

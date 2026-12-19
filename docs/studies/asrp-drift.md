@@ -10,7 +10,13 @@
 
 **ASRP.drift (neurointegration core)** is a research study of ASRP (Advanced Scientific Research Projects) in the **Neurointegration** family. Its repository is not yet published.
 
-<!-- figure-slot: study-asrp-drift — add docs/assets/visuals/study-asrp-drift.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-asrp-drift-mobile.en.svg"><img src="../assets/visuals/study-asrp-drift.en.svg" width="100%" alt="ASRP.drift (neurointegration core)"></picture>
+
+<details><summary>Figure description</summary>
+
+ASRP.drift — Neurointegration. PRIVATE · not yet published; Planned; repository not yet published. Patent application KZ 2026/0347.1 — not granted. Linked outputs: BCI Systems &amp; Neural Interfaces — Technological Review (report, 2025); ASRP.drift — KZ 2026/0347.1 (patent application, 2026)
+
+</details>
 
 ## Fact sheet
 

@@ -12,7 +12,13 @@
 
 Индукция осознанных сновидений, мнемоническая синхронизация сновидений и экономика рынков трансцендентальных состояний — эмпирический фундамент под GFS/GMS.
 
-<!-- figure-slot: family-dream-research — add docs/assets/visuals/family-dream-research.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-dream-research-mobile.ru.svg"><img src="../assets/visuals/family-dream-research.ru.svg" width="100%" alt="Сновидения"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Сновидения: 1 исследование · 0 публичных · 1 приватное · 4 связанных результата. Исследование сновидений (ПРИВАТНЫЙ · ещё не опубликован, Запланировано)
+
+</details>
 
 ## Исследования семейства
 

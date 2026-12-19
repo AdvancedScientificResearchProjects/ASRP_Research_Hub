@@ -10,11 +10,19 @@
 
 14 studies (5 public, 9 not yet published) · 10 publications · 5 patent applications
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-map-mobile.en.svg"><img src="../assets/visuals/study-map.en.svg" width="100%" alt="Study map: study repositories by family, with visibility"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-map-mobile.en.svg"><img src="../assets/visuals/study-map.en.svg" width="100%" alt="Study map: every study repository by family, with its visibility, status and linked outputs"></picture>
 
 <details><summary>Figure description</summary>
 
-Study map: 14 repositories in 8 families. Hyperbolic Field: Agricultural (public), Blood plasma (public), Yeast (S. cerevisiae) (public), DAAT crystal (private · not yet published), Emitter programs (private · not yet published), Platform (umbrella) (private · not yet published); UAP / cybernetics: UAP reverse engineering (public); Quantum sensors: QTDSA sensor array (public); Art &amp; consciousness: ASRP.art (private · not yet published, patent KZ 2025/0592.1); GMS / GFS: Global Forecasting System (private · not yet published, patent KZ 2025/1096.1), Global Mental System (private · not yet published); Respiratory, clinical: Inspira-X (private · not yet published, patent KZ 2025/0914.1); Dream research: Dream research (private · not yet published); Neurointegration: ASRP.drift (private · not yet published, patent KZ 2026/0347.1).
+14 studies in 8 families; 5 public, 9 private; 15 linked outputs. Hyperbolic Field: Agricultural (PUBLIC, Available, 0 linked outputs), Blood plasma (PUBLIC, Available, 0 linked outputs), Yeast (S. cerevisiae) (PUBLIC, Available, 0 linked outputs), DAAT crystal (PRIVATE · not yet published, 0 linked outputs), Emitter programs (PRIVATE · not yet published, Planned, 0 linked outputs), Platform (umbrella) (PRIVATE · not yet published, Planned, 0 linked outputs); UAP / cybernetics: UAP reverse engineering (PUBLIC, Available, 0 linked outputs); Quantum sensors: QTDSA sensor array (PUBLIC, Available, 0 linked outputs); Art &amp; consciousness: ASRP.art (PRIVATE · not yet published, 1 linked output, Patent application KZ 2025/0592.1 — not granted); GMS / GFS: Global Forecasting System (PRIVATE · not yet published, Planned, 3 linked outputs, Patent application KZ 2025/1096.1 — not granted), Global Mental System (PRIVATE · not yet published, Planned, 1 linked output); Respiratory, clinical: Inspira-X (PRIVATE · not yet published, Planned, 2 linked outputs, Patent application KZ 2025/0914.1 — not granted); Dream research: Dream research (PRIVATE · not yet published, Planned, 3 linked outputs); Neurointegration: ASRP.drift (PRIVATE · not yet published, Planned, 2 linked outputs, Patent application KZ 2026/0347.1 — not granted)
+
+</details>
+
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/hub-overview-mobile.en.svg"><img src="../assets/visuals/hub-overview.en.svg" width="100%" alt="Outputs by family: which study families produced which kinds of output"></picture>
+
+<details><summary>Figure description</summary>
+
+Which study families produced which kinds of output. Hyperbolic Field → 0; UAP / cybernetics → 0; Quantum sensors → 0; Art &amp; consciousness → patent application 1; GMS / GFS → journal 2, patent application 1; Respiratory, clinical → self-published 1, patent application 1; Dream research → journal 4; Neurointegration → report 1, patent application 1; No study repository → preprint 1, self-published 1, patent application 1. Stream 2 · ResearchGate — planned, not built: no flows yet
 
 </details>
 

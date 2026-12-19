@@ -10,7 +10,13 @@
 
 **Исследование сновидений Банченко (фундамент GFS/GMS)** — исследование ASRP (Перспективные научно-исследовательские разработки) в семействе **Сновидения**. Его репозиторий ещё не опубликован.
 
-<!-- figure-slot: study-banchenko-dream-research — add docs/assets/visuals/study-banchenko-dream-research.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-banchenko-dream-research-mobile.ru.svg"><img src="../assets/visuals/study-banchenko-dream-research.ru.svg" width="100%" alt="Исследование сновидений Банченко (фундамент GFS/GMS)"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Исследование сновидений — Сновидения. ПРИВАТНЫЙ · ещё не опубликован; Запланировано; репозиторий ещё не опубликован. Связанные результаты: Методология синхронизации сновидений (журнал, 2024); Финансирование через блокчейн/NFT («Banchenko-Market») (журнал, 2023); Индукция осознанных сновидений (алгоритм Банченко) (журнал, 2023)
+
+</details>
 
 ## Паспорт
 

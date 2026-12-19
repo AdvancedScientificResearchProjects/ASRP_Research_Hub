@@ -10,7 +10,13 @@
 
 **Inspira-X (respiratory analysis)** is a research study of ASRP (Advanced Scientific Research Projects) in the **Respiratory, clinical** family. Its repository is not yet published.
 
-<!-- figure-slot: study-inspira-x — add docs/assets/visuals/study-inspira-x.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-inspira-x-mobile.en.svg"><img src="../assets/visuals/study-inspira-x.en.svg" width="100%" alt="Inspira-X (respiratory analysis)"></picture>
+
+<details><summary>Figure description</summary>
+
+Inspira-X — Respiratory, clinical. PRIVATE · not yet published; Planned; repository not yet published. Patent application KZ 2025/0914.1 — not granted. Linked outputs: “Clinical Validation of Inspira-X” (title) (self-published, 2026); Inspira-X — KZ 2025/0914.1 (patent application, 2025)
+
+</details>
 
 ## Fact sheet
 

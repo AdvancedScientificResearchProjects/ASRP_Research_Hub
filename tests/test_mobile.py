@@ -62,46 +62,44 @@ class MobileTest(unittest.TestCase):
             w, h = map(float, re.search(r'viewBox="0 0 ([0-9.]+) ([0-9.]+)"', raw).groups())
             name = os.path.basename(svg)
             self.assertLessEqual(w, 480, name)
-            self.assertGreater(h, w, name + " is not portrait")
+            dw, dh = map(float, re.search(r'viewBox="0 0 ([0-9.]+) ([0-9.]+)"', read(svg.replace("-mobile", ""))).groups())
+            # portrait, or (a short page header such as a one-study family) at least far taller-for-its-width than
+            # the desktop figure it replaces
+            self.assertTrue(h > w or h / w >= 2 * dh / dw, name + " is not a portrait variant")
             sizes = [float(x) for x in re.findall(r'font-size="([0-9.]+)"', raw)]
             # 14 units at 440 wide is 12.4 px on a 390 px screen
             self.assertGreaterEqual(min(sizes) * 390 / w, 12, name + " has text below 12 px at 390 px")
             self.assertNotIn("<animate", raw, name + " is animated")
 
-    def test_study_map_twin_carries_every_study_and_patent(self):
-        import build_visuals as bv                      # studies with the patent numbers of patents[].studies
-        self.assertTrue(any(s.get("patent") for s in bv.STUDIES))
-        for li, lang in enumerate(("en", "ru")):
-            text = svg_text(read(os.path.join(VISUALS, f"study-map-mobile.{lang}.svg")))
-            for s in bv.STUDIES:
-                self.assertIn(bv.NAMES[s["slug"]][li].split()[0], text, s["slug"])
-                if s.get("patent"):
-                    self.assertIn(s["patent"].split()[-1], text, s["patent"])
-            desc = mobile_pictures.svg_desc(os.path.join(VISUALS, f"study-map-mobile.{lang}.svg"))
-            for s in bv.STUDIES:
-                self.assertIn(bv.NAMES[s["slug"]][li], desc)
-                if s.get("patent"):
-                    self.assertIn(s["patent"], desc)
+    def test_hub_figures_are_current(self):
+        r = subprocess.run([sys.executable, os.path.join(ROOT, "tools/build_hub_figures.py"), "--check"],
+                           capture_output=True, text=True, cwd=ROOT)
+        self.assertEqual(r.returncode, 0, r.stdout[-3000:] + r.stderr[-2000:])
 
-    def test_study_map_twin_status_labels_stay_inside_their_row(self):
-        """The visibility label is anchored at the row's right padding; the shape left of it uses a conservative width.
-
-        Widths are of DejaVu Sans Bold at 14 units, the first font in the theme's stack, measured in a browser; the
-        flat 0.64 em estimate undercounted the Cyrillic capitals and the labels ran ~8 units out of their row.
-        """
-        import build_visuals as bv
-        measured = {"PUBLIC": 52.9, "PRIVATE": 60.2, "ПУБЛИЧНОЕ": 93.2, "ПРИВАТНОЕ": 90.5}
-        for label, width in measured.items():
-            self.assertGreaterEqual(bv.est_label(label, 14), width + 6, label)
+    def test_study_map_carries_every_study_and_patent(self):
+        """The study map (tools/build_hub_figures.py) names every study; its description also gives each patent number."""
+        import yaml
+        meta = yaml.safe_load(read(os.path.join(ROOT, "metadata.yaml")))
+        apps = [(x, q["application"]) for q in meta["patents"] for x in q.get("studies") or []]
+        self.assertTrue(apps)
         for lang in ("en", "ru"):
-            raw = read(os.path.join(VISUALS, f"study-map-mobile.{lang}.svg"))
-            labels = {bv.T[lang]["pub"], bv.T[lang]["priv"].split(" · ")[0]}
-            found = re.findall(r'<text x="([0-9.]+)"[^>]*text-anchor="(\w+)"[^>]*>(%s)</text>' % "|".join(labels), raw)
-            found = [f for f in found if float(f[0]) > bv.MW / 2]           # the legend at the top is left-aligned
-            self.assertEqual(len(found), len(bv.STUDIES), lang)
-            for x, anchor, _ in found:
-                self.assertEqual(anchor, "end", lang)
-                self.assertEqual(float(x), bv.MW - bv.MPAD - 12 - 12, lang)   # panel padding 12, row padding 12
+            for name in (f"study-map.{lang}.svg", f"study-map-mobile.{lang}.svg"):
+                text = svg_text(read(os.path.join(VISUALS, name)))
+                desc = mobile_pictures.svg_desc(os.path.join(VISUALS, name))
+                for s in meta["studies"]:
+                    self.assertIn(s[f"short_{lang}"].split()[0], text, (name, s["slug"]))
+                    self.assertIn(s[f"short_{lang}"], desc, (name, s["slug"]))
+                for _, app in apps:
+                    self.assertIn(app, desc, (name, app))
+
+    def test_hub_figures_label_patents_and_imprint_honestly(self):
+        """A patent is always an application that is not granted; ASRP Science is ASRP's own imprint (visual-design rules)."""
+        for lang, granted, imprint in (("en", "not granted", "own imprint"), ("ru", "не выдан", "собственный импринт")):
+            for name in ("hub-overview", "publications-timeline", "study-map"):
+                for suf in ("", "-mobile"):
+                    text = svg_text(read(os.path.join(VISUALS, f"{name}{suf}.{lang}.svg")))
+                    self.assertIn(granted, text, f"{name}{suf}.{lang}")
+                    self.assertIn(imprint, text, f"{name}{suf}.{lang}")
 
     def test_pages_offer_the_phone_twin_and_sources_exist(self):
         r = subprocess.run([sys.executable, os.path.join(ROOT, "tools/mobile_pictures.py"), "--check"],

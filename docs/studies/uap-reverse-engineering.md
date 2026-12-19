@@ -10,7 +10,13 @@
 
 **UAP Reverse Engineering** is a research study of ASRP (Advanced Scientific Research Projects) in the **UAP / cybernetics** family. Its repository is public.
 
-<!-- figure-slot: study-uap-reverse-engineering — add docs/assets/visuals/study-uap-reverse-engineering.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-uap-reverse-engineering-mobile.en.svg"><img src="../assets/visuals/study-uap-reverse-engineering.en.svg" width="100%" alt="UAP Reverse Engineering"></picture>
+
+<details><summary>Figure description</summary>
+
+UAP reverse engineering — UAP / cybernetics. PUBLIC; Available; ASRP\_UAP\_Reverse\_Engineering\_Study. Linked outputs: No outputs linked in metadata.yaml yet.
+
+</details>
 
 ## Fact sheet
 

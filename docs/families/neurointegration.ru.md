@@ -12,7 +12,13 @@
 
 Центральная платформа нейроинтеграции (ASRP.drift); технический обзор BCI/нейроинтерфейсов написан вокруг неё.
 
-<!-- figure-slot: family-neurointegration — add docs/assets/visuals/family-neurointegration.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-neurointegration-mobile.ru.svg"><img src="../assets/visuals/family-neurointegration.ru.svg" width="100%" alt="Нейроинтеграция"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Нейроинтеграция: 1 исследование · 0 публичных · 1 приватное · 2 связанных результата. ASRP.drift (ПРИВАТНЫЙ · ещё не опубликован, Запланировано)
+
+</details>
 
 ## Исследования семейства
 

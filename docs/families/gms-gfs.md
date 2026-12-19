@@ -12,7 +12,13 @@ The **GMS / GFS** family groups 2 ASRP studies.
 
 Global Mental System and Global Forecasting System — a proposed architecture for "right-brain technologies" built on biological consciousness carriers, AI, quantum computing and blockchain (conceptual, not deployed).
 
-<!-- figure-slot: family-gms-gfs — add docs/assets/visuals/family-gms-gfs.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-gms-gfs-mobile.en.svg"><img src="../assets/visuals/family-gms-gfs.en.svg" width="100%" alt="GMS / GFS"></picture>
+
+<details><summary>Figure description</summary>
+
+GMS / GFS: 2 studies · 0 public · 2 private · 3 linked outputs. Global Forecasting System (PRIVATE · not yet published, Planned); Global Mental System (PRIVATE · not yet published, Planned)
+
+</details>
 
 ## Studies in this family
 

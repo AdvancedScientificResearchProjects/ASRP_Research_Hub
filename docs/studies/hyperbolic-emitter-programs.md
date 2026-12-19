@@ -10,7 +10,13 @@
 
 **Hyperbolic Field — Emitter Programs** is a research study of ASRP (Advanced Scientific Research Projects) in the **Hyperbolic Field** family. Its repository is not yet published.
 
-<!-- figure-slot: study-hyperbolic-emitter-programs — add docs/assets/visuals/study-hyperbolic-emitter-programs.en.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-hyperbolic-emitter-programs-mobile.en.svg"><img src="../assets/visuals/study-hyperbolic-emitter-programs.en.svg" width="100%" alt="Hyperbolic Field — Emitter Programs"></picture>
+
+<details><summary>Figure description</summary>
+
+Emitter programs — Hyperbolic Field. PRIVATE · not yet published; Planned; repository not yet published. Linked outputs: No outputs linked in metadata.yaml yet.
+
+</details>
 
 ## Fact sheet
 

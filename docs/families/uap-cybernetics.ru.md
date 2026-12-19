@@ -12,7 +12,13 @@
 
 Работа по неопознанным аномальным явлениям. Единственное исследование семейства на сегодня, UAP Reverse Engineering, — поисковый многотрековый хаб: его единственный эксперимент описателен и не является валидацией, архивы фиксируют утверждения, не подтверждая их; патентной заявки нет.
 
-<!-- figure-slot: family-uap-cybernetics — add docs/assets/visuals/family-uap-cybernetics.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-uap-cybernetics-mobile.ru.svg"><img src="../assets/visuals/family-uap-cybernetics.ru.svg" width="100%" alt="UAP / кибернетика"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+UAP / кибернетика: 1 исследование · 1 публичное · 0 приватных · 0 связанных результатов. Реверс-инжиниринг UAP (ПУБЛИЧНЫЙ, Доступно)
+
+</details>
 
 ## Исследования семейства
 

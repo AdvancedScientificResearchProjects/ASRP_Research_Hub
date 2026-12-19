@@ -12,7 +12,13 @@
 
 Глобальная ментальная система и Глобальная система прогнозирования — предлагаемая архитектура «правополушарных технологий» на биологических носителях сознания, ИИ, квантовых вычислениях и блокчейне (концептуально, не развёрнуто).
 
-<!-- figure-slot: family-gms-gfs — add docs/assets/visuals/family-gms-gfs.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-gms-gfs-mobile.ru.svg"><img src="../assets/visuals/family-gms-gfs.ru.svg" width="100%" alt="GMS / GFS"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+GMS / GFS: 2 исследования · 0 публичных · 2 приватных · 3 связанных результата. Система прогнозирования (ПРИВАТНЫЙ · ещё не опубликован, Запланировано); Ментальная система (ПРИВАТНЫЙ · ещё не опубликован, Запланировано)
+
+</details>
 
 ## Исследования семейства
 

@@ -12,7 +12,13 @@
 
 Работа по анализу дыхания (Inspira-X). Статья «Clinical Validation» издана через собственный импринт ASRP; это не независимая валидация.
 
-<!-- figure-slot: family-respiratory-clinical — add docs/assets/visuals/family-respiratory-clinical.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-respiratory-clinical-mobile.ru.svg"><img src="../assets/visuals/family-respiratory-clinical.ru.svg" width="100%" alt="Дыхание, клиника"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Дыхание, клиника: 1 исследование · 0 публичных · 1 приватное · 2 связанных результата. Inspira-X (ПРИВАТНЫЙ · ещё не опубликован, Запланировано)
+
+</details>
 
 ## Исследования семейства
 

@@ -12,7 +12,13 @@
 
 Полевые исследования гипотезы «Hyperbolic Field» на биологических субстратах — рост растений/семян, свёртываемость плазмы крови, дрожжи, структура кристалла.
 
-<!-- figure-slot: family-hyperbolic-field — add docs/assets/visuals/family-hyperbolic-field.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-hyperbolic-field-mobile.ru.svg"><img src="../assets/visuals/family-hyperbolic-field.ru.svg" width="100%" alt="Hyperbolic Field"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Hyperbolic Field: 6 исследований · 3 публичных · 3 приватных · 0 связанных результатов. Сельское хозяйство (ПУБЛИЧНЫЙ, Доступно); Плазма крови (ПУБЛИЧНЫЙ, Доступно); Дрожжи (S. cerevisiae) (ПУБЛИЧНЫЙ, Доступно); Кристалл DAAT (ПРИВАТНЫЙ · ещё не опубликован); Программы эмиттера (ПРИВАТНЫЙ · ещё не опубликован, Запланировано); Платформа (зонтик) (ПРИВАТНЫЙ · ещё не опубликован, Запланировано)
+
+</details>
 
 ## Исследования семейства
 

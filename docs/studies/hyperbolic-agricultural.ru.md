@@ -10,7 +10,13 @@
 
 **Hyperbolic Field — сельскохозяйственное** — исследование ASRP (Перспективные научно-исследовательские разработки) в семействе **Hyperbolic Field**. Его репозиторий публичный.
 
-<!-- figure-slot: study-hyperbolic-agricultural — add docs/assets/visuals/study-hyperbolic-agricultural.ru.svg (and its -mobile twin) to show a figure here -->
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-hyperbolic-agricultural-mobile.ru.svg"><img src="../assets/visuals/study-hyperbolic-agricultural.ru.svg" width="100%" alt="Hyperbolic Field — сельскохозяйственное"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Сельское хозяйство — Hyperbolic Field. ПУБЛИЧНЫЙ; Доступно; ASRP\_Hyperbolic\_Field\_Agricultural\_Study. Связанные результаты: В metadata.yaml пока нет связанных результатов.
+
+</details>
 
 ## Паспорт
 
