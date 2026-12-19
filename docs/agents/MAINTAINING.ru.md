@@ -153,6 +153,18 @@ NC-лицензией или неясной лицензией, документ
   после изменения `knowledge/` исследования (обновление субмодуля) или собственного `knowledge/` хаба
   запустите `python3 tools/build_knowledge_views.py`, затем `--check` должен проходить. Никогда не
   правьте `docs/knowledge/` вручную. Видимость — один флаг, `.asrp/knowledge-views.yaml` →
-  `hub_public`; выставьте `true` до того, как хаб станет публичным.
+  `hub_public`; он равен `true` (ADR-0007 D9) и должен оставаться `true` в каждом коммите: непубличное
+  исследование тогда — заглушка с одним названием. Утверждения хаба с участником из непубличного
+  исследования идут в закрытый модуль (`private/knowledge/claims.yaml`), а не в `knowledge/claims.yaml`.
+  Полные тексты в `knowledge/files/` — только для источников CC0/CC-BY (ADR-0007 D10); остальное — в `private/`.
+  Локальный поисковый индекс (ADR-0007 D5): `python3 tools/build_knowledge_index.py` →
+  `build/knowledge.sqlite` (в `.gitignore`); поиск — `--q "<слова>"`. Индекс никогда не коммитится.
+  Граф знаний: `python3 tools/build_knowledge_graph.py` собирает просмотрщик в `build/site/knowledge/graph/`
+  (в `.gitignore`) и пишет `docs/knowledge/graph/summary.json`; коммитится только сводка, затем `--check`
+  должен проходить. Просмотрщик правится только в `docs/knowledge/graph/viewer_template.html`; библиотеки
+  лежат один раз в `docs/knowledge/graph/libs/` с MIT-уведомлениями (`THIRD_PARTY_LICENSES.md`). Собранный
+  HTML и JSON для Kumu никогда не коммитятся. Прежде чем граф или виды где-то разместить, владелец выбирает
+  место, и они проверяются на персональные данные частных лиц (имён участников, доноров, перципиентов и
+  частных контактов быть не должно).
 - Сообщения коммитов следуют Conventional Commits (`feat|fix|docs|chore|refactor|…(scope): subject`).
 - Коммитьте только по явной просьбе.

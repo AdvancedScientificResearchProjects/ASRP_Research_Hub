@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-Blood plasma — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_BloodPlasma\_Study. Patent application KZ 2025/1095.1 — not granted. Linked outputs: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (own imprint, 2026); FBHFS — KZ 2025/1095.1 (patent application, 2025)
+Blood plasma — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_BloodPlasma\_Study. Patent application KZ 2025/1095.1 — not granted. Linked outputs: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (own imprint, 2026); FBHFS — KZ 2025/1095.1 (patent application, 2025). Knowledge corner: E0 87 · E1 204 · E2 0 · E3 0 · E4 0
 
 </details>
 

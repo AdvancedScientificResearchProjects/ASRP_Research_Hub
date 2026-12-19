@@ -1,5 +1,8 @@
-# Knowledge views visibility (ADR-0006 D13). Read by tools/build_knowledge_views.py.
-# false: hub is private — views show findings of all studies.
-# true:  hub is public  — findings of studies whose metadata.yaml visibility is not "public"
-#        are shown only as the fact of a link, without their text.
-hub_public: false
+# Knowledge views visibility (ADR-0006 D13, ADR-0007 D9). Read by tools/build_knowledge_views.py and
+# tools/build_knowledge_graph.py.
+# false: internal build — views show findings of all studies (never commit such a build to the public hub).
+# true:  hub is public — a study whose metadata.yaml visibility is not "public" is shown only as a stub
+#        (name + "private"): no finding text or ids, no counts, no premises, sources or theses, and hub claims
+#        with a member in it are left out. knowledge/claims.yaml holds only all-public claims; the rest live in
+#        the closed module private/ (ASRP_Research_Hub_Sensitive).
+hub_public: true

@@ -1,0 +1,384 @@
+standard: asrp-knowledge/1.0
+corner: research-hub
+thesis:
+  id: t-hub-reports
+  claim_en: The hub's reports are ASRP's own publications that state the Banchenko programme's claims; they are mostly self-published
+    and self-cited, the literature they cite is mostly adjacent rather than a direct test, and the data they show do not lift
+    any claim above E1.
+  claim_ru: Отчёты хаба — собственные публикации ASRP, излагающие утверждения программы Банченко; они в основном изданы и
+    цитируются самими авторами, литература, на которую они ссылаются, в основном смежная, а не прямая проверка, а показанные
+    данные не поднимают ни одно утверждение выше E1.
+  source_locator: README.md:144
+  context:
+    for:
+    - title: 'Induction of lucid dreams: a systematic review of evidence'
+      doi: 10.1016/j.concog.2012.07.003
+      year: 2012
+      relation: supports
+      note_en: 'Systematic review of 35 studies: methodological quality was relatively low and no induction technique was verified
+        to induce lucid dreams reliably.'
+      note_ru: 'Систематический обзор 35 исследований: методологическое качество относительно низкое, надёжность ни одной методики
+        вызывания осознанных снов не подтверждена.'
+    - title: 'Interbrain synchrony: on wavy ground'
+      doi: 10.1016/j.tins.2022.02.002
+      year: 2022
+      relation: supports
+      note_en: Argues that research on interbrain synchrony lacks a definition and guiding theory and permits undue flexibility
+        in testing, which weakens papers that build on it.
+      note_ru: Утверждает, что в исследованиях межмозговой синхронизации нет определения и направляющей теории, а гибкость проверки
+        чрезмерна, что ослабляет работы, опирающиеся на неё.
+    - title: 'Failing the future: three unsuccessful attempts to replicate Bem''s retroactive facilitation of recall effect'
+      doi: 10.1371/journal.pone.0033423
+      year: 2012
+      relation: supports
+      note_en: Three preregistered replications of a precognition experiment failed (combined n = 150), in line with the thesis
+        that psi-based premises of the reports are not established.
+      note_ru: 'Три предрегистрированные репликации эксперимента на предвидение не удались (суммарно n = 150), что согласуется
+        с тезисом: опора отчётов на psi не доказана.'
+    - title: Estimating the reproducibility of psychological science
+      doi: 10.1126/science.aac4716
+      year: 2015
+      relation: meta-analysis
+      note_en: Replications of 100 studies gave effects about half the original size and 36% significant results; shows why
+        small uncontrolled self-report studies need caution.
+      note_ru: Репликации 100 исследований дали эффекты примерно вдвое меньше исходных и 36% значимых результатов; показывает,
+        почему к малым неконтролируемым исследованиям на самоотчётах нужна осторожность.
+    against:
+    - title: 'The experimental evidence for parapsychological phenomena: A review'
+      doi: 10.1037/amp0000236
+      year: 2018
+      relation: critiques
+      note_en: Reviews psi meta-analyses and concludes the evidence is comparable to established phenomena; it is the work the
+        forecasting report relies on, but it is by an author in the field and does not test the hub's claims.
+      note_ru: Обзор метаанализов по psi с выводом, что свидетельства сопоставимы с установленными явлениями; на него опирается
+        отчёт о прогнозировании, но автор работает в этой области, и обзор не проверяет утверждения хаба.
+    - title: 'Feeling the future: A meta-analysis of 90 experiments on the anomalous anticipation of random future events'
+      doi: 10.12688/f1000research.7177.1
+      year: 2015
+      relation: meta-analysis
+      note_en: Reports a small but statistically significant pooled effect for anticipation; by the author of the original experiments
+        and not about dreams or markets.
+      note_ru: Сообщает малый, но статистически значимый суммарный эффект предвидения; написан автором исходных экспериментов
+        и не касается снов или рынков.
+    - title: Inter-brain synchronization during social interaction
+      doi: 10.1371/journal.pone.0012166
+      year: 2010
+      relation: critiques
+      note_en: Hyperscanning EEG study showing oscillatory synchronisation between two brains in a face-to-face imitation task;
+        supports that inter-brain synchrony exists, but not for dreams or remote participants.
+      note_ru: Гиперсканинговое ЭЭГ-исследование межмозговой синхронизации колебаний при имитации лицом к лицу; поддерживает
+        существование межмозговой синхронизации, но не для снов и удалённых участников.
+    summary_en: 'Independent literature supports the first part of the thesis: reviews find the methodological quality of lucid-dream
+      induction studies low and no technique verified, critics find interbrain-synchrony research too flexible, and preregistered
+      replications of a related precognition experiment failed. Works that speak against the thesis are reviews and meta-analyses
+      of psi anticipation and hyperscanning studies; they are by authors in their own fields and none tests dream synchronisation,
+      the Banchenko algorithm, dream forecasting of markets or consciousness-state exchange. No independent study of the programme''s
+      own claims was found, and this search is partial because OpenAlex reached its daily limit and Europe PMC was used.'
+    summary_ru: 'Независимая литература поддерживает первую часть тезиса: обзоры находят низкое методологическое качество исследований
+      вызывания осознанных снов и отсутствие проверенной методики, критики считают исследования межмозговой синхронизации слишком
+      гибкими, а предрегистрированные репликации родственного эксперимента на предвидение не удались. Работы против тезиса -
+      обзоры и метаанализы по предвидению psi и гиперсканинговые исследования; их авторы работают в своих областях, и ни одна
+      не проверяет синхронизацию снов, алгоритм Банченко, прогнозирование рынков по снам или обмен состояниями сознания. Независимых
+      исследований собственных утверждений программы не найдено; поиск частичный, так как у OpenAlex закончился дневной лимит
+      и использовался Europe PMC.'
+    checked_by: agent:sonnet:run-research-hub-0802
+    checked_at: '2026-12-07'
+premises:
+- id: pr-programme-claims
+  claim_en: 'The hub''s reports state the Banchenko programme''s own claims: dream synchronisation changes dream content,
+    the Banchenko algorithm induces lucid dreams, dreams carry forecast information, a consciousness-state exchange architecture
+    is feasible, and EEG-derived audio corrects stress states.'
+  claim_ru: 'Отчёты хаба излагают собственные утверждения программы Банченко: синхронизация снов меняет содержание сновидений,
+    алгоритм Банченко вызывает осознанные сны, сновидения несут прогностическую информацию, архитектура обмена состояниями
+    сознания осуществима, а аудио, построенное по ЭЭГ, корректирует состояния стресса.'
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-p1-dream-sync-nft-conclusion-sync-affects-content
+    relation: supports
+  - finding: f-p1-dream-sync-nft-banchenko-algorithm-effective
+    relation: supports
+  - finding: f-p2-lucid-stress-lucid-universal-effectiveness-claim
+    relation: supports
+  - finding: f-p2-lucid-stress-lucid-hypothesis-xii-algorithm-induces-ld
+    relation: supports
+  - finding: f-p2-lucid-stress-griv-alternative-to-medication-claim
+    relation: supports
+  - finding: f-p3-forecasting-gfs-dominance
+    relation: supports
+  - finding: f-p3-forecasting-reg-claim-direct-impact
+    relation: supports
+  - finding: f-p4-gms-gfs-feasibility-demonstrated
+    relation: supports
+  - finding: f-p4-gms-gfs-results-possibility-demonstrated
+    relation: supports
+  - finding: f-p3-forecasting-purpose-hypothetical-asrp-basis
+    relation: qualifies
+  falsifiable_by_en: A report in the hub that states none of these claims, or that states them only as questions without a
+    conclusion, would refute this premise for that report.
+  falsifiable_by_ru: Отчёт хаба, не содержащий ни одного из этих утверждений или ставящий их лишь как вопросы без вывода,
+    опроверг бы эту посылку для данного отчёта.
+  assumptions_en:
+  - The conclusions and abstracts of the stored papers express what the authors want to claim, not only what they could show.
+  - Claims are read from the stored full texts, not from the hub's README summaries.
+  assumptions_ru:
+  - Выводы и аннотации сохранённых статей выражают то, что авторы хотят заявить, а не только то, что они смогли показать.
+  - Утверждения читаются из сохранённых полных текстов, а не из кратких описаний в README хаба.
+- id: pr-self-published
+  claim_en: 'The reports are ASRP''s own publications: the study states that they are produced by ASRP, share authors with
+    the programme, and cite prior ASRP work as their basis, so none of them counts as independent validation.'
+  claim_ru: 'Отчёты — собственные публикации ASRP: исследование само указывает, что их выпускает ASRP, у них общие авторы
+    с программой, и они опираются на ранние работы ASRP, поэтому ни один из них не служит независимой валидацией.'
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-p3-forecasting-asrp-self-citation-16-of-57
+    relation: supports
+  - finding: f-p3-forecasting-purpose-hypothetical-asrp-basis
+    relation: supports
+  - finding: f-p5-bci-review-self-independent-group
+    relation: supports
+  - finding: f-p4-gms-gfs-existing-dream-exchanges
+    relation: supports
+  - finding: f-p2-lucid-stress-griv-algorithm-validated-claim
+    relation: supports
+  falsifiable_by_en: A documented independent replication or an external peer review of any of the programme's headline results
+    (dream-synchronisation effect, Banchenko algorithm, forecasting) would refute this premise for that result.
+  falsifiable_by_ru: Документированная независимая репликация или внешнее рецензирование любого из главных результатов программы
+    (эффект синхронизации снов, алгоритм Банченко, прогнозирование) опровергли бы эту посылку для данного результата.
+  assumptions_en:
+  - Self-citation counts and affiliation statements are taken from the papers' reference lists and the hub README.
+  - Co-authorship with the programme means the work is not independent, whatever its journal.
+  assumptions_ru:
+  - Число самоцитирований и заявления об аффилиации взяты из списков литературы статей и README хаба.
+  - Соавторство с программой означает, что работа не независима, независимо от журнала.
+- id: pr-literature-adjacent
+  claim_en: The literature the reports cite is mostly adjacent (hyperscanning, dream neuroscience, consciousness theories,
+    psi reviews, vendor specifications); it does not directly test the programme's claims, and one paper says that no earlier
+    study examined the co-presence question it asks.
+  claim_ru: Литература, на которую ссылаются отчёты, в основном смежная (гиперсканирование, нейронаука сна, теории сознания,
+    обзоры по пси, спецификации производителей); она не проверяет утверждения программы напрямую, а одна из статей сама пишет,
+    что ранее никто не изучал поставленный ею вопрос.
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-p1-dream-sync-nft-literature-gap-co-presence
+    relation: supports
+  - finding: f-p1-dream-sync-nft-literature-pilots-synchrony
+    relation: supports
+  - finding: f-p1-dream-sync-nft-literature-teacher-student
+    relation: supports
+  - finding: f-p1-dream-sync-nft-duane-first-eeg
+    relation: supports
+  - finding: f-p1-dream-sync-nft-voss-gamma-stimulation
+    relation: supports
+  - finding: f-p1-dream-sync-nft-kox-sympathetic-immune
+    relation: supports
+  - finding: f-p1-dream-sync-nft-laberge-nagel-occipital
+    relation: supports
+  - finding: f-p3-forecasting-cardena-report
+    relation: supports
+  - finding: f-p3-forecasting-mossbridge-report
+    relation: supports
+  - finding: f-p4-gms-gfs-autoencoders-gans-reconstruct
+    relation: supports
+  - finding: f-p3-forecasting-bem-meta-report
+    relation: qualifies
+  - finding: f-p4-gms-gfs-rnn-lucid-onset-prediction
+    relation: qualifies
+  - finding: f-p3-forecasting-hyp-multidimensional-brain
+    relation: hypothesis_source
+  - finding: f-p3-forecasting-vopson-infodynamics
+    relation: hypothesis_source
+  - finding: f-p4-gms-gfs-orch-or-premise
+    relation: hypothesis_source
+  - finding: f-p1-dream-sync-nft-dna-holographic-plate
+    relation: hypothesis_source
+  falsifiable_by_en: A cited independent study that tests, with data, the same claim (synchronised dream content after a shared
+    stimulus, lucid-dream induction by the Banchenko protocol, or dream-based market forecasting) would refute this premise
+    for that claim.
+  falsifiable_by_ru: Цитируемое независимое исследование, на данных проверяющее то же самое утверждение (согласованное содержание
+    снов после общего стимула, индукция осознанных снов по протоколу Банченко или прогнозирование рынка по снам), опровергло
+    бы эту посылку для этого утверждения.
+  assumptions_en:
+  - '''Adjacent'' means the cited work studies a nearby phenomenon, not the exact programme claim; this is a judgement from
+    the papers'' own wording.'
+  - The Bem meta-analysis is a direct psi test but not a test of dream forecasting.
+  assumptions_ru:
+  - «Смежная» означает, что цитируемая работа изучает близкое явление, а не само утверждение программы; это суждение по формулировкам
+    самих статей.
+  - Метаанализ Бэма — прямая проверка пси, но не проверка прогнозирования по снам.
+- id: pr-no-data-above-e1
+  claim_en: 'No report shows data that lift a programme claim above E1: the dream-synchronisation, lucid-induction and forecasting
+    results rest on small, uncontrolled or null data, and the reports themselves name the missing EEG, field measurement,
+    questionnaire or verification.'
+  claim_ru: 'Ни один отчёт не показывает данных, которые поднимают утверждение программы выше E1: результаты по синхронизации
+    снов, индукции осознанных снов и прогнозированию опираются на малые, неконтролируемые или нулевые данные, а сами отчёты
+    называют недостающие ЭЭГ, измерение поля, анкету или проверку.'
+  role: premise
+  critical: true
+  rests_on:
+  - finding: f-p1-dream-sync-nft-no-field-measurement
+    relation: supports
+  - finding: f-p1-dream-sync-nft-limitation-subjects
+    relation: supports
+  - finding: f-p1-dream-sync-nft-caveat-recall-training
+    relation: supports
+  - finding: f-p1-dream-sync-nft-ld-not-increased-vs-abstract
+    relation: supports
+  - finding: f-p1-dream-sync-nft-group-dreams-lucid-share-fell
+    relation: supports
+  - finding: f-p2-lucid-stress-lucid-no-eeg-limitation
+    relation: supports
+  - finding: f-p2-lucid-stress-lucid-pwb-questionnaire-unreported
+    relation: supports
+  - finding: f-p2-lucid-stress-lucid-dropout-11-of-18
+    relation: supports
+  - finding: f-p2-lucid-stress-lucid-blood-tests-did-not-reflect-results
+    relation: supports
+  - finding: f-p3-forecasting-reg1-null
+    relation: supports
+  - finding: f-p3-forecasting-reg2-null
+    relation: supports
+  - finding: f-p3-forecasting-table1-n10
+    relation: supports
+  - finding: f-p3-forecasting-own-admit-coincidence
+    relation: supports
+  - finding: f-p3-forecasting-claim-needs-verification
+    relation: supports
+  - finding: f-p4-gms-gfs-no-objective-mapping
+    relation: supports
+  - finding: f-p4-gms-gfs-raw-data-not-state
+    relation: supports
+  - finding: f-p4-gms-gfs-no-theory-of-consciousness
+    relation: supports
+  - finding: f-p1-dream-sync-nft-result-dream-count
+    relation: undermines
+  - finding: f-p1-dream-sync-nft-result-group-dreams
+    relation: undermines
+  - finding: f-p1-dream-sync-nft-result-whole-group-ratio
+    relation: undermines
+  - finding: f-p2-lucid-stress-lucid-seven-of-eleven-completed-positive
+    relation: undermines
+  - finding: f-p2-lucid-stress-lucid-pwb-coincidence-claim
+    relation: undermines
+  - finding: f-p2-lucid-stress-griv-effect-normalised-after-one-month
+    relation: undermines
+  - finding: f-p3-forecasting-interval-counts
+    relation: undermines
+  - finding: f-p3-forecasting-discussion-correlation-demonstrated
+    relation: undermines
+  - finding: f-p2-lucid-stress-griv-universality-of-method
+    relation: qualifies
+  - finding: f-p1-dream-sync-nft-claim-whole-group-100pct
+    relation: qualifies
+  falsifiable_by_en: A report that gives pre-registered or independently reproducible data (raw counts, EEG, per-participant
+    tables) supporting a programme claim, with the controls the reports name as missing, would refute this premise for that
+    claim.
+  falsifiable_by_ru: Отчёт, дающий предрегистрированные или независимо воспроизводимые данные (исходные счёты, ЭЭГ, таблицы
+    по участникам) в поддержку утверждения программы, с контролями, которых, по словам самих отчётов, не хватает, опроверг
+    бы эту посылку для данного утверждения.
+  assumptions_en:
+  - Reported counts, percentages and regression tables are taken as printed; the raw data are not in the hub.
+  - E1 is the cap for any record made by an agent from a document without data access; a higher level needs a sign-off by
+    the owners.
+  assumptions_ru:
+  - Приведённые счёты, проценты и таблицы регрессий берутся как напечатано; исходных данных в хабе нет.
+  - E1 — предел для любой записи агента по документу без доступа к данным; более высокий уровень требует подписи владельцев.
+- id: pr-internal-inconsistency
+  claim_en: The reports contain internal inconsistencies (percent and count mismatches, conflicting specifications, citation
+    numbers that do not match the reference list), which limit how far their statements can be relied on.
+  claim_ru: В отчётах есть внутренние несоответствия (расхождения процентов и чисел, противоречивые спецификации, номера ссылок,
+    не совпадающие со списком литературы), которые ограничивают степень доверия к их утверждениям.
+  role: support
+  critical: false
+  rests_on:
+  - finding: f-p1-dream-sync-nft-ld-percent-mismatch
+    relation: supports
+  - finding: f-p1-dream-sync-nft-table-trees-inconsistent
+    relation: supports
+  - finding: f-p1-dream-sync-nft-analysis-window-vs-periods
+    relation: supports
+  - finding: f-p1-dream-sync-nft-citation-number-mismatch
+    relation: supports
+  - finding: f-p1-dream-sync-nft-cell-seven-vs-eight
+    relation: supports
+  - finding: f-p5-bci-review-neuroplay6c-bandwidth-conflict
+    relation: supports
+  - finding: f-p5-bci-review-neuroplay8cap-spec-conflict
+    relation: supports
+  - finding: f-p5-bci-review-epoc-x-resolution-conflict
+    relation: supports
+  - finding: f-p5-bci-review-brainamp-powerpack-hours-conflict
+    relation: supports
+  - finding: f-p5-bci-review-mindwave-copied-neuroplay-section
+    relation: supports
+  - finding: f-p5-bci-review-oura-not-medical-vs-medical-tool
+    relation: supports
+  - finding: f-p5-bci-review-gnautilus-only-active-claim-vs-others
+    relation: supports
+  - finding: f-p5-bci-review-brainaccess-halo-battery-conflict
+    relation: supports
+  - finding: f-p5-bci-review-bittium-brainstatus-sampling-label
+    relation: supports
+- id: pr-conceptual-not-deployed
+  claim_en: Several reports describe proposed or conceptual systems (the Banchenko-Market NFT model, the dream exchange, the
+    GMS/GFS architecture) that the reports themselves and the hub README describe as not yet operating.
+  claim_ru: Ряд отчётов описывает предлагаемые или концептуальные системы (NFT-модель Banchenko-Market, биржа снов, архитектура
+    GMS/GFS), которые, по словам самих отчётов и README хаба, ещё не работают.
+  role: context
+  critical: false
+  rests_on:
+  - finding: f-p1-dream-sync-nft-nft-proposal-not-deployed
+    relation: supports
+  - finding: f-p4-gms-gfs-dream-exchange-not-yet-operating
+    relation: supports
+  - finding: f-p4-gms-gfs-method-intuitive-insights
+    relation: supports
+  - finding: f-p3-forecasting-purpose-hypothetical-asrp-basis
+    relation: supports
+  - finding: f-p3-forecasting-gfs-module-designed
+    relation: qualifies
+  - finding: f-p4-gms-gfs-results-modules-developed-tested
+    relation: qualifies
+- id: pr-bci-vendor-specs
+  claim_en: The BCI review is a compilation of vendor-stated specifications and vendor claims, not measurements made by the
+    authors.
+  claim_ru: Обзор BCI — сводка заявленных производителями спецификаций и утверждений производителей, а не измерений авторов.
+  role: context
+  critical: false
+  rests_on:
+  - finding: f-p5-bci-review-thirty-devices-claim
+    relation: supports
+  - finding: f-p5-bci-review-neuroplay6c-channels
+    relation: supports
+  - finding: f-p5-bci-review-kernel-flow2-research-only
+    relation: supports
+  - finding: f-p5-bci-review-bitbrain-ikon-trial-claim
+    relation: supports
+  - finding: f-p5-bci-review-neorhythm-cell-level-effect
+    relation: supports
+  - finding: f-p5-bci-review-oura-ring4-ppg
+    relation: supports
+- id: pr-mechanism-motivation
+  claim_en: The programme's mechanisms (electromagnetic and Schumann-resonance coupling of dreamers, a seven-member dreaming
+    cell, a hyperbolic-field antenna role for the brain) motivate the experiments but are hypotheses taken from outside the
+    data.
+  claim_ru: Механизмы программы (электромагнитная связь и связь через резонанс Шумана между видящими сны, «ячейка сна» из
+    семи участников, роль мозга как антенны гиперболического поля) мотивируют эксперименты, но это гипотезы, взятые не из
+    данных.
+  role: motivation
+  critical: false
+  rests_on:
+  - finding: f-p1-dream-sync-nft-em-hypothesis-lucid
+    relation: hypothesis_source
+  - finding: f-p1-dream-sync-nft-schumann-resonance
+    relation: hypothesis_source
+  - finding: f-p3-forecasting-hyp-h-field-antenna
+    relation: hypothesis_source
+  - finding: f-p1-dream-sync-nft-hive-seven-minimum
+    relation: qualifies
+  - finding: f-p1-dream-sync-nft-dreaming-cell-concept
+    relation: qualifies
+  - finding: f-p1-dream-sync-nft-no-field-measurement
+    relation: qualifies

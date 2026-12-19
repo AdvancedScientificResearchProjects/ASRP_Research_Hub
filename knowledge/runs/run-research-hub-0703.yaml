@@ -1,0 +1,21 @@
+standard: asrp-knowledge/1.1
+run_id: run-research-hub-0703
+date: '2026-12-07'
+corner: research-hub
+step: argument
+models:
+  main: claude-sonnet-5-5
+prompt_version: claims-dedup/1.0
+inputs:
+- path: knowledge/claims.yaml
+  sha256: 450b79586519e07e68c6ce0dbb7366d7b5f39ea650e348d613129ec515a5a13a
+outputs:
+- path: knowledge/claims.yaml
+  sha256: aeb0a74b9bad00283bae390b007f26a5810642bf17f80b8f023eed6c14cb054e
+counts:
+  before: 99
+  after: 85
+  merged_pairs: 14
+notes: 'Merged 14 duplicate pairs of hub claims; opposite-stance pairs and different statements sharing members were
+  left separate. The kept/dropped id list names claims of non-public studies, so it is kept in the closed module
+  (private/knowledge/runs/run-research-hub-0703.yaml, ADR-0007 D9).'

@@ -1,0 +1,121 @@
+standard: asrp-knowledge/1.0
+run_id: run-research-hub-0001
+date: '2026-12-07'
+corner: research-hub
+step: sources
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-sources/1.0
+inputs:
+- path: reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf
+  sha256: 5a115de7cba632fe90262e26e2a809fe4481b1390fa0932868b95fbe32d0f9a4
+- path: reports/banchenko-lucid-dreaming-induction/banchenko-lucid-dreaming-induction.pdf
+  sha256: 13690e1a79a32a6bb8f7a4120a891b95371c1efb716cb1c261f4d7f9a733096d
+- path: reports/bci-systems-and-neural-interfaces-review/bci-systems-and-neural-interfaces-review.pdf
+  sha256: 208bfb3d264ec3d29060cc13fe02f92789c6197b2a50a8792fc832ad8b55c128
+- path: reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf
+  sha256: db2dab091aa281a5b0f4956e052a6519d2646d0205fac611de6748fbbce79ecc
+- path: reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf
+  sha256: 2c3bad8ccfbd91cdbd54235ae27c328e6d6c55f5e72e9b25f459596c04dba4d0
+- path: reports/grivtsova-stress-diagnostics/grivtsova-stress-diagnostics.pdf
+  sha256: f5d4929c69c01de25f8c954ad894198dfb14f439592e32717cc1ffdbda0103bc
+- path: reports/banchenko-dream-synchronization/metadata.yaml
+  sha256: 5343665a5b47b9d91b5ab4d51b79c710a682256e4167510eaa4920c6dc2eeca9
+- path: reports/banchenko-lucid-dreaming-induction/metadata.yaml
+  sha256: 3afffe7c12335df7f0b43f0a057d32d574d83cc191210033f604b2fe103737c9
+- path: reports/banchenko-market-nft-funding/metadata.yaml
+  sha256: 86422514dc09c1d53c9edcf27950cb244945ffe6572a833c66ef54ab2825b66f
+- path: reports/bci-systems-and-neural-interfaces-review/metadata.yaml
+  sha256: 305c7ee185e503d33179d8ba62af65d2bc27b3e36a89f8c31d41df2d94d2e564
+- path: reports/forecasting-banchenko-technology/metadata.yaml
+  sha256: 01d1b69cc189c3356e80772dfc8463a7f7378b26a04a3da51fd99e4d5611bd70
+- path: reports/gms-gfs-architectural-whitepaper/metadata.yaml
+  sha256: 1fc1e262792d48330a872b59f81028707cf19b786c4029e23e28653e9b1616e5
+- path: reports/grivtsova-stress-diagnostics/metadata.yaml
+  sha256: 4065488b7162f9fd54473d97c630ab7180d60aba328090d815bd737a68c1b48e
+outputs:
+- path: knowledge/sources.yaml
+  sha256: 90ed86c9583b3d274647b19f0193273a27b3212f6782125045787fde68970cac
+- path: .gitattributes
+  sha256: d2827fcde81b39304ba02684d7d1041fd0ab1ab0534a2533eb131d5e3817c858
+- path: knowledge/files/baird-2018-frequent-lucid-dreaming/paper.txt
+  sha256: 0f807841509d86858450c2e215a64b5f1b051917cbae353216db7d353fc90c3f
+- path: knowledge/files/banchenko-dream-synchronization/paper.txt
+  sha256: 6f6fb0c87729c930e93fb6a3ee9b665f90300db2fab66c1fab4f99380d4bf1ab
+- path: knowledge/files/banchenko-lucid-dreaming-induction/paper.txt
+  sha256: 752cb23c93b2d8057d5707bf8e9d424c627d7863b1b71b4259e2e201bc4e54f0
+- path: knowledge/files/bci-systems-and-neural-interfaces-review/paper.txt
+  sha256: 760d6ac870c667d7143d664c62f9702a71e8daac8febdfea64702765dcd9c46d
+- path: knowledge/files/clemente-suarez-2022-editorial-psychophysiology-stress/paper.txt
+  sha256: 2835af802720dae6e860f844e94ad3ca91f14d0977bcf6546f563bc15de1e12e
+- path: knowledge/files/d-agostino-2012-dreaming-brain-mind/paper.txt
+  sha256: 521ae8ad94ac9d3bea7b72dfd5dacac53b3dd6c44020f90084bf664c69374f69
+- path: knowledge/files/dmochowski-2012-correlated-components-ongoing/paper.txt
+  sha256: 4b204aa81513f5991cfc3bd6a61c22036e5665879a48c3d07f104a861fae8b94
+- path: knowledge/files/dumas-2012-does-brain-know/paper.txt
+  sha256: eafcb1dcafe2e493357677fc8695826ddaa972b2d14a3f65323e2e43cf767f83
+- path: knowledge/files/escola-gascon-2023-follow-up-u/paper.txt
+  sha256: 72a196b867b240dfa246a895a26ff87c9b5ae300f7a364590fe344a50050abc5
+- path: knowledge/files/forecasting-banchenko-technology/paper.txt
+  sha256: 14465c5cf565ac2dcc2e5980dcf0db153164167d3d98b7561009a4cf68165d5d
+- path: knowledge/files/gms-gfs-architectural-whitepaper/paper.txt
+  sha256: c116a4a4d30277d8a6a5ec913e82a366c80ed6894e12dec06afcd30e415028f5
+- path: knowledge/files/grivtsova-stress-diagnostics/paper.txt
+  sha256: b4019c79b0b3d5f585c56e591371740d7e1a082792f176c2fd0877c2813b63eb
+- path: knowledge/files/hameroff-2022-consciousness-cognition-neuronal/paper.txt
+  sha256: 6adb4e0b66fbb941118ca83d329a3ed0e844f9ce123dd336f10945e762ab66fc
+- path: knowledge/files/holzinger-2020-lucid-dreaming-brain/paper.txt
+  sha256: af881817ef9eeb13eba74b34d839fe2e6a43f49474e1f3f75bfef1994827b191
+- path: knowledge/files/jennings-2020-can-nutrition-support/paper.txt
+  sha256: cbe6ba844f2338e37e78dace905609bc464f94d243e88fb25dc504ae6bd589df
+- path: knowledge/files/laino-2022-generative-adversarial-networks/paper.txt
+  sha256: 35377dc5ff13c3c3705e3adb96131c7532b8165be10c2f64afbda12e07d2f206
+- path: knowledge/files/leong-2023-dreams-portals-parallel/paper.txt
+  sha256: db491328cc9b1862fd5e001a3ed517da9126057ad12763d0818fa4034a7be2ea
+- path: knowledge/files/liu-2018-interactive-brain-activity/paper.txt
+  sha256: 587281b04bce25f9da70195c5d2ec18993faa756e5e54f09faa8a0309c5e83de
+- path: knowledge/files/lu-2023-functional-near-infrared/paper.txt
+  sha256: 32f011a83c180437ab661f31f75cd32ffc595a68e43404bcc4f348f5d1637d1e
+- path: knowledge/files/luo-2020-higher-sensitivity-reproducibility/paper.txt
+  sha256: 5735eedf397bf3315a5051f6ac4c561cfd73c5f30cc31218a4146315f2ef74ed
+- path: knowledge/files/maciejewicz-2022-impact-sleep-brain/paper.txt
+  sha256: 8353f8880566d376b06c9c973c397db62070878c424e3ea5e33b189921440b29
+- path: knowledge/files/mueller-2013-intra-inter-brain/paper.txt
+  sha256: d785b677d03ed582a0fdb37418fec3eb54b45a47ceb835c16d5404a91edade95
+- path: knowledge/files/naumov-2020-impact-high-frequency/paper.txt
+  sha256: 4cc1fc6fd7b1b4aeb0a3269d432cf72d1e699f76a11b605f797662af91715941
+- path: knowledge/files/panaro-2022-bioactive-natural-compounds/paper.txt
+  sha256: 17d25a1f2f7e9c3f34ed8b08c1dd8661f820cf14899752256d30aed0e79f7d12
+- path: knowledge/files/reimann-2017-cliques-neurons-bound/paper.txt
+  sha256: 1d6fa8ce92bcb92df4d650d5c251557ebd6af49f4f717f1e08d3b4c9b560052d
+- path: knowledge/files/renvall-2020-imaging-real-time/paper.txt
+  sha256: 406f158d2e89180052122ff6d869c53d9477f1ed1583340c341fb7799f6aa96b
+- path: knowledge/files/scarpelli-2019-functional-role-dreaming/paper.txt
+  sha256: 38c77d7bfa89e3888dd352576b3cc4a2c6a84cb6c502bab7c69dcc5b4bead9f6
+- path: knowledge/files/scarpelli-2021-investigation-neurobiological-mechanisms/paper.txt
+  sha256: df9e3707d65f6f4f95e9b33b168c95358035db5ff6d4b6b66a461d93e8286ba0
+- path: knowledge/files/segman-2022-everything-timelessly-connected/paper.txt
+  sha256: 22d331a4c41eba38bbb6eb3993ae17b2925084606ac7fb80440a25551bc06c68
+- path: knowledge/files/solomonova-2014-methodological-considerations-neurophenomenology/paper.txt
+  sha256: e50ce1c041df9b84776ed0366f96d03482b7701d8fc443e882bb343aafa9d4ca
+- path: knowledge/files/tarailis-2022-data-driven-eeg/paper.txt
+  sha256: 5caa84c83430546d0a7e5613c6035a6f16ed0ef01085414d1e000023a91eec0d
+- path: knowledge/files/tressoldi-2022-it-like-be/paper.txt
+  sha256: 0d8221323d44960efff6a3f5c14ac3c642a34fba167128ca23d51755bef81309
+- path: knowledge/files/vigh-1998-comparative-histology-pineal/paper.txt
+  sha256: 309a1e8397d083203804207c208c2cc23e6e49b208bb52c45caa9a4d240d14ac
+- path: knowledge/files/vorontsova-2021-silent-eeg-speech/paper.txt
+  sha256: a7e82b283d749fdc166a8af8fd22c93e0bfa75a9d6211eb9f621e11586352bd8
+- path: knowledge/files/wahbeh-2023-rating-persuasiveness-empirical/paper.txt
+  sha256: a3875fbdc8903704a2b95d7b9212b1e7091537fd0dc477bb1ce14e11c7780290
+- path: knowledge/files/yoo-2023-motion-prediction-using/paper.txt
+  sha256: b4ff156c4111f12e64494a3a6df0f6e584e3ccc58acff2a6425fb79a5465062d
+counts:
+  sources: 245
+  findings: 0
+  full_texts_external: 31
+  full_texts_own_reports: 6
+notes: Scope reports/ only. Reference lists of 5 report PDFs converted to sources by a script kept outside the repo;
+  DOIs and open-access status from OpenAlex (batched). Stored full texts are paper.txt only (hub forbids PDFs outside
+  reports/). The Banchenko-market (NFT) report has no PDF in the hub, so its reference list was not read. LFS push
+  check passed. 40 open sources with an allowed licence had no retrievable PDF link; left for a later run.

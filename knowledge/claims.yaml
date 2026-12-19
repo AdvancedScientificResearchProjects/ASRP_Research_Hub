@@ -1,0 +1,224 @@
+standard: asrp-knowledge/1.1
+corner: research-hub
+# Hub claims whose members are all in public studies (ADR-0007 D9). Claims with a member in a non-public
+# study live in the closed module: private/knowledge/claims.yaml.
+claims:
+- id: c-blind-llm-pick-above-chance-not-evidence-without-randomised-cues
+  claim_en: A blinded LLM run that picks the treated condition above chance is not evidence of a field effect while label
+    position, image orientation or prompt content can carry the answer.
+  claim_ru: Слепой прогон LLM, выбравший обработанный вариант чаще случайного, не доказывает эффект поля, пока позиция метки,
+    ориентация кадра или текст промпта могут подсказывать ответ.
+  members:
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-position-confounded-with-channel
+    relation: same
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-blind-mapping-fixed
+    relation: supports
+    note_en: Letter map fixed, never shuffled.
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-p-exact-0024
+    relation: qualifies
+    note_en: p=0.024 is one run, one-sided, uncorrected.
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-flip-verdict-mirrors
+    relation: qualifies
+    note_en: Verdict mirrors with the image, so it tracks side, not necessarily plants.
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-mirror-invariant-confound-open
+    relation: supports
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-descriptive-binomial-p
+    relation: qualifies
+    note_en: 10 runs on one frame are not independent.
+  notes_en: Same weakness in three corners, each found by the study's own audit.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-blind-llm-panels-near-chance-on-field-images
+  claim_en: Blinded LLM panels asked to tell hyperbolic-field-treated images from control perform at or near chance; the few
+    above-chance results are single runs or single frames.
+  claim_ru: Слепые панели LLM, различающие изображения под гиперболическим полем и контроль, дают результат на уровне случая;
+    редкие результаты выше случая - единичные прогоны или один кадр.
+  members:
+  - finding: hyperbolic-agricultural:f-pattern-embedding-llm-panel-chance-classification
+    relation: same
+    note_en: 51% over 6 passes, 16 frames.
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-groq-comp-blinded-chance
+    relation: supports
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gpt5-comp-blinded-ch21-bias
+    relation: supports
+    note_en: Below chance for ch19.
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-perplexity-comp-blinded-36-4
+    relation: supports
+  - finding: hyperbolic-agricultural:f-microscopy-exp29-llm-panel-no-structure-difference
+    relation: supports
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-ten-of-ten
+    relation: qualifies
+    note_en: 10 of 10 on one frame.
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-11-of-19-position
+    relation: qualifies
+    note_en: 11 of 19 for ch19, confounded with letter B.
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-llm-order
+    relation: undermines
+    note_en: Blind LLM ranks CH17 highest, CH21 lowest.
+  notes_en: 'Contradiction between corners and inside the agricultural corner: chance-level panels against 10/10 and the yeast
+    ordering.'
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-unblinded-llm-image-analysis-label-primed
+  claim_en: LLM image analysis done with labels or the hypothesis visible is biased by that information, in an unpredictable
+    direction, so only blinded runs carry any weight.
+  claim_ru: Анализ изображений LLM при видимых метках или гипотезе смещается этой информацией в непредсказуемую сторону, поэтому
+    вес имеют только слепые прогоны.
+  members:
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-priming-unpredictable-blinding-needed
+    relation: same
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-priming-batch-perplexity-0-vs-53
+    relation: supports
+    note_en: 'Same images: 53% blinded, 0% unblinded.'
+  - finding: hyperbolic-agricultural:f-channel17-series-not-blind-no-accuracy
+    relation: supports
+    note_en: Assistant knew the hypothesis, so no accuracy is computed.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-preregistration-did-not-fix-analysis-before-data
+  claim_en: 'Where ASRP studies cite preregistration, the registration does not show that outcomes and analysis were fixed
+    before the data: dates follow data, registered outcomes were not measured or differ from those analysed, or no registration
+    exists.'
+  claim_ru: 'Там, где исследования ASRP ссылаются на пререгистрацию, она не показывает, что исходы и анализ были заданы до
+    данных: даты позже данных, зарегистрированные исходы не измерены или отличаются от анализируемых, либо регистрации нет.'
+  members:
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-refuted-prereg-before-data-collection
+    relation: same
+  - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-null-registered-outcomes-not-measured
+    relation: supports
+  - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-prereg-primary-outcomes-differ
+    relation: supports
+  - finding: hyperbolic-agricultural:f-channel17-series-critique-preregistration
+    relation: supports
+  - finding: uap-reverse-engineering:f-track1-experiment-prereg-none
+    relation: supports
+    note_en: No registration ID.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-smartphone-photo-capture-not-standardised
+  claim_en: Smartphone or eyepiece photographs used as outcome data are not standardised (white balance, exposure, angle,
+    scale, timing), so image differences can come from capture rather than treatment.
+  claim_ru: Фотографии со смартфона или через окуляр, используемые как данные об исходе, не стандартизированы (баланс белого,
+    экспозиция, ракурс, масштаб, время), поэтому различия на снимках могут отражать съёмку, а не воздействие.
+  members:
+  - finding: hyperbolic-agricultural:f-microscopy-exp29-greenness-capture-dependent
+    relation: same
+  - finding: hyperbolic-agricultural:f-ecosystem-open-photos-percipient-incoming-macro-no-scale-or-colour-reference
+    relation: supports
+  - finding: hyperbolic-blood-plasma:f-issues-protocol-and-publication-limitation-photo-angles-noise
+    relation: same
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-dino-signal-maybe-confound
+    relation: supports
+    note_en: Embeddings encode lighting and tube position.
+  - finding: hyperbolic-blood-plasma:f-donor-sessions-d04-photos-inside-irradiation
+    relation: supports
+    note_en: EXIF times precede end of irradiation.
+  - finding: hyperbolic-saccharomyces:f-p3-design-prereg-imaging-confound-endpoint
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-cycle1-protocol
+    relation: supports
+    note_en: Cycle 1 used a different imaging protocol.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-percipient-sessions-lack-blinding-and-baseline
+  claim_en: Percipient (ECP) sessions in ASRP studies are single, partly unblinded sessions with post-hoc scoring and no chance
+    baseline, so they can only generate hypotheses.
+  claim_ru: Сессии с перципиентами (ECP) в исследованиях ASRP - единичные, частично не слепые, со скорингом после раскрытия
+    и без базовой вероятности, поэтому годятся лишь для генерации гипотез.
+  members:
+  - finding: uap-reverse-engineering:f-track1-experiment-ecp-blinding-compromised
+    relation: same
+  - finding: uap-reverse-engineering:f-track1-experiment-ecp-scoring-post-hoc-no-baseline
+    relation: supports
+  - finding: uap-reverse-engineering:f-track1-experiment-ecp-hypothesis-generation-only
+    relation: supports
+  - finding: hyperbolic-agricultural:f-ecosystem-open-photos-percipient-percipient-only-plant-data-one-session
+    relation: supports
+    note_en: n=3 trays, researcher-assigned post-hoc codes.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
+  claim_en: Nominal p-values quoted from the ASRP pilots are uncorrected, descriptive, or based on non-independent units,
+    and cannot be read as inferential tests.
+  claim_ru: Номинальные p-значения в пилотах ASRP не скорректированы, описательны или посчитаны по зависимым единицам и не
+    могут читаться как проверка гипотез.
+  members:
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-p-exact-0024
+    relation: same
+    note_en: One run, one-sided, uncorrected.
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-descriptive-binomial-p
+    relation: same
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-pseudoreplication
+    relation: supports
+    note_en: Per-field p-values inflated.
+  - finding: hyperbolic-agricultural:f-pattern-embedding-nuclear-area-fraction-higher-treated
+    relation: supports
+    note_en: Fails Bonferroni x3.
+  - finding: hyperbolic-agricultural:f-pattern-embedding-coherence-density-survive-bonferroni
+    relation: qualifies
+    note_en: Survives Bonferroni but treats frames as independent.
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701
+- id: c-blinded-llm-scoring-position-and-orientation-confound
+  claim_en: Above-chance verdicts of a blinded vision-LLM on treated versus control images show a field effect.
+  claim_ru: Выше-случайные вердикты слепой vision-LLM по снимкам обработанных и контрольных образцов показывают действие поля.
+  members:
+  - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-position-confounded-with-channel
+    relation: undermines
+    note_en: Channel 19 is always letter B, so position preference looks like recognition.
+    note_ru: Канал 19 всегда обозначен буквой B, поэтому предпочтение позиции выглядит как распознавание.
+  - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-11-of-19-position
+    relation: undermines
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-flip-verdict-mirrors
+    relation: qualifies
+    note_en: Mirroring the frame mirrored the verdict, guarding against pure position bias; but one frame, one model.
+    note_ru: Зеркальное отражение кадра зеркально поменяло вердикт, что защищает от чистого эффекта позиции; но один кадр
+      и одна модель.
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-ten-of-ten
+    relation: supports
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-single-model-family
+    relation: undermines
+  - finding: hyperbolic-agricultural:f-radish-blind-llm-single-frame-no-replication
+    relation: undermines
+  - finding: hyperbolic-agricultural:f-pattern-embedding-llm-panel-chance-classification
+    relation: undermines
+  - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-blinding-at-scoring-only
+    relation: undermines
+  - finding: hyperbolic-saccharomyces:f-p2-density-results-llm-order
+    relation: supports
+  notes_en: 'Same method weakness in three corners: fixed letter map, single model family, blinding at scoring only; one study
+    tests orientation, another does not.'
+  verification:
+    semantic: pass
+    verified_by: agent:opus:run-research-hub-0702
+    verified_at: '2026-12-07'
+  as_of: '2026-12-07'
+  origin: agent:2026-12-07:run-research-hub-0701

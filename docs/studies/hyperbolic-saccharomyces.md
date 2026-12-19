@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-Yeast (S. cerevisiae) — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_SaccharomycesCerevisiae\_Study. Patent application KZ 2025/1095.1 — not granted. Linked outputs: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (own imprint, 2026); FBHFS — KZ 2025/1095.1 (patent application, 2025)
+Yeast (S. cerevisiae) — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_SaccharomycesCerevisiae\_Study. Patent application KZ 2025/1095.1 — not granted. Linked outputs: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (own imprint, 2026); FBHFS — KZ 2025/1095.1 (patent application, 2025). Knowledge corner: E0 61 · E1 167 · E2 4 · E3 0 · E4 0
 
 </details>
 

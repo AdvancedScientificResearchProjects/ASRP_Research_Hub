@@ -1,0 +1,20 @@
+standard: asrp-knowledge/1.0
+run_id: run-research-hub-0205
+date: '2026-12-07'
+corner: research-hub
+step: semantic
+models:
+  main: claude-sonnet-5-5
+prompt_version: knowledge-semantic/1.0
+inputs:
+- path: knowledge/_parts/p5-bci-review.yaml
+  sha256: 0ffe684370c70590976f207638d5eb254075d05b96e95225b8a04bb93daa215e
+- path: knowledge/files/bci-systems-and-neural-interfaces-review/paper.txt
+  sha256: 760d6ac870c667d7143d664c62f9702a71e8daac8febdfea64702765dcd9c46d
+outputs:
+- path: knowledge/_parts/p5-bci-review.yaml
+  sha256: ff5041192240ec3b584f27b65d796501ba36985306ac9f87ae4dbeafb2bb22fd
+counts:
+  sources: 0
+  findings: 81
+notes: 'Part p5-bci-review. Mechanical 81/81 pass. Semantic: 79 pass (raised to proven, E level unchanged), 1 fail (self-independent-group: CEO/CBO/CSO not in quotes), 1 pending (kernel-flow2-eeg-channels-conflict). One wording fix (microcloud-hologram-bci).'
