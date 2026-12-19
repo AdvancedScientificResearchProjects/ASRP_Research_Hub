@@ -78,7 +78,7 @@
 - [Реинкарнация как объект междисциплинарного исследования](docs/publications/reincarnation-interdisciplinary-research.ru.md) ⚠ — 2026
 - [Обзор BCI-систем и нейроинтерфейсов (технологический обзор)](docs/publications/bci-systems-and-neural-interfaces-review.ru.md) — 2025-10
 - [Архитектурный whitepaper GMS/GFS](docs/publications/gms-gfs-architectural-whitepaper.ru.md) ⚠ — 2025-01
-- [Диагностика стресса по методу Гривцовой](docs/publications/grivtsova-stress-diagnostics.ru.md) ⚠ — 2024-08
+- [Диагностика стресса по методу Гривцовой](docs/publications/grivtsova-stress-diagnostics.ru.md) ⚠ — 2024-09
 
 ## Потоки (1 · 2 · 3)
 

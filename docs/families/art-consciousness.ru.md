@@ -8,6 +8,8 @@
 
 Семейство **Искусство и сознание** объединяет 1 исследование ASRP.
 
+Работа на стыке искусства и сознания. Единственное исследование семейства на сегодня, ASRP.art (Axionetic Sensing Reactions Platform in Art), связано с патентной заявкой KZ 2025/0592.1 — заявкой, а не выданным патентом; его репозиторий пока не опубликован, результатов не заявляется.
+
 <!-- figure-slot: family-art-consciousness — add docs/assets/visuals/family-art-consciousness.ru.svg (and its -mobile twin) to show a figure here -->
 
 ## Исследования семейства

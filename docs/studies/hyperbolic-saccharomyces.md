@@ -23,9 +23,7 @@
 
 ## What this study is
 
-A summary of this study has not been written into the registry yet; it will be taken from the study's own repository.
-
-Family context: Field studies of the "Hyperbolic Field" hypothesis across biological substrates — plant/seed growth, blood-plasma coagulation, yeast, crystal structure.
+The study asks whether exposure to the ASRP hyperbolic-field emitter (channels CH17, CH19, CH21 against a control) changes how Saccharomyces cerevisiae divides and ferments. Its data are 990 microscopy images in 3 cycles, which give cell density only; in two cycles CH17 shows more cells than control, in one cycle the order reverses, and the study itself calls this not yet a reproducible effect. Fermentation kinetics and viability are not shown.
 
 ## Knowledge views
 

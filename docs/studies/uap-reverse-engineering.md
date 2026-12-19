@@ -23,7 +23,7 @@
 
 ## What this study is
 
-A summary of this study has not been written into the registry yet; it will be taken from the study's own repository.
+A multi-track research hub (11 tracks) that asks whether an unusual object can be studied by combining percipient reports, machine vision and archives, and which UAP origin narratives survive an evidence filter. Its one experiment is a single session with 3 percipients with blinding compromised for 2 of 3, and the study itself says the results are descriptive and not a validation. The study has no patent filing.
 
 ## Knowledge views
 

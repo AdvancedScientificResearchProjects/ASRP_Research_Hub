@@ -22,7 +22,7 @@
 
 ### 2024
 
-- [Grivtsova stress diagnostics](grivtsova-stress-diagnostics.md) ⚠ — journal article · 2024-08 · [`10.58372/2835-6276.1206`](https://doi.org/10.58372/2835-6276.1206)
+- [Grivtsova stress diagnostics](grivtsova-stress-diagnostics.md) ⚠ — journal article · 2024-09 · [`10.58372/2835-6276.1206`](https://doi.org/10.58372/2835-6276.1206)
 - [Forecasting via Banchenko-Technology](forecasting-banchenko-technology.md) ⚠ — journal article · 2024-07 · [`10.33425/2690-8077.1119`](https://doi.org/10.33425/2690-8077.1119)
 - [Banchenko Business Model (NFT-funding)](banchenko-business-model-nft.md) — registry entry (type not recorded) · 2024-06
 - [Dream-synchronisation methodology](banchenko-dream-synchronization.md) — journal article · 2024-01 · [`10.33140/iimj.02.01.06`](https://doi.org/10.33140/iimj.02.01.06)
