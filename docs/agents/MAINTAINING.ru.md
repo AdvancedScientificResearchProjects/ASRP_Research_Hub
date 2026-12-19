@@ -114,7 +114,7 @@ DOI/RG ID достаточно, пока поток действительно �
 
 ## Закрытый модуль `private/`
 
-`private/` — git-субмодуль [`ASRP_Research_Hub_Sensitive`](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub_Sensitive)
+`private/` — git-субмодуль `ASRP_Research_Hub_Sensitive` (закрытый репозиторий; доступ только для участников ASRP)
 (RESTRICTED, не публикуется). В нём лежат знания о приватных исследованиях, полные тексты третьих лиц с
 NC-лицензией или неясной лицензией, документы с неурегулированными правами на изображения и сырые данные
 самоаудита. В `.gitmodules` задано `update = none`, поэтому публичный клон его не загружает; у кого есть
