@@ -34,8 +34,8 @@ hub:
       public: true
       role_en: "press and publication documents"
       role_ru: "документы прессы и публикаций"
-    - repo: ASRP_Arcanum12th_Documents     # not public yet
-      public: false
+    - repo: ASRP_Arcanum12th_Documents     # public since 2026-12-19
+      public: true
       role_en: "Arcanum 12th documents"
       role_ru: "документы Arcanum 12th"
   website: https://asrp.tech

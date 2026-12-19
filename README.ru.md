@@ -173,6 +173,7 @@ ASRP_Research_Hub/
 - [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing): хаб экосистемы ASRP — что построено, чем это подкреплено, как стать партнёром или поддержать
 - [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): медиакаталог: интервью, статьи и материалы об ASRP
 - [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents): документы прессы и публикаций
+- [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents): документы Arcanum 12th
 
 ## Патентные заявки
 
