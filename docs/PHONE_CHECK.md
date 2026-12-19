@@ -23,14 +23,20 @@ In each, the light and the dark theme.
   text), not as a shrunken desktop picture. Nothing is cut off at the edges.
 - **Figure description.** The folded "Figure description" line under each figure opens on a tap and lists what the
   figure shows: every study with its visibility and patent number, every stream with its status.
-- **Tables.** None runs off the right edge. The registry tables show the row number on the left and the rest of the
-  row stacked in one cell, in the same order as the column names in the header.
-- **Long names.** Long repository names and paths in the registry tables wrap inside the cell.
+- **Page width.** The page itself never scrolls sideways.
+- **Registry tables.** The studies and the publications tables show the row number on the left and the rest of the row
+  stacked in one cell, in the same order as the column names in the header. They fit the screen with no sideways
+  scroll.
+- **Long names.** Long repository names and `journal/documents/...` paths in the registry tables wrap inside the
+  cell.
 - **Links.** The navigation table at the top leads to its sections.
 
 ## Known in advance
 
 - The folder tree under "Structure" is a code block; it scrolls sideways on a phone.
+- The other tables (navigation, streams, team, data classification, ASRP ecosystem, patents) keep their columns, as on
+  a desktop screen. On a phone the wider of them scroll sideways inside their own box; the page does not move. This
+  is allowed by `ASRP_VISUAL_STANDARD.md` section 7 (a wide table may scroll in its own contained box).
 - On a desktop screen the pages show the original wide figures; the portrait variants appear only below 600 px.
 - The desktop banner and streams figure are animated; their portrait variants are static.
 
@@ -40,8 +46,12 @@ In each, the light and the dark theme.
   portrait twin `NAME-mobile.<lang>.svg`. Never edit the SVGs by hand.
 - `python3 tools/mobile_pictures.py` wraps every figure that has a twin in `<picture>` and writes the folded figure
   description; `--check` fails if a page is out of date.
-- A new table row keeps the two-cell form of its table. A name that is longer than a phone column gets invisible
-  `<wbr>` break points.
+- A new row of a registry table keeps its two-cell form. A name or path with no break point that would not fit a
+  390 px column gets zero-width spaces written as `&#8203;` (after each `_` of a repository name, after each `/` of a
+  path inside `<code>`). Not `<wbr>`: GitHub strips it from the page. `tests/test_mobile.py` estimates every
+  unbreakable run of the two registry tables and fails if one is too wide.
+- A new table with three or more columns has to be either stacked or declared in `SCROLLING_TABLES` in
+  `tests/test_mobile.py` and listed above under "Known in advance".
 
 ## How to report a problem
 

@@ -159,12 +159,72 @@ class MobileTest(unittest.TestCase):
         icon = '| <img src="docs/assets/visuals/icons/overview.svg" width="28" alt=""> | **x** |'
         self.assertEqual(mobile_pictures.to_picture(icon, os.path.join(ROOT, "README.md")), icon)
 
-    def test_page_tables_are_narrow(self):
-        """A table with more than three columns runs off a 390 px screen; the wide README tables are drawn in one or two."""
-        for page in mobile_pictures.pages():
-            for line in read(page).split("\n"):
-                if re.match(r"^\|[:\-| ]+\|$", line):
-                    self.assertLessEqual(line.count("|") - 1, 3, "%s: %s" % (os.path.relpath(page, ROOT), line))
+    # ------------------------------------------------------------------ README tables on a 390 px screen
+    # github-markdown-css draws a table as a block of its own (max-width 100 %, overflow auto): a table wider than the
+    # screen scrolls inside its own box, the page does not (ASRP_VISUAL_STANDARD.md section 7). Two tables are stacked
+    # into "key | everything else" so that they fit with no sideways scroll at all; the others keep their columns and
+    # are allowed to scroll in their box on a phone (docs/PHONE_CHECK.md, "Known in advance").
+    SCROLLING_TABLES = {
+        "README.md": ["|   | Section | What is inside | Status |", "| Stream | Surface | Status |",
+                      "| Name | Role | Responsibilities |", "| Level | Access | Marking | Description |",
+                      "| Repository | Direction | Link |", "| Patent | Application | Grounds study | Link |"],
+        "README.ru.md": ["|   | Раздел | Что внутри | Статус |", "| Поток | Поверхность | Статус |",
+                         "| ФИО | Роль | Обязанности |", "| Уровень | Доступ | Маркировка | Описание |",
+                         "| Репозиторий | Направление | Ссылка |",
+                         "| Патент | Заявка | Исследование-основание | Ссылка |"],
+    }
+    # At 390 px the article is 358 px wide; minus the "#" column (~48 px) and the cell padding (26 px) the stacked
+    # cell holds 284 px. Measured in Chromium with github-markdown-css, the widest unbreakable run of text was 0.50 em
+    # per letter (proportional, 16 px) and 0.60 em (code, 13.6 px); the estimate below uses 0.62 em and 0.62 em.
+    STACK_BUDGET_PX = 284
+
+    @staticmethod
+    def readme_tables(name):
+        tables, cur = [], []
+        for line in read(os.path.join(ROOT, name)).split("\n") + [""]:
+            if line.startswith("|"):
+                cur.append(line)
+            elif cur:
+                tables.append(cur)
+                cur = []
+        return tables
+
+    @staticmethod
+    def runs(cell):
+        """(text, is_code) runs of a cell between line-break opportunities a browser honours: spaces, <br>, U+200B
+        (written &#8203;), and after a hyphen. GitHub strips <wbr>, so it is not one."""
+        cell = re.sub(r"\[([^\]]*)\]\([^)]*\)", r"\1", cell)                  # link -> its text
+        out = []
+        for part in re.split(r"(<code>.*?</code>|`[^`]*`)", cell):
+            code = part.startswith(("<code>", "`"))
+            part = re.sub(r"<br>|&#8203;|\u200b", " ", part)
+            part = html.unescape(re.sub(r"<[^>]+>|[`*]", "", part))
+            for word in part.split():
+                out += [(w, code) for w in re.split(r"(?<=-)", word) if w]
+        return out
+
+    def test_no_wbr_github_strips_it(self):
+        for name in ("README.md", "README.ru.md"):
+            self.assertNotIn("<wbr", read(os.path.join(ROOT, name)), name)
+
+    def test_stacked_tables_fit_a_phone_and_wide_tables_are_declared(self):
+        for name in ("README.md", "README.ru.md"):
+            stacked = 0
+            for table in self.readme_tables(name):
+                head = table[0]
+                cols = table[1].count("|") - 1
+                if cols == 2 and " · " in head.split("|")[2]:          # "| # | A · B · C |": the stacked form
+                    stacked += 1
+                    for row in table[2:]:
+                        cell = row.split("|", 2)[2]
+                        for word, code in self.runs(cell):
+                            px = len(word) * (0.62 * 13.6 if code else 0.62 * 16)
+                            self.assertLessEqual(px, self.STACK_BUDGET_PX,
+                                                 "%s: %r does not wrap at 390 px; add &#8203; break points" % (name, word))
+                elif cols >= 3:
+                    self.assertIn(head, self.SCROLLING_TABLES[name],
+                                  "%s: new wide table %r: stack it or declare it here and in PHONE_CHECK" % (name, head))
+            self.assertEqual(stacked, 2, name)                         # the studies and the publications registry
 
     def test_readmes_keep_the_same_table_shapes(self):
         """README.md and README.ru.md carry the same content: the same tables, with the same number of rows and columns."""
