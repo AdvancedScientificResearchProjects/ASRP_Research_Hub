@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-Yeast (S. cerevisiae) — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_SaccharomycesCerevisiae\_Study. Patent application KZ 2025/1095.1 — not granted. Linked outputs: FBHFS — KZ 2025/1095.1 (patent application, 2025)
+Yeast (S. cerevisiae) — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_SaccharomycesCerevisiae\_Study. Patent application KZ 2025/1095.1 — not granted. Linked outputs: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (own imprint, 2026); FBHFS — KZ 2025/1095.1 (patent application, 2025)
 
 </details>
 
@@ -26,12 +26,16 @@ Yeast (S. cerevisiae) — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\
 | Status | Available |
 | Repository | public repository [ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;SaccharomycesCerevisiae_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study) · gitlink-only, 2.4 GB |
 | Patent application | [KZ 2025/1095.1](../patents/README.md#kz-2025-1095-1) |
-| Publications | none |
+| Publications | 1 |
 | ID | `hyperbolic-saccharomyces` |
 
 ## What this study is
 
 The study asks whether exposure to the ASRP hyperbolic-field emitter (channels CH17, CH19, CH21 against a control) changes how Saccharomyces cerevisiae divides and ferments. Its data are 990 microscopy images in 3 cycles, which give cell density only; in two cycles CH17 shows more cells than control, in one cycle the order reverses, and the study itself calls this not yet a reproducible effect. Fermentation kinetics and viability are not shown.
+
+## Publications linked to this study
+
+- [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](../publications/chrono-regulatory-hyperbolic-field.md) ⚠ — 2026 · [`10.66082/asrp-2026-003`](https://doi.org/10.66082/asrp-2026-003)
 
 ## Patent applications
 

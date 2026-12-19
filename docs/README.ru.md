@@ -10,7 +10,7 @@
 
 Все страницы хаба, сгенерированные из [`metadata.yaml`](../metadata.yaml).
 
-Исследований: 14 (публичных: 5, ещё не опубликованы: 9) · публикаций: 10 · патентных заявок: 6
+Исследований: 14 (публичных: 5, ещё не опубликованы: 9) · публикаций: 11 · патентных заявок: 6
 
 - <img src="assets/visuals/icons/studies.svg" width="20" height="20" alt=""> **[Исследования](studies/README.ru.md)** (14)
   - [Hyperbolic Field — сельскохозяйственное](studies/hyperbolic-agricultural.ru.md)
@@ -36,9 +36,10 @@
   - [Дыхание, клиника](families/respiratory-clinical.ru.md)
   - [Сновидения](families/dream-research.ru.md)
   - [Нейроинтеграция](families/neurointegration.ru.md)
-- <img src="assets/visuals/icons/publications.svg" width="20" height="20" alt=""> **[Публикации](publications/README.ru.md)** (10)
+- <img src="assets/visuals/icons/publications.svg" width="20" height="20" alt=""> **[Публикации](publications/README.ru.md)** (11)
   - [Клиническая валидация Inspira-X (Clinical Validation of Inspira-X)](publications/inspira-x-clinical-validation.ru.md) ⚠ — 2026
   - [Реинкарнация как объект междисциплинарного исследования](publications/reincarnation-interdisciplinary-research.ru.md) ⚠ — 2026
+  - [Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях](publications/chrono-regulatory-hyperbolic-field.ru.md) ⚠ — 2026
   - [Обзор BCI-систем и нейроинтерфейсов (технологический обзор)](publications/bci-systems-and-neural-interfaces-review.ru.md) — 2025-10
   - [Архитектурный whitepaper GMS/GFS](publications/gms-gfs-architectural-whitepaper.ru.md) ⚠ — 2025-01
   - [Диагностика стресса по методу Гривцовой](publications/grivtsova-stress-diagnostics.ru.md) ⚠ — 2024-09

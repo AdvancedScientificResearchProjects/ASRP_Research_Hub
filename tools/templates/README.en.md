@@ -122,6 +122,8 @@ them by hand. Agents start at [`AGENTS.md`](AGENTS.md).
 
 How to report a problem and what never enters this repository: [`SECURITY.md`](SECURITY.md).
 
+**Licence:** text: CC BY 4.0 ([`LICENSE`](LICENSE)) · code in `tools/` and `tests/`: MIT ([`LICENSE-CODE`](LICENSE-CODE)) · third-party material: [`NOTICE`](NOTICE).
+
 ## ASRP ecosystem
 
 Each study links to its own repository from its page ([Studies](docs/studies/README.md)). Machine-readable links to

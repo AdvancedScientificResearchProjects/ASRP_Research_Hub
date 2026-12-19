@@ -10,7 +10,7 @@
 
 Every page of the hub, generated from [`metadata.yaml`](../metadata.yaml).
 
-14 studies (5 public, 9 not yet published) · 10 publications · 6 patent applications
+14 studies (5 public, 9 not yet published) · 11 publications · 6 patent applications
 
 - <img src="assets/visuals/icons/studies.svg" width="20" height="20" alt=""> **[Studies](studies/README.md)** (14)
   - [Hyperbolic Field — Agricultural](studies/hyperbolic-agricultural.md)
@@ -36,9 +36,10 @@ Every page of the hub, generated from [`metadata.yaml`](../metadata.yaml).
   - [Respiratory, clinical](families/respiratory-clinical.md)
   - [Dream research](families/dream-research.md)
   - [Neurointegration](families/neurointegration.md)
-- <img src="assets/visuals/icons/publications.svg" width="20" height="20" alt=""> **[Publications](publications/README.md)** (10)
+- <img src="assets/visuals/icons/publications.svg" width="20" height="20" alt=""> **[Publications](publications/README.md)** (11)
   - [Clinical Validation of Inspira-X](publications/inspira-x-clinical-validation.md) ⚠ — 2026
   - [Reincarnation as an Object of Interdisciplinary Research](publications/reincarnation-interdisciplinary-research.md) ⚠ — 2026
+  - [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](publications/chrono-regulatory-hyperbolic-field.md) ⚠ — 2026
   - [BCI Systems & Neural Interfaces — Technological Review](publications/bci-systems-and-neural-interfaces-review.md) — 2025-10
   - [GMS/GFS architectural whitepaper](publications/gms-gfs-architectural-whitepaper.md) ⚠ — 2025-01
   - [Grivtsova stress diagnostics](publications/grivtsova-stress-diagnostics.md) ⚠ — 2024-09

@@ -12,7 +12,7 @@
 
 <details><summary>Figure description</summary>
 
-Where ASRP research is published. The same work can appear in several channels. The hub links them; DOI is the key. Channel 1, GitHub study repositories: 14 repos: 5 public, 9 private (active); Channel 2, ResearchGate: planned, not connected (planned · not built); Channel 3, asrp.science journal: 2 active DOI articles (10.66082) (active). Every channel points to the hub ASRP\_Research\_Hub (registry, not a content store); the hub leads to: Studies registry (14 rows · studies/); Publications registry (10 works · DOI-keyed); Reports (7 of 10 as PDF · reports/).
+Where ASRP research is published. The same work can appear in several channels. The hub links them; DOI is the key. Channel 1, GitHub study repositories: 14 repos: 5 public, 9 private (active); Channel 2, ResearchGate: planned, not connected (planned · not built); Channel 3, asrp.science journal: 3 active DOI articles (10.66082) (active). Every channel points to the hub ASRP\_Research\_Hub (registry, not a content store); the hub leads to: Studies registry (14 rows · studies/); Publications registry (11 works · DOI-keyed); Reports (7 of 11 as PDF · reports/).
 
 </details>
 
