@@ -16,7 +16,7 @@ Field studies of the "Hyperbolic Field" hypothesis across biological substrates 
 
 <details><summary>Figure description</summary>
 
-Hyperbolic Field: 6 studies · 3 public · 3 private · 1 linked output. Agricultural (PUBLIC, Available); Blood plasma (PUBLIC, Available); Yeast (S. cerevisiae) (PUBLIC, Available); DAAT crystal (PRIVATE · not yet published); Emitter programs (PRIVATE · not yet published, Planned); Platform (umbrella) (PRIVATE · not yet published, Planned)
+Hyperbolic Field: 6 studies · 3 public · 3 private · 2 linked outputs. Agricultural (PUBLIC, Available); Blood plasma (PUBLIC, Available); Yeast (S. cerevisiae) (PUBLIC, Available); DAAT crystal (PRIVATE · not yet published); Emitter programs (PRIVATE · not yet published, Planned); Platform (umbrella) (PRIVATE · not yet published, Planned)
 
 </details>
 
@@ -28,6 +28,10 @@ Hyperbolic Field: 6 studies · 3 public · 3 private · 1 linked output. Agricul
 - [Hyperbolic Field — DAAT Crystal](../studies/hyperbolic-daat-crystal.md) — Private — not yet published
 - [Hyperbolic Field — Emitter Programs](../studies/hyperbolic-emitter-programs.md) — Private — not yet published · Planned
 - [Hyperbolic Field — Platform (theoretical umbrella)](../studies/hyperbolic-platform.md) — Private — not yet published · Planned
+
+## Publications
+
+- [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](../publications/chrono-regulatory-hyperbolic-field.md) ⚠ — 2026
 
 ## Patent applications
 

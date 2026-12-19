@@ -556,6 +556,17 @@ publications:
     journal_document: journal/documents/documents/reincarnation-interdisciplinary-research
     caveat_en: Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation.
     caveat_ru: Издано через собственный Crossref-импринт ASRP (10.66082) — аффилированного с основателем издателя, это не независимая валидация.
+  - id: chrono-regulatory-hyperbolic-field
+    kind: self-published   # Crossref record type is "dataset"; source: api.crossref.org/works/10.66082/asrp-2026-003 (checked 2026-12-19); no issue date deposited
+    title_en: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants
+    title_ru: Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях
+    venue: ASRP Science
+    doi: 10.66082/asrp-2026-003
+    date: 2026
+    studies: [hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces]
+    journal_document: journal/documents/documents/chrono-regulatory-hyperbolic-field
+    caveat_en: Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation. The text itself calls its result preliminary.
+    caveat_ru: Издано через собственный Crossref-импринт ASRP (10.66082) — аффилированного с основателем издателя, это не независимая валидация. Сам текст называет результат предварительным.
   # README row 10 — was in both READMEs but missing from this file until schema v2.
   - id: banchenko-business-model-nft
     kind: preprint   # OSF Preprint, not peer-reviewed; source: api.osf.io/v2/preprints/3k7tn (checked 2026-12-19)
