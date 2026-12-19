@@ -7,7 +7,7 @@
 
 <details><summary>Figure description</summary>
 
-ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of ASRP research, cross-referenced across three streams. 14 studies; 7 public · 7 private; 7 reports; 2 journal DOIs.
+ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of ASRP research, cross-referenced across three streams. 14 studies; 5 public · 9 private; 7 reports; 2 journal DOIs.
 
 </details>
 </div>
@@ -56,7 +56,7 @@ ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of AS
 |   | Section | What is inside | Status |
 |:-:|---|---|---|
 | <img src="docs/assets/visuals/icons/overview.svg" width="28" alt=""> | **[Overview](#overview)** | What the hub is; the three streams; honest current state | Available |
-| <img src="docs/assets/visuals/icons/studies.svg" width="28" alt=""> | **[Research registry — studies](#research-registry--studies)** | 14 study repos: 7 public, 7 private | Available |
+| <img src="docs/assets/visuals/icons/studies.svg" width="28" alt=""> | **[Research registry — studies](#research-registry--studies)** | 14 study repos: 5 public, 9 private | Available |
 | <img src="docs/assets/visuals/icons/publications.svg" width="28" alt=""> | **[Research registry — publications and reports](#research-registry--publications-and-reports)** | DOI-keyed seed of papers + standalone PDF reports | In progress |
 | <img src="docs/assets/visuals/icons/families.svg" width="28" alt=""> | **[Study families](#study-families)** | Per-family sections linking each study | Available |
 | <img src="docs/assets/visuals/icons/streams.svg" width="28" alt=""> | **[Streams (1 · 2 · 3)](#streams-1--2--3)** | Streams 1 & 3 active; Stream 2 planned | Mixed |
@@ -88,8 +88,8 @@ this hub is the **navigation index** that ties them together without duplicating
 This README is a **navigation hub**: the two registry tables (Studies, and Publications &
 Reports) are the central entry points; each study links to its own repository for the full material.
 
-**What is honest about the current state.** Of the 14 registered study repositories, **7 are public
-and 7 are private (not yet published)** — the registry marks each one's real visibility, so a private
+**What is honest about the current state.** Of the 14 registered study repositories, **5 are public
+and 9 are private (not yet published)** — the registry marks each one's real visibility, so a private
 entry is never presented as available. **Stream 3 is connected** (`journal/documents` submodule,
 2026-07-19) — the journal DB was confirmed genuinely thin (9 rows, 2 active/published/DOI-bearing) via
 three independent cross-checks (direct DB export, the live site, and the public GraphQL API). Stream 2
@@ -100,7 +100,7 @@ remains **planned, not built**. The publications table is a verified seed, not a
 ## Research registry — studies
 
 Stream 1 — the 14 GitHub study repositories, connected as git submodules under `studies/`.
-**Visibility** is the real, current GitHub visibility of each repo (verified 2026-07-17). Entries
+**Visibility** is the real, current GitHub visibility of each repo (verified 2026-12-19). Entries
 marked **Private — not yet published** cannot be opened by a public viewer; they are listed so the
 scope of the program is visible, not to imply they are available. Heavy studies (`hyperbolic-blood-plasma`
 ~948 MB, `hyperbolic-saccharomyces` ~2.4 GB) are gitlink-only — their bytes are **not** cloned on `git clone`.
@@ -109,7 +109,7 @@ scope of the program is visible, not to imply they are available. Heavy studies 
 
 <details><summary>Figure description</summary>
 
-Study map: 14 repositories in 8 families. Hyperbolic Field: Agricultural (public), Blood plasma (public), Yeast (S. cerevisiae) (public), DAAT crystal (public), Emitter programs (private · not yet published), Platform (umbrella) (private · not yet published); UAP / cybernetics: UAP reverse engineering (public); Quantum sensors: QTDSA sensor array (public); Art &amp; consciousness: ASRP.art (public, patent KZ 2025/0592.1 + PCT); GMS / GFS: Global Forecasting System (private · not yet published, patent KZ 2025/1096.1), Global Mental System (private · not yet published); Respiratory, clinical: Inspira-X (private · not yet published, patent KZ 2025/0914.1); Dream research: Dream research (private · not yet published); Neurointegration: ASRP.drift (private · not yet published, patent KZ 413554).
+Study map: 14 repositories in 8 families. Hyperbolic Field: Agricultural (public), Blood plasma (public), Yeast (S. cerevisiae) (public), DAAT crystal (private · not yet published), Emitter programs (private · not yet published), Platform (umbrella) (private · not yet published); UAP / cybernetics: UAP reverse engineering (public); Quantum sensors: QTDSA sensor array (public); Art &amp; consciousness: ASRP.art (private · not yet published, patent KZ 2025/0592.1 + PCT); GMS / GFS: Global Forecasting System (private · not yet published, patent KZ 2025/1096.1), Global Mental System (private · not yet published); Respiratory, clinical: Inspira-X (private · not yet published, patent KZ 2025/0914.1); Dream research: Dream research (private · not yet published); Neurointegration: ASRP.drift (private · not yet published, patent KZ 413554).
 
 </details>
 
@@ -118,10 +118,10 @@ Study map: 14 repositories in 8 families. Hyperbolic Field: Agricultural (public
 | 1 | Hyperbolic Field — Agricultural<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;Agricultural_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study)<br>Public · Available<br>[`studies/hyperbolic-agricultural`](studies/hyperbolic-agricultural) |
 | 2 | Hyperbolic Field — Blood Plasma<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;BloodPlasma_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study)<br>Public (gitlink, 948 MB) · Available<br>[`studies/hyperbolic-blood-plasma`](studies/hyperbolic-blood-plasma) |
 | 3 | Hyperbolic Field — *Saccharomyces cerevisiae*<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;SaccharomycesCerevisiae_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study)<br>Public (gitlink, 2.4 GB) · Available<br>[`studies/hyperbolic-saccharomyces`](studies/hyperbolic-saccharomyces) |
-| 4 | Hyperbolic Field — DAAT Crystal<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;DAAT_&#8203;Crystal_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study)<br>Public · Available<br>[`studies/hyperbolic-daat-crystal`](studies/hyperbolic-daat-crystal) |
+| 4 | Hyperbolic Field — DAAT Crystal<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;DAAT_&#8203;Crystal_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study)<br>**Private — not yet published** · Available<br>[`studies/hyperbolic-daat-crystal`](studies/hyperbolic-daat-crystal) |
 | 5 | UAP Reverse Engineering<br>[ASRP_&#8203;UAP_&#8203;Reverse_&#8203;Engineering_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study)<br>Public · Available<br>[`studies/uap-reverse-engineering`](studies/uap-reverse-engineering) |
 | 6 | Quantum-Grade Time Deviation Sensor Array (QTDSA)<br>[ASRP_&#8203;Quantum-Grade_&#8203;Time_&#8203;Deviation_&#8203;Sensor_&#8203;Array-QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA)<br>Public · Available<br>[`studies/qtdsa`](studies/qtdsa) |
-| 7 | Axionetic Sensing Reactions Platform in Art (ASRP.art)<br>[ASRP_&#8203;Axionetic_&#8203;Sensing_&#8203;Reactions_&#8203;Platform_&#8203;in_&#8203;Art](https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art)<br>Public · Available<br>[`studies/axionetic-art`](studies/axionetic-art) |
+| 7 | Axionetic Sensing Reactions Platform in Art (ASRP.art)<br>[ASRP_&#8203;Axionetic_&#8203;Sensing_&#8203;Reactions_&#8203;Platform_&#8203;in_&#8203;Art](https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art)<br>**Private — not yet published** · Available<br>[`studies/axionetic-art`](studies/axionetic-art) |
 | 8 | Hyperbolic Field — Emitter Programs<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;Emitter_&#8203;Programs](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs)<br>**Private — not yet published** · Planned<br>[`studies/hyperbolic-emitter-programs`](studies/hyperbolic-emitter-programs) |
 | 9 | Hyperbolic Field — Platform (theoretical umbrella)<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;Platform_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study)<br>**Private — not yet published** · Planned<br>[`studies/hyperbolic-platform`](studies/hyperbolic-platform) |
 | 10 | Global Forecasting System (GFS)<br>[Global_&#8203;Forecasting_&#8203;System_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study)<br>**Private — not yet published** · Planned<br>[`studies/global-forecasting-system`](studies/global-forecasting-system) |
@@ -130,7 +130,7 @@ Study map: 14 repositories in 8 families. Hyperbolic Field: Agricultural (public
 | 13 | Banchenko Dream Research (foundation of GFS/GMS)<br>[Banchenko_&#8203;Dream_&#8203;Research_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study)<br>**Private — not yet published** · Planned<br>[`studies/banchenko-dream-research`](studies/banchenko-dream-research) |
 | 14 | ASRP.drift (neurointegration core)<br>[ASRP_&#8203;Drift_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study)<br>**Private — not yet published** · Planned<br>[`studies/asrp-drift`](studies/asrp-drift) |
 
-7 public · 7 private (not yet published). Streams 2 (ResearchGate) and 3 (journal) reference these same works on the other surfaces.
+5 public · 9 private (not yet published). Streams 2 (ResearchGate) and 3 (journal) reference these same works on the other surfaces.
 
 ---
 
@@ -186,7 +186,7 @@ Field studies of the "Hyperbolic Field" hypothesis across biological substrates 
 - [`studies/hyperbolic-agricultural`](studies/hyperbolic-agricultural) — Public
 - [`studies/hyperbolic-blood-plasma`](studies/hyperbolic-blood-plasma) — Public, gitlink 948 MB
 - [`studies/hyperbolic-saccharomyces`](studies/hyperbolic-saccharomyces) — Public, gitlink 2.4 GB
-- [`studies/hyperbolic-daat-crystal`](studies/hyperbolic-daat-crystal) — Public
+- [`studies/hyperbolic-daat-crystal`](studies/hyperbolic-daat-crystal) — **Private — not yet published**
 - [`studies/hyperbolic-emitter-programs`](studies/hyperbolic-emitter-programs) — **Private — not yet published**
 - [`studies/hyperbolic-platform`](studies/hyperbolic-platform) — **Private — not yet published** (theoretical umbrella over the family)
 
@@ -218,11 +218,11 @@ Central neurointegration platform; the BCI/neural-interface technical review (re
 - [`studies/asrp-drift`](studies/asrp-drift) — **Private — not yet published**
 - Report: [`bci-systems-and-neural-interfaces-review`](reports/bci-systems-and-neural-interfaces-review/)
 
-### Other public studies
+### Other studies
 
 - [`studies/uap-reverse-engineering`](studies/uap-reverse-engineering) — UAP reverse engineering — Public
 - [`studies/qtdsa`](studies/qtdsa) — Quantum-Grade Time Deviation Sensor Array — Public
-- [`studies/axionetic-art`](studies/axionetic-art) — ASRP.art, art & consciousness — Public
+- [`studies/axionetic-art`](studies/axionetic-art) — ASRP.art, art & consciousness — **Private — not yet published**
 - [`reports/forecasting-banchenko-technology`](reports/forecasting-banchenko-technology/) — Forecasting via Banchenko-Technology (⚠ BlackRock attribution as in the paper, not independently verified)
 
 ### Planned, no repository yet
@@ -238,13 +238,13 @@ Central neurointegration platform; the BCI/neural-interface technical review (re
 
 <details><summary>Figure description</summary>
 
-Three streams, one registry. The hub links the same work on three surfaces. DOI is the primary key. Stream 1, GitHub study repositories: 14 repos: 7 public, 7 private (active); Stream 2, ResearchGate profiles: RG blocks bots (HTTP 403) (planned · not built); Stream 3, asrp.science journal: 2 active DOI articles (10.66082) (active). Every stream points to the hub ASRP\_Research\_Hub (registry, not a content store); the hub leads to: Studies registry (14 rows · studies/); Publications registry (DOI-keyed seed); Reports (7 works · reports/).
+Three streams, one registry. The hub links the same work on three surfaces. DOI is the primary key. Stream 1, GitHub study repositories: 14 repos: 5 public, 9 private (active); Stream 2, ResearchGate profiles: RG blocks bots (HTTP 403) (planned · not built); Stream 3, asrp.science journal: 2 active DOI articles (10.66082) (active). Every stream points to the hub ASRP\_Research\_Hub (registry, not a content store); the hub leads to: Studies registry (14 rows · studies/); Publications registry (DOI-keyed seed); Reports (7 works · reports/).
 
 </details>
 
 | Stream | Surface | Status |
 |---|---|---|
-| **Stream 1** | GitHub study repositories (`studies/` submodules) | **Active** — 7 public, 7 private |
+| **Stream 1** | GitHub study repositories (`studies/` submodules) | **Active** — 5 public, 9 private |
 | **Stream 2** | ResearchGate profiles — manual snapshot, RG blocks bots (403) | **Planned — not built** |
 | **Stream 3** | `asrp.science` journal (DOI prefix `10.66082`) | **Active — connected** (`journal/documents` submodule, 2 active DOI-bearing articles) |
 
@@ -298,10 +298,10 @@ ASRP_Research_Hub/
 │   ├── hyperbolic-agricultural/      → ASRP_Hyperbolic_Field_Agricultural_Study       (PUBLIC)
 │   ├── hyperbolic-blood-plasma/      → ASRP_Hyperbolic_Field_BloodPlasma_Study        (PUBLIC, gitlink 948 MB, update=none)
 │   ├── hyperbolic-saccharomyces/     → ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study (PUBLIC, gitlink 2.4 GB, update=none)
-│   ├── hyperbolic-daat-crystal/      → ASRP_Hyperbolic_Field_DAAT_Crystal_Study       (PUBLIC)
+│   ├── hyperbolic-daat-crystal/      → ASRP_Hyperbolic_Field_DAAT_Crystal_Study       (PRIVATE — not yet published)
 │   ├── uap-reverse-engineering/      → ASRP_UAP_Reverse_Engineering_Study             (PUBLIC)
 │   ├── qtdsa/                        → ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA (PUBLIC)
-│   ├── axionetic-art/                → ASRP_Axionetic_Sensing_Reactions_Platform_in_Art    (PUBLIC)
+│   ├── axionetic-art/                → ASRP_Axionetic_Sensing_Reactions_Platform_in_Art    (PRIVATE — not yet published)
 │   ├── hyperbolic-emitter-programs/  → ASRP_Hyperbolic_Field_Emitter_Programs         (PRIVATE — not yet published)
 │   ├── hyperbolic-platform/          → ASRP_Hyperbolic_Field_Platform_Study           (PRIVATE — not yet published)
 │   ├── global-forecasting-system/    → Global_Forecasting_System_Study                (PRIVATE — not yet published)
@@ -359,7 +359,7 @@ How to report a problem and what never enters this repository: [`SECURITY.md`](S
 | **Hyperbolic Field Agricultural Study** | Plant & seed growth | [View](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study) |
 | **Hyperbolic Field Blood Plasma Study** | Blood plasma coagulation | [View](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study) |
 | **UAP Reverse Engineering Study** | UAP / cybernetics | [View](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study) |
-| **ASRP.art** | Art & consciousness | [View](https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art) |
+| **ASRP.art** | Art & consciousness | Private — not yet published |
 
 Machine-readable links to the ASRP control plane (agent hierarchy, model vault) and the repository standard: [`.asrp/project.yaml`](.asrp/project.yaml).
 
@@ -424,7 +424,7 @@ independently verified or realised**.
 
 **Version:** 1.1 (registry-hub structure; bilingual split into `README.md` / `README.ru.md`)
 **Last updated:** December 2026
-**Status:** The hub indexes 14 studies (7 public, 7 private), a verified publications seed, and the journal/documents Stream-3 mirror (2 active DOI-bearing articles); Stream 2 remains planned, not built.
+**Status:** The hub indexes 14 studies (5 public, 9 private), a verified publications seed, and the journal/documents Stream-3 mirror (2 active DOI-bearing articles); Stream 2 remains planned, not built.
 
 ---
 

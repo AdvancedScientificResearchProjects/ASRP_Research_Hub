@@ -62,9 +62,9 @@ streams:
       («ASRP Science»).
 
 # Stream 1 — study submodules under studies/. Visibility is the REAL, current GitHub
-# visibility of each study repo (verified 2026-07-17) — private entries are NOT yet published.
+# visibility of each study repo (verified 2026-12-19) — private entries are NOT yet published.
 # Поток 1 — исследования в studies/. Видимость — реальная текущая видимость репозитория
-# на GitHub (проверено 2026-07-17); приватные ещё не опубликованы.
+# на GitHub (проверено 2026-12-19); приватные ещё не опубликованы.
 studies:
   - slug: hyperbolic-agricultural
     repo: ASRP_Hyperbolic_Field_Agricultural_Study
@@ -89,7 +89,7 @@ studies:
   - slug: hyperbolic-daat-crystal
     repo: ASRP_Hyperbolic_Field_DAAT_Crystal_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study
-    visibility: public
+    visibility: private   # not yet published / ещё не опубликован
     status: Available
     family: Hyperbolic Field
   - slug: uap-reverse-engineering
@@ -107,7 +107,7 @@ studies:
   - slug: axionetic-art
     repo: ASRP_Axionetic_Sensing_Reactions_Platform_in_Art
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art
-    visibility: public
+    visibility: private   # not yet published / ещё не опубликован
     status: Available
     family: Art & Consciousness
     patent: KZ 2025/0592.1 + PCT
