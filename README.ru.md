@@ -168,6 +168,11 @@ ASRP_Research_Hub/
 Каждое исследование ссылается на свой репозиторий со своей страницы ([Исследования](docs/studies/README.ru.md)).
 Машиночитаемые ссылки на экосистему ASRP: [`.asrp/project.yaml`](.asrp/project.yaml).
 
+Другие публичные репозитории ASRP:
+
+- [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing): хаб экосистемы ASRP — что построено, чем это подкреплено, как стать партнёром или поддержать
+- [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): медиакаталог: интервью, статьи и материалы об ASRP
+
 ## Патентные заявки
 
 <a id="патентная-связь--патентный-портфель"></a>
