@@ -8,13 +8,14 @@
 
 > Это патентные заявки, а не выданные патенты; патентная заявка не является научным подтверждением описанного эффекта. Текущий статус уточняйте в связанном репозитории.
 
-<a id="kz-413554"></a>
+<a id="kz-2026-0347-1"></a><a id="kz-413554"></a>
 
-### KZ 413554 — ПНИР.дрифт (ASRP.drift)
+### KZ 2026/0347.1 — ПНИР.дрифт (ASRP.drift)
 
 | Поле | Значение |
 |---|---|
-| Заявка | `KZ 413554` |
+| Заявка | `KZ 2026/0347.1` |
+| Примечание | Входящий номер KZ 413554. Статус после срока ответа 2026-08-18 не подтверждён. |
 | Основание | [ASRP.drift (ядро нейроинтеграции)](../studies/asrp-drift.ru.md) |
 | Репозиторий | [Kazpatent_&#8203;Advanced_&#8203;Synchro_&#8203;Resonance_&#8203;Platform_&#8203;For_&#8203;Deep_&#8203;Resonant_&#8203;Patent](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
 
@@ -35,6 +36,7 @@
 | Поле | Значение |
 |---|---|
 | Заявка | `KZ 2025/0592.1` |
+| Примечание | PCT/KZ2026/000010 признана отозванной 2026-05-12 (пошлины не оплачены). |
 | Основание | [Искусство и сознание (ASRP.art)](../studies/axionetic-art.ru.md) |
 | Репозиторий | [Kazpatent_&#8203;Axionetic_&#8203;Sensing_&#8203;Reactions_&#8203;Platform_&#8203;in_&#8203;Art_&#8203;Patent](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
 

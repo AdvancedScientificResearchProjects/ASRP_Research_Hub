@@ -22,7 +22,7 @@ Central neurointegration platform (ASRP.drift); the BCI/neural-interface technic
 
 ## Patent applications
 
-- [KZ 413554](../patents/README.md#kz-413554) — ASRP.drift (Advanced Synchro-Resonance Platform)
+- [KZ 2026/0347.1](../patents/README.md#kz-2026-0347-1) — ASRP.drift (Advanced Synchro-Resonance Platform)
 
 > **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
 

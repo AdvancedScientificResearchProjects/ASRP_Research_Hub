@@ -12,7 +12,7 @@
 
 <details><summary>Figure description</summary>
 
-Study map: 14 repositories in 8 families. Hyperbolic Field: Agricultural (public), Blood plasma (public), Yeast (S. cerevisiae) (public), DAAT crystal (private · not yet published), Emitter programs (private · not yet published), Platform (umbrella) (private · not yet published); UAP / cybernetics: UAP reverse engineering (public); Quantum sensors: QTDSA sensor array (public); Art &amp; consciousness: ASRP.art (private · not yet published, patent KZ 2025/0592.1); GMS / GFS: Global Forecasting System (private · not yet published, patent KZ 2025/1096.1), Global Mental System (private · not yet published); Respiratory, clinical: Inspira-X (private · not yet published, patent KZ 2025/0914.1); Dream research: Dream research (private · not yet published); Neurointegration: ASRP.drift (private · not yet published, patent KZ 413554).
+Study map: 14 repositories in 8 families. Hyperbolic Field: Agricultural (public), Blood plasma (public), Yeast (S. cerevisiae) (public), DAAT crystal (private · not yet published), Emitter programs (private · not yet published), Platform (umbrella) (private · not yet published); UAP / cybernetics: UAP reverse engineering (public); Quantum sensors: QTDSA sensor array (public); Art &amp; consciousness: ASRP.art (private · not yet published, patent KZ 2025/0592.1); GMS / GFS: Global Forecasting System (private · not yet published, patent KZ 2025/1096.1), Global Mental System (private · not yet published); Respiratory, clinical: Inspira-X (private · not yet published, patent KZ 2025/0914.1); Dream research: Dream research (private · not yet published); Neurointegration: ASRP.drift (private · not yet published, patent KZ 2026/0347.1).
 
 </details>
 
