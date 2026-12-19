@@ -1,6 +1,6 @@
 # Внесение изменений / Contributing
 
-[asrp.research-hub](README.md) › Внесение изменений / Contributing
+[ASRP_Research_Hub](README.md) › Внесение изменений / Contributing
 
 ## РУССКАЯ ВЕРСИЯ
 

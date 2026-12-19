@@ -1,4 +1,4 @@
-# CLAUDE.md — asrp.research-hub
+# CLAUDE.md — ASRP_Research_Hub
 
 Thin, runtime-specific bootstrap file. It contains no rules of its own — all of them live once, in
 the runtime-neutral file:

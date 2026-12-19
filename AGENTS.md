@@ -1,6 +1,6 @@
-# AGENTS.md — asrp.research-hub
+# AGENTS.md — ASRP_Research_Hub
 
-Maintainer rules for `asrp.research-hub`. They apply to every runtime that opens this repository
+Maintainer rules for `ASRP_Research_Hub`. They apply to every runtime that opens this repository
 (Claude Code, Codex, OpenCode, a human). Runtime-specific bootstrap files ([`CLAUDE.md`](CLAUDE.md))
 point here and never restate these rules.
 
