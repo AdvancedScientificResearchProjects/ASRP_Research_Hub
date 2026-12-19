@@ -678,8 +678,8 @@ def landing(m, root, lang):
 def jsonld(m) -> str:
     g = [{"@type": "Dataset", "@id": f"{HUB_URL}#hub", "name": "ASRP Research Hub", "alternateName": "Научный хаб ASRP",
           "url": HUB_URL, "inLanguage": ["en", "ru"],
-          "creator": {"@type": "Organization", "name": m["meta"]["hub"]["organization"], "url": m["meta"]["hub"]["website"],
-                      "identifier": ROR, "sameAs": ROR}}]
+          "creator": {"@type": "Organization", "@id": ROR, "name": "Advanced Scientific Research Projects LLC",
+                      "alternateName": "ASRP", "url": m["meta"]["hub"]["website"], "identifier": ROR, "sameAs": ROR}}]
     for f in m["families"]:
         g.append({"@type": "CreativeWorkSeries", "@id": f"{BLOB}/docs/families/{f['id']}.md", "identifier": f["id"],
                   "name": f["name_en"], "alternateName": f["name_ru"], "isPartOf": {"@id": f"{HUB_URL}#hub"}})
@@ -691,8 +691,7 @@ def jsonld(m) -> str:
         if s["visibility"] == "public":
             n["sameAs"] = s["url"]
         g.append(n)
-    publisher = {"@type": "Organization", "name": "Advanced Scientific Research Projects LLC", "url": m["meta"]["hub"]["website"],
-                 "sameAs": ROR}
+    publisher = {"@id": ROR}  # same Organization node as the hub's creator (joins with sibling repos' graphs on the ROR @id)
     for q in m["pubs"]:
         n = {"@type": q.get("schema_org") or ("Report" if q.get("kind") == "technical-report" else "ScholarlyArticle"),
              "@id": f"{BLOB}/docs/publications/{q['id']}.md", "identifier": q["id"], "name": q["title_en"],
