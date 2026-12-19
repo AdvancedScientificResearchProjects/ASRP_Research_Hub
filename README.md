@@ -103,14 +103,22 @@ The DOI-keyed registry, with one page per work, the caveats and the DOI provenan
 
 ## Where ASRP research is published
 
-ASRP research appears in three places (earlier called "streams"). The same work can be in several of them; the
+ASRP research appears in three channels (earlier called "streams"). The same work can be in several of them; the
 hub links them and uses the DOI as the key.
 
-| # | Channel · What is there · Status · Link |
-|:-:|---|
-| 1 | **GitHub study repositories**<br>Code, data and method for each study<br>Status: 5 public of 14<br>[Studies](docs/studies/README.md) |
-| 2 | **ResearchGate**<br>Author profiles and papers<br>Status: planned, not connected |
-| 3 | **asrp.science journal**<br>ASRP's own imprint, DOI prefix `10.66082`<br>Status: 3 articles with DOI; peer review not documented<br>[Details](docs/streams/README.md) |
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/streams-mobile.en.svg"><img src="docs/assets/visuals/streams.en.svg" width="100%" alt="Three publishing channels linked by the registry hub: GitHub study repositories (active), ResearchGate (planned), asrp.science journal (active); DOI is the key"></picture>
+
+<details><summary>Figure description</summary>
+
+Where ASRP research is published. Channel 1, GitHub study repositories (active): Code, data and method: one repository per study; 5 public of 14 repositories; 9 private · not yet published; Channel 2, ResearchGate (planned · not built): Author profiles and papers; not connected; not shown in the hub yet; Channel 3, asrp.science journal (active): ASRP's own imprint, DOI prefix 10.66082; 3 articles with DOI; peer review not documented. Channels 1 and 3 feed the hub; channel 2 is planned and not connected. The hub is ASRP\_Research\_Hub: registry that links the channels, not a content store; DOI = key; 14 studies · 11 publications, all venues · 7 PDF reports.
+
+</details>
+
+- **1 · [GitHub study repositories](docs/studies/README.md)** — code, data and method for each study.
+  *Active:* 5 public of 14.
+- **2 · ResearchGate** — author profiles and papers. *Planned:* not connected yet.
+- **3 · [asrp.science journal](docs/streams/README.md)** — ASRP's own imprint, DOI prefix `10.66082`. *Active:* 3 articles with DOI;
+  peer review not documented.
 
 More: **[Where published](docs/streams/README.md)**.
 

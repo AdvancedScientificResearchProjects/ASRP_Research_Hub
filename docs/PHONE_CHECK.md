@@ -52,7 +52,7 @@ In each, the light and the dark theme.
 - A new row of a registry table keeps its two-cell form. A name or path with no break point that would not fit a
   390 px column gets zero-width spaces written as `&#8203;` (after each `_` of a repository name, after each `/` of a
   path inside `<code>`). Not `<wbr>`: GitHub strips it from the page. `tests/test_mobile.py` estimates every
-  unbreakable run of the stacked tables (README, studies and families indexes) and fails if one is too wide.
+  unbreakable run of the stacked tables (studies and families indexes) and fails if one is too wide.
 - A new table with three or more columns has to be either stacked or declared in `SCROLLING_TABLES` in
   `tests/test_mobile.py` and listed above under "Known in advance".
 
