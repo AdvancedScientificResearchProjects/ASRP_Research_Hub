@@ -31,9 +31,7 @@ ASRP.art — Art &amp; consciousness. PRIVATE · not yet published; repository n
 
 ## What this study is
 
-A summary of this study has not been written into the registry yet; it will be taken from the study's own repository.
-
-Family context: Work on art and consciousness. The family's one study so far, ASRP.art (Axionetic Sensing Reactions Platform in Art), is linked to patent application KZ 2025/0592.1, an application rather than a granted patent; its repository is not yet public and no results are claimed.
+A study in the Art & consciousness family on the Axionetic Sensing Reactions Platform in Art (ASRP.art). Its repository is not yet public; the hub links it to patent application KZ 2025/0592.1, an application rather than a granted patent. No results are claimed here.
 
 ## Patent applications
 

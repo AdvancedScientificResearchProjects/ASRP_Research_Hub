@@ -14,7 +14,9 @@
    "creator": {
     "@type": "Organization",
     "name": "Advanced Scientific Research Projects (ASRP)",
-    "url": "https://asrp.tech"
+    "url": "https://asrp.tech",
+    "identifier": "https://ror.org/03v7hjb52",
+    "sameAs": "https://ror.org/03v7hjb52"
    }
   },
   {
@@ -106,6 +108,7 @@
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md"
    },
+   "description": "The study describes a planned randomized trial of hyperbolic-field exposure on seed germination and plant growth (13 groups, 6 crops, 15,600 seeds). No RCT results exist yet: the pilot material (among it 23 tray photos and one germination experiment without a result) is preliminary and the study itself says no effect is established. The related patent application KZ 2025/1095.1 is an application, not a granted patent.",
    "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study"
   },
   {
@@ -117,6 +120,7 @@
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md"
    },
+   "description": "An exploratory pilot in which plasma from 7 donors was split into an untreated control and two hyperbolic-field emitter settings and photographed (101 photographs), then scored by computer vision and vision models. The study calls its best computer-vision result \"suggestive but inconclusive\" and does not measure clotting parameters. The linked patent application KZ 2025/1095.1 is an application, not a granted patent.",
    "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study"
   },
   {
@@ -128,6 +132,7 @@
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md"
    },
+   "description": "The study asks whether exposure to the ASRP hyperbolic-field emitter (channels CH17, CH19, CH21 against a control) changes how Saccharomyces cerevisiae divides and ferments. Its data are 990 microscopy images in 3 cycles, which give cell density only; in two cycles CH17 shows more cells than control, in one cycle the order reverses, and the study itself calls this not yet a reproducible effect. Fermentation kinetics and viability are not shown.",
    "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study"
   },
   {
@@ -138,7 +143,8 @@
    "alternateName": "Hyperbolic Field — кристалл DAAT",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md"
-   }
+   },
+   "description": "A study in the Hyperbolic Field family on the DAAT crystal. Its repository is not yet public, so the hub records only its title and place in the family. No results are claimed here."
   },
   {
    "@type": "ResearchProject",
@@ -149,6 +155,7 @@
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/uap-cybernetics.md"
    },
+   "description": "A multi-track research hub (11 tracks) that asks whether an unusual object can be studied by combining percipient reports, machine vision and archives, and which UAP origin narratives survive an evidence filter. Its one experiment is a single session with 3 percipients with blinding compromised for 2 of 3, and the study itself says the results are descriptive and not a validation. The study has no patent filing.",
    "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study"
   },
   {
@@ -160,6 +167,7 @@
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/quantum-sensors.md"
    },
+   "description": "The study proposes a multi-channel system for measuring time and frequency deviations using arrays of heterogeneous oscillators. It is at concept and design stage: the repository holds a specification and roadmap only, with no hardware built, no firmware and no measurement data. Numbers in it are design targets, not measurements.",
    "sameAs": "https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA"
   },
   {
@@ -170,7 +178,8 @@
    "alternateName": "Искусство и сознание (ASRP.art)",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/art-consciousness.md"
-   }
+   },
+   "description": "A study in the Art & consciousness family on the Axionetic Sensing Reactions Platform in Art (ASRP.art). Its repository is not yet public; the hub links it to patent application KZ 2025/0592.1, an application rather than a granted patent. No results are claimed here."
   },
   {
    "@type": "ResearchProject",
@@ -180,7 +189,8 @@
    "alternateName": "Hyperbolic Field — программы эмиттера",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md"
-   }
+   },
+   "description": "A planned study in the Hyperbolic Field family on emitter programs. Its repository is not yet public, so the hub records only its title and planned status. No results are claimed here."
   },
   {
    "@type": "ResearchProject",
@@ -190,7 +200,8 @@
    "alternateName": "Hyperbolic Field — платформа (теоретический зонтик)",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md"
-   }
+   },
+   "description": "A planned theoretical umbrella over the Hyperbolic Field studies; per the registry it does not duplicate the sub-studies' data. Its repository is not yet public. No results are claimed here."
   },
   {
    "@type": "ResearchProject",
@@ -200,7 +211,8 @@
    "alternateName": "Глобальная система прогнозирования (GFS)",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/gms-gfs.md"
-   }
+   },
+   "description": "A planned study of the Global Forecasting System (GFS), part of the GMS / GFS architecture, which the hub lists as proposed and conceptual, not deployed. The hub links it to patent application KZ 2025/1096.1, an application rather than a granted patent. Its repository is not yet public."
   },
   {
    "@type": "ResearchProject",
@@ -210,7 +222,8 @@
    "alternateName": "Глобальная ментальная система (GMS)",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/gms-gfs.md"
-   }
+   },
+   "description": "A planned study of the Global Mental System (GMS), part of the GMS / GFS architecture, which the hub lists as proposed and conceptual, not deployed. Its repository is not yet public. No results are claimed here."
   },
   {
    "@type": "ResearchProject",
@@ -220,7 +233,8 @@
    "alternateName": "Inspira-X (респираторный анализ)",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/respiratory-clinical.md"
-   }
+   },
+   "description": "A planned study on respiratory analysis (Inspira-X). Linked are patent application KZ 2025/0914.1, an application rather than a granted patent, and the paper \"Clinical Validation of Inspira-X\", published via ASRP's own imprint; it is not independent clinical validation. The study repository is not yet public."
   },
   {
    "@type": "ResearchProject",
@@ -230,7 +244,8 @@
    "alternateName": "Исследование сновидений Банченко (фундамент GFS/GMS)",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/dream-research.md"
-   }
+   },
+   "description": "A planned study that the registry describes as the foundation of GFS / GMS, its linked publications deal with lucid-dream induction and dream synchronisation. Its repository is not yet public, and no results are claimed here."
   },
   {
    "@type": "ResearchProject",
@@ -240,7 +255,8 @@
    "alternateName": "ASRP.drift (ядро нейроинтеграции)",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/neurointegration.md"
-   }
+   },
+   "description": "A planned study of ASRP.drift, the central neurointegration platform; the BCI / neural-interface technical review is written around it. The hub links patent application KZ 2026/0347.1, an application whose status after the 2026-08-18 reply deadline is unconfirmed. Its repository is not yet public."
   },
   {
    "@type": "ScholarlyArticle",
@@ -253,12 +269,39 @@
      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/inspira-x.md"
     }
    ],
+   "author": [
+    {
+     "@type": "Person",
+     "name": "Valeria Ovseannicova"
+    },
+    {
+     "@type": "Person",
+     "name": "Alexandr Ovseannicov"
+    },
+    {
+     "@type": "Person",
+     "name": "Galina Ovseannicova"
+    },
+    {
+     "@type": "Person",
+     "name": "Denis Banchenko"
+    },
+    {
+     "@type": "Person",
+     "name": "Ivan Savelev"
+    },
+    {
+     "@type": "Person",
+     "name": "Mykhailo Kapustin"
+    }
+   ],
    "datePublished": "2026",
    "sameAs": "https://doi.org/10.66082/asrp-2026-001",
    "publisher": {
     "@type": "Organization",
     "name": "ASRP LLC",
-    "url": "https://asrp.tech"
+    "url": "https://asrp.tech",
+    "sameAs": "https://ror.org/03v7hjb52"
    },
    "additionalType": "self-published (publisher's own imprint; not independent validation)",
    "isPartOf": {
@@ -274,12 +317,43 @@
    "name": "Reincarnation as an Object of Interdisciplinary Research",
    "alternateName": "Реинкарнация как объект междисциплинарного исследования",
    "about": [],
+   "author": [
+    {
+     "@type": "Person",
+     "name": "Denis Banchenko"
+    },
+    {
+     "@type": "Person",
+     "name": "Valeria Ovseannicova"
+    },
+    {
+     "@type": "Person",
+     "name": "Mykhailo Kapustin"
+    },
+    {
+     "@type": "Person",
+     "name": "Kyryl Zmiienko"
+    },
+    {
+     "@type": "Person",
+     "name": "Nikolai Khorev"
+    },
+    {
+     "@type": "Person",
+     "name": "Ivan Savelev"
+    },
+    {
+     "@type": "Person",
+     "name": "Uladzislau Semiletau"
+    }
+   ],
    "datePublished": "2026",
    "sameAs": "https://doi.org/10.66082/asrp-2026-002",
    "publisher": {
     "@type": "Organization",
     "name": "ASRP LLC",
-    "url": "https://asrp.tech"
+    "url": "https://asrp.tech",
+    "sameAs": "https://ror.org/03v7hjb52"
    },
    "additionalType": "self-published (publisher's own imprint; not independent validation)",
    "isPartOf": {
@@ -305,12 +379,31 @@
      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.md"
     }
    ],
+   "author": [
+    {
+     "@type": "Person",
+     "name": "Denis Banchenko"
+    },
+    {
+     "@type": "Person",
+     "name": "Valeria Ovseannicova"
+    },
+    {
+     "@type": "Person",
+     "name": "Mykhailo Kapustin"
+    },
+    {
+     "@type": "Person",
+     "name": "Kyryl Zmiienko"
+    }
+   ],
    "datePublished": "2026",
    "sameAs": "https://doi.org/10.66082/asrp-2026-003",
    "publisher": {
     "@type": "Organization",
     "name": "ASRP LLC",
-    "url": "https://asrp.tech"
+    "url": "https://asrp.tech",
+    "sameAs": "https://ror.org/03v7hjb52"
    },
    "additionalType": "self-published (publisher's own imprint; not independent validation)",
    "isPartOf": {

@@ -31,9 +31,7 @@ Global Forecasting System — GMS / GFS. PRIVATE · not yet published; Planned; 
 
 ## What this study is
 
-A summary of this study has not been written into the registry yet; it will be taken from the study's own repository.
-
-Family context: Global Mental System and Global Forecasting System — a proposed architecture for "right-brain technologies" built on biological consciousness carriers, AI, quantum computing and blockchain (conceptual, not deployed).
+A planned study of the Global Forecasting System (GFS), part of the GMS / GFS architecture, which the hub lists as proposed and conceptual, not deployed. The hub links it to patent application KZ 2025/1096.1, an application rather than a granted patent. Its repository is not yet public.
 
 ## Publications linked to this study
 
