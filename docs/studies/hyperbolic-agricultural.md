@@ -35,7 +35,7 @@ The study describes a planned randomized trial of hyperbolic-field exposure on s
 
 ## Publications linked to this study
 
-- [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](../publications/chrono-regulatory-hyperbolic-field.md) ⚠ — 2026 · [`10.66082/asrp-2026-003`](https://doi.org/10.66082/asrp-2026-003)
+- [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)](../publications/chrono-regulatory-hyperbolic-field.md) ⚠ — 2026 · [`10.66082/asrp-2026-003`](https://doi.org/10.66082/asrp-2026-003)
 
 ## Patent applications
 

@@ -33,6 +33,6 @@ Reincarnation as an Object of Interdisciplinary Research (2026). ASRP Science. h
 
 ---
 
-← Previous: [Clinical Validation of Inspira-X](inspira-x-clinical-validation.md) · ↑ [Publications](README.md) · Next: [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](chrono-regulatory-hyperbolic-field.md) →
+← Previous: [Clinical Validation of Inspira-X](inspira-x-clinical-validation.md) · ↑ [Publications](README.md) · Next: [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)](chrono-regulatory-hyperbolic-field.md) →
 
 [↑ Back to top](#) · [ASRP Research Hub](../../README.md) · [Site map](../README.md)

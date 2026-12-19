@@ -95,7 +95,7 @@ The DOI-keyed registry, with one page per work, the caveats and the DOI provenan
 
 - [Clinical Validation of Inspira-X](docs/publications/inspira-x-clinical-validation.md) ⚠ — 2026
 - [Reincarnation as an Object of Interdisciplinary Research](docs/publications/reincarnation-interdisciplinary-research.md) ⚠ — 2026
-- [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](docs/publications/chrono-regulatory-hyperbolic-field.md) ⚠ — 2026
+- [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)](docs/publications/chrono-regulatory-hyperbolic-field.md) ⚠ — 2026
 - [BCI Systems & Neural Interfaces — Technological Review](docs/publications/bci-systems-and-neural-interfaces-review.md) — 2025-10
 - [GMS/GFS architectural whitepaper](docs/publications/gms-gfs-architectural-whitepaper.md) ⚠ — 2025-01
 

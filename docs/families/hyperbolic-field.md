@@ -31,7 +31,7 @@ Hyperbolic Field: 6 studies · 3 public · 3 private · 2 linked outputs. Agricu
 
 ## Publications
 
-- [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](../publications/chrono-regulatory-hyperbolic-field.md) ⚠ — 2026
+- [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)](../publications/chrono-regulatory-hyperbolic-field.md) ⚠ — 2026
 
 ## Patent applications
 
