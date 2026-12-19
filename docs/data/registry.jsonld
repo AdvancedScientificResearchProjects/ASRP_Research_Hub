@@ -292,8 +292,8 @@
    "@type": "ScholarlyArticle",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/chrono-regulatory-hyperbolic-field.md",
    "identifier": "chrono-regulatory-hyperbolic-field",
-   "name": "Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants",
-   "alternateName": "Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях",
+   "name": "Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)",
+   "alternateName": "Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях (Сводный отчёт по трём экспериментальным исследованиям)",
    "about": [
     {
      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-agricultural.md"

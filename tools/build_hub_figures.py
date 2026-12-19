@@ -338,7 +338,8 @@ def load(root: Path, views: Path | None) -> dict:
             raise LayoutError(f"build_hub_figures: publication {p['id']} has kind {p.get('kind')!r}; "
                               f"one of {sorted(PUB_KIND)} is needed to draw it honestly")
         y, m = _ym(p.get("date"))
-        title = (p["title_en"], p["title_ru"])
+        # the registry keeps the exact title; short_title_* (optional) is only what the canvas draws
+        title = (p.get("short_title_en", p["title_en"]), p.get("short_title_ru", p["title_ru"]))
         if p["id"] in QUOTED_TITLES:
             title = (f"“{p['title_en']}” (title)", f"«{p['title_ru'].split(' (')[0]}» (название)")
         st = [x for x in p.get("studies") or [] if x in slugs]

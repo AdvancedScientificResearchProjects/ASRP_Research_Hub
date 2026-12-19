@@ -2,15 +2,15 @@
 
 > Public registry of studies, publications, reports and patent applications of Advanced Scientific
 > Research Projects LLC (ASRP). It links each study to its repository and paper and keeps the
-> provenance of every entry. Machine-readable data: docs/data/registry.jsonld.
+> provenance of every entry. Machine-readable data: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/data/registry.jsonld.
 
 ## Read first
-- [README](README.md): overview, streams, study families, publications (Russian: [README.ru.md](README.ru.md))
-- [Studies](docs/studies/README.md): one page per study
-- [Publications](docs/publications/README.md): one page per publication
-- [Registry as JSON-LD](docs/data/registry.jsonld): machine-readable registry
-- [Registry source](metadata.yaml): wins over prose when they disagree
-- [How to read this repository](docs/agents/READING.md)
+- [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.md): overview, streams, study families, publications (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md))
+- [Studies](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.md): one page per study
+- [Publications](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md): one page per publication
+- [Registry as JSON-LD](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/data/registry.jsonld): machine-readable registry
+- [Registry source](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/metadata.yaml): wins over prose when they disagree
+- [How to read this repository](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/agents/READING.md)
 
 ## Caveats
 - Results are preliminary.
