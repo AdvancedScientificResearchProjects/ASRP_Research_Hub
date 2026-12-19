@@ -52,5 +52,5 @@ automatically.
 - **DOI is the key**, the RG ID is reference only; `metadata.yaml` is the source of truth.
 - **Label, don't assert.** A ⚠ claim keeps its caveat wherever it is quoted or written.
 - **No personal data.** Never add or repeat contact or other personal data ([`SECURITY.md`](SECURITY.md)).
-- **Private stays private.** The repository is private (`INTERNAL`); content of private studies is not
-  copied into anything meant for outside use.
+- **Private stays private.** Private studies stay private; the hub's own visibility is in `metadata.yaml` and
+  `.asrp/` (it is going public soon). Content of private studies is not copied into anything meant for outside use.

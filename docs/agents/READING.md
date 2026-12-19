@@ -1,5 +1,7 @@
 # Reading the registry — ASRP_Research_Hub
 
+🌐 English · [Русский](READING.ru.md)
+
 [↑ AGENTS.md](../../AGENTS.md) · the other mission: [Working with the registry](MAINTAINING.md)
 
 How to **answer a question** from this repository: find a study, a paper, a DOI, a report or a
@@ -61,6 +63,7 @@ clone.
 
 ## Privacy
 
-The repository is **private** and classified `INTERNAL`. Do not copy content of private studies into
-anything meant for outside use. Author lists in `reports/<slug>/metadata.yaml` are public bylines;
+Private studies stay private. The hub's own visibility and classification are in `metadata.yaml` and
+[`.asrp/project.yaml`](../../.asrp/project.yaml) (the hub is going public soon, so don't assume either way). Do not copy
+content of private studies into anything meant for outside use. Author lists in `reports/<slug>/metadata.yaml` are public bylines;
 never add or repeat contact or other personal data (see [`SECURITY.md`](../../SECURITY.md)).
