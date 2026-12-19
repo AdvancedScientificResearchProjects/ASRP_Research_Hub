@@ -1,0 +1,138 @@
+# ASRP Research Hub
+
+**English | [Русская версия](README.ru.md)**
+
+{{GEN}}
+
+**ASRP Research Hub is the registry of research by Advanced Scientific Research Projects (ASRP).**
+It lists {{N}} study repositories ({{NPUB}} public, {{NPRIV}} not yet published) in {{NFAM}} families,
+{{NPUBS}} publications and reports, and {{NPAT}} patent applications, with one page per study, family and
+publication. The hub holds no study code; each study lives in its own repository.
+
+All results are preliminary: the asrp.science journal is ASRP's own imprint and peer review is not documented in
+its repository, patents are applications, not grants, and no clinical validation exists.
+
+<div align="center">
+{{HERO}}
+</div>
+
+<!-- asrp.memory:passport -->
+> **Passport:** `ASRP_Research_Hub` · status `{{HUB_STATUS}}` · repository visibility `{{HUB_VISIBILITY}}` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/registry.jsonld`](docs/data/registry.jsonld)
+
+## Start here
+
+<a id="navigation"></a>
+
+| Section | What is inside |
+|---|---|
+| **[Studies](docs/studies/README.md)** | Every study: by family, status, repository visibility, A–Z |
+| **[Study families](docs/families/README.md)** | One page per family with its studies, papers and patent applications |
+| **[Publications](docs/publications/README.md)** | Papers and reports by year, DOI-keyed, with caveats |
+| **[Patent applications](docs/patents/README.md)** | Applications and the studies they rest on |
+| **[Streams](docs/streams/README.md)** | GitHub studies, ResearchGate, the asrp.science journal |
+| **[Site map](docs/README.md)** | Every page of the hub; machine-readable registry |
+
+{{COUNTS}}
+
+{{OVERVIEW_FIG}}
+
+## Overview
+
+This repository is a **registry hub**, not a content store. The same body of ASRP work lives on three surfaces
+(streams): GitHub study repositories (Stream 1, git submodules under `studies/`), ResearchGate profiles (Stream 2,
+planned, not built) and the self-published asrp.science journal (Stream 3, DOI prefix `10.66082`). The hub
+cross-references them; the DOI is the primary key. Details: [Streams](docs/streams/README.md).
+
+## Study families
+
+<a id="hyperbolic-field-family"></a><a id="dream-research-line-banchenko"></a><a id="gms--gfs"></a><a id="inspira-x"></a><a id="asrpdrift-neurointegration-core"></a><a id="other-studies"></a><a id="planned-no-repository-yet"></a>
+
+{{GLANCE}}
+
+All families with their studies, papers and planned items: **[Study families](docs/families/README.md)**.
+
+## Research registry — studies
+
+The full registry, with one page per study, is on **[Studies](docs/studies/README.md)**. A study whose repository
+is not yet published keeps its page; only the repository link is missing.
+
+## Research registry — publications and reports
+
+The DOI-keyed registry, with one page per work, the caveats and the DOI provenance note, is on
+**[Publications](docs/publications/README.md)**. Latest:
+
+{{LATEST}}
+
+## Streams (1 · 2 · 3)
+
+See **[Streams](docs/streams/README.md)**.
+
+## Research team
+
+| Name | Role | Responsibilities |
+|---|---|---|
+| **Denis Banchenko** | Program Director, Author of Research Methodology & Technology | Project coordination, methodology design |
+| **Valeria Ovseannicova** | CBE (Chief Biomedical Engineer), Founder of ASRP | Biomedical engineering |
+| **Ivan Savelyev** | Science Director & Editor-in-Chief of ASRP.science | Scientific methodology, editorial review |
+| **Mykhailo Kapustin** | CTO & Director of AI and IT Department | AI infrastructure, IT systems |
+
+> Publication author lists appear on each publication page and in `reports/<slug>/metadata.yaml`. They are public author bylines of record, not personal contact data.
+
+## Structure
+
+<a id="related-research-repositories"></a>
+
+```
+ASRP_Research_Hub/
+├── README.md, README.ru.md   this landing page (generated from tools/templates/)
+├── metadata.yaml             source of truth: families, studies, publications, patents
+├── docs/                     generated pages: studies/, families/, publications/, patents/, streams/, data/
+├── docs/agents/              how to read and how to change the registry
+├── studies/                  Stream 1 — study repositories as git submodules
+├── reports/                  standalone PDFs of works with no dedicated study repository
+├── journal/documents/        Stream 3 — journal mirror (private submodule)
+├── private/                  closed module (private submodule; never published)
+└── tools/                    generators: build_pages.py, build_visuals.py, check_links.py …
+```
+
+Every page under `docs/` and this README are generated from `metadata.yaml` by `tools/build_pages.py`; never edit
+them by hand. Agents start at [`AGENTS.md`](AGENTS.md).
+
+## Security
+
+<a id="data-classification"></a>
+
+How to report a problem and what never enters this repository: [`SECURITY.md`](SECURITY.md).
+
+## ASRP ecosystem
+
+Each study links to its own repository from its page ([Studies](docs/studies/README.md)). Machine-readable links to
+the ASRP ecosystem: [`.asrp/project.yaml`](.asrp/project.yaml).
+
+## Patent applications
+
+<a id="patent-connection--patent-portfolio"></a>
+
+Patent applications and the studies they rest on: **[Patent applications](docs/patents/README.md)**. They are
+applications, not granted patents.
+
+## Contact information
+
+<a id="corporate-contact"></a>
+
+| Field | Value |
+|---|---|
+| **Organization** | Advanced Scientific Research Projects LLC (ASRP LLC), Florida, USA |
+| **In Kazakhstan** | ТОО «Перспективные Научно-Исследовательские Разработки» (ТОО ПНИР) |
+| **Website** | [asrp.tech](https://asrp.tech) |
+| **E-mail** | info@asrp.tech — security issues: see [`SECURITY.md`](SECURITY.md) |
+
+## Disclaimer
+
+This repository is a **registry and navigation hub**, not a publication: it lists works and does not review or
+validate them. All findings in the linked works are preliminary. Where a study is marked **not yet published** or **planned**, it is not available;
+where a claim is marked ⚠, it is presented as in the cited source and is **not independently verified**.
+
+---
+
+**Support:** if this work is valuable to you — [asrp.tech/en/patrons](https://asrp.tech/en/patrons)

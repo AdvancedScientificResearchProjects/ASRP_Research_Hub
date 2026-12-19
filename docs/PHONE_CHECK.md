@@ -14,8 +14,10 @@ In each, the light and the dark theme.
 
 ## What to open
 
-1. [`README.md`](../README.md) — three figures and the registry tables.
-2. [`README.ru.md`](../README.ru.md) — the same in Russian.
+1. [`README.md`](../README.md) — the landing page with the banner.
+2. [`docs/studies/README.md`](studies/README.md) — the study map and the studies registry table.
+3. [`docs/streams/README.md`](streams/README.md) — the streams diagram; one study page and one publication page.
+4. The same pages in Russian (`*.ru.md`).
 
 ## What to look at
 
@@ -24,18 +26,16 @@ In each, the light and the dark theme.
 - **Figure description.** The folded "Figure description" line under each figure opens on a tap and lists what the
   figure shows: every study with its visibility and patent number, every stream with its status.
 - **Page width.** The page itself never scrolls sideways.
-- **Registry tables.** The studies and the publications tables show the row number on the left and the rest of the row
+- **Registry tables.** The studies and the families index tables show the row number on the left and the rest of the row
   stacked in one cell, in the same order as the column names in the header. They fit the screen with no sideways
   scroll.
-- **Long names.** Long repository names and `journal/documents/...` paths in the registry tables wrap inside the
-  cell.
-- **Links.** The navigation table at the top leads to its sections.
+- **Long names.** Long repository names in the fact sheets of study and patent pages wrap inside the cell.
+- **Links.** The "Start here" table of the README leads to the index pages; every page has breadcrumbs and previous/next links.
 
 ## Known in advance
 
 - The folder tree under "Structure" is a code block; it scrolls sideways on a phone.
-- The other tables (navigation, streams, team, data classification, ASRP ecosystem, patents) keep their columns, as on
-  a desktop screen. On a phone the wider of them scroll sideways inside their own box; the page does not move. This
+- The team table of the README keeps its three columns, as on a desktop screen; fact sheets have two columns. On a phone the wider of them scroll sideways inside their own box; the page does not move. This
   is allowed by `ASRP_VISUAL_STANDARD.md` section 7 (a wide table may scroll in its own contained box).
 - On a desktop screen the pages show the original wide figures; the portrait variants appear only below 600 px.
 - The desktop banner and streams figure are animated; their portrait variants are static.
@@ -49,7 +49,7 @@ In each, the light and the dark theme.
 - A new row of a registry table keeps its two-cell form. A name or path with no break point that would not fit a
   390 px column gets zero-width spaces written as `&#8203;` (after each `_` of a repository name, after each `/` of a
   path inside `<code>`). Not `<wbr>`: GitHub strips it from the page. `tests/test_mobile.py` estimates every
-  unbreakable run of the two registry tables and fails if one is too wide.
+  unbreakable run of the stacked tables (README, studies and families indexes) and fails if one is too wide.
 - A new table with three or more columns has to be either stacked or declared in `SCROLLING_TABLES` in
   `tests/test_mobile.py` and listed above under "Known in advance".
 

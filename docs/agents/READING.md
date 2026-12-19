@@ -12,16 +12,17 @@ it, and fix it only as a separate task under [MAINTAINING.md](MAINTAINING.md).
 
 | Question | Read first | Then |
 |---|---|---|
-| Which studies exist, their repo, visibility, status, family | [`metadata.yaml`](../../metadata.yaml) → `studies:` | README **Research registry — studies** and **Study families** |
-| A paper: DOI, date, which study it grounds, caveats | `metadata.yaml` → `reports:`, `asrp_science_papers:` | README **Research registry — publications and reports**, its **Caveats** note and **DOI provenance note** |
-| The three streams and what is built | `metadata.yaml` → `streams:` | README **Streams (1 · 2 · 3)** |
-| Patents linked to studies | `metadata.yaml` → `patents:` | README **Patent connection · patent portfolio** |
+| Which studies exist, their repo, visibility, status, family | [`metadata.yaml`](../../metadata.yaml) → `studies:`, `families:` | [`docs/studies/`](../studies/README.md) (one page per study) and [`docs/families/`](../families/README.md) |
+| A paper: DOI, date, which study it grounds, caveats | `metadata.yaml` → `publications:` | [`docs/publications/`](../publications/README.md): one page per work, the **Caveats** list and the **DOI provenance note** |
+| The three streams and what is built | `metadata.yaml` → `streams:` | [`docs/streams/`](../streams/README.md) |
+| Patents linked to studies | `metadata.yaml` → `patents:` | [`docs/patents/`](../patents/README.md) |
 | Who is on the team | README **Research team** | per-paper author lists in `reports/<slug>/metadata.yaml` |
 | The study's own data, code, results | the study repo itself (`studies/<slug>/`, see below) | — |
 | Anything about ASRP beyond this hub (people, money, history, how the work connects) | the company memory, `ASRP_All_Memory` → `START.md` (this hub is mounted there as `sources/research-hub`) | — |
 
 `metadata.yaml` is the machine-readable source of truth; [`README.md`](../../README.md) (English)
-and [`README.ru.md`](../../README.ru.md) (Russian) carry the same content as tables and narrative.
+and [`README.ru.md`](../../README.ru.md) (Russian) are the landing page; the pages under `docs/` are generated from
+it by `tools/build_pages.py`.
 If the two disagree, `metadata.yaml` wins. Report the disagreement.
 
 ## How to find a work
@@ -48,8 +49,8 @@ clone.
 
 ## Saying it honestly
 
-- A row marked ⚠ carries a caveat. Quote the caveat with the claim, never the claim alone (README
-  **Caveats** note; `caveat:` in `metadata.yaml`).
+- A row marked ⚠ carries a caveat. Quote the caveat with the claim, never the claim alone (the
+  **Caveats** list in `docs/publications/`; `caveat_en`/`caveat_ru` in `metadata.yaml`).
 - The asrp.science journal is **ASRP's own Crossref imprint** (`10.66082`): founder-affiliated and
   self-published, **not independent validation**. Peer review is not documented in its repository.
 - Proposed or conceptual systems in the papers (GMS/GFS architecture, the forecasting system, the

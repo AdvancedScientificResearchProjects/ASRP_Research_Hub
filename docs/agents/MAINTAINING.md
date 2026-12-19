@@ -31,19 +31,16 @@ git submodule add ../<RepoName>.git studies/<descriptive-kebab-slug>
   ```
   and add `update = none` under that submodule's stanza in `.gitmodules`, matching the two existing
   heavy entries.
-- Add the study to the **Research registry — studies** table (`README.md`) and **Реестр
-  исследований** (`README.ru.md`), to its family under **Study families** / **Семейства
-  исследований**, and to the folder tree under **Structure** / **Структура** with its
-  size/visibility annotation if notable (private, gitlink, etc.). Update the public/private counts
-  wherever they appear (overview, quick navigation, streams, footer status) in both files.
+- Add the study to `metadata.yaml` → `studies:` (slug, repo, url, real visibility, status, family id,
+  `title_en/ru`, `short_en/ru`, `gitlink_size` if heavy), then run `python3 tools/build_visuals.py` and
+  `python3 tools/build_pages.py`: the README counts, the family lists, the study page and the indexes follow.
 
 ### Always: add/update the publications row
 
-The **Research registry — publications and reports** table (`README.md`) and **Реестр публикаций и
-отчётов** (`README.ru.md`) have columns:
-`# | Canonical work | DOI / journal | RG ID (ref.) | Date | Stream 1 · Report`
+A publication is an entry of `metadata.yaml` → `publications:` (the order is the registry row order); its page,
+the publications index and the README "Latest" list are generated. The rules below still apply to its fields.
 
-To fit a phone screen, the two registry tables (studies, publications) are drawn in two cells per row: `#` on the
+To fit a phone screen, the stacked index tables (studies, families) are drawn in two cells per row: `#` on the
 left, the other columns stacked in the right cell in the header's order (joined with `<br>` / `·`, labelled where a
 value is bare). A new row keeps that form. A name or path that has no break point and would not fit a 390 px
 column gets zero-width spaces written as `&#8203;` (after each `_` of a repository name in the link text, after each `/`
