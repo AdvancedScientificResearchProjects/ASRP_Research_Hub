@@ -255,6 +255,12 @@
    ],
    "datePublished": "2026",
    "sameAs": "https://doi.org/10.66082/asrp-2026-001",
+   "publisher": {
+    "@type": "Organization",
+    "name": "ASRP LLC",
+    "url": "https://asrp.tech"
+   },
+   "additionalType": "self-published (publisher's own imprint; not independent validation)",
    "isPartOf": {
     "@type": "Periodical",
     "name": "ASRP Science"
@@ -270,6 +276,12 @@
    "about": [],
    "datePublished": "2026",
    "sameAs": "https://doi.org/10.66082/asrp-2026-002",
+   "publisher": {
+    "@type": "Organization",
+    "name": "ASRP LLC",
+    "url": "https://asrp.tech"
+   },
+   "additionalType": "self-published (publisher's own imprint; not independent validation)",
    "isPartOf": {
     "@type": "Periodical",
     "name": "ASRP Science"
@@ -304,7 +316,7 @@
    "datePublished": "2025-10"
   },
   {
-   "@type": "ScholarlyArticle",
+   "@type": "Report",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/gms-gfs-architectural-whitepaper.md",
    "identifier": "gms-gfs-architectural-whitepaper",
    "name": "GMS/GFS architectural whitepaper",
@@ -466,7 +478,7 @@
    "comment": "BlackRock attribution is as presented in the cited paper; not independently verified."
   },
   {
-   "@type": "ScholarlyArticle",
+   "@type": "CreativeWork",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-business-model-nft.md",
    "identifier": "banchenko-business-model-nft",
    "name": "Banchenko Business Model (NFT-funding)",
@@ -527,7 +539,7 @@
    }
   },
   {
-   "@type": "ScholarlyArticle",
+   "@type": "Report",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-market-nft-funding.md",
    "identifier": "banchenko-market-nft-funding",
    "name": "Banchenko-Market funding (blockchain/NFT)",
@@ -606,6 +618,74 @@
     "@type": "Periodical",
     "name": "Brain and Nerves"
    }
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2026-0347-1",
+   "identifier": "KZ 2026/0347.1",
+   "name": "ASRP.drift (Advanced Synchro-Resonance Platform)",
+   "alternateName": "ПНИР.дрифт (ASRP.drift)",
+   "url": "https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent",
+   "additionalType": "patent application (not a granted patent)",
+   "about": [
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/asrp-drift.md"
+    }
+   ],
+   "comment": "Incoming number KZ 413554. Status after the 2026-08-18 reply deadline is unconfirmed."
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-1096-1",
+   "identifier": "KZ 2025/1096.1",
+   "name": "GFS (Global Forecasting System)",
+   "alternateName": "ГСП (GFS)",
+   "url": "https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent",
+   "additionalType": "patent application (not a granted patent)",
+   "about": [
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/global-forecasting-system.md"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-0592-1",
+   "identifier": "KZ 2025/0592.1",
+   "name": "ASRP.art (Axionetic Sensing Reactions Platform in Art)",
+   "alternateName": "ПНИР.искусство (ASRP.art)",
+   "url": "https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent",
+   "additionalType": "patent application (not a granted patent)",
+   "about": [
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/axionetic-art.md"
+    }
+   ],
+   "comment": "PCT/KZ2026/000010 deemed withdrawn 2026-05-12 (fees not paid)."
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-0914-1",
+   "identifier": "KZ 2025/0914.1",
+   "name": "Inspira-X (Respiratory Analysis)",
+   "alternateName": "Inspira-X",
+   "url": "https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent",
+   "additionalType": "patent application (not a granted patent)",
+   "about": [
+    {
+     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/inspira-x.md"
+    }
+   ]
+  },
+  {
+   "@type": "CreativeWork",
+   "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-1097-1",
+   "identifier": "KZ 2025/1097.1",
+   "name": "Biophotonic Neurodiagnostic System",
+   "alternateName": "Биофотонная нейродиагностическая система",
+   "url": "https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent",
+   "additionalType": "patent application (not a granted patent)",
+   "about": []
   }
  ]
 }

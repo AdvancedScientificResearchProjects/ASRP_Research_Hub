@@ -295,6 +295,7 @@ studies:
 #   studies: study slugs the work belongs to (the README "Stream 1" column); family: only when no study is named
 #   report: folder under reports/ that holds this work's files; file: its PDF there (null = PDF not stored)
 #   journal_document: path inside the private journal/documents submodule (Stream 3)
+#   schema_org: optional type for docs/data/registry.jsonld (default: Report for technical reports, else ScholarlyArticle)
 #   Venue and full title of a stored report come from reports/<id>/metadata.yaml.
 publications:
   - id: inspira-x-clinical-validation
@@ -324,6 +325,7 @@ publications:
     file: bci-systems-and-neural-interfaces-review.pdf
   - id: gms-gfs-architectural-whitepaper
     kind: journal-article
+    schema_org: Report   # proposed/conceptual system; not presented as a research article in registry.jsonld
     title_en: GMS/GFS architectural whitepaper
     title_ru: Архитектурный whitepaper GMS/GFS
     doi: 10.33140/JIBF.03.01.03
@@ -380,6 +382,7 @@ publications:
     file: banchenko-dream-synchronization.pdf
   - id: banchenko-market-nft-funding
     kind: journal-article
+    schema_org: Report   # proposed/conceptual system; not presented as a research article in registry.jsonld
     title_en: Banchenko-Market funding (blockchain/NFT)
     title_ru: Финансирование через блокчейн/NFT («Banchenko-Market»)
     doi: 10.55186/2413046X_2023_8_8_414
@@ -412,6 +415,7 @@ publications:
     caveat_ru: Издано через собственный Crossref-импринт ASRP (10.66082) — аффилированного с основателем издателя, это не независимая валидация.
   # README row 10 — was in both READMEs but missing from this file until schema v2.
   - id: banchenko-business-model-nft
+    schema_org: CreativeWork
     kind: null   # TODO(owner): the README row names no type, venue or DOI for this OSF record
     title_en: Banchenko Business Model (NFT-funding)
     title_ru: Бизнес-модель Банченко (NFT-финансирование)
@@ -421,11 +425,17 @@ publications:
 # Patent applications grounding studies in this hub. Application numbers are provisional/pending
 # unless shown as a granted serial; status should be confirmed in the linked Kazpatent repo.
 # `studies` links an application to the studies it rests on; `line_*` names a research line with no study repo.
+# `aliases` are former ids, kept as extra anchors on the patents page; `note_*` is shown with the application.
 patents:
-  - id: kz-413554
+  - id: kz-2026-0347-1
+    aliases: [kz-413554]
     name: ASRP.drift (Advanced Synchro-Resonance Platform)
     name_ru: ПНИР.дрифт (ASRP.drift)
-    application: KZ 413554
+    application: KZ 2026/0347.1
+    incoming_number: KZ 413554   # incoming (вх.) number of the same application, not a separate filing
+    note_en: Incoming number KZ 413554. Status after the 2026-08-18 reply deadline is unconfirmed.
+    note_ru: Входящий номер KZ 413554. Статус после срока ответа 2026-08-18 не подтверждён.
+    # source: ASRP_All_Memory brain/entities.yaml drift-patent, brain/facts/patent-portfolio.yaml
     url: https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent
     studies: [asrp-drift]
   - id: kz-2025-1096-1
@@ -438,7 +448,8 @@ patents:
     name: ASRP.art (Axionetic Sensing Reactions Platform in Art)
     name_ru: ПНИР.искусство (ASRP.art)
     application: KZ 2025/0592.1
-    note: PCT/KZ2026/000010 deemed withdrawn 2026-05-12 (fees not paid)   # ASRP_All_Memory brain/facts/patent-portfolio.yaml
+    note_en: PCT/KZ2026/000010 deemed withdrawn 2026-05-12 (fees not paid).   # ASRP_All_Memory brain/facts/patent-portfolio.yaml
+    note_ru: PCT/KZ2026/000010 признана отозванной 2026-05-12 (пошлины не оплачены).
     url: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent
     studies: [axionetic-art]
   - id: kz-2025-0914-1

@@ -17,7 +17,7 @@
 | Family | [Neurointegration](../families/neurointegration.md) |
 | Status | Planned |
 | Repository | not yet published (no public link) |
-| Patent application | [KZ 413554](../patents/README.md#kz-413554) |
+| Patent application | [KZ 2026/0347.1](../patents/README.md#kz-2026-0347-1) |
 | Publications | 1 |
 | ID | `asrp-drift` |
 
@@ -33,7 +33,7 @@ Family context: Central neurointegration platform (ASRP.drift); the BCI/neural-i
 
 ## Patent applications
 
-- [KZ 413554](../patents/README.md#kz-413554) — ASRP.drift (Advanced Synchro-Resonance Platform)
+- [KZ 2026/0347.1](../patents/README.md#kz-2026-0347-1) — ASRP.drift (Advanced Synchro-Resonance Platform)
 
 > These are patent applications, not granted patents, and a patent application is not scientific validation of the described effect. Confirm the current status in each linked repository.
 

@@ -89,7 +89,7 @@ L = {
                     "`10.33425/2690-8077.1119` belongs to the Forecasting paper, not to Inspira-X."),
         pat_note=("These are patent applications, not granted patents, and a patent application is not scientific "
                   "validation of the described effect. Confirm the current status in each linked repository."),
-        grounds="Grounds", application="Application", link="Repository", stream_status="Status",
+        grounds="Grounds", application="Application", pat_status="Note", link="Repository", stream_status="Status",
         sitemap_lead="Every page of the hub, generated from [`metadata.yaml`]({}).",
         agents="Guides for agents and maintainers", reading="Reading the registry", maintaining="Working with the registry",
         phone="Checking on a phone", machine="Machine-readable",
@@ -133,7 +133,7 @@ L = {
                     "`10.33425/2690-8077.1119` относится к статье о прогнозировании, а не к Inspira-X."),
         pat_note=("Это патентные заявки, а не выданные патенты; патентная заявка не является научным подтверждением "
                   "описанного эффекта. Текущий статус уточняйте в связанном репозитории."),
-        grounds="Основание", application="Заявка", link="Репозиторий", stream_status="Статус",
+        grounds="Основание", application="Заявка", pat_status="Примечание", link="Репозиторий", stream_status="Статус",
         sitemap_lead="Все страницы хаба, сгенерированные из [`metadata.yaml`]({}).",
         agents="Руководства для агентов и сопровождающих", reading="Как читать реестр", maintaining="Как работать с реестром",
         phone="Проверка на телефоне", machine="Машиночитаемо",
@@ -508,9 +508,11 @@ def patents_page(m, root, lang):
     o += [f"> {t['pat_note']}", ""]
     for q in m["patents"]:
         name = q.get(f"name_{lang}") or q["name"]
-        o += [f'<a id="{q["id"]}"></a>', "", f"### {q['application']} — {name}", ""]
+        ids = [q["id"]] + list(q.get("aliases") or [])                     # former ids stay valid anchors
+        o += ["".join(f'<a id="{x}"></a>' for x in ids), "", f"### {q['application']} — {name}", ""]
         grounds = ", ".join(p.link("docs/studies/" + s["slug"], s["title_" + lang]) for s in q["studies"]) or q.get(f"line_{lang}", "—")
-        o += p.facts([(t["application"], f"`{q['application']}`"), (t["grounds"], grounds),
+        o += p.facts([(t["application"], f"`{q['application']}`"), (t["pat_status"], flat(q.get(f"note_{lang}"))),
+                      (t["grounds"], grounds),
                       (t["link"], f"[{zw(q['url'].rsplit('/', 1)[1])}]({q['url']})")])
     o += p.foot(up=("docs/README", t["docs"]))
     return p.path, o
@@ -589,8 +591,9 @@ def jsonld(m) -> str:
         if s["visibility"] == "public":
             n["sameAs"] = s["url"]
         g.append(n)
+    publisher = {"@type": "Organization", "name": "ASRP LLC", "url": m["meta"]["hub"]["website"]}
     for q in m["pubs"]:
-        n = {"@type": "Report" if q.get("kind") == "technical-report" else "ScholarlyArticle",
+        n = {"@type": q.get("schema_org") or ("Report" if q.get("kind") == "technical-report" else "ScholarlyArticle"),
              "@id": f"{BLOB}/docs/publications/{q['id']}.md", "identifier": q["id"], "name": q["title_en"],
              "alternateName": q["title_ru"], "about": [{"@id": f"{BLOB}/docs/studies/{s['slug']}.md"} for s in q["studies"]]}
         if q.get("authors"):
@@ -599,10 +602,21 @@ def jsonld(m) -> str:
             n["datePublished"] = q["date"]
         if q.get("doi"):
             n["sameAs"] = f"https://doi.org/{q['doi']}"
+        if q.get("kind") == "self-published":                                # ASRP's own Crossref imprint 10.66082
+            n["publisher"] = publisher
+            n["additionalType"] = "self-published (publisher's own imprint; not independent validation)"
         if q.get("venue"):
             n["isPartOf"] = {"@type": "Periodical", "name": q["venue"]}
         if q.get("caveat_en"):
             n["comment"] = flat(q["caveat_en"])
+        g.append(n)
+    for q in m["patents"]:
+        n = {"@type": "CreativeWork", "@id": f"{BLOB}/docs/patents/README.md#{q['id']}", "identifier": q["application"],
+             "name": q["name"], "alternateName": q.get("name_ru"), "url": q["url"],
+             "additionalType": "patent application (not a granted patent)",
+             "about": [{"@id": f"{BLOB}/docs/studies/{s['slug']}.md"} for s in q["studies"]]}
+        if q.get("note_en"):
+            n["comment"] = flat(q["note_en"])
         g.append(n)
     return json.dumps({"@context": "https://schema.org", "@graph": g}, ensure_ascii=False, indent=1)
 
