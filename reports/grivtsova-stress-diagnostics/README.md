@@ -25,7 +25,7 @@ exception to "the hub stores no PDF" (see `CLAUDE.md`).
   - `fig-07-alpha-range-indicators/` — Figure 7 (p. 10 / стр. 10)
   - `fig-08-brainwave-oscillation-frequency/` — Figure 8 (p. 10 / стр. 10)
   - `fig-09-positive-dynamics-illustration/` — Figure 9 (p. 13 / стр. 13)
-- **Registry row / Строка в реестре:** root `README.md` → "Research Registry — Publications & Reports", row 4 / корневой `README.md` → «Реестр публикаций и отчётов», строка 4
+- **Registry page / Страница в реестре:** [`docs/publications/grivtsova-stress-diagnostics.md`](../../docs/publications/grivtsova-stress-diagnostics.md) · [`docs/publications/grivtsova-stress-diagnostics.ru.md`](../../docs/publications/grivtsova-stress-diagnostics.ru.md)
 
 ## In brief / Кратко о работе
 

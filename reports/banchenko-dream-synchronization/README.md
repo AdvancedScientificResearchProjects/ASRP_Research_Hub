@@ -18,7 +18,7 @@ exception to "the hub stores no PDF" (see `CLAUDE.md`).
 - **File / Файл:** [`banchenko-dream-synchronization.pdf`](banchenko-dream-synchronization.pdf)
 - **Metadata / Метаданные:** [`metadata.yaml`](metadata.yaml)
 - **Figures / Рисунки:** [`images/`](images/) — fig-01 (research-group characteristics / характеристики исследовательской группы), fig-02 (global synchronisation map / карта глобальной синхронизации)
-- **Registry row / Строка в реестре:** root `README.md` → "Research Registry — Publications & Reports", row 6 / корневой `README.md` → «Реестр публикаций и отчётов», строка 6
+- **Registry page / Страница в реестре:** [`docs/publications/banchenko-dream-synchronization.md`](../../docs/publications/banchenko-dream-synchronization.md) · [`docs/publications/banchenko-dream-synchronization.ru.md`](../../docs/publications/banchenko-dream-synchronization.ru.md)
 
 ## In brief / Кратко о работе
 
