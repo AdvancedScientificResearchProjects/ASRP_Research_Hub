@@ -91,8 +91,10 @@ site map `docs/README(.ru).md` and `docs/data/registry.jsonld` is written by `to
 change the data or the wording table in the generator. A private study keeps a stub page (title, family, status;
 no repository name or link); publishing it changes only its `visibility:`. Slugs and ids are permanent page URLs —
 do not rename them. The page generator and the link checker never read `private/`. A figure for a page is added by
-dropping `docs/assets/visuals/<slot>.<lang>.svg` (+ `-mobile` twin, written by `tools/build_visuals.py`); the slots
-are marked `<!-- figure-slot: … -->` in the pages.
+dropping `docs/assets/visuals/<slot>.<lang>.svg` (+ `-mobile` twin); the slots are marked `<!-- figure-slot: … -->` in
+the pages. The page figures (`study-map`, `hub-overview`, `publications-timeline`, `evidence-strip`, `family-<id>`,
+`study-<slug>`) are written by `tools/build_hub_figures.py`; the banner, the streams diagram and the navigation icons
+by `tools/build_visuals.py`. `evidence-strip` draws public studies only and is not written while none has a finding.
 
 ## Closed module `private/`
 
@@ -121,7 +123,8 @@ same pair form. Reference:
 - If you changed `metadata.yaml` (studies, streams, reports, journal papers, patents), regenerate the README
   visuals: `python3 tools/build_visuals.py`, then `python3 tools/build_visuals.py --check` must pass. Never edit
   the SVGs in `docs/assets/visuals/` by hand — fix the generator instead. The generator also writes the portrait
-  phone twin `NAME-mobile.<lang>.svg` of each README figure.
+  phone twin `NAME-mobile.<lang>.svg` of each README figure. Then the page figures: `python3 tools/build_hub_figures.py`,
+  `--check` must pass (it aborts the build if a label does not fit or a font is below the phone floor).
 - If you changed `metadata.yaml` or `reports/*/metadata.yaml`, regenerate the pages: `python3 tools/build_pages.py`,
   then `python3 tools/build_pages.py --check` must pass (stale or orphaned page = failure), and
   `python3 tools/check_links.py` must report 0 problems (links to private repositories are warnings while

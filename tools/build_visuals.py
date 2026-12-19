@@ -173,18 +173,6 @@ def pulse(path: str, color: str, dur: float, begin=0.0, r=4.0) -> str:
             f'begin="{begin}s" repeatCount="indefinite" path="{path}"/></circle>')
 
 
-def badge_public(x, y, lang) -> str:
-    """Filled circle + text = public."""
-    return (f'<circle cx="{x + 5}" cy="{y - 4}" r="5" fill="{C["verified"]}"/>'
-            + txt(x + 15, y, T[lang]["pub"], 14, weight=700, fill=C["verified"]))
-
-
-def badge_private(x, y, lang) -> str:
-    """Hollow dashed circle + text = private."""
-    return (f'<circle cx="{x + 5}" cy="{y - 4}" r="4.5" fill="none" stroke="{C["muted"]}" stroke-width="1.6" '
-            f'stroke-dasharray="2 2"/>' + txt(x + 15, y, T[lang]["priv"], 14, weight=700, fill=C["muted"]))
-
-
 def footer(h, lang) -> str:
     return txt(28, h - 18, T[lang]["foot"], 14, fill=C["muted"], mono=True)
 
@@ -229,84 +217,7 @@ def hero(lang: str) -> str:
     return "".join(o)
 
 
-# ------------------------------------------------------------------ study map
-def study_map(lang: str) -> str:
-    t = T[lang]
-    fams: "OrderedDict[str, list]" = OrderedDict()
-    for s in STUDIES:
-        fams.setdefault(s["family"], []).append(s)
-    big = max(fams, key=lambda f: len(fams[f]))
-    rest = [f for f in fams if f != big]
-    li = 0 if lang == "en" else 1
-    card_h, gap, pad = 128, 12, 28
-
-    def card(x, y, w, s) -> str:
-        """Fixed rows: name (2 lines) · visibility label · patent (label + number), so nothing can overlap."""
-        out = [f'<rect x="{x:.0f}" y="{y:.0f}" width="{w:.0f}" height="{card_h}" rx="10" fill="{C["panel_hi"]}" '
-               f'stroke="{C["verified"] if s["visibility"] == "public" else C["border"]}" stroke-width="1.4"/>']
-        for i, ln in enumerate(wrap(NAMES[s["slug"]][li], 14, w - 24, True)[:2]):
-            out.append(txt(x + 12, y + 24 + i * 19, ln, 14, weight=700, fill=C["text"]))
-        by = y + 72
-        if s["visibility"] == "public":
-            out.append(badge_public(x + 12, by, lang))
-        else:
-            lab = t["priv"] if est(t["priv"], 14, True) + 32 < w else t["priv"].split(" · ")[0]
-            out.append(f'<circle cx="{x + 17}" cy="{by - 4}" r="4.5" fill="none" stroke="{C["muted"]}" stroke-width="1.6" stroke-dasharray="2 2"/>'
-                       + txt(x + 27, by, lab, 14, weight=700, fill=C["muted"]))
-        if s.get("patent"):
-            pat = f'{t["pat"]} {s["patent"]}'
-            if est(pat, 14) + 24 <= w:
-                out.append(txt(x + 12, by + 26, pat, 14, fill=C["implemented"], mono=True))
-            else:
-                out.append(txt(x + 12, by + 22, t["pat"], 14, fill=C["implemented"], mono=True))
-                out.append(txt(x + 12, by + 41, s["patent"], 14, fill=C["implemented"], mono=True))
-        return "".join(out)
-
-    def panel(x, y, w, fam, items, per_row) -> tuple[str, float]:
-        rows = (len(items) + per_row - 1) // per_row
-        ph = 44 + rows * card_h + (rows - 1) * gap + 14
-        out = [f'<rect x="{x:.0f}" y="{y:.0f}" width="{w:.0f}" height="{ph:.0f}" rx="12" fill="{C["panel"]}" '
-               f'stroke="{C["border"]}" stroke-width="1"/>',
-               txt(x + 14, y + 28, FAMILY_NAMES[fam][li], 15, weight=700, fill=C["accent"])]
-        cw = (w - 28 - gap * (per_row - 1)) / per_row
-        for i, s in enumerate(items):
-            r, c = divmod(i, per_row)
-            out.append(card(x + 14 + c * (cw + gap), y + 44 + r * (card_h + gap), cw, s))
-        return "".join(out), ph
-
-    body, y = [], 96
-    p, ph = panel(pad, y, W - 2 * pad, big, fams[big], 3)
-    body.append(p)
-    y += ph + 16
-    lines, cur, units = [], [], 0  # pack the small families into lines of at most 4 card units
-    for f in rest:
-        k = len(fams[f])
-        if cur and units + k > 4:
-            lines.append(cur)
-            cur, units = [], 0
-        cur.append(f)
-        units += k
-    if cur:
-        lines.append(cur)
-    for chunk in lines:
-        widths = [len(fams[f]) for f in chunk]
-        unit = (W - 2 * pad - 16 * (len(chunk) - 1)) / sum(widths)
-        x, line_h = pad, 0
-        for f, k in zip(chunk, widths):
-            p, ph = panel(x, y, unit * k, f, fams[f], k)
-            body.append(p)
-            x += unit * k + 16
-            line_h = max(line_h, ph)
-        y += line_h + 16
-    h = int(y + 34)
-    o = [head(h, t["map_t"], f"{N_STUDIES} study repositories grouped by family with visibility labels."),
-         txt(pad, 44, t["map_t"], 22, weight=700)]
-    for i, line in enumerate(wrap(t["map_s"], 14, W - 2 * pad)):
-        o.append(txt(pad, 70 + i * 18, line, 14, fill=C["muted"]))
-    o += body
-    o.append(footer(h, lang))
-    o.append("</svg>")
-    return "".join(o)
+# The study map is drawn by tools/build_hub_figures.py (slot study-map), with the other page figures.
 
 
 # ------------------------------------------------------------------ streams
@@ -423,72 +334,6 @@ def hero_mobile(lang: str) -> str:
     return mfinish(h, f'ASRP {t["title"]}', desc, o)
 
 
-def study_map_mobile(lang: str) -> str:
-    """One family panel per row; inside it one row per study: name, visibility (text + shape), patent number."""
-    t, m, li = T[lang], MT[lang], (0 if lang == "en" else 1)
-    fams: "OrderedDict[str, list]" = OrderedDict()
-    for s in STUDIES:
-        fams.setdefault(s["family"], []).append(s)
-    big = max(fams, key=lambda f: len(fams[f]))
-    order = [big] + [f for f in fams if f != big]      # the same order as the desktop map
-    o = []
-    f, y = mblock(MPAD, 40, t["map_t"], 22, MW - 2 * MPAD, 28, 700)
-    o += f
-    f, y = mblock(MPAD, y - 4, t["map_s"], 14, MW - 2 * MPAD, 19, fill=C["muted"])
-    o += f
-    # legend: the full visibility labels, so a narrow row can carry the short one
-    o.append(badge_public(MPAD, y + 10, lang))
-    y += 32
-    o.append(badge_private(MPAD, y + 6, lang))
-    y += 24
-    iw = MW - 2 * MPAD - 24                             # row width inside a panel
-    for fam in order:
-        rows = []
-        for s in fams[fam]:
-            pub = s["visibility"] == "public"
-            lab = t["pub"] if pub else t["priv"].split(" · ")[0]
-            badge_w = est_label(lab, 14) + 26
-            name = wrap(NAMES[s["slug"]][li], 15, iw - 24 - badge_w - 10, True)
-            pat = wrap(f'{t["pat"]} {s["patent"]}', 14, iw - 24) if s.get("patent") else []
-            rows.append((s, pub, lab, name, pat, 20 + 19 * len(name) + 20 * len(pat) + 2))
-        ph = 44 + sum(r[-1] for r in rows) + 8 * (len(rows) - 1) + 12
-        o.append(f'<rect x="{MPAD}" y="{y:.0f}" width="{MW - 2 * MPAD}" height="{ph:.0f}" rx="12" fill="{C["panel"]}" '
-                 f'stroke="{C["border"]}" stroke-width="1"/>')
-        o.append(txt(MPAD + 12, y + 28, FAMILY_NAMES[fam][li], 15, weight=700, fill=C["accent"]))
-        ry, rx = y + 44, MPAD + 12
-        for s, pub, lab, name, pat, rh in rows:
-            o.append(f'<rect x="{rx}" y="{ry:.0f}" width="{iw}" height="{rh}" rx="9" fill="{C["panel_hi"]}" '
-                     f'stroke="{C["verified"] if pub else C["border"]}" stroke-width="1.4"/>')
-            for i, ln in enumerate(name):
-                o.append(txt(rx + 12, ry + 26 + i * 19, ln, 15, weight=700))
-            # the label is anchored at the row's right padding (12 units), so its right edge never depends on a width
-            # estimate; only the status shape to its left uses the conservative est_label()
-            right = rx + iw - 12
-            cx = right - est_label(lab, 14) - 10
-            if pub:
-                o.append(f'<circle cx="{cx:.1f}" cy="{ry + 22:.0f}" r="5" fill="{C["verified"]}"/>'
-                         + txt(right, ry + 26, lab, 14, "end", 700, C["verified"]))
-            else:
-                o.append(f'<circle cx="{cx:.1f}" cy="{ry + 22:.0f}" r="4.5" fill="none" stroke="{C["muted"]}" stroke-width="1.6" '
-                         f'stroke-dasharray="2 2"/>' + txt(right, ry + 26, lab, 14, "end", 700, C["muted"]))
-            for i, ln in enumerate(pat):
-                o.append(txt(rx + 12, ry + 26 + 19 * len(name) + 2 + i * 20, ln, 14, fill=C["implemented"], mono=True))
-            ry += rh + 8
-        y += ph + 12
-    f, y = mfooter(y + 16, lang)
-    o += f
-    parts = []
-    for fam in order:
-        items = []
-        for s in fams[fam]:
-            vis = (t["pub"] if s["visibility"] == "public" else t["priv"]).lower()
-            extra = f', {m["patent"]} {s["patent"]}' if s.get("patent") else ""
-            items.append(f'{NAMES[s["slug"]][li]} ({vis}{extra})')
-        parts.append(f'{FAMILY_NAMES[fam][li]}: ' + ", ".join(items))
-    desc = f'{t["map_t"]}. ' + "; ".join(parts) + "."
-    return mfinish(y - 2, t["map_t"], desc, o)
-
-
 def streams_mobile(lang: str) -> str:
     """Streams stacked, each with its own lane to the hub; the hub's three outputs stacked below it."""
     t, m = T[lang], MT[lang]
@@ -594,8 +439,8 @@ def icons() -> dict[str, str]:
                             f'<circle cx="32" cy="44" r="2.4" fill="{im}"/>', im),
     }
 
-BUILDERS = {"hero-banner": hero, "study-map": study_map, "streams": streams}
-MOBILE_BUILDERS = {"hero-banner": hero_mobile, "study-map": study_map_mobile, "streams": streams_mobile}  # NAME-mobile.<lang>.svg
+BUILDERS = {"hero-banner": hero, "streams": streams}
+MOBILE_BUILDERS = {"hero-banner": hero_mobile, "streams": streams_mobile}  # NAME-mobile.<lang>.svg
 
 
 def render() -> dict[Path, str]:

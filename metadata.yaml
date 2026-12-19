@@ -613,6 +613,20 @@ patents:
     application: KZ 2025/0914.1
     url: https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent
     studies: [inspira-x]
+  - id: kz-2025-1095-1
+    name: FBHFS (Fractal Biomedical Hyperbolic Field System)
+    name_ru: ФБСГП (Фрактальная биомедицинская система гиперболических полей)
+    application: KZ 2025/1095.1
+    note_en: >-
+      Filed 2025-11-08; formal examination passed 2026-03-18, substantive examination as of 2026-07-14. The application
+      text does not mention blood plasma, yeast or crystals; the link to these studies is the applicants' own statement.
+    note_ru: >-
+      Подана 2025-11-08; формальная экспертиза пройдена 2026-03-18, на 2026-07-14 — экспертиза по существу. Текст заявки
+      не упоминает плазму крови, дрожжи или кристаллы; связь с этими исследованиями — утверждение самих заявителей.
+    # source: ASRP_All_Memory brain/entities.yaml fbhfs-patent; brain/facts/fbhfs-patent.yaml (number-and-filing, stage,
+    # plasma-crystal-link-claimed); brain/facts/research-hub.yaml kc-patent-exam-stage (the five hyperbolic study corners)
+    url: https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent
+    studies: [hyperbolic-agricultural, hyperbolic-blood-plasma, hyperbolic-saccharomyces, hyperbolic-daat-crystal, hyperbolic-platform]
   - id: kz-2025-1097-1
     name: Biophotonic Neurodiagnostic System
     name_ru: Биофотонная нейродиагностическая система
