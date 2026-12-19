@@ -234,6 +234,7 @@ T = {
         "card_more": lambda n: f"+ {n} more",
         "card_ev": "Knowledge corner",
         "card_ev_none": "Knowledge corner: not started.",
+        "card_ev_private": "Knowledge corner: not public.",
         "patent_app": lambda a: f"Patent application {a} — not granted",
         "repo_priv": "repository not yet published",
         "src": "Source: metadata.yaml",
@@ -299,6 +300,7 @@ T = {
         "card_more": lambda n: f"+ ещё {n}",
         "card_ev": "Уголок знаний",
         "card_ev_none": "Уголок знаний: не начат.",
+        "card_ev_private": "Уголок знаний: не публичный.",
         "patent_app": lambda a: f"Патентная заявка {a} — патент не выдан",
         "repo_priv": "репозиторий ещё не опубликован",
         "src": "Источник: metadata.yaml",
@@ -1008,7 +1010,7 @@ def study_card(d: dict, s: dict, lang: str, w: int) -> str:
             y = cv.para(pad, y + 52, ev_counts(ev) + " — " + T[lang]["ev_s"].split(". ")[1].rstrip("."),
                         13, w - 2 * pad, 18, fill=C["muted"])
         else:
-            y = cv.para(pad, y, t["card_ev_none"], 13, w - 2 * pad, 18, fill=C["muted"])
+            y = cv.para(pad, y, t["card_ev_none" if s["visibility"] == "public" else "card_ev_private"], 13, w - 2 * pad, 18, fill=C["muted"])
     y = footer(cv, lang, y + 6, d, kv=bool(d["ev"]))
     desc = (f'{name} — {fam}. {vis_status(t, s, "; ")}; {repo_line(t, s)}. ' +
             (t["patent_app"](s["patent"]) + ". " if s.get("patent") else "") +

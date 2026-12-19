@@ -23,6 +23,7 @@
 | DOI | [`10.33140/JIBF.03.01.03`](https://doi.org/10.33140/JIBF.03.01.03) |
 | OSF | [`osf.io/yq5wt`](https://osf.io/yq5wt) |
 | ResearchGate ID (reference only) | `388438082` |
+| License | CC BY (version not stated) ([source](https://doi.org/10.33140/JIBF.03.01.03)) |
 | Full text | [PDF](../../reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf) |
 | Report folder | [`reports/gms-gfs-architectural-whitepaper/`](../../reports/gms-gfs-architectural-whitepaper) |
 | Studies | [Global Forecasting System](../studies/global-forecasting-system.md), [Global Mental System](../studies/gms.md) |

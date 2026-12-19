@@ -31,7 +31,7 @@ Blood plasma — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_B
 
 ## What this study is
 
-An exploratory pilot in which plasma from 7 donors was split into an untreated control and two hyperbolic-field emitter settings and photographed (101 photographs), then scored by computer vision and vision models. The study calls its best computer-vision result "suggestive but inconclusive" and does not measure clotting parameters. The linked patent application KZ 2025/1095.1 is an application, not a granted patent.
+An exploratory laboratory pilot, not a clinical study, in which plasma from 7 donors was split into an untreated control and two hyperbolic-field emitter settings and photographed (101 photographs), then scored by computer vision and vision models. The study calls its best computer-vision result "suggestive but inconclusive" and does not measure clotting parameters. The linked patent application KZ 2025/1095.1 is an application, not a granted patent.
 
 ## Publications linked to this study
 

@@ -15,7 +15,7 @@
 | 3 | **[Квантовые сенсоры](quantum-sensors.ru.md)** (1)<br>[Массив сенсоров QTDSA](../studies/qtdsa.ru.md) |
 | 4 | **[Искусство и сознание](art-consciousness.ru.md)** (1)<br>[ASRP.art](../studies/axionetic-art.ru.md) |
 | 5 | **[GMS / GFS](gms-gfs.ru.md)** (2)<br>[Система прогнозирования](../studies/global-forecasting-system.ru.md), [Ментальная система](../studies/gms.ru.md) |
-| 6 | **[Дыхание, клиника](respiratory-clinical.ru.md)** (1)<br>[Inspira-X](../studies/inspira-x.ru.md) |
+| 6 | **[Анализ дыхания](respiratory-clinical.ru.md)** (1)<br>[Inspira-X](../studies/inspira-x.ru.md) |
 | 7 | **[Сновидения](dream-research.ru.md)** (1)<br>[Исследование сновидений](../studies/banchenko-dream-research.ru.md) |
 | 8 | **[Нейроинтеграция](neurointegration.ru.md)** (1)<br>[ASRP.drift](../studies/asrp-drift.ru.md) |
 

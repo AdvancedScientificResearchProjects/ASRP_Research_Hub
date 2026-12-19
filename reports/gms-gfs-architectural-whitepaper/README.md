@@ -9,10 +9,8 @@
 - **Corresponding author / Автор для связи:** Denis Banchenko. **Co-authors / Соавторы:** Valeria
   Ovseannicova, Mykhailo Kapustin, Vlada Bilovodenko, Ivan Savelyev, Alireza Sepehri, Irina Grivtsova.
 
-**EN:** No dedicated study repository in this hub (the GFS code lives outside this registry) — the PDF
-is stored here as the established exception to "the hub stores no PDF" (see `CLAUDE.md`).
-**RU:** Отдельного репозитория-исследования в этом хабе нет (код GFS вне этого реестра) — PDF хранится
-здесь как установленное исключение из правила «хаб не хранит PDF» (см. `CLAUDE.md`).
+**EN:** The paper's PDF is kept in this folder; the GFS code lives outside this registry. **Licence:** CC BY (the article's notice says Creative Commons Attribution License, version not stated). Evidence: the copyright notice in the publisher's PDF at https://doi.org/10.33140/JIBF.03.01.03 (p. 20).
+**RU:** PDF статьи хранится в этой папке; код GFS находится вне этого реестра. **Лицензия:** CC BY (в уведомлении статьи — Creative Commons Attribution License, версия не указана). Подтверждение: уведомление об авторском праве в PDF издателя по ссылке https://doi.org/10.33140/JIBF.03.01.03 (стр. 20).
 
 - **File / Файл:** [`gms-gfs-architectural-whitepaper.pdf`](gms-gfs-architectural-whitepaper.pdf)
 - **Metadata / Метаданные:** [`metadata.yaml`](metadata.yaml)
@@ -37,7 +35,7 @@ mechanics for such states between market participants split across four regions.
 рыночной капитализации, символа/тикера, блок-схемы обмена состояниями и механики
 поиска/покупки/передачи таких состояний между участниками рынка, разбитого на четыре региона.
 
-> ⚠ **Claim caveat / Оговорка к утверждениям (spec B2):** GMS, GFS and Banchenko-Market are
+> ⚠ **Claim caveat / Оговорка к утверждениям:** GMS, GFS and Banchenko-Market are
 > **proposed/conceptual** systems described in the cited paper — they are **founder-disclosed, not
 > deployed and not revenue-generating**. Market-capitalisation figures refer to the paper's
 > conceptual model, not a realised market. / GMS, GFS и Banchenko-Market — **предлагаемые/концептуальные**

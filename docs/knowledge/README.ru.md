@@ -1,6 +1,6 @@
 **[English](README.md) | Русский**
 
-[Исследования](../studies/README.ru.md) · [Семейства исследований](../families/README.ru.md) · [Публикации](../publications/README.ru.md) · [Патентные заявки](../patents/README.ru.md) · [Где публикуется](../streams/README.ru.md) · **Представления знаний** · [Карта сайта](../README.ru.md)
+[Исследования](../studies/README.ru.md) · [Семейства исследований](../families/README.ru.md) · [Публикации](../publications/README.ru.md) · [Патентные заявки](../patents/README.ru.md) · [Где публикуются исследования ASRP](../streams/README.ru.md) · **Представления знаний** · [Карта сайта](../README.ru.md)
 
 [Научный хаб ASRP](../../README.ru.md) › **Хаб исследований — виды знаний**
 

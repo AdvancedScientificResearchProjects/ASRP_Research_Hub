@@ -4,19 +4,19 @@
 
 [Исследования](../studies/README.ru.md) · **[Семейства исследований](README.ru.md)** · [Публикации](../publications/README.ru.md) · [Патентные заявки](../patents/README.ru.md) · [Где публикуются исследования ASRP](../streams/README.ru.md) · [Представления знаний](../knowledge/README.ru.md) · [Карта сайта](../README.ru.md)
 
-[Научный хаб ASRP](../../README.ru.md) › [Семейства исследований](README.ru.md) › **Дыхание, клиника**
+[Научный хаб ASRP](../../README.ru.md) › [Семейства исследований](README.ru.md) › **Анализ дыхания**
 
-# Дыхание, клиника
+# Анализ дыхания
 
-Семейство **Дыхание, клиника** объединяет 1 исследование ASRP.
+Семейство **Анализ дыхания** объединяет 1 исследование ASRP.
 
-Работа по анализу дыхания (Inspira-X). Статья «Clinical Validation» издана через собственный импринт ASRP; это не независимая валидация.
+Работа по анализу дыхания (Inspira-X). Статья «Clinical Validation» издана самостоятельно через собственный импринт ASRP и независимо не рецензировалась; это не клиническая валидация в регуляторном смысле.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-respiratory-clinical-mobile.ru.svg"><img src="../assets/visuals/family-respiratory-clinical.ru.svg" width="100%" alt="Дыхание, клиника"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-respiratory-clinical-mobile.ru.svg"><img src="../assets/visuals/family-respiratory-clinical.ru.svg" width="100%" alt="Анализ дыхания"></picture>
 
 <details><summary>Описание рисунка</summary>
 
-Дыхание, клиника: 1 исследование · 0 публичных · 1 приватное · 2 связанных результата. Inspira-X (ПРИВАТНЫЙ · ещё не опубликован, Запланировано)
+Анализ дыхания: 1 исследование · 0 публичных · 1 приватное · 2 связанных результата. Inspira-X (ПРИВАТНЫЙ · ещё не опубликован, Запланировано)
 
 </details>
 

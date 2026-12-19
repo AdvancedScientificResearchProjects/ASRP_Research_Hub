@@ -15,7 +15,7 @@
 | 3 | **[Quantum sensors](quantum-sensors.md)** (1)<br>[QTDSA sensor array](../studies/qtdsa.md) |
 | 4 | **[Art & consciousness](art-consciousness.md)** (1)<br>[ASRP.art](../studies/axionetic-art.md) |
 | 5 | **[GMS / GFS](gms-gfs.md)** (2)<br>[Global Forecasting System](../studies/global-forecasting-system.md), [Global Mental System](../studies/gms.md) |
-| 6 | **[Respiratory, clinical](respiratory-clinical.md)** (1)<br>[Inspira-X](../studies/inspira-x.md) |
+| 6 | **[Respiratory analysis](respiratory-clinical.md)** (1)<br>[Inspira-X](../studies/inspira-x.md) |
 | 7 | **[Dream research](dream-research.md)** (1)<br>[Dream research](../studies/banchenko-dream-research.md) |
 | 8 | **[Neurointegration](neurointegration.md)** (1)<br>[ASRP.drift](../studies/asrp-drift.md) |
 

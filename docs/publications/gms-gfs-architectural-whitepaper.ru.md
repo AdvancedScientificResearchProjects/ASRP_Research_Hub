@@ -23,6 +23,7 @@
 | DOI | [`10.33140/JIBF.03.01.03`](https://doi.org/10.33140/JIBF.03.01.03) |
 | OSF | [`osf.io/yq5wt`](https://osf.io/yq5wt) |
 | ID ResearchGate (только справочно) | `388438082` |
+| Лицензия | CC BY (версия не указана) ([источник](https://doi.org/10.33140/JIBF.03.01.03)) |
 | Полный текст | [PDF](../../reports/gms-gfs-architectural-whitepaper/gms-gfs-architectural-whitepaper.pdf) |
 | Папка отчёта | [`reports/gms-gfs-architectural-whitepaper/`](../../reports/gms-gfs-architectural-whitepaper) |
 | Исследования | [Система прогнозирования](../studies/global-forecasting-system.ru.md), [Ментальная система](../studies/gms.ru.md) |

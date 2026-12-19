@@ -79,6 +79,8 @@ L = {
                "technical-report": "technical report", "preprint": "preprint (not peer-reviewed)",
                None: "registry entry (type not recorded)"},
         venue="Venue", date="Date", doi="DOI", osf="OSF", rg="ResearchGate ID (reference only)", license="License",
+        lic_unverified="not verified: the owner has to confirm the terms (see the report folder)",
+        lic_source="source", lic_versionless="CC BY (version not stated)",
         authors="Authors (as printed on the paper)",
         fulltext="Full text", folder="Report folder", full_title="Full title", kind="Type", for_studies="Studies",
         no_doi="no DOI", pdf_not_stored="PDF not stored in this repository",
@@ -130,6 +132,8 @@ L = {
                "technical-report": "технический отчёт", "preprint": "препринт (без рецензирования)",
                None: "запись реестра (тип не указан)"},
         venue="Издание", date="Дата", doi="DOI", osf="OSF", rg="ID ResearchGate (только справочно)", license="Лицензия",
+        lic_unverified="не подтверждена: условия должен подтвердить владелец (см. папку отчёта)",
+        lic_source="источник", lic_versionless="CC BY (версия не указана)",
         authors="Авторы (как напечатано в статье)",
         fulltext="Полный текст", folder="Папка отчёта", full_title="Полное название", kind="Тип", for_studies="Исследования",
         no_doi="без DOI", pdf_not_stored="PDF в этом репозитории не хранится",
@@ -197,6 +201,16 @@ def zw(name: str) -> str:
     return name.replace("_", "_&#8203;")
 
 
+def license_text(q, t) -> str:
+    """Licence of a stored item, linked to its evidence; `unverified` is shown as such, never hidden."""
+    lic = q.get("license")
+    if not lic:
+        return ""
+    lic = {"unverified": t["lic_unverified"], "CC BY (version not stated)": t["lic_versionless"]}.get(lic, lic)
+    ev = q.get("licence_evidence")
+    return f"{lic} ([{t['lic_source']}]({ev}))" if ev else lic
+
+
 def doi_link(doi: str) -> str:
     return f"[`{doi}`](https://doi.org/{doi})"
 
@@ -241,6 +255,7 @@ def load_model(root: Path) -> dict:
             q.setdefault("venue", r.get("journal"))
             if not q.get("license"):
                 q["license"] = r.get("license")
+            q.setdefault("licence_evidence", r.get("licence_evidence"))
             q["authors"] = [flat(a) for a in r.get("authors") or []]
         if report and p.get("file"):
             q["pdf"] = report.rstrip("/") + "/" + p["file"]
@@ -509,7 +524,7 @@ def pub_page(m, root, q, lang, prev, nxt):
                   (t["authors"], ", ".join(q.get("authors") or [])),
                   (t["doi"], doi_link(q["doi"]) if q.get("doi") else (t["no_doi"] if q.get("kind") else "")),
                   (t["osf"], f"[`{q['osf']}`](https://{q['osf']})" if q.get("osf") else ""),
-                  (t["rg"], f"`{q['rg_id']}`" if q.get("rg_id") else ""), (t["license"], q.get("license")),
+                  (t["rg"], f"`{q['rg_id']}`" if q.get("rg_id") else ""), (t["license"], license_text(q, t)),
                   (t["fulltext"], full),
                   (t["folder"], p.raw(q["report"], f"`{q['report']}`") if q.get("report") else ""),
                   (t["for_studies"], ", ".join(p.link("docs/studies/" + s["slug"], s["short_" + lang]) for s in q["studies"])),
@@ -652,7 +667,7 @@ def jsonld(m) -> str:
         if s["visibility"] == "public":
             n["sameAs"] = s["url"]
         g.append(n)
-    publisher = {"@type": "Organization", "name": "ASRP LLC", "url": m["meta"]["hub"]["website"],
+    publisher = {"@type": "Organization", "name": "Advanced Scientific Research Projects LLC", "url": m["meta"]["hub"]["website"],
                  "sameAs": ROR}
     for q in m["pubs"]:
         n = {"@type": q.get("schema_org") or ("Report" if q.get("kind") == "technical-report" else "ScholarlyArticle"),

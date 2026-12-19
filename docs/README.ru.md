@@ -33,7 +33,7 @@
   - [Квантовые сенсоры](families/quantum-sensors.ru.md)
   - [Искусство и сознание](families/art-consciousness.ru.md)
   - [GMS / GFS](families/gms-gfs.ru.md)
-  - [Дыхание, клиника](families/respiratory-clinical.ru.md)
+  - [Анализ дыхания](families/respiratory-clinical.ru.md)
   - [Сновидения](families/dream-research.ru.md)
   - [Нейроинтеграция](families/neurointegration.ru.md)
 - <img src="assets/visuals/icons/publications.svg" width="20" height="20" alt=""> **[Публикации](publications/README.ru.md)** (11)

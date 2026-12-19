@@ -10,7 +10,7 @@
 
 **Clinical Validation of Inspira-X** is a self-published article (ASRP Science) (2026) in the ASRP Research Hub registry, linked to the study [Inspira-X (respiratory analysis)](../studies/inspira-x.md).
 
-> ⚠ **Caveat.** Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation; the title does not mean that independent clinical validation exists.
+> ⚠ **Caveat.** Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher; not independently reviewed. It is not a clinical validation in the regulatory sense, whatever its title says.
 
 ## Fact sheet
 
@@ -23,7 +23,7 @@
 | DOI | [`10.66082/asrp-2026-001`](https://doi.org/10.66082/asrp-2026-001) |
 | Full text | asrp.science journal mirror (private repository; no public link) |
 | Studies | [Inspira-X](../studies/inspira-x.md) |
-| Family | [Respiratory, clinical](../families/respiratory-clinical.md) |
+| Family | [Respiratory analysis](../families/respiratory-clinical.md) |
 | ID | `inspira-x-clinical-validation` |
 
 **Full title**: Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback
