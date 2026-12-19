@@ -31,9 +31,7 @@ DAAT crystal — Hyperbolic Field. PRIVATE · not yet published; repository not 
 
 ## What this study is
 
-A summary of this study has not been written into the registry yet; it will be taken from the study's own repository.
-
-Family context: Field studies of the "Hyperbolic Field" hypothesis across biological substrates — plant/seed growth, blood-plasma coagulation, yeast, crystal structure.
+A study in the Hyperbolic Field family on the DAAT crystal. Its repository is not yet public, so the hub records only its title and place in the family. No results are claimed here.
 
 ## Patent applications
 

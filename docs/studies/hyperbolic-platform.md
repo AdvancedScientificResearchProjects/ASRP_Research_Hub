@@ -31,9 +31,7 @@ Platform (umbrella) — Hyperbolic Field. PRIVATE · not yet published; Planned;
 
 ## What this study is
 
-A summary of this study has not been written into the registry yet; it will be taken from the study's own repository.
-
-Family context: Field studies of the "Hyperbolic Field" hypothesis across biological substrates — plant/seed growth, blood-plasma coagulation, yeast, crystal structure.
+A planned theoretical umbrella over the Hyperbolic Field studies; per the registry it does not duplicate the sub-studies' data. Its repository is not yet public. No results are claimed here.
 
 ## Patent applications
 

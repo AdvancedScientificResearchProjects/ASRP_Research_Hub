@@ -19,16 +19,19 @@
 | Type | self-published article (ASRP Science) |
 | Venue | ASRP Science |
 | Date | 2026 |
+| Authors (as printed on the paper) | Denis Banchenko, Valeria Ovseannicova, Mykhailo Kapustin, Kyryl Zmiienko |
 | DOI | [`10.66082/asrp-2026-003`](https://doi.org/10.66082/asrp-2026-003) |
 | Full text | asrp.science journal mirror (private repository; no public link) |
 | Studies | [Agricultural](../studies/hyperbolic-agricultural.md), [Blood plasma](../studies/hyperbolic-blood-plasma.md), [Yeast (S. cerevisiae)](../studies/hyperbolic-saccharomyces.md) |
 | Family | [Hyperbolic Field](../families/hyperbolic-field.md) |
 | ID | `chrono-regulatory-hyperbolic-field` |
 
+**Full title**: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)
+
 ## How to cite this page
 
 ```text
-Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies) (2026). ASRP Science. https://doi.org/10.66082/asrp-2026-003
+Denis Banchenko, Valeria Ovseannicova, Mykhailo Kapustin, Kyryl Zmiienko. Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies) (2026). ASRP Science. https://doi.org/10.66082/asrp-2026-003
 ```
 
 > All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
