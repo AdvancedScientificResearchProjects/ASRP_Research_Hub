@@ -22,7 +22,7 @@
 
 <details><summary>Figure description</summary>
 
-Which study families produced which kinds of output. Hyperbolic Field → own imprint 1, patent application 1; UAP / cybernetics → 0; Quantum sensors → 0; Art &amp; consciousness → patent application 1; GMS / GFS → journal 1, proposal 1, patent application 1; Respiratory analysis → own imprint 1, patent application 1; Dream research → journal 3, proposal 1; Neurointegration → report 1, patent application 1; No study or family → preprint 1, own imprint 1, patent application 1. Channel 2 · ResearchGate — planned, not built: no flows yet
+Which study families produced which kinds of output. Hyperbolic Field → own imprint 1, patent application 1; UAP / cybernetics → 0; Quantum sensors → 0; Art &amp; consciousness → patent application 1; GMS / GFS → journal 1, proposal 1, patent application 1; Respiratory analysis → own imprint 1, patent application 1; Dream research → journal 3, proposal 1; Neurointegration → report 1, patent application 1; No study or family → preprint 1, own imprint 1, patent application 1. Channel 2 · ResearchGate — not linked yet: no flows
 
 </details>
 

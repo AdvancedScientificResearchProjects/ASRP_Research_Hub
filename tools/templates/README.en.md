@@ -45,7 +45,7 @@ patents are applications, not grants, and no clinical validation exists.
 ## Overview
 
 This repository is a **registry hub**, not a content store. The same body of ASRP work is published in three
-places: GitHub study repositories, ResearchGate (planned) and the asrp.science journal (DOI prefix `10.66082`).
+places: GitHub study repositories, ResearchGate (not linked yet) and the asrp.science journal (DOI prefix `10.66082`).
 The hub links them and uses the DOI as the key. Details: [Where published](docs/streams/README.md).
 
 ## Study families
@@ -81,7 +81,7 @@ hub links them and uses the DOI as the key.
 
 - **1 · [GitHub study repositories](docs/studies/README.md)** — code, data and method for each study.
   *Active:* {{NPUB}} public of {{N}}.
-- **2 · ResearchGate** — author profiles and publications. *Planned:* not connected yet.
+- **2 · ResearchGate** — author profiles, papers and a lab page exist. *Not linked yet:* the hub lists none of them yet.
 - **3 · [asrp.science journal](docs/streams/README.md)** — ASRP's own imprint, DOI prefix `10.66082`. *Active:* {{NJOURNAL}} articles with DOI;
   peer review not described.
 

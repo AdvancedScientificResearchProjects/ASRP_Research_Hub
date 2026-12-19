@@ -68,7 +68,7 @@ in `tests/test_mobile.py` (`SCROLLING_TABLES`). See [`docs/PHONE_CHECK.md`](../P
 
 ### Don't build out Channel 2 infrastructure speculatively
 
-Channel 2 (ResearchGate) is **planned, not built** (README section **Where ASRP research is published**). Don't create a
+Channel 2 (ResearchGate) exists (author profiles, papers, a lab page) but is **not linked yet** (README section **Where ASRP research is published**). Don't create a
 `researchgate/` folder or submodule unless the user explicitly asks — a registry row with just a
 DOI/RG ID reference is sufficient until that channel is actually built out.
 
