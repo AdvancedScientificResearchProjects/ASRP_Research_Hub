@@ -75,7 +75,8 @@ L = {
         lead_fam="The **{f}** family groups {n} ASRP {w}.",
         v_public="Its repository is public.", v_private="Its repository is not yet published.",
         kinds={"journal-article": "journal article", "self-published": "self-published article (ASRP Science)",
-               "technical-report": "technical report", None: "registry entry (type not recorded)"},
+               "technical-report": "technical report", "preprint": "preprint (not peer-reviewed)",
+               None: "registry entry (type not recorded)"},
         venue="Venue", date="Date", doi="DOI", osf="OSF", rg="ResearchGate ID (reference only)", license="License",
         authors="Authors (as printed on the paper)",
         fulltext="Full text", folder="Report folder", full_title="Full title", kind="Type", for_studies="Studies",
@@ -120,7 +121,8 @@ L = {
         lead_fam="Семейство **{f}** объединяет {n} {w} ASRP.",
         v_public="Его репозиторий публичный.", v_private="Его репозиторий ещё не опубликован.",
         kinds={"journal-article": "журнальная статья", "self-published": "статья собственного издания (ASRP Science)",
-               "technical-report": "технический отчёт", None: "запись реестра (тип не указан)"},
+               "technical-report": "технический отчёт", "preprint": "препринт (без рецензирования)",
+               None: "запись реестра (тип не указан)"},
         venue="Издание", date="Дата", doi="DOI", osf="OSF", rg="ID ResearchGate (только справочно)", license="Лицензия",
         authors="Авторы (как напечатано в статье)",
         fulltext="Полный текст", folder="Папка отчёта", full_title="Полное название", kind="Тип", for_studies="Исследования",
@@ -642,7 +644,9 @@ def jsonld(m) -> str:
         if q.get("kind") == "self-published":                                # ASRP's own Crossref imprint 10.66082
             n["publisher"] = publisher
             n["additionalType"] = "self-published (publisher's own imprint; not independent validation)"
-        if q.get("venue"):
+        if q.get("kind") == "preprint":
+            n["additionalType"] = "preprint, not peer-reviewed"
+        if q.get("venue") and q.get("kind") != "preprint":                   # a preprint server is not a periodical
             n["isPartOf"] = {"@type": "Periodical", "name": q["venue"]}
         if q.get("caveat_en"):
             n["comment"] = flat(q["caveat_en"])

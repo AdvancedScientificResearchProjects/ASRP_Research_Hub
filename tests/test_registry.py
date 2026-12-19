@@ -9,7 +9,7 @@ import yaml
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 META = yaml.safe_load(open(os.path.join(ROOT, "metadata.yaml"), encoding="utf-8"))
-KINDS = {"journal-article", "self-published", "technical-report", None}
+KINDS = {"journal-article", "self-published", "technical-report", "preprint", None}
 
 
 class RegistryTest(unittest.TestCase):

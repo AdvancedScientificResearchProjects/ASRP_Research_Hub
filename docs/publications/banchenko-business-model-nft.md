@@ -8,21 +8,23 @@
 
 # Banchenko Business Model (NFT-funding)
 
-**Banchenko Business Model (NFT-funding)** is a registry entry (type not recorded) (2024-06) in the ASRP Research Hub registry.
+**Banchenko Business Model (NFT-funding)** is a preprint (not peer-reviewed) (2024-06-27) in the ASRP Research Hub registry.
 
 ## Fact sheet
 
 | Field | Value |
 |---|---|
-| Type | registry entry (type not recorded) |
-| Date | 2024-06 |
+| Type | preprint (not peer-reviewed) |
+| Venue | OSF Preprints |
+| Date | 2024-06-27 |
+| DOI | [`10.31219/osf.io/3k7tn`](https://doi.org/10.31219/osf.io/3k7tn) |
 | OSF | [`osf.io/3k7tn`](https://osf.io/3k7tn) |
 | ID | `banchenko-business-model-nft` |
 
 ## How to cite this page
 
 ```text
-Banchenko Business Model (NFT-funding) (2024-06). https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-business-model-nft.md
+Banchenko Business Model (NFT-funding) (2024-06-27). OSF Preprints. https://doi.org/10.31219/osf.io/3k7tn
 ```
 
 > All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.

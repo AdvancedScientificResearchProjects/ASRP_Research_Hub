@@ -43,7 +43,7 @@
   - [Архитектурный whitepaper GMS/GFS](publications/gms-gfs-architectural-whitepaper.ru.md) ⚠ — 2025-01
   - [Диагностика стресса по методу Гривцовой](publications/grivtsova-stress-diagnostics.ru.md) ⚠ — 2024-09
   - [Прогнозирование по «Banchenko-Technology»](publications/forecasting-banchenko-technology.ru.md) ⚠ — 2024-07
-  - [Бизнес-модель Банченко (NFT-финансирование)](publications/banchenko-business-model-nft.ru.md) — 2024-06
+  - [Бизнес-модель Банченко (NFT-финансирование)](publications/banchenko-business-model-nft.ru.md) — 2024-06-27
   - [Методология синхронизации сновидений](publications/banchenko-dream-synchronization.ru.md) — 2024-01
   - [Финансирование через блокчейн/NFT («Banchenko-Market»)](publications/banchenko-market-nft-funding.ru.md) ⚠ — 2023-08
   - [Индукция осознанных сновидений (алгоритм Банченко)](publications/banchenko-lucid-dreaming-induction.ru.md) — 2023-03
