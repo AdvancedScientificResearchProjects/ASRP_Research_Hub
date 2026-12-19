@@ -95,6 +95,10 @@ L = {
         agents="Guides for agents and maintainers", reading="Reading the registry", maintaining="Working with the registry",
         phone="Checking on a phone", machine="Machine-readable", sections="Sections",
         hub_link="ASRP Research Hub",
+        fig_map="Study map: every study repository by family, with its visibility, status and linked outputs",
+        fig_overview="Outputs by family: which study families produced which kinds of output",
+        fig_timeline="Publications timeline: papers, preprints, reports and patent applications by date",
+        fig_evidence="Evidence strength: findings of public studies by evidence level",
         count_line="{n} studies ({p} public, {q} not yet published) · {pb} publications · {pt} patent applications",
         orig_lang="",
     ),
@@ -141,6 +145,10 @@ L = {
         agents="Руководства для агентов и сопровождающих", reading="Как читать реестр", maintaining="Как работать с реестром",
         phone="Проверка на телефоне", machine="Машиночитаемо", sections="Разделы",
         hub_link="Научный хаб ASRP",
+        fig_map="Карта исследований: все репозитории по семействам, с видимостью, статусом и связанными результатами",
+        fig_overview="Результаты по семействам: какие семейства исследований дали какие результаты",
+        fig_timeline="Хронология публикаций: статьи, препринты, отчёты и патентные заявки по датам",
+        fig_evidence="Сила доказательств: выводы публичных исследований по уровню доказательности",
         count_line="Исследований: {n} (публичных: {p}, ещё не опубликованы: {q}) · публикаций: {pb} · патентных заявок: {pt}",
         orig_lang=" (на языке оригинала)",
     ),
@@ -271,20 +279,22 @@ class Page:
         return f'<img src="{rel(self.path, f"docs/assets/visuals/icons/{name}.svg")}" width="20" height="20" alt="">'
 
     def bar(self) -> str:
-        """Section bar shown on every generated page: one icon + label per top-level section; the current one is bold.
+        """Section bar shown on every generated page: one label per top-level section; the current one is bold.
 
-        Same order and icons as the "Start here" table of the landing page, so a reader meets one navigation scheme.
+        Same order as the icon "Start here" table of the landing page. Text only: Chrome may wrap a line right after an
+        inline <img> even before a no-break space, so on a phone an icon would end up apart from its label (checked in
+        Chromium with github-markdown-css, 2026-12-19). The icons stay in the landing table and the site map.
         """
         items = []
-        for stem, key, icon in SECTIONS:
+        for stem, key, _icon in SECTIONS:
             if not (self.root / md(stem, self.lang)).exists() and stem not in ALWAYS:
                 continue
-            label = self.t[key]
+            label = self.t[key].replace(" ", "\u00a0")                     # a label never splits across lines
             inside = stem != "docs/README" and self.stem.startswith(stem.rsplit("/", 1)[0] + "/")
-            if self.stem == stem:                 # the index itself: bold, no link to itself
-                items.append(f"{self.icon(icon)}&nbsp;**{label}**")
-            else:                                 # a page inside the section: its index link is bold
-                items.append(f"{self.icon(icon)}&nbsp;" + (f"**{self.link(stem, label)}**" if inside else self.link(stem, label)))
+            if self.stem == stem:
+                items.append(f"**{label}**")
+            else:
+                items.append(f"**{self.link(stem, label)}**" if inside else self.link(stem, label))
         return " · ".join(items)
 
     def head(self, crumbs: list[tuple[str, str]], title: str) -> list[str]:
@@ -317,7 +327,7 @@ class Page:
         """
         svg = f"docs/assets/visuals/{slot}.{self.lang}.svg"
         if not (self.root / svg).exists():
-            return [f"<!-- figure-slot: {slot} — add {svg} (and its -mobile twin) to show a figure here -->", ""]
+            return [f"<!-- figure-slot: {slot} — no {svg} yet; page figures are written by tools/build_hub_figures.py -->", ""]
         return [f'<img src="{rel(self.path, svg)}" width="100%" alt="{alt}">', ""]
 
     def facts(self, rows: list[tuple[str, str]]) -> list[str]:
@@ -407,8 +417,8 @@ def studies_index(m, root, lang):
     t, S = p.t, m["studies"]
     o = p.head([("README", t["hub"])], t["studies"])
     o += [counts(m, lang), ""]
-    o += p.figure("study-map", "Study map: study repositories by family, with visibility" if lang == "en"
-                  else "Карта исследований: репозитории по семействам, с видимостью")
+    o += p.figure("study-map", t["fig_map"])
+    o += p.figure("hub-overview", t["fig_overview"])
     views = [t["by_family"], t["by_status"], t["by_vis"], t["az"]]
     o += [" · ".join(f"[{v}](#{gh_slug(v)})" for v in views), ""]
     o += [f"## {t['by_family']}", "", f"| # | {t['studies']} · {t['family']} · {t['visibility']} · {t['status']} |", "|---|---|"]
@@ -517,7 +527,7 @@ def pubs_index(m, root, lang):
     p = Page(root, "docs/publications/README", lang)
     t = p.t
     o = p.head([("README", t["hub"])], t["pubs"])
-    o += p.figure("publications-timeline", t["pubs"])
+    o += p.figure("publications-timeline", t["fig_timeline"])
     o += [f"## {t['pubs_by_year']}", ""]
     years: dict[str, list] = {}
     for q in m["pubs"]:
@@ -609,7 +619,9 @@ def landing(m, root, lang):
         "NFAM": len(m["families"]), "GEN": GEN, "GLANCE": "\n".join(glance), "COUNTS": counts(m, lang),
         "LATEST": "\n".join(f"- {pub_line(p, q)}" for q in m["pubs"][:5]),
         "HUB_VISIBILITY": hub.get("visibility", "private"), "HUB_STATUS": str(hub.get("status", "")).lower(),
-        "OVERVIEW_FIG": "\n".join(p.figure("hub-overview", t["hub"])).strip(),
+        "OVERVIEW_FIG": "\n".join(p.figure("hub-overview", t["fig_overview"])).strip(),
+        "STUDY_MAP": "\n".join(p.figure("study-map", t["fig_map"])).strip(),
+        "EVIDENCE_FIG": "\n".join(p.figure("evidence-strip", t["fig_evidence"])).strip(),
         "HERO": "\n".join(p.figure("hero-banner", (f"ASRP Research Hub: {len(S)} studies, three streams, one registry" if lang == "en"
                                                    else f"Научный хаб ASRP: исследований — {len(S)}, три потока, один реестр"))).strip(),
     }
