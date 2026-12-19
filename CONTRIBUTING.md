@@ -1,25 +1,8 @@
-# Внесение изменений / Contributing
+**English | [Русский](CONTRIBUTING.ru.md)**
 
-[ASRP_Research_Hub](README.md) › Внесение изменений / Contributing
+[ASRP_Research_Hub](README.md) › **Contributing**
 
-## РУССКАЯ ВЕРСИЯ
-
-Хаб — реестр, поэтому любое изменение сохраняет происхождение данных и не меняет смысл источников
-молча.
-
-1. Работайте в отдельной ветке и открывайте pull request в `main`.
-2. Добавляя или меняя исследование или публикацию, следуйте правилам в [`docs/agents/MAINTAINING.md`](docs/agents/MAINTAINING.md):
-   DOI сверяется со страницей статьи, RG ID только справочно, тяжёлые репозитории подключаются
-   gitlink-указателем.
-3. Вносите одно и то же изменение в оба README — [`README.md`](README.md) (английский) и
-   [`README.ru.md`](README.ru.md) (русский) — и в [`metadata.yaml`](metadata.yaml).
-4. Утверждение, которое нельзя подтвердить источником, помечается ⚠ с оговоркой, а не подаётся как факт.
-5. Сообщения коммитов — в формате Conventional Commits (`docs(registry): …`, `chore(studies): …`).
-6. Никогда не добавляйте секреты и персональные данные — см. [`SECURITY.md`](SECURITY.md).
-
----
-
-## ENGLISH VERSION
+# Contributing
 
 The hub is a registry, so every change preserves provenance and never silently alters the meaning
 of a source.
@@ -33,3 +16,5 @@ of a source.
 4. A claim that a source cannot confirm is flagged ⚠ with a caveat, not presented as fact.
 5. Commit messages follow Conventional Commits (`docs(registry): …`, `chore(studies): …`).
 6. Never add secrets or personal data — see [`SECURITY.md`](SECURITY.md).
+7. By contributing you agree that your contribution is licensed as the rest of the repository
+   (CC BY 4.0 for text, MIT for code in `tools/` and `tests/`; see [`LICENSE`](LICENSE)).

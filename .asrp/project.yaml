@@ -1,8 +1,10 @@
 schema: asrp.project_bootstrap.v1
+asrp_attribution: Created and architected for ASRP by Denis Bachenko, CEO & Founder of Advanced Scientific Research Projects LLC.
 # Machine-independent: no absolute paths, no generation time. Paths are relative to the repository
 # root of a checkout at <workspace>/ASRP_Research_Hub, with the control-plane repositories as siblings.
 project:
   name: ASRP_Research_Hub
+  path: .
   repository_name: ASRP_Research_Hub
   repository_id: ASRP_Research_Hub
   github: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
@@ -30,10 +32,10 @@ repository_standard:
   open_gaps: []
 project_agent_profile:
   status: NOT_BOUND
-  discovery_status: NOT_FOUND
-  configured_binding: UNBOUND
-  verified_binding: NOT_VERIFIED
-  runtime_readiness: NOT_PROBED
+  path: null
+  schema: null
+  central_source: null
+  central_available: false
 related:
   memory: https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory  # mounted at sources/research-hub
   registry_metadata: metadata.yaml

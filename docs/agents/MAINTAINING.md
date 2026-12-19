@@ -108,8 +108,8 @@ One home per item: move content there in a pair of PRs (add there, remove here).
 Documentation follows the ASRP bilingual standard (language isolation): `README.md` is English only,
 `README.ru.md` is Russian only, each opens with a link to the other. Don't mix languages inside a
 sentence, heading or table cell. Every new page is a pair: `X.md` (English) and a complete twin `X.ru.md`
-(Russian), each starting with a language-switch line. `SECURITY.md` and `CONTRIBUTING.md` are still single
-files with a Russian part and an English part; they are scheduled to be split into pairs. Reference:
+(Russian), each starting with a language-switch line; `SECURITY`, `CONTRIBUTING` and `CHANGELOG` follow the
+same pair form. Reference:
 `ASRP_Agents_Hierarchy/docs/style/BILINGUAL_STANDARD.md`.
 
 ## Validate before committing
