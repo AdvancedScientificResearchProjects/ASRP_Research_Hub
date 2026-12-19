@@ -3,7 +3,13 @@
 **[English version](README.md) | Русский**
 
 <div align="center">
-<img src="docs/assets/visuals/hero-banner.ru.svg" width="100%" alt="Научный хаб ASRP: 14 исследований, три потока, один реестр">
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.ru.svg"><img src="docs/assets/visuals/hero-banner.ru.svg" width="100%" alt="Научный хаб ASRP: 14 исследований, три потока, один реестр"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+ПЕРСПЕКТИВНЫЕ НАУЧНО-ИССЛЕДОВАТЕЛЬСКИЕ РАЗРАБОТКИ. ASRP Научный хаб. Одна совокупность исследований ASRP, связанная через три потока. 14 исследований; 7 публичных · 7 приватных; 7 отчётов; 2 DOI журнала.
+
+</details>
 </div>
 
 <!-- asrp.memory:passport -->
@@ -101,24 +107,30 @@ ASRP живёт на трёх параллельных поверхностях,
 (`hyperbolic-blood-plasma` ~948 МБ, `hyperbolic-saccharomyces` ~2.4 ГБ) подключены gitlink-указателем —
 их байты **не** клонируются при `git clone`.
 
-<img src="docs/assets/visuals/study-map.ru.svg" width="100%" alt="Карта исследований: 14 репозиториев в 8 семействах, с видимостью">
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/study-map-mobile.ru.svg"><img src="docs/assets/visuals/study-map.ru.svg" width="100%" alt="Карта исследований: 14 репозиториев в 8 семействах, с видимостью"></picture>
 
-| # | Исследование | Репо Потока 1 | Видимость | Статус | Главный файл |
-|---|---|---|---|---|---|
-| 1 | Hyperbolic Field — сельскохозяйственное | [ASRP_Hyperbolic_Field_Agricultural_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study) | Публичное | Доступно | [`studies/hyperbolic-agricultural`](studies/hyperbolic-agricultural) |
-| 2 | Hyperbolic Field — плазма крови | [ASRP_Hyperbolic_Field_BloodPlasma_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study) | Публичное (gitlink, 948 МБ) | Доступно | [`studies/hyperbolic-blood-plasma`](studies/hyperbolic-blood-plasma) |
-| 3 | Hyperbolic Field — дрожжи *Saccharomyces cerevisiae* | [ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study) | Публичное (gitlink, 2.4 ГБ) | Доступно | [`studies/hyperbolic-saccharomyces`](studies/hyperbolic-saccharomyces) |
-| 4 | Hyperbolic Field — кристалл DAAT | [ASRP_Hyperbolic_Field_DAAT_Crystal_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study) | Публичное | Доступно | [`studies/hyperbolic-daat-crystal`](studies/hyperbolic-daat-crystal) |
-| 5 | Реверс-инжиниринг UAP | [ASRP_UAP_Reverse_Engineering_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study) | Публичное | Доступно | [`studies/uap-reverse-engineering`](studies/uap-reverse-engineering) |
-| 6 | Квантовый массив сенсоров отклонения времени (QTDSA) | [ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA) | Публичное | Доступно | [`studies/qtdsa`](studies/qtdsa) |
-| 7 | Искусство и сознание (ASRP.art) | [ASRP_Axionetic_Sensing_Reactions_Platform_in_Art](https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art) | Публичное | Доступно | [`studies/axionetic-art`](studies/axionetic-art) |
-| 8 | Hyperbolic Field — программы эмиттера | [ASRP_Hyperbolic_Field_Emitter_Programs](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs) | **Приватное — ещё не опубликовано** | Запланирован | [`studies/hyperbolic-emitter-programs`](studies/hyperbolic-emitter-programs) |
-| 9 | Hyperbolic Field — платформа (теоретический зонтик) | [ASRP_Hyperbolic_Field_Platform_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study) | **Приватное — ещё не опубликовано** | Запланирован | [`studies/hyperbolic-platform`](studies/hyperbolic-platform) |
-| 10 | Глобальная система прогнозирования (GFS) | [Global_Forecasting_System_Study](https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study) | **Приватное — ещё не опубликовано** | Запланирован | [`studies/global-forecasting-system`](studies/global-forecasting-system) |
-| 11 | Глобальная ментальная система (GMS) | [Global_Mental_System_Study](https://github.com/AdvancedScientificResearchProjects/Global_Mental_System_Study) | **Приватное — ещё не опубликовано** | Запланирован | [`studies/gms`](studies/gms) |
-| 12 | Inspira-X (респираторный анализ) | [Inspira-X_Study](https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study) | **Приватное — ещё не опубликовано** | Запланирован | [`studies/inspira-x`](studies/inspira-x) |
-| 13 | Исследование сновидений Банченко (фундамент GFS/GMS) | [Banchenko_Dream_Research_Study](https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study) | **Приватное — ещё не опубликовано** | Запланирован | [`studies/banchenko-dream-research`](studies/banchenko-dream-research) |
-| 14 | ASRP.drift (ядро нейроинтеграции) | [ASRP_Drift_Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study) | **Приватное — ещё не опубликовано** | Запланирован | [`studies/asrp-drift`](studies/asrp-drift) |
+<details><summary>Описание рисунка</summary>
+
+Карта исследований: 14 репозиториев в 8 семействах. Hyperbolic Field: Сельское хозяйство (публичное), Плазма крови (публичное), Дрожжи (S. cerevisiae) (публичное), Кристалл DAAT (публичное), Программы эмиттера (приватное · ещё не опубликовано), Платформа (зонтик) (приватное · ещё не опубликовано); UAP / кибернетика: Реверс-инжиниринг UAP (публичное); Квантовые сенсоры: Массив сенсоров QTDSA (публичное); Искусство и сознание: ASRP.art (публичное, патент KZ 2025/0592.1 + PCT); GMS / GFS: Система прогнозирования (приватное · ещё не опубликовано, патент KZ 2025/1096.1), Ментальная система (приватное · ещё не опубликовано); Дыхание, клиника: Inspira-X (приватное · ещё не опубликовано, патент KZ 2025/0914.1); Сновидения: Исследование сновидений (приватное · ещё не опубликовано); Нейроинтеграция: ASRP.drift (приватное · ещё не опубликовано, патент KZ 413554).
+
+</details>
+
+| # | Исследование · Репо Потока 1 · Видимость · Статус · Главный файл |
+|---|---|
+| 1 | Hyperbolic Field — сельскохозяйственное<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;Agricultural_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study)<br>Публичное · Доступно<br>[`studies/hyperbolic-agricultural`](studies/hyperbolic-agricultural) |
+| 2 | Hyperbolic Field — плазма крови<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;BloodPlasma_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study)<br>Публичное (gitlink, 948 МБ) · Доступно<br>[`studies/hyperbolic-blood-plasma`](studies/hyperbolic-blood-plasma) |
+| 3 | Hyperbolic Field — дрожжи *Saccharomyces cerevisiae*<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;SaccharomycesCerevisiae_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study)<br>Публичное (gitlink, 2.4 ГБ) · Доступно<br>[`studies/hyperbolic-saccharomyces`](studies/hyperbolic-saccharomyces) |
+| 4 | Hyperbolic Field — кристалл DAAT<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;DAAT_&#8203;Crystal_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study)<br>Публичное · Доступно<br>[`studies/hyperbolic-daat-crystal`](studies/hyperbolic-daat-crystal) |
+| 5 | Реверс-инжиниринг UAP<br>[ASRP_&#8203;UAP_&#8203;Reverse_&#8203;Engineering_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study)<br>Публичное · Доступно<br>[`studies/uap-reverse-engineering`](studies/uap-reverse-engineering) |
+| 6 | Квантовый массив сенсоров отклонения времени (QTDSA)<br>[ASRP_&#8203;Quantum-Grade_&#8203;Time_&#8203;Deviation_&#8203;Sensor_&#8203;Array-QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA)<br>Публичное · Доступно<br>[`studies/qtdsa`](studies/qtdsa) |
+| 7 | Искусство и сознание (ASRP.art)<br>[ASRP_&#8203;Axionetic_&#8203;Sensing_&#8203;Reactions_&#8203;Platform_&#8203;in_&#8203;Art](https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art)<br>Публичное · Доступно<br>[`studies/axionetic-art`](studies/axionetic-art) |
+| 8 | Hyperbolic Field — программы эмиттера<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;Emitter_&#8203;Programs](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs)<br>**Приватное — ещё не опубликовано** · Запланирован<br>[`studies/hyperbolic-emitter-programs`](studies/hyperbolic-emitter-programs) |
+| 9 | Hyperbolic Field — платформа (теоретический зонтик)<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;Platform_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study)<br>**Приватное — ещё не опубликовано** · Запланирован<br>[`studies/hyperbolic-platform`](studies/hyperbolic-platform) |
+| 10 | Глобальная система прогнозирования (GFS)<br>[Global_&#8203;Forecasting_&#8203;System_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study)<br>**Приватное — ещё не опубликовано** · Запланирован<br>[`studies/global-forecasting-system`](studies/global-forecasting-system) |
+| 11 | Глобальная ментальная система (GMS)<br>[Global_&#8203;Mental_&#8203;System_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/Global_Mental_System_Study)<br>**Приватное — ещё не опубликовано** · Запланирован<br>[`studies/gms`](studies/gms) |
+| 12 | Inspira-X (респираторный анализ)<br>[Inspira-X_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/Inspira-X_Study)<br>**Приватное — ещё не опубликовано** · Запланирован<br>[`studies/inspira-x`](studies/inspira-x) |
+| 13 | Исследование сновидений Банченко (фундамент GFS/GMS)<br>[Banchenko_&#8203;Dream_&#8203;Research_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study)<br>**Приватное — ещё не опубликовано** · Запланирован<br>[`studies/banchenko-dream-research`](studies/banchenko-dream-research) |
+| 14 | ASRP.drift (ядро нейроинтеграции)<br>[ASRP_&#8203;Drift_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study)<br>**Приватное — ещё не опубликовано** · Запланирован<br>[`studies/asrp-drift`](studies/asrp-drift) |
 
 7 публичных · 7 приватных (ещё не опубликованы). Потоки 2 (ResearchGate) и 3 (журнал) ссылаются на те же работы на других поверхностях.
 
@@ -131,18 +143,18 @@ ASRP живёт на трёх параллельных поверхностях,
 будущего полного списка, а не сам полный список. В `reports/` лежат отдельные PDF для работ, у которых
 **нет профильного репозитория** — установленное исключение из правила «хаб не хранит PDF».
 
-| # | Каноническая работа | DOI / журнал | RG ID (справ.) | Дата | Поток 1 · Отчёт |
-|---|---|---|---|---|---|
-| 1 | Клиническая валидация Inspira-X (Clinical Validation of Inspira-X) | ASRP Science, `10.66082/asrp-2026-001` ⚠ | — | 2026 | ↔ `studies/inspira-x` (приватное) · Поток 3: [`journal/documents/documents/inspira-x`](journal/documents/documents/inspira-x) (приватное) |
-| 2 | Обзор BCI-систем и нейроинтерфейсов (технологический обзор) | без DOI (технический отчёт) | 396126506 | 2025-10 | [`studies/asrp-drift`](studies/asrp-drift) (приватное) · PDF: [`reports/bci-systems-and-neural-interfaces-review/`](reports/bci-systems-and-neural-interfaces-review/) |
-| 3 | Архитектурный whitepaper GMS/GFS | `10.33140/JIBF.03.01.03` · OSF `osf.io/yq5wt` ⚠ | 388438082 | 2025-01 | [`studies/global-forecasting-system`](studies/global-forecasting-system/) (приватное) + [`studies/gms`](studies/gms/) (приватное) · PDF: [`reports/gms-gfs-architectural-whitepaper/`](reports/gms-gfs-architectural-whitepaper/) |
-| 4 | Диагностика стресса по методу Гривцовой | `10.58372/2835-6276.1206` · OSF `osf.io/trbq5` ⚠ | 394039715 | 2024-08 | PDF: [`reports/grivtsova-stress-diagnostics/`](reports/grivtsova-stress-diagnostics/) |
-| 5 | Прогнозирование по «Banchenko-Technology» | `10.33425/2690-8077.1119` ⚠ | 381995064 | 2024-07 | [`studies/global-forecasting-system`](studies/global-forecasting-system/) (приватное) · PDF: [`reports/forecasting-banchenko-technology/`](reports/forecasting-banchenko-technology/) |
-| 6 | Методология синхронизации сновидений | `10.33140/iimj.02.01.06` · OSF `osf.io/mgpxn` | 378492219 | 2024-01 | [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (приватное) · PDF: [`reports/banchenko-dream-synchronization/`](reports/banchenko-dream-synchronization/) |
-| 7 | Финансирование через блокчейн/NFT («Banchenko-Market») | `10.55186/2413046X_2023_8_8_414` ⚠ | 378492156 | 2023-08 | [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (приватное) · изображения: [`reports/banchenko-market-nft-funding/`](reports/banchenko-market-nft-funding/) (PDF не хранится) |
-| 8 | Индукция осознанных сновидений (алгоритм Банченко) | `10.15761/JBN.1000134` | 370913525 | 2023-03 | [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (приватное) · PDF: [`reports/banchenko-lucid-dreaming-induction/`](reports/banchenko-lucid-dreaming-induction/) |
-| 9 | Реинкарнация как объект междисциплинарного исследования | ASRP Science, `10.66082/asrp-2026-002` ⚠ | — | 2026 | Поток 3: [`journal/documents/documents/reincarnation-interdisciplinary-research`](journal/documents/documents/reincarnation-interdisciplinary-research) (приватное) |
-| 10 | Бизнес-модель Банченко (NFT-финансирование) | OSF `osf.io/3k7tn` | — | 2024-06 | — |
+| # | Каноническая работа · DOI / журнал · RG ID (справ.) · Дата · Поток 1 · Отчёт |
+|---|---|
+| 1 | Клиническая валидация Inspira-X (Clinical Validation of Inspira-X)<br>ASRP Science, `10.66082/asrp-2026-001` ⚠<br>*RG ID (справ.):* — · *Дата:* 2026<br>*Поток 1 · Отчёт:* ↔ `studies/inspira-x` (приватное) · Поток 3: <a href="journal/documents/documents/inspira-x"><code>journal/&#8203;documents/&#8203;documents/&#8203;inspira-x</code></a> (приватное) |
+| 2 | Обзор BCI-систем и нейроинтерфейсов (технологический обзор)<br>без DOI (технический отчёт)<br>*RG ID (справ.):* 396126506 · *Дата:* 2025-10<br>*Поток 1 · Отчёт:* [`studies/asrp-drift`](studies/asrp-drift) (приватное) · PDF: [`reports/bci-systems-and-neural-interfaces-review/`](reports/bci-systems-and-neural-interfaces-review/) |
+| 3 | Архитектурный whitepaper GMS/GFS<br>`10.33140/JIBF.03.01.03` · OSF `osf.io/yq5wt` ⚠<br>*RG ID (справ.):* 388438082 · *Дата:* 2025-01<br>*Поток 1 · Отчёт:* [`studies/global-forecasting-system`](studies/global-forecasting-system/) (приватное) + [`studies/gms`](studies/gms/) (приватное) · PDF: [`reports/gms-gfs-architectural-whitepaper/`](reports/gms-gfs-architectural-whitepaper/) |
+| 4 | Диагностика стресса по методу Гривцовой<br>`10.58372/2835-6276.1206` · OSF `osf.io/trbq5` ⚠<br>*RG ID (справ.):* 394039715 · *Дата:* 2024-08<br>*Поток 1 · Отчёт:* PDF: [`reports/grivtsova-stress-diagnostics/`](reports/grivtsova-stress-diagnostics/) |
+| 5 | Прогнозирование по «Banchenko-Technology»<br>`10.33425/2690-8077.1119` ⚠<br>*RG ID (справ.):* 381995064 · *Дата:* 2024-07<br>*Поток 1 · Отчёт:* [`studies/global-forecasting-system`](studies/global-forecasting-system/) (приватное) · PDF: [`reports/forecasting-banchenko-technology/`](reports/forecasting-banchenko-technology/) |
+| 6 | Методология синхронизации сновидений<br>`10.33140/iimj.02.01.06` · OSF `osf.io/mgpxn`<br>*RG ID (справ.):* 378492219 · *Дата:* 2024-01<br>*Поток 1 · Отчёт:* [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (приватное) · PDF: [`reports/banchenko-dream-synchronization/`](reports/banchenko-dream-synchronization/) |
+| 7 | Финансирование через блокчейн/NFT («Banchenko-Market»)<br>`10.55186/2413046X_2023_8_8_414` ⚠<br>*RG ID (справ.):* 378492156 · *Дата:* 2023-08<br>*Поток 1 · Отчёт:* [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (приватное) · изображения: [`reports/banchenko-market-nft-funding/`](reports/banchenko-market-nft-funding/) (PDF не хранится) |
+| 8 | Индукция осознанных сновидений (алгоритм Банченко)<br>`10.15761/JBN.1000134`<br>*RG ID (справ.):* 370913525 · *Дата:* 2023-03<br>*Поток 1 · Отчёт:* [`studies/banchenko-dream-research`](studies/banchenko-dream-research/) (приватное) · PDF: [`reports/banchenko-lucid-dreaming-induction/`](reports/banchenko-lucid-dreaming-induction/) |
+| 9 | Реинкарнация как объект междисциплинарного исследования<br>ASRP Science, `10.66082/asrp-2026-002` ⚠<br>*RG ID (справ.):* — · *Дата:* 2026<br>*Поток 1 · Отчёт:* Поток 3: <a href="journal/documents/documents/reincarnation-interdisciplinary-research"><code>journal/&#8203;documents/&#8203;documents/&#8203;reincarnation-interdisciplinary-research</code></a> (приватное) |
+| 10 | Бизнес-модель Банченко (NFT-финансирование)<br>OSF `osf.io/3k7tn`<br>*RG ID (справ.):* — · *Дата:* 2024-06<br>*Поток 1 · Отчёт:* — |
 
 > **⚠ Оговорки (спецификация B2 — помечать, а не утверждать):** строки 1 и 9 изданы через
 > **собственный Crossref-импринт ASRP** (`10.66082`) — аффилированного с основателем издателя, это
@@ -225,7 +237,13 @@ Inspira-X.
 
 ## Потоки (1 · 2 · 3)
 
-<img src="docs/assets/visuals/streams.ru.svg" width="100%" alt="Три потока, входящие в хаб-реестр">
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/streams-mobile.ru.svg"><img src="docs/assets/visuals/streams.ru.svg" width="100%" alt="Три потока, входящие в хаб-реестр"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+Три потока, один реестр. Хаб связывает одну и ту же работу на трёх поверхностях. Главный ключ — DOI. Поток 1, GitHub-исследования: 14 репо: 7 публичных, 7 приватных (активен); Поток 2, Профили ResearchGate: RG блокирует ботов (HTTP 403) (запланирован · не построен); Поток 3, Журнал asrp.science: 2 активные статьи с DOI (10.66082) (активен). Каждый поток направлен в хаб ASRP\_Research\_Hub (реестр, а не хранилище); хаб ведёт к: Реестр исследований (14 строк · studies/); Реестр публикаций (сид по DOI); Отчёты (7 работ · reports/).
+
+</details>
 
 | Поток | Поверхность | Статус |
 |---|---|---|
