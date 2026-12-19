@@ -142,11 +142,34 @@ def est(s: str, size: float, bold=False) -> float:
     return len(s) * size * (0.64 if bold else 0.6)
 
 
-def wrap(s: str, size: float, max_w: float, bold=False) -> list[str]:
+WIDE = set("MWЖШЩЮФЫ")
+
+
+def est_label(s: str, size: float) -> float:
+    """Conservative width of a bold label in capitals (DejaVu Sans Bold is first in the theme's font stack).
+
+    est() counts every letter as 0.64 em, which undercounts bold capitals: "ПУБЛИЧНОЕ" measures 0.74 em per letter
+    and "PUBLIC" 0.63 em in DejaVu Sans Bold (the phone study map's badges overflowed their row by ~8 units).
+    Here bold capitals count 0.82 em (Cyrillic) / 0.72 em (Latin) and M/W/Ж/Ш-class capitals 1 em (calibrated in a
+    browser so the status shape keeps >= 6 units from the label in DejaVu Sans; wider in Arial/Helvetica).
+    """
+    w = 0.0
+    for ch in s:
+        if ch in WIDE:
+            w += 1.0
+        elif ch.isupper():
+            w += 0.82 if "\u0400" <= ch <= "\u04ff" else 0.72
+        else:
+            w += 0.64
+    return w * size
+
+
+def wrap(s: str, size: float, max_w: float, bold=False, measure=None) -> list[str]:
+    measure = measure or (lambda line: est(line, size, bold))
     lines, cur = [], ""
     for word in s.split():
         cand = f"{cur} {word}".strip()
-        if cur and est(cand, size, bold) > max_w:
+        if cur and measure(cand) > max_w:
             lines.append(cur)
             cur = word
         else:
@@ -390,7 +413,8 @@ def hero_mobile(lang: str) -> str:
     o.append(f'<circle cx="{cx:.0f}" cy="{cy}" r="27" fill="{C["panel_hi"]}" stroke="{C["accent"]}" stroke-width="2.4" filter="url(#glow)"/>')
     o.append(txt(cx, cy + 5, t["hub"], 14, "middle", 700, C["text"], mono=True))
     y = 272
-    for ln in wrap(t["kicker"].replace(" · ", "\u00a7·\u00a7"), 14, MW - 2 * MPAD - 60, True):  # keep "· ASRP" on one line
+    kicker_w = lambda line: est_label(line, 14) + 1.5 * len(line)          # capitals + letter-spacing="1.5"
+    for ln in wrap(t["kicker"].replace(" · ", "\u00a7·\u00a7"), 14, MW - 2 * MPAD - 60, True, kicker_w):  # keep "· ASRP" on one line
         o.append(txt(MPAD, y, ln.replace("\u00a7", " "), 14, weight=700, fill=C["accent2"], extra='letter-spacing="1.5"'))
         y += 20
     o.append(txt(MPAD, y + 30, t["title"], 44, weight=700))
@@ -434,7 +458,7 @@ def study_map_mobile(lang: str) -> str:
         for s in fams[fam]:
             pub = s["visibility"] == "public"
             lab = t["pub"] if pub else t["priv"].split(" · ")[0]
-            badge_w = est(lab, 14, True) + 26
+            badge_w = est_label(lab, 14) + 26
             name = wrap(NAMES[s["slug"]][li], 15, iw - 24 - badge_w - 10, True)
             pat = wrap(f'{t["pat"]} {s["patent"]}', 14, iw - 24) if s.get("patent") else []
             rows.append((s, pub, lab, name, pat, 20 + 19 * len(name) + 20 * len(pat) + 2))
@@ -448,12 +472,16 @@ def study_map_mobile(lang: str) -> str:
                      f'stroke="{C["verified"] if pub else C["border"]}" stroke-width="1.4"/>')
             for i, ln in enumerate(name):
                 o.append(txt(rx + 12, ry + 26 + i * 19, ln, 15, weight=700))
-            bx = rx + iw - 12 - est(lab, 14, True) - 15
+            # the label is anchored at the row's right padding (12 units), so its right edge never depends on a width
+            # estimate; only the status shape to its left uses the conservative est_label()
+            right = rx + iw - 12
+            cx = right - est_label(lab, 14) - 10
             if pub:
-                o.append(badge_public(bx, ry + 26, lang))
+                o.append(f'<circle cx="{cx:.1f}" cy="{ry + 22:.0f}" r="5" fill="{C["verified"]}"/>'
+                         + txt(right, ry + 26, lab, 14, "end", 700, C["verified"]))
             else:
-                o.append(f'<circle cx="{bx + 5:.1f}" cy="{ry + 22:.0f}" r="4.5" fill="none" stroke="{C["muted"]}" stroke-width="1.6" '
-                         f'stroke-dasharray="2 2"/>' + txt(bx + 15, ry + 26, lab, 14, weight=700, fill=C["muted"]))
+                o.append(f'<circle cx="{cx:.1f}" cy="{ry + 22:.0f}" r="4.5" fill="none" stroke="{C["muted"]}" stroke-width="1.6" '
+                         f'stroke-dasharray="2 2"/>' + txt(right, ry + 26, lab, 14, "end", 700, C["muted"]))
             for i, ln in enumerate(pat):
                 o.append(txt(rx + 12, ry + 26 + 19 * len(name) + 2 + i * 20, ln, 14, fill=C["implemented"], mono=True))
             ry += rh + 8

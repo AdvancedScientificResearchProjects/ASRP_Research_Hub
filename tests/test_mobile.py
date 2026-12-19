@@ -84,6 +84,26 @@ class MobileTest(unittest.TestCase):
                 if s.get("patent"):
                     self.assertIn(s["patent"], desc)
 
+    def test_study_map_twin_status_labels_stay_inside_their_row(self):
+        """The visibility label is anchored at the row's right padding; the shape left of it uses a conservative width.
+
+        Widths are of DejaVu Sans Bold at 14 units, the first font in the theme's stack, measured in a browser; the
+        flat 0.64 em estimate undercounted the Cyrillic capitals and the labels ran ~8 units out of their row.
+        """
+        import build_visuals as bv
+        measured = {"PUBLIC": 52.9, "PRIVATE": 60.2, "ПУБЛИЧНОЕ": 93.2, "ПРИВАТНОЕ": 90.5}
+        for label, width in measured.items():
+            self.assertGreaterEqual(bv.est_label(label, 14), width + 6, label)
+        for lang in ("en", "ru"):
+            raw = read(os.path.join(VISUALS, f"study-map-mobile.{lang}.svg"))
+            labels = {bv.T[lang]["pub"], bv.T[lang]["priv"].split(" · ")[0]}
+            found = re.findall(r'<text x="([0-9.]+)"[^>]*text-anchor="(\w+)"[^>]*>(%s)</text>' % "|".join(labels), raw)
+            found = [f for f in found if float(f[0]) > bv.MW / 2]           # the legend at the top is left-aligned
+            self.assertEqual(len(found), 14, lang)
+            for x, anchor, _ in found:
+                self.assertEqual(anchor, "end", lang)
+                self.assertEqual(float(x), bv.MW - bv.MPAD - 12 - 12, lang)   # panel padding 12, row padding 12
+
     def test_pages_offer_the_phone_twin_and_sources_exist(self):
         r = subprocess.run([sys.executable, os.path.join(ROOT, "tools/mobile_pictures.py"), "--check"],
                            capture_output=True, text=True, cwd=ROOT)
