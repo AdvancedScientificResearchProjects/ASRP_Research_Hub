@@ -162,13 +162,13 @@ class MobileTest(unittest.TestCase):
     # into "key | everything else" so that they fit with no sideways scroll at all; the others keep their columns and
     # are allowed to scroll in their box on a phone (docs/PHONE_CHECK.md, "Known in advance").
     # The registry tables live on the generated index pages (docs/studies, docs/families) in the stacked form; the
-    # landing README keeps only the team table with three columns, allowed to scroll in its box on a phone.
+    # landing README stacks the publication-channels table and keeps the team table with three columns, allowed to scroll in its box on a phone.
     SCROLLING_TABLES = {
         "README.md": ["| Name | Role | Responsibilities |"],
         "README.ru.md": ["| ФИО | Роль | Обязанности |"],
     }
     # Pages whose stacked tables are checked, with the number of stacked tables each must have.
-    STACKED_PAGES = {"README.md": 0, "README.ru.md": 0,
+    STACKED_PAGES = {"README.md": 1, "README.ru.md": 1,
                      "docs/studies/README.md": 1, "docs/studies/README.ru.md": 1,
                      "docs/families/README.md": 1, "docs/families/README.ru.md": 1}
     # At 390 px the article is 358 px wide; minus the "#" column (~48 px) and the cell padding (26 px) the stacked

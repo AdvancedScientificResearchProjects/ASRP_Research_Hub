@@ -68,9 +68,20 @@ in `tests/test_mobile.py` (`SCROLLING_TABLES`). See [`docs/PHONE_CHECK.md`](../P
 
 ### Don't build out Stream 2 infrastructure speculatively
 
-Stream 2 (ResearchGate) is **planned, not built** (README **Streams** section). Don't create a
+Stream 2 (ResearchGate) is **planned, not built** (README section **Where ASRP research is published**). Don't create a
 `researchgate/` folder or submodule unless the user explicitly asks — a registry row with just a
 DOI/RG ID reference is sufficient until that stream is actually built out.
+
+### Publication channels: maintainer notes
+
+Readers do not see these on `docs/streams/`, but they matter when working on the registry:
+
+- ResearchGate blocks bots (HTTP 403); profile snapshots are taken manually by the owner, RG ID is reference-only.
+- The asrp.science journal was connected 2026-07-19 as the private submodule `journal/documents`. Its documents
+  database is genuinely thin: 9 rows, 2 of them active articles with DOI; confirmed against the live site and the
+  public GraphQL API (`asrp.science/public-graphql`). No extraction pipeline is needed.
+- Two very large repositories (`hyperbolic-blood-plasma` 948 MB, `hyperbolic-saccharomyces` 2.4 GB) are linked
+  by gitlink pointer only, nothing cloned.
 
 ### If the user wants to create a brand-new GitHub repo for a study
 
