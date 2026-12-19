@@ -573,6 +573,8 @@ def landing(m, root, lang):
         "LATEST": "\n".join(f"- {pub_line(p, q)}" for q in m["pubs"][:5]),
         "HUB_VISIBILITY": hub.get("visibility", "private"), "HUB_STATUS": str(hub.get("status", "")).lower(),
         "OVERVIEW_FIG": "\n".join(p.figure("hub-overview", t["hub"])).strip(),
+        "HERO": "\n".join(p.figure("hero-banner", (f"ASRP Research Hub: {len(S)} studies, three streams, one registry" if lang == "en"
+                                                   else f"Научный хаб ASRP: исследований — {len(S)}, три потока, один реестр"))).strip(),
     }
     out = re.sub(r"\{\{(\w+)\}\}", lambda mm: str(vals[mm.group(1)]), tpl)
     return p.path, out.split("\n")
