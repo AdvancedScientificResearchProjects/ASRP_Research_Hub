@@ -7,7 +7,7 @@
 > Issue 1, pp. 1–20, January 2025 / январь 2025.
 
 - **Corresponding author / Автор для связи:** Denis Banchenko. **Co-authors / Соавторы:** Valeria
-  Ovseannicova, Mykhailo Kapustin, Vlada Bilovodenko, Ivan Savelyev, Alireza Sepehri, Irina Grivtsova.
+  Ovseannicova, Mykhailo Kapustin, Vlada Bilovodenko, Ivan Savelev, Alireza Sepehri, Irina Grivtsova.
 
 **EN:** The paper's PDF is kept in this folder; the GFS code lives outside this registry. **Licence:** CC BY (the article's notice says Creative Commons Attribution License, version not stated). Evidence: the copyright notice in the publisher's PDF at https://doi.org/10.33140/JIBF.03.01.03 (p. 20).
 **RU:** PDF статьи хранится в этой папке; код GFS находится вне этого реестра. **Лицензия:** CC BY (в уведомлении статьи — Creative Commons Attribution License, версия не указана). Подтверждение: уведомление об авторском праве в PDF издателя по ссылке https://doi.org/10.33140/JIBF.03.01.03 (стр. 20).

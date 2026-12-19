@@ -4,11 +4,11 @@
 
 [Studies](../studies/README.md) · [Study families](../families/README.md) · **[Publications](README.md)** · [Patent applications](../patents/README.md) · [Where published](../streams/README.md) · [Knowledge views](../knowledge/README.md) · [Site map](../README.md)
 
-[ASRP Research Hub](../../README.md) › [Publications](README.md) › **Dream-synchronisation methodology**
+[ASRP Research Hub](../../README.md) › [Publications](README.md) › **Dream-synchronization methodology**
 
-# Dream-synchronisation methodology
+# Dream-synchronization methodology
 
-**Dream-synchronisation methodology** is a journal article (2024-01) in the ASRP Research Hub registry, linked to the study [Banchenko Dream Research (foundation of GFS/GMS)](../studies/banchenko-dream-research.md).
+**Dream-synchronization methodology** is a journal article (2024-01) in the ASRP Research Hub registry, linked to the study [Banchenko Dream Research (proposed input to GFS/GMS)](../studies/banchenko-dream-research.md).
 
 ## Fact sheet
 
@@ -33,10 +33,10 @@
 ## How to cite this page
 
 ```text
-Mykhailo Mykhailovich Kapustin, Irina Nikolaevna Bukach, Anna Sergeevna Budanova, Tatyana Viktorovna Burilova, Olena Mutsalkhanova-Yushchenko, Ilya Sergeevich Blokhin, Lev Konstantinovich Shishkin, Denis Banchenko. Dream-synchronisation methodology (2024-01). International Internal Medicine Journal. https://doi.org/10.33140/iimj.02.01.06
+Mykhailo Mykhailovich Kapustin, Irina Nikolaevna Bukach, Anna Sergeevna Budanova, Tatyana Viktorovna Burilova, Olena Mutsalkhanova-Yushchenko, Ilya Sergeevich Blokhin, Lev Konstantinovich Shishkin, Denis Banchenko. Dream-synchronization methodology (2024-01). International Internal Medicine Journal. https://doi.org/10.33140/iimj.02.01.06
 ```
 
-> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

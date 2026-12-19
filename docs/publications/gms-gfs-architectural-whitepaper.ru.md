@@ -8,7 +8,7 @@
 
 # Архитектурный whitepaper GMS/GFS
 
-**Архитектурный whitepaper GMS/GFS** — журнальная статья (2025-01) в реестре Научного хаба ASRP, связанная с исследованием [Глобальная система прогнозирования (GFS)](../studies/global-forecasting-system.ru.md), [Глобальная ментальная система (GMS)](../studies/gms.ru.md).
+**Архитектурный whitepaper GMS/GFS** — предложение или концептуальная статья (опубликована в журнале; не исследовательская статья) (2025-01) в реестре Научного хаба ASRP, связанная с исследованием [Глобальная система прогнозирования (GFS)](../studies/global-forecasting-system.ru.md), [Глобальная ментальная система (GMS)](../studies/gms.ru.md).
 
 > ⚠ **Оговорка.** Предлагаемая/концептуальная архитектура (раскрыта основателем), не развёрнута.
 
@@ -16,10 +16,10 @@
 
 | Поле | Значение |
 |---|---|
-| Тип | журнальная статья |
+| Тип | предложение или концептуальная статья (опубликована в журнале; не исследовательская статья) |
 | Издание | Journal of Investment Banking and Finance |
 | Дата | 2025-01 |
-| Авторы (как напечатано в статье) | Denis Banchenko, Valeria Ovseannicova, Mykhailo Mykhailovich Kapustin, Vlada Bilovodenko, Ivan Savelyev, Alireza Sepehri, Irina Grivtsova |
+| Авторы (как напечатано в статье) | Denis Banchenko, Valeria Ovseannicova, Mykhailo Mykhailovich Kapustin, Vlada Bilovodenko, Ivan Savelev, Alireza Sepehri, Irina Grivtsova |
 | DOI | [`10.33140/JIBF.03.01.03`](https://doi.org/10.33140/JIBF.03.01.03) |
 | OSF | [`osf.io/yq5wt`](https://osf.io/yq5wt) |
 | ID ResearchGate (только справочно) | `388438082` |
@@ -35,10 +35,10 @@
 ## Как цитировать эту страницу
 
 ```text
-Denis Banchenko, Valeria Ovseannicova, Mykhailo Mykhailovich Kapustin, Vlada Bilovodenko, Ivan Savelyev, Alireza Sepehri, Irina Grivtsova. Архитектурный whitepaper GMS/GFS (2025-01). Journal of Investment Banking and Finance. https://doi.org/10.33140/JIBF.03.01.03
+Denis Banchenko, Valeria Ovseannicova, Mykhailo Mykhailovich Kapustin, Vlada Bilovodenko, Ivan Savelev, Alireza Sepehri, Irina Grivtsova. Архитектурный whitepaper GMS/GFS (2025-01). Journal of Investment Banking and Finance. https://doi.org/10.33140/JIBF.03.01.03
 ```
 
-> Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный импринт ASRP, рецензирование в его репозитории не документировано; патенты — заявки, а не выданные патенты; клинической валидации нет.
+> Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный импринт ASRP, рецензирование не описано; патенты — заявки, а не выданные патенты; клинической валидации нет.
 
 ---
 

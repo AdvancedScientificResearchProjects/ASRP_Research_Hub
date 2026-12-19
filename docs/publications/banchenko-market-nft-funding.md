@@ -8,7 +8,7 @@
 
 # Banchenko-Market funding (blockchain/NFT)
 
-**Banchenko-Market funding (blockchain/NFT)** is a journal article (2023-08) in the ASRP Research Hub registry, linked to the study [Banchenko Dream Research (foundation of GFS/GMS)](../studies/banchenko-dream-research.md).
+**Banchenko-Market funding (blockchain/NFT)** is a proposal or whitepaper (published in a journal; not a research article) (2023-08) in the ASRP Research Hub registry, linked to the study [Banchenko Dream Research (proposed input to GFS/GMS)](../studies/banchenko-dream-research.md).
 
 > ⚠ **Caveat.** Proposed NFT-funding business model; PDF not yet stored in this repo.
 
@@ -16,7 +16,7 @@
 
 | Field | Value |
 |---|---|
-| Type | journal article |
+| Type | proposal or whitepaper (published in a journal; not a research article) |
 | Venue | Moscow Economic Journal |
 | Date | 2023-08 |
 | Authors (as printed on the paper) | Denis Banchenko, Igor Nikolaevich Siberia Nekhaev, Olena Mutsalkhanova-Yushchenko, Tatyana Viktorovna Burilova, Lev Konstantinovich Shishkin, Prokofieva Olga Viktorovna |
@@ -37,10 +37,10 @@
 Denis Banchenko, Igor Nikolaevich Siberia Nekhaev, Olena Mutsalkhanova-Yushchenko, Tatyana Viktorovna Burilova, Lev Konstantinovich Shishkin, Prokofieva Olga Viktorovna. Banchenko-Market funding (blockchain/NFT) (2023-08). Moscow Economic Journal. https://doi.org/10.55186/2413046X_2023_8_8_414
 ```
 
-> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 
-← Previous: [Dream-synchronisation methodology](banchenko-dream-synchronization.md) · ↑ [Publications](README.md) · Next: [Lucid dreaming induction (Banchenko Algorithm)](banchenko-lucid-dreaming-induction.md) →
+← Previous: [Dream-synchronization methodology](banchenko-dream-synchronization.md) · ↑ [Publications](README.md) · Next: [Lucid dreaming induction (Banchenko Algorithm)](banchenko-lucid-dreaming-induction.md) →
 
 [↑ Back to top](#) · [ASRP Research Hub](../../README.md) · [Site map](../README.md)

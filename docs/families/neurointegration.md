@@ -10,7 +10,7 @@
 
 The **Neurointegration** family groups 1 ASRP study.
 
-Central neurointegration platform (ASRP.drift); the BCI/neural-interface technical review is written around it.
+ASRP.drift, a planned neurointegration platform; no data in the hub. The BCI/neural-interface technical review is written around it.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-neurointegration-mobile.en.svg"><img src="../assets/visuals/family-neurointegration.en.svg" width="100%" alt="Neurointegration"></picture>
 
@@ -32,7 +32,7 @@ Neurointegration: 1 study · 0 public · 1 private · 2 linked outputs. ASRP.dri
 
 - [KZ 2026/0347.1](../patents/README.md#kz-2026-0347-1) — ASRP.drift (Advanced Synchro-Resonance Platform)
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

@@ -32,7 +32,7 @@
 Denis Banchenko, Valeria Ovseannicova, Mykhailo Kapustin, Kyryl Zmiienko, Nikolai Khorev, Ivan Savelev, Uladzislau Semiletau. Reincarnation as an Object of Interdisciplinary Research (2026). ASRP Science. https://doi.org/10.66082/asrp-2026-002
 ```
 
-> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

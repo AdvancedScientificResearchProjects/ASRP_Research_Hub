@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-Global Forecasting System — GMS / GFS. PRIVATE · not yet published; Planned; repository not yet published. Patent application KZ 2025/1096.1 — not granted. Linked outputs: GMS/GFS architectural whitepaper (journal, 2025); Forecasting via Banchenko-Technology (journal, 2024); GFS — KZ 2025/1096.1 (patent application, 2025)
+Global Forecasting System — GMS / GFS. PRIVATE · not yet published; Planned; repository not yet published. Patent application KZ 2025/1096.1 — not granted. Linked outputs: Forecasting via Banchenko-Technology (journal, 2024); GMS/GFS architectural whitepaper (proposal, 2025); GFS — KZ 2025/1096.1 (patent application, 2025)
 
 </details>
 
@@ -31,7 +31,7 @@ Global Forecasting System — GMS / GFS. PRIVATE · not yet published; Planned; 
 
 ## What this study is
 
-A planned study of the Global Forecasting System (GFS), part of the GMS / GFS architecture, which the hub lists as proposed and conceptual, not deployed. The hub links it to patent application KZ 2025/1096.1, an application rather than a granted patent. Its repository is not yet public.
+A planned study of the Global Forecasting System (GFS), part of the GMS / GFS architecture, which the hub lists as proposed and conceptual, not deployed. The hub links it to patent application KZ 2025/1096.1, an application rather than a granted patent. Its repository is not yet published.
 
 ## Publications linked to this study
 
@@ -46,7 +46,7 @@ A planned study of the Global Forecasting System (GFS), part of the GMS / GFS ar
 
 ## Knowledge views
 
-Findings, contradictions and evidence levels across studies: [Knowledge views](../knowledge/README.md).
+Planned: no findings recorded yet.
 
 ## Other studies in this family
 
@@ -58,7 +58,7 @@ Findings, contradictions and evidence levels across studies: [Knowledge views](.
 ASRP Research Hub. Global Forecasting System (GFS) (global-forecasting-system). https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/global-forecasting-system.md
 ```
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

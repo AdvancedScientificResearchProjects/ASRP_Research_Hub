@@ -31,7 +31,7 @@ Inspira-X — Respiratory analysis. PRIVATE · not yet published; Planned; repos
 
 ## What this study is
 
-A planned study on respiratory analysis (Inspira-X). Linked are patent application KZ 2025/0914.1, an application rather than a granted patent, and the paper "Clinical Validation of Inspira-X", self-published via ASRP's own imprint and not independently reviewed; it is not a clinical validation in the regulatory sense. The study repository is not yet public.
+A planned study on respiratory analysis (Inspira-X). Linked are patent application KZ 2025/0914.1, an application rather than a granted patent, and the paper "Clinical Validation of Inspira-X", self-published via ASRP's own imprint and not independently reviewed; it is not a clinical validation in the regulatory sense. The study repository is not yet published.
 
 ## Publications linked to this study
 
@@ -45,7 +45,7 @@ A planned study on respiratory analysis (Inspira-X). Linked are patent applicati
 
 ## Knowledge views
 
-Findings, contradictions and evidence levels across studies: [Knowledge views](../knowledge/README.md).
+Planned: no findings recorded yet.
 
 ## How to cite this page
 
@@ -53,7 +53,7 @@ Findings, contradictions and evidence levels across studies: [Knowledge views](.
 ASRP Research Hub. Inspira-X (respiratory analysis) (inspira-x). https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/inspira-x.md
 ```
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

@@ -144,7 +144,7 @@
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md"
    },
-   "description": "A study in the Hyperbolic Field family on the DAAT crystal. Its repository is not yet public, so the hub records only its title and place in the family. No results are claimed here."
+   "description": "A study in the Hyperbolic Field family on the DAAT crystal. Its repository is not yet published, so the hub records only its title and place in the family. No results are claimed here."
   },
   {
    "@type": "ResearchProject",
@@ -179,7 +179,7 @@
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/art-consciousness.md"
    },
-   "description": "A study in the Art & consciousness family on the Axionetic Sensing Reactions Platform in Art (ASRP.art). Its repository is not yet public; the hub links it to patent application KZ 2025/0592.1, an application rather than a granted patent. No results are claimed here."
+   "description": "A study in the Art & consciousness family on the Axionetic Sensing Reactions Platform in Art (ASRP.art). Its repository is not yet published; the hub links it to patent application KZ 2025/0592.1, an application rather than a granted patent. No results are claimed here."
   },
   {
    "@type": "ResearchProject",
@@ -190,7 +190,7 @@
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md"
    },
-   "description": "A planned study in the Hyperbolic Field family on emitter programs. Its repository is not yet public, so the hub records only its title and planned status. No results are claimed here."
+   "description": "A planned study in the Hyperbolic Field family on emitter programs. Its repository is not yet published, so the hub records only its title and planned status. No results are claimed here."
   },
   {
    "@type": "ResearchProject",
@@ -201,7 +201,7 @@
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/hyperbolic-field.md"
    },
-   "description": "A planned theoretical umbrella over the Hyperbolic Field studies; per the registry it does not duplicate the sub-studies' data. Its repository is not yet public. No results are claimed here."
+   "description": "A planned theoretical umbrella over the Hyperbolic Field studies; per the registry it does not duplicate the sub-studies' data. Its repository is not yet published. No results are claimed here."
   },
   {
    "@type": "ResearchProject",
@@ -212,7 +212,7 @@
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/gms-gfs.md"
    },
-   "description": "A planned study of the Global Forecasting System (GFS), part of the GMS / GFS architecture, which the hub lists as proposed and conceptual, not deployed. The hub links it to patent application KZ 2025/1096.1, an application rather than a granted patent. Its repository is not yet public."
+   "description": "A planned study of the Global Forecasting System (GFS), part of the GMS / GFS architecture, which the hub lists as proposed and conceptual, not deployed. The hub links it to patent application KZ 2025/1096.1, an application rather than a granted patent. Its repository is not yet published."
   },
   {
    "@type": "ResearchProject",
@@ -223,7 +223,7 @@
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/gms-gfs.md"
    },
-   "description": "A planned study of the Global Mental System (GMS), part of the GMS / GFS architecture, which the hub lists as proposed and conceptual, not deployed. Its repository is not yet public. No results are claimed here."
+   "description": "A planned study of the Global Mental System (GMS), part of the GMS / GFS architecture, which the hub lists as proposed and conceptual, not deployed. Its repository is not yet published. No results are claimed here."
   },
   {
    "@type": "ResearchProject",
@@ -234,18 +234,18 @@
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/respiratory-clinical.md"
    },
-   "description": "A planned study on respiratory analysis (Inspira-X). Linked are patent application KZ 2025/0914.1, an application rather than a granted patent, and the paper \"Clinical Validation of Inspira-X\", self-published via ASRP's own imprint and not independently reviewed; it is not a clinical validation in the regulatory sense. The study repository is not yet public."
+   "description": "A planned study on respiratory analysis (Inspira-X). Linked are patent application KZ 2025/0914.1, an application rather than a granted patent, and the paper \"Clinical Validation of Inspira-X\", self-published via ASRP's own imprint and not independently reviewed; it is not a clinical validation in the regulatory sense. The study repository is not yet published."
   },
   {
    "@type": "ResearchProject",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.md",
    "identifier": "banchenko-dream-research",
-   "name": "Banchenko Dream Research (foundation of GFS/GMS)",
-   "alternateName": "Исследование сновидений Банченко (фундамент GFS/GMS)",
+   "name": "Banchenko Dream Research (proposed input to GFS/GMS)",
+   "alternateName": "Исследование сновидений Банченко (предлагаемый вклад в GFS/GMS)",
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/dream-research.md"
    },
-   "description": "A planned study that the registry describes as the foundation of GFS / GMS, its linked publications deal with lucid-dream induction and dream synchronisation. Its repository is not yet public, and no results are claimed here."
+   "description": "A planned study, the author's proposed input to GFS / GMS; no results are claimed. Its linked publications deal with lucid-dream induction and dream synchronization. Its repository is not yet published."
   },
   {
    "@type": "ResearchProject",
@@ -256,7 +256,7 @@
    "isPartOf": {
     "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/families/neurointegration.md"
    },
-   "description": "A planned study of ASRP.drift, the central neurointegration platform; the BCI / neural-interface technical review is written around it. The hub links patent application KZ 2026/0347.1, an application whose status after the 2026-08-18 reply deadline is unconfirmed. Its repository is not yet public."
+   "description": "A planned study of ASRP.drift, a planned neurointegration platform; no data in the hub. The BCI / neural-interface technical review is written around it. The hub links patent application KZ 2026/0347.1, an application whose status after the 2026-08-18 reply deadline is unconfirmed. Its repository is not yet published."
   },
   {
    "@type": "ScholarlyArticle",
@@ -434,7 +434,7 @@
     },
     {
      "@type": "Person",
-     "name": "Ivan Savelyev"
+     "name": "Ivan Savelev"
     }
    ],
    "datePublished": "2025-10"
@@ -472,7 +472,7 @@
     },
     {
      "@type": "Person",
-     "name": "Ivan Savelyev"
+     "name": "Ivan Savelev"
     },
     {
      "@type": "Person",
@@ -509,7 +509,7 @@
     },
     {
      "@type": "Person",
-     "name": "Ivan Viktorovich Savelyev"
+     "name": "Ivan Viktorovich Savelev"
     },
     {
      "@type": "Person",
@@ -558,7 +558,7 @@
     },
     {
      "@type": "Person",
-     "name": "Ivan Savelyev"
+     "name": "Ivan Savelev"
     },
     {
      "@type": "Person",
@@ -616,7 +616,7 @@
    "@type": "ScholarlyArticle",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-dream-synchronization.md",
    "identifier": "banchenko-dream-synchronization",
-   "name": "Dream-synchronisation methodology",
+   "name": "Dream-synchronization methodology",
    "alternateName": "Методология синхронизации сновидений",
    "about": [
     {

@@ -8,7 +8,7 @@
 
 # GMS/GFS architectural whitepaper
 
-**GMS/GFS architectural whitepaper** is a journal article (2025-01) in the ASRP Research Hub registry, linked to the study [Global Forecasting System (GFS)](../studies/global-forecasting-system.md), [Global Mental System (GMS)](../studies/gms.md).
+**GMS/GFS architectural whitepaper** is a proposal or whitepaper (published in a journal; not a research article) (2025-01) in the ASRP Research Hub registry, linked to the study [Global Forecasting System (GFS)](../studies/global-forecasting-system.md), [Global Mental System (GMS)](../studies/gms.md).
 
 > ⚠ **Caveat.** Proposed/conceptual architecture (founder-disclosed), not deployed.
 
@@ -16,10 +16,10 @@
 
 | Field | Value |
 |---|---|
-| Type | journal article |
+| Type | proposal or whitepaper (published in a journal; not a research article) |
 | Venue | Journal of Investment Banking and Finance |
 | Date | 2025-01 |
-| Authors (as printed on the paper) | Denis Banchenko, Valeria Ovseannicova, Mykhailo Mykhailovich Kapustin, Vlada Bilovodenko, Ivan Savelyev, Alireza Sepehri, Irina Grivtsova |
+| Authors (as printed on the paper) | Denis Banchenko, Valeria Ovseannicova, Mykhailo Mykhailovich Kapustin, Vlada Bilovodenko, Ivan Savelev, Alireza Sepehri, Irina Grivtsova |
 | DOI | [`10.33140/JIBF.03.01.03`](https://doi.org/10.33140/JIBF.03.01.03) |
 | OSF | [`osf.io/yq5wt`](https://osf.io/yq5wt) |
 | ResearchGate ID (reference only) | `388438082` |
@@ -35,10 +35,10 @@
 ## How to cite this page
 
 ```text
-Denis Banchenko, Valeria Ovseannicova, Mykhailo Mykhailovich Kapustin, Vlada Bilovodenko, Ivan Savelyev, Alireza Sepehri, Irina Grivtsova. GMS/GFS architectural whitepaper (2025-01). Journal of Investment Banking and Finance. https://doi.org/10.33140/JIBF.03.01.03
+Denis Banchenko, Valeria Ovseannicova, Mykhailo Mykhailovich Kapustin, Vlada Bilovodenko, Ivan Savelev, Alireza Sepehri, Irina Grivtsova. GMS/GFS architectural whitepaper (2025-01). Journal of Investment Banking and Finance. https://doi.org/10.33140/JIBF.03.01.03
 ```
 
-> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

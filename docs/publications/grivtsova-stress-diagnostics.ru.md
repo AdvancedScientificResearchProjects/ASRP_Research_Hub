@@ -19,7 +19,7 @@
 | Тип | журнальная статья |
 | Издание | American Journal of Medical and Clinical Research & Reviews |
 | Дата | 2024-09 |
-| Авторы (как напечатано в статье) | Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelyev, Sofya Mykhailovna Reshetnyak |
+| Авторы (как напечатано в статье) | Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelev, Sofya Mykhailovna Reshetnyak |
 | DOI | [`10.58372/2835-6276.1206`](https://doi.org/10.58372/2835-6276.1206) |
 | OSF | [`osf.io/trbq5`](https://osf.io/trbq5) |
 | ID ResearchGate (только справочно) | `394039715` |
@@ -34,10 +34,10 @@
 ## Как цитировать эту страницу
 
 ```text
-Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelyev, Sofya Mykhailovna Reshetnyak. Диагностика стресса по методу Гривцовой (2024-09). American Journal of Medical and Clinical Research & Reviews. https://doi.org/10.58372/2835-6276.1206
+Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelev, Sofya Mykhailovna Reshetnyak. Диагностика стресса по методу Гривцовой (2024-09). American Journal of Medical and Clinical Research & Reviews. https://doi.org/10.58372/2835-6276.1206
 ```
 
-> Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный импринт ASRP, рецензирование в его репозитории не документировано; патенты — заявки, а не выданные патенты; клинической валидации нет.
+> Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный импринт ASRP, рецензирование не описано; патенты — заявки, а не выданные патенты; клинической валидации нет.
 
 ---
 

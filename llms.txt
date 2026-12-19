@@ -5,7 +5,7 @@
 > provenance of every entry. Machine-readable data: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/data/registry.jsonld.
 
 ## Read first
-- [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.md): overview, streams, study families, publications (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md))
+- [README](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.md): overview, publishing channels, study families, publications (Russian: [README.ru.md](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/README.ru.md))
 - [Studies](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/README.md): one page per study
 - [Publications](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/README.md): one page per publication
 - [Registry as JSON-LD](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/data/registry.jsonld): machine-readable registry

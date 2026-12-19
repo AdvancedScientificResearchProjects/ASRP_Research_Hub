@@ -10,7 +10,7 @@
 
 The **GMS / GFS** family groups 2 ASRP studies.
 
-Global Mental System and Global Forecasting System — a proposed architecture for "right-brain technologies" built on biological consciousness carriers, AI, quantum computing and blockchain (conceptual, not deployed).
+Global Mental System and Global Forecasting System — a proposed architecture for "right-brain technologies" built on biological consciousness carriers, AI, quantum computing and blockchain (conceptual, not deployed; not validated, as described by the author).
 
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-gms-gfs-mobile.en.svg"><img src="../assets/visuals/family-gms-gfs.en.svg" width="100%" alt="GMS / GFS"></picture>
 
@@ -34,7 +34,7 @@ GMS / GFS: 2 studies · 0 public · 2 private · 3 linked outputs. Global Foreca
 
 - [KZ 2025/1096.1](../patents/README.md#kz-2025-1096-1) — GFS (Global Forecasting System)
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

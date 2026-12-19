@@ -31,15 +31,15 @@ Emitter programs — Hyperbolic Field. PRIVATE · not yet published; Planned; re
 
 ## What this study is
 
-A planned study in the Hyperbolic Field family on emitter programs. Its repository is not yet public, so the hub records only its title and planned status. No results are claimed here.
+A planned study in the Hyperbolic Field family on emitter programs. Its repository is not yet published, so the hub records only its title and planned status. No results are claimed here.
 
 ## Knowledge views
 
-Findings, contradictions and evidence levels across studies: [Knowledge views](../knowledge/README.md).
+Planned: no findings recorded yet.
 
 ## Other studies in this family
 
-- [Hyperbolic Field — Agricultural](hyperbolic-agricultural.md) — Public · Available
+- [Hyperbolic Field — Agricultural](hyperbolic-agricultural.md) — Public · Planned, no results
 - [Hyperbolic Field — Blood Plasma](hyperbolic-blood-plasma.md) — Public · Available
 - [Hyperbolic Field — Saccharomyces cerevisiae](hyperbolic-saccharomyces.md) — Public · Available
 - [Hyperbolic Field — DAAT Crystal](hyperbolic-daat-crystal.md) — Private — not yet published
@@ -51,7 +51,7 @@ Findings, contradictions and evidence levels across studies: [Knowledge views](.
 ASRP Research Hub. Hyperbolic Field — Emitter Programs (hyperbolic-emitter-programs). https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-emitter-programs.md
 ```
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

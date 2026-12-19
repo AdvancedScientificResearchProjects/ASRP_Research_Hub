@@ -32,7 +32,7 @@ Respiratory analysis: 1 study · 0 public · 1 private · 2 linked outputs. Insp
 
 - [KZ 2025/0914.1](../patents/README.md#kz-2025-0914-1) — Inspira-X (Respiratory Analysis)
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

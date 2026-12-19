@@ -24,7 +24,7 @@
 |---|---|
 | Семейство | [Hyperbolic Field](../families/hyperbolic-field.ru.md) |
 | Статус | Доступно |
-| Репозиторий | публичный репозиторий [ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;SaccharomycesCerevisiae_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study) · только gitlink, 2.4 GB |
+| Репозиторий | публичный репозиторий [ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;SaccharomycesCerevisiae_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study) · только gitlink, 2,4 ГБ |
 | Патентная заявка | [KZ 2025/1095.1](../patents/README.ru.md#kz-2025-1095-1) |
 | Публикации | 1 |
 | ID | `hyperbolic-saccharomyces` |
@@ -49,7 +49,7 @@
 
 ## Другие исследования семейства
 
-- [Hyperbolic Field — сельскохозяйственное](hyperbolic-agricultural.ru.md) — Публичное · Доступно
+- [Hyperbolic Field — сельскохозяйственное](hyperbolic-agricultural.ru.md) — Публичное · Запланировано, результатов нет
 - [Hyperbolic Field — плазма крови](hyperbolic-blood-plasma.ru.md) — Публичное · Доступно
 - [Hyperbolic Field — кристалл DAAT](hyperbolic-daat-crystal.ru.md) — Приватное — ещё не опубликовано
 - [Hyperbolic Field — программы эмиттера](hyperbolic-emitter-programs.ru.md) — Приватное — ещё не опубликовано · Запланировано
@@ -61,7 +61,7 @@
 Научный хаб ASRP. Hyperbolic Field — дрожжи Saccharomyces cerevisiae (hyperbolic-saccharomyces). https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-saccharomyces.ru.md
 ```
 
-> **Оговорка.** Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный импринт ASRP, рецензирование в его репозитории не документировано; патенты — заявки, а не выданные патенты; клинической валидации нет.
+> **Оговорка.** Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный импринт ASRP, рецензирование не описано; патенты — заявки, а не выданные патенты; клинической валидации нет.
 
 ---
 

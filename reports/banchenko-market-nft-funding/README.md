@@ -22,9 +22,9 @@
   and blockchain, exemplified by the creation of "Banchenko Market" (a market of lucid dreams and other
   transcendental states of consciousness).
 - **Context:** growth of scientific interest in lucid dreaming (+5.6%/year, per Daniele Pepe, KU
-  Leuven); inflow of large investors into lucid-dreaming research. A case example is joint work by the
-  Research Institute of Sleep and Dreams (Moscow) and D.Yu. Banchenko on lucid-dream induction
-  techniques (partly NFT-funded).
+  Leuven); inflow of large investors into lucid-dreaming research. As a case example, the authors
+  attribute work on lucid-dream induction techniques (partly NFT-funded) to a collaboration between the
+  Research Institute of Sleep and Dreams (Moscow) and D.Yu. Banchenko; ASRP has not verified this.
 - **Model:** four NFT business models are distinguished — (1) NFT-creator, (2) NFT marketplace with
   author tokens, (3) a company with proprietary NFTs (fan tokens), (4) a computer game selling NFTs.
   The paper uses model (2) — funding via the sale of author NFT tokens.
@@ -34,9 +34,9 @@
   криптовалюты и блокчейн-технологии, на примере создания «Banchenko Market» (рынка осознанных
   сновидений и других трансцендентальных состояний сознания).
 - **Контекст:** рост научного интереса к осознанным сновидениям (+5,6% в год, по данным Daniele
-  Pepe, KU Leuven); приток крупных инвесторов в исследования lucid dreaming. Кейс-пример —
-  совместное исследование Research Institute of Sleep and Dreams (Москва) и Д.Ю. Банченко по
-  техникам индукции осознанных сновидений (частично профинансировано через NFT).
+  Pepe, KU Leuven); приток крупных инвесторов в исследования lucid dreaming. Кейс-пример: авторы
+  приписывают работу по индукции осознанных сновидений (частично на средства NFT) сотрудничеству Research
+  Institute of Sleep and Dreams (Москва) и Д.Ю. Банченко; ASRP это не проверял.
 - **Модель:** выделены 4 бизнес-модели NFT — (1) NFT-creator, (2) NFT-маркетплейс с авторскими
   токенами, (3) компания с proprietary NFT (fan tokens), (4) компьютерная игра с продажей NFT. В
   статье используется модель (2) — финансирование через продажу авторских NFT-токенов.

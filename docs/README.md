@@ -25,7 +25,7 @@ Every page of the hub, generated from [`metadata.yaml`](../metadata.yaml).
   - [Global Forecasting System (GFS)](studies/global-forecasting-system.md)
   - [Global Mental System (GMS)](studies/gms.md)
   - [Inspira-X (respiratory analysis)](studies/inspira-x.md)
-  - [Banchenko Dream Research (foundation of GFS/GMS)](studies/banchenko-dream-research.md)
+  - [Banchenko Dream Research (proposed input to GFS/GMS)](studies/banchenko-dream-research.md)
   - [ASRP.drift (neurointegration core)](studies/asrp-drift.md)
 - <img src="assets/visuals/icons/families.svg" width="20" height="20" alt=""> **[Study families](families/README.md)** (8)
   - [Hyperbolic Field](families/hyperbolic-field.md)
@@ -45,7 +45,7 @@ Every page of the hub, generated from [`metadata.yaml`](../metadata.yaml).
   - [Grivtsova stress diagnostics](publications/grivtsova-stress-diagnostics.md) ⚠ — 2024-09
   - [Forecasting via Banchenko-Technology](publications/forecasting-banchenko-technology.md) ⚠ — 2024-07
   - [Banchenko Business Model (NFT-funding)](publications/banchenko-business-model-nft.md) — 2024-06-27
-  - [Dream-synchronisation methodology](publications/banchenko-dream-synchronization.md) — 2024-01
+  - [Dream-synchronization methodology](publications/banchenko-dream-synchronization.md) — 2024-01
   - [Banchenko-Market funding (blockchain/NFT)](publications/banchenko-market-nft-funding.md) ⚠ — 2023-08
   - [Lucid dreaming induction (Banchenko Algorithm)](publications/banchenko-lucid-dreaming-induction.md) — 2023-03
 - <img src="assets/visuals/icons/patent.svg" width="20" height="20" alt=""> **[Patent applications](patents/README.md)** (6)

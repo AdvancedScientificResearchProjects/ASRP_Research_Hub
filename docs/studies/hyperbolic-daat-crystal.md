@@ -31,7 +31,7 @@ DAAT crystal — Hyperbolic Field. PRIVATE · not yet published; repository not 
 
 ## What this study is
 
-A study in the Hyperbolic Field family on the DAAT crystal. Its repository is not yet public, so the hub records only its title and place in the family. No results are claimed here.
+A study in the Hyperbolic Field family on the DAAT crystal. Its repository is not yet published, so the hub records only its title and place in the family. No results are claimed here.
 
 ## Patent applications
 
@@ -41,11 +41,11 @@ A study in the Hyperbolic Field family on the DAAT crystal. Its repository is no
 
 ## Knowledge views
 
-Findings, contradictions and evidence levels across studies: [Knowledge views](../knowledge/README.md).
+No findings recorded yet.
 
 ## Other studies in this family
 
-- [Hyperbolic Field — Agricultural](hyperbolic-agricultural.md) — Public · Available
+- [Hyperbolic Field — Agricultural](hyperbolic-agricultural.md) — Public · Planned, no results
 - [Hyperbolic Field — Blood Plasma](hyperbolic-blood-plasma.md) — Public · Available
 - [Hyperbolic Field — Saccharomyces cerevisiae](hyperbolic-saccharomyces.md) — Public · Available
 - [Hyperbolic Field — Emitter Programs](hyperbolic-emitter-programs.md) — Private — not yet published · Planned
@@ -57,7 +57,7 @@ Findings, contradictions and evidence levels across studies: [Knowledge views](.
 ASRP Research Hub. Hyperbolic Field — DAAT Crystal (hyperbolic-daat-crystal). https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/hyperbolic-daat-crystal.md
 ```
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

@@ -34,7 +34,7 @@
 Valeria Ovseannicova, Alexandr Ovseannicov, Galina Ovseannicova, Denis Banchenko, Ivan Savelev, Mykhailo Kapustin. Clinical Validation of Inspira-X (2026). ASRP Science. https://doi.org/10.66082/asrp-2026-001
 ```
 
-> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

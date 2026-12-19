@@ -25,7 +25,7 @@
   - [Глобальная система прогнозирования (GFS)](studies/global-forecasting-system.ru.md)
   - [Глобальная ментальная система (GMS)](studies/gms.ru.md)
   - [Inspira-X (респираторный анализ)](studies/inspira-x.ru.md)
-  - [Исследование сновидений Банченко (фундамент GFS/GMS)](studies/banchenko-dream-research.ru.md)
+  - [Исследование сновидений Банченко (предлагаемый вклад в GFS/GMS)](studies/banchenko-dream-research.ru.md)
   - [ASRP.drift (ядро нейроинтеграции)](studies/asrp-drift.ru.md)
 - <img src="assets/visuals/icons/families.svg" width="20" height="20" alt=""> **[Семейства исследований](families/README.ru.md)** (8)
   - [Hyperbolic Field](families/hyperbolic-field.ru.md)

@@ -19,32 +19,32 @@ hub:
   email: info@asrp.tech
   description_en: >
     A registry hub that cross-references the same body of ASRP scientific work across three
-    parallel surfaces ("streams"): (1) GitHub study repositories, (2) ResearchGate profiles,
-    (3) the self-published asrp.science journal (peer review not documented in its repository). The hub is a navigation index — it does NOT
+    parallel surfaces ("channels"): (1) GitHub study repositories, (2) ResearchGate profiles,
+    (3) the self-published asrp.science journal (peer review not described). The hub is a navigation index — it does NOT
     duplicate study code, which lives in each study's own repository.
   description_ru: >
     Хаб-реестр, сшивающий одну и ту же совокупность научных работ ASRP на трёх параллельных
-    поверхностях («потоках»): (1) GitHub-исследования, (2) профили ResearchGate,
-    (3) самоизданный журнал asrp.science (рецензирование в его репозитории не документировано). Хаб — навигационный индекс; он НЕ дублирует код
+    поверхностях («каналах»): (1) GitHub-исследования, (2) профили ResearchGate,
+    (3) самоизданный журнал asrp.science (рецензирование не описано). Хаб — навигационный индекс; он НЕ дублирует код
     исследований, тот живёт в репозиториях самих исследований.
 
-# Streams / Потоки — three independent surfaces for the same body of work.
+# Publishing channels (keys keep the old name "stream") / Каналы публикации — three independent surfaces for the same body of work.
 streams:
   stream_1_study_repos:
-    name_en: GitHub study repositories (stream 1)
-    name_ru: GitHub-репозитории исследований (поток 1)
+    name_en: GitHub study repositories (channel 1)
+    name_ru: GitHub-репозитории исследований (канал 1)
     status: Active              # material present and navigable
     note_en: Each study has its own repository with the code, data and method. The hub links them under studies/; some are public, the rest are private and not yet published. Two very large ones are linked by pointer only.
     note_ru: У каждого исследования свой репозиторий с кодом, данными и методом. Хаб ссылается на них из папки studies/; часть публичные, остальные приватные и ещё не опубликованы. Два очень больших подключены только указателем.
   stream_2_researchgate:
-    name_en: ResearchGate (stream 2)
-    name_ru: ResearchGate (поток 2)
+    name_en: ResearchGate (channel 2)
+    name_ru: ResearchGate (канал 2)
     status: Planned             # reserved, not yet built
     note_en: Author profiles and papers on ResearchGate. Planned, not connected yet; nothing from it is shown in the hub.
     note_ru: Профили авторов и статьи на ResearchGate. Запланировано, пока не подключено; ничего из этого в хабе не показано.
   stream_3_journal:
-    name_en: asrp.science journal (stream 3)
-    name_ru: Журнал asrp.science (поток 3)
+    name_en: asrp.science journal (channel 3)
+    name_ru: Журнал asrp.science (канал 3)
     status: Active
     submodule: journal/documents
     repo: asrp.science-documents
@@ -82,7 +82,7 @@ families:
       Work on unidentified anomalous phenomena. The family's one study so far, UAP Reverse Engineering, is an exploratory multi-track hub: its single experiment is descriptive and not a validation, its archives record claims without validating them, and it has no patent filing.
     summary_ru: >-
       Работа по неопознанным аномальным явлениям. Единственное исследование семейства на сегодня, UAP
-      Reverse Engineering, — поисковый многотрековый хаб: его единственный эксперимент описателен и не является валидацией, архивы фиксируют утверждения, не подтверждая их; патентной заявки нет.
+      Reverse Engineering, — поисковый многонаправленный хаб: его единственный эксперимент описателен и не является валидацией, архивы фиксируют утверждения, не подтверждая их; патентной заявки нет.
   - id: quantum-sensors
     name_en: Quantum sensors
     name_ru: Квантовые сенсоры
@@ -101,7 +101,7 @@ families:
     summary_en: >-
       Work on art and consciousness. The family's one study so far, ASRP.art (Axionetic Sensing Reactions
       Platform in Art), is linked to patent application KZ 2025/0592.1, an application rather than a
-      granted patent; its repository is not yet public and no results are claimed.
+      granted patent; its repository is not yet published and no results are claimed.
     summary_ru: >-
       Работа на стыке искусства и сознания. Единственное исследование семейства на сегодня, ASRP.art
       (Axionetic Sensing Reactions Platform in Art), связано с патентной заявкой KZ 2025/0592.1 — заявкой,
@@ -112,11 +112,11 @@ families:
     summary_en: >-
       Global Mental System and Global Forecasting System — a proposed architecture for "right-brain
       technologies" built on biological consciousness carriers, AI, quantum computing and blockchain
-      (conceptual, not deployed).
+      (conceptual, not deployed; not validated, as described by the author).
     summary_ru: >-
       Глобальная ментальная система и Глобальная система прогнозирования — предлагаемая архитектура
       «правополушарных технологий» на биологических носителях сознания, ИИ, квантовых вычислениях и блокчейне
-      (концептуально, не развёрнуто).
+      (концептуально, не развёрнуто; не проверено, по описанию автора).
   - id: respiratory-clinical
     name_en: Respiratory analysis   # id kept as respiratory-clinical: it is a permanent page URL
     name_ru: Анализ дыхания
@@ -130,26 +130,26 @@ families:
     name_en: Dream research
     name_ru: Сновидения
     summary_en: >-
-      Lucid-dream induction, mnemonic dream synchronisation, and the economics of transcendental-state
-      markets. These are small studies and conceptual papers by the authors, who use them as the starting
-      point for the GFS/GMS concepts; none has been independently replicated.
+      Lucid-dream induction, mnemonic dream synchronization, and the economics of transcendental-state
+      markets — the author's proposed input to GFS/GMS; no results claimed. These are small studies and conceptual
+      papers by the authors; none has been independently replicated.
     summary_ru: >-
       Индукция осознанных сновидений, мнемоническая синхронизация сновидений и экономика рынков
-      трансцендентальных состояний. Это небольшие исследования и концептуальные статьи авторов, которые служат им
-      исходной точкой для концепций GFS/GMS; ни одно из них независимо не воспроизводилось.
+      трансцендентальных состояний — предлагаемый автором вклад в GFS/GMS; результатов не заявляется. Это небольшие
+      исследования и концептуальные статьи авторов; ни одно из них независимо не воспроизводилось.
   - id: neurointegration
     name_en: Neurointegration
     name_ru: Нейроинтеграция
     summary_en: >-
-      Central neurointegration platform (ASRP.drift); the BCI/neural-interface technical review is written
-      around it.
+      ASRP.drift, a planned neurointegration platform; no data in the hub. The BCI/neural-interface
+      technical review is written around it.
     summary_ru: >-
-      Центральная платформа нейроинтеграции (ASRP.drift); технический обзор BCI/нейроинтерфейсов написан
-      вокруг неё.
+      ASRP.drift — планируемая платформа нейроинтеграции; данных в хабе нет. Технический обзор
+      BCI/нейроинтерфейсов написан вокруг неё.
 
 # Stream 1 — study submodules under studies/. Visibility is the REAL, current GitHub
 # visibility of each study repo (verified 2026-12-19) — private entries are NOT yet published.
-# Поток 1 — исследования в studies/. Видимость — реальная текущая видимость репозитория
+# Канал 1 — исследования в studies/. Видимость — реальная текущая видимость репозитория
 # на GitHub (проверено 2026-12-19); приватные ещё не опубликованы.
 # title_* = the study's name in the registry tables of README.md / README.ru.md; short_* = the short label of the
 # figures (former NAMES of tools/build_visuals.py). Patent applications are linked from `patents[].studies`.
@@ -159,7 +159,7 @@ studies:
     repo: ASRP_Hyperbolic_Field_Agricultural_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study
     visibility: public
-    status: Available
+    status: Planned, no results   # public repository; no results recorded in the hub
     family: hyperbolic-field
     title_en: Hyperbolic Field — Agricultural
     title_ru: Hyperbolic Field — сельскохозяйственное
@@ -194,7 +194,7 @@ studies:
       granted patent.
     summary_ru: >-
       Поисковый лабораторный пилот, не клиническое исследование: плазму 7 доноров разделили на контроль и две настройки излучателя гиперболического
-      поля и сфотографировали (101 снимок), затем оценили методами компьютерного зрения и vision-моделей.
+      поля и сфотографировали (101 снимок), затем оценили методами компьютерного зрения и визуальных моделей.
       Само исследование называет свой лучший результат компьютерного зрения «наводящим, но неубедительным»; параметры свёртываемости в нём не измерялись. Связанная патентная заявка KZ 2025/1095.1 — заявка, а не
       выданный патент.
     gitlink_size: 948 MB
@@ -236,7 +236,7 @@ studies:
     short_ru: Кристалл DAAT
     # source: hub registry only (private study repo): title, family; no internal content used
     summary_en: >-
-      A study in the Hyperbolic Field family on the DAAT crystal. Its repository is not yet public, so the
+      A study in the Hyperbolic Field family on the DAAT crystal. Its repository is not yet published, so the
       hub records only its title and place in the family. No results are claimed here.
     summary_ru: >-
       Исследование в семействе Hyperbolic Field, посвящённое кристаллу DAAT. Его репозиторий пока не
@@ -246,7 +246,7 @@ studies:
     repo: ASRP_UAP_Reverse_Engineering_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
     visibility: public
-    status: Available
+    status: Planned, no results   # public repository; no results recorded in the hub
     family: uap-cybernetics
     title_en: UAP Reverse Engineering
     title_ru: Реверс-инжиниринг UAP
@@ -260,7 +260,7 @@ studies:
       compromised for 2 of 3, and the study itself says the results are descriptive and not a validation.
       The study has no patent filing.
     summary_ru: >-
-      Многотрековый исследовательский хаб (11 треков), который спрашивает, можно ли изучать необычный
+      Многонаправленный исследовательский хаб (11 направлений), который спрашивает, можно ли изучать необычный
       объект, сочетая отчёты перципиентов, машинное зрение и архивы, и какие нарративы о происхождении UAP
       выдерживают проверку на доказательность. Единственный эксперимент — одна сессия с 3 перципиентами, у
       2 из 3 ослеплённость нарушена; само исследование говорит, что результаты описательны и не являются
@@ -299,7 +299,7 @@ studies:
     # source: hub registry only (private study repo): title, family and linked patent application KZ 2025/0592.1; no internal content used
     summary_en: >-
       A study in the Art & consciousness family on the Axionetic Sensing Reactions Platform in Art
-      (ASRP.art). Its repository is not yet public; the hub links it to patent application KZ 2025/0592.1,
+      (ASRP.art). Its repository is not yet published; the hub links it to patent application KZ 2025/0592.1,
       an application rather than a granted patent. No results are claimed here.
     summary_ru: >-
       Исследование в семействе «Искусство и сознание» о платформе Axionetic Sensing Reactions Platform in
@@ -318,7 +318,7 @@ studies:
     # source: hub registry only (private study repo): title, family, status Planned; no internal content used
     summary_en: >-
       A planned study in the Hyperbolic Field family on emitter programs. Its repository is not yet
-      public, so the hub records only its title and planned status. No results are claimed here.
+      published, so the hub records only its title and planned status. No results are claimed here.
     summary_ru: >-
       Планируемое исследование в семействе Hyperbolic Field о программах излучателя. Его репозиторий пока
       не опубликован, поэтому хаб фиксирует лишь название и статус «запланировано». Никаких результатов
@@ -336,7 +336,7 @@ studies:
     # source: hub registry only (private study repo): title, family, status Planned and the existing registry note; no internal content used
     summary_en: >-
       A planned theoretical umbrella over the Hyperbolic Field studies; per the registry it does not
-      duplicate the sub-studies' data. Its repository is not yet public. No results are claimed here.
+      duplicate the sub-studies' data. Its repository is not yet published. No results are claimed here.
     summary_ru: >-
       Планируемый теоретический «зонтик» над исследованиями Hyperbolic Field; по данным реестра он не
       дублирует данные подисследований. Его репозиторий пока не опубликован. Никаких результатов здесь не
@@ -355,7 +355,7 @@ studies:
     # source: hub registry only (private study repo): title, family, status Planned, patent application KZ 2025/1096.1, whitepaper row 3; no internal content used
     summary_en: >-
       A planned study of the Global Forecasting System (GFS), part of the GMS / GFS architecture, which the hub lists as proposed and conceptual, not deployed. The hub links it to patent application KZ
-      2025/1096.1, an application rather than a granted patent. Its repository is not yet public.
+      2025/1096.1, an application rather than a granted patent. Its repository is not yet published.
     summary_ru: >-
       Планируемое исследование Глобальной системы прогнозирования (GFS), части архитектуры GMS / GFS, которую хаб указывает как предлагаемую и концептуальную, не развёрнутую. Хаб связывает его с патентной
       заявкой KZ 2025/1096.1 — заявкой, а не выданным патентом. Его репозиторий пока не опубликован.
@@ -371,7 +371,7 @@ studies:
     short_ru: Ментальная система
     # source: hub registry only (private study repo): title, family, status Planned, whitepaper row 3; no internal content used
     summary_en: >-
-      A planned study of the Global Mental System (GMS), part of the GMS / GFS architecture, which the hub lists as proposed and conceptual, not deployed. Its repository is not yet public. No
+      A planned study of the Global Mental System (GMS), part of the GMS / GFS architecture, which the hub lists as proposed and conceptual, not deployed. Its repository is not yet published. No
       results are claimed here.
     summary_ru: >-
       Планируемое исследование Глобальной ментальной системы (GMS), части архитектуры GMS / GFS, которую хаб указывает как предлагаемую и концептуальную, не развёрнутую. Его репозиторий пока не
@@ -392,7 +392,7 @@ studies:
       an application rather than a granted patent, and the paper "Clinical Validation of Inspira-X",
       self-published via ASRP's own imprint and not independently reviewed; it is not a clinical validation
       in the regulatory sense. The study repository is
-      not yet public.
+      not yet published.
     summary_ru: >-
       Планируемое исследование по анализу дыхания (Inspira-X). С ним связаны патентная заявка KZ
       2025/0914.1 — заявка, а не выданный патент, — и статья «Clinical Validation of Inspira-X», изданная
@@ -405,16 +405,17 @@ studies:
     visibility: private   # not yet published / ещё не опубликован
     status: Planned
     family: dream-research
-    title_en: Banchenko Dream Research (foundation of GFS/GMS)
-    title_ru: Исследование сновидений Банченко (фундамент GFS/GMS)
+    title_en: Banchenko Dream Research (proposed input to GFS/GMS)
+    title_ru: Исследование сновидений Банченко (предлагаемый вклад в GFS/GMS)
     short_en: Dream research
     short_ru: Исследование сновидений
     # source: hub registry only (private study repo): title, family, status Planned, linked publication rows 5-9 (titles only); no internal content used
     summary_en: >-
-      A planned study that the registry describes as the foundation of GFS / GMS, its linked publications deal with lucid-dream induction and dream synchronisation. Its
-      repository is not yet public, and no results are claimed here.
+      A planned study, the author's proposed input to GFS / GMS; no results are claimed. Its linked publications
+      deal with lucid-dream induction and dream synchronization. Its repository is not yet published.
     summary_ru: >-
-      Планируемое исследование, которое реестр описывает как основу GFS / GMS; связанные с ним публикации посвящены индукции осознанных сновидений и синхронизации снов. Его репозиторий пока не опубликован, результатов здесь не заявляется.
+      Планируемое исследование, предлагаемый автором вклад в GFS / GMS; результатов не заявляется. Связанные с
+      ним публикации посвящены индукции осознанных сновидений и синхронизации снов. Его репозиторий пока не опубликован.
   - slug: asrp-drift
     repo: ASRP_Drift_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study
@@ -427,18 +428,19 @@ studies:
     short_ru: ASRP.drift
     # source: hub registry only (private study repo): title, family, patent application KZ 2026/0347.1, publication row 2 (BCI review); no internal content used
     summary_en: >-
-      A planned study of ASRP.drift, the central neurointegration platform; the BCI / neural-interface
+      A planned study of ASRP.drift, a planned neurointegration platform; no data in the hub. The BCI / neural-interface
       technical review is written around it. The hub links patent application KZ 2026/0347.1, an
       application whose status after the 2026-08-18 reply deadline is unconfirmed. Its repository is not
-      yet public.
+      yet published.
     summary_ru: >-
-      Планируемое исследование ASRP.drift — центральной платформы нейроинтеграции; технический обзор BCI /
+      Планируемое исследование ASRP.drift — планируемой платформы нейроинтеграции; данных в хабе нет. Технический обзор BCI /
       нейроинтерфейсов написан вокруг неё. Хаб связывает с ним патентную заявку KZ 2026/0347.1, статус
       которой после срока ответа 2026-08-18 не подтверждён. Его репозиторий пока не опубликован.
 
 # Publications and reports / Публикации и отчёты — ONE list (replaces the former `reports:` and
 # `asrp_science_papers:`), in the order of the README "publications and reports" table (row N = N-th entry).
-#   kind:   journal-article | self-published (ASRP's own Crossref imprint 10.66082) | technical-report
+#   kind:   journal-article | proposal (a proposal or whitepaper published in a journal, not a research article)
+#           | self-published (ASRP's own Crossref imprint 10.66082) | technical-report | preprint
 #   studies: study slugs the work belongs to (the README "Stream 1" column); family: only when no study is named
 #   report: folder under reports/ that holds this work's files; file: its PDF there (null = PDF not stored)
 #   journal_document: path inside the private journal/documents submodule (Stream 3)
@@ -473,7 +475,7 @@ publications:
     report: reports/bci-systems-and-neural-interfaces-review/
     file: bci-systems-and-neural-interfaces-review.pdf
   - id: gms-gfs-architectural-whitepaper
-    kind: journal-article
+    kind: proposal
     schema_org: Report   # proposed/conceptual system; not presented as a research article in registry.jsonld
     title_en: GMS/GFS architectural whitepaper
     title_ru: Архитектурный whitepaper GMS/GFS
@@ -522,7 +524,7 @@ publications:
     caveat_ru: Статья сравнивает свою концепцию с платформой Aladdin компании BlackRock; BlackRock к работе не причастна.
   - id: banchenko-dream-synchronization
     kind: journal-article
-    title_en: Dream-synchronisation methodology
+    title_en: Dream-synchronization methodology
     title_ru: Методология синхронизации сновидений
     doi: 10.33140/iimj.02.01.06
     osf: osf.io/mgpxn
@@ -532,7 +534,7 @@ publications:
     report: reports/banchenko-dream-synchronization/
     file: banchenko-dream-synchronization.pdf
   - id: banchenko-market-nft-funding
-    kind: journal-article
+    kind: proposal
     schema_org: Report   # proposed/conceptual system; not presented as a research article in registry.jsonld
     title_en: Banchenko-Market funding (blockchain/NFT)
     title_ru: Финансирование через блокчейн/NFT («Banchenko-Market»)
@@ -658,8 +660,8 @@ organization: AdvancedScientificResearchProjects
 type: hub
 status: active
 data_classification: INTERNAL
-description: "Publication registry keyed by DOI, 14 study repositories (studies/), standalone PDF reports (reports/), journal."
-description_ru: "Реестр публикаций по DOI, 14 study-репозиториев (studies/), отдельные PDF-отчёты (reports/), журнал."
+description: "Publication registry keyed by DOI, study repositories (studies/), standalone PDF reports (reports/), journal."
+description_ru: "Реестр публикаций по DOI, репозитории исследований (studies/), отдельные PDF-отчёты (reports/), журнал."
 language: [en, ru]
 memory_path: sources/research-hub
 last_updated: "2026-12-19"

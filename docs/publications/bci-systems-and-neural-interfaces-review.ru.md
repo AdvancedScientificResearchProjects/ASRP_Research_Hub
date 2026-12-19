@@ -16,7 +16,7 @@
 |---|---|
 | Тип | технический отчёт |
 | Дата | 2025-10 |
-| Авторы (как напечатано в статье) | Denis Banchenko, Valeria Ovseannicova, Ivan Savelyev |
+| Авторы (как напечатано в статье) | Denis Banchenko, Valeria Ovseannicova, Ivan Savelev |
 | DOI | без DOI |
 | ID ResearchGate (только справочно) | `396126506` |
 | Лицензия | не подтверждена: условия должен подтвердить владелец (см. папку отчёта) |
@@ -31,10 +31,10 @@
 ## Как цитировать эту страницу
 
 ```text
-Denis Banchenko, Valeria Ovseannicova, Ivan Savelyev. Обзор BCI-систем и нейроинтерфейсов (технологический обзор) (2025-10). https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/bci-systems-and-neural-interfaces-review.ru.md
+Denis Banchenko, Valeria Ovseannicova, Ivan Savelev. Обзор BCI-систем и нейроинтерфейсов (технологический обзор) (2025-10). https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/bci-systems-and-neural-interfaces-review.ru.md
 ```
 
-> Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный импринт ASRP, рецензирование в его репозитории не документировано; патенты — заявки, а не выданные патенты; клинической валидации нет.
+> Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный импринт ASRP, рецензирование не описано; патенты — заявки, а не выданные патенты; клинической валидации нет.
 
 ---
 

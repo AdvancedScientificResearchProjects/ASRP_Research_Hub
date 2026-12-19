@@ -19,7 +19,7 @@
 | Тип | журнальная статья |
 | Издание | Japan Journal of Research |
 | Дата | 2024-07 |
-| Авторы (как напечатано в статье) | Denis Banchenko, Vlada Bilovodenko, Tatyana Viktorovna Burilova, Olena Mutsalkhanova-Yushchenko, Mykhailo Mykhailovich Kapustin, Ivan Savelyev, Ilya Blokhin, Igor Nikolaevich Siberia Nekhaev, Lev Konstantinovich Shishkin, Vadim Stanislavovich Kazakov, Tatiana Krestianinova, Anna Sergeevna Budanova, Irina Grivtsova, Irina Nikolaevna Bukach |
+| Авторы (как напечатано в статье) | Denis Banchenko, Vlada Bilovodenko, Tatyana Viktorovna Burilova, Olena Mutsalkhanova-Yushchenko, Mykhailo Mykhailovich Kapustin, Ivan Savelev, Ilya Blokhin, Igor Nikolaevich Siberia Nekhaev, Lev Konstantinovich Shishkin, Vadim Stanislavovich Kazakov, Tatiana Krestianinova, Anna Sergeevna Budanova, Irina Grivtsova, Irina Nikolaevna Bukach |
 | DOI | [`10.33425/2690-8077.1119`](https://doi.org/10.33425/2690-8077.1119) |
 | ID ResearchGate (только справочно) | `381995064` |
 | Лицензия | CC BY 4.0 ([источник](https://doi.org/10.33425/2690-8077.1119)) |
@@ -34,10 +34,10 @@
 ## Как цитировать эту страницу
 
 ```text
-Denis Banchenko, Vlada Bilovodenko, Tatyana Viktorovna Burilova, Olena Mutsalkhanova-Yushchenko, Mykhailo Mykhailovich Kapustin, Ivan Savelyev, Ilya Blokhin, Igor Nikolaevich Siberia Nekhaev, Lev Konstantinovich Shishkin, Vadim Stanislavovich Kazakov, Tatiana Krestianinova, Anna Sergeevna Budanova, Irina Grivtsova, Irina Nikolaevna Bukach. Прогнозирование по «Banchenko-Technology» (2024-07). Japan Journal of Research. https://doi.org/10.33425/2690-8077.1119
+Denis Banchenko, Vlada Bilovodenko, Tatyana Viktorovna Burilova, Olena Mutsalkhanova-Yushchenko, Mykhailo Mykhailovich Kapustin, Ivan Savelev, Ilya Blokhin, Igor Nikolaevich Siberia Nekhaev, Lev Konstantinovich Shishkin, Vadim Stanislavovich Kazakov, Tatiana Krestianinova, Anna Sergeevna Budanova, Irina Grivtsova, Irina Nikolaevna Bukach. Прогнозирование по «Banchenko-Technology» (2024-07). Japan Journal of Research. https://doi.org/10.33425/2690-8077.1119
 ```
 
-> Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный импринт ASRP, рецензирование в его репозитории не документировано; патенты — заявки, а не выданные патенты; клинической валидации нет.
+> Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный импринт ASRP, рецензирование не описано; патенты — заявки, а не выданные патенты; клинической валидации нет.
 
 ---
 

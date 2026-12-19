@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-Global Mental System — GMS / GFS. PRIVATE · not yet published; Planned; repository not yet published. Linked outputs: GMS/GFS architectural whitepaper (journal, 2025)
+Global Mental System — GMS / GFS. PRIVATE · not yet published; Planned; repository not yet published. Linked outputs: GMS/GFS architectural whitepaper (proposal, 2025)
 
 </details>
 
@@ -31,7 +31,7 @@ Global Mental System — GMS / GFS. PRIVATE · not yet published; Planned; repos
 
 ## What this study is
 
-A planned study of the Global Mental System (GMS), part of the GMS / GFS architecture, which the hub lists as proposed and conceptual, not deployed. Its repository is not yet public. No results are claimed here.
+A planned study of the Global Mental System (GMS), part of the GMS / GFS architecture, which the hub lists as proposed and conceptual, not deployed. Its repository is not yet published. No results are claimed here.
 
 ## Publications linked to this study
 
@@ -39,7 +39,7 @@ A planned study of the Global Mental System (GMS), part of the GMS / GFS archite
 
 ## Knowledge views
 
-Findings, contradictions and evidence levels across studies: [Knowledge views](../knowledge/README.md).
+Planned: no findings recorded yet.
 
 ## Other studies in this family
 
@@ -51,7 +51,7 @@ Findings, contradictions and evidence levels across studies: [Knowledge views](.
 ASRP Research Hub. Global Mental System (GMS) (gms). https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/gms.md
 ```
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

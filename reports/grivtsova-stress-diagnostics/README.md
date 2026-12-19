@@ -14,7 +14,7 @@
 > title; the author's name is Banchenko. / «Bancheko» — написание в опубликованном названии; фамилия автора — Банченко.
 
 - **Corresponding author / Автор для связи:** Denis Yurievich Banchenko. **Co-authors / Соавторы:**
-  Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelyev, Sofya
+  Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelev, Sofya
   Mykhailovna Reshetnyak.
 
 **EN:** The paper's PDF is kept in this folder because the study has no repository of its own. **Licence:** CC BY 4.0, as stated on the publisher's article page (https://ajmcrr.com/index.php/pub/article/view/229).

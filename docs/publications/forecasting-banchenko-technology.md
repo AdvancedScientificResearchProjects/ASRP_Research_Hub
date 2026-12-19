@@ -19,7 +19,7 @@
 | Type | journal article |
 | Venue | Japan Journal of Research |
 | Date | 2024-07 |
-| Authors (as printed on the paper) | Denis Banchenko, Vlada Bilovodenko, Tatyana Viktorovna Burilova, Olena Mutsalkhanova-Yushchenko, Mykhailo Mykhailovich Kapustin, Ivan Savelyev, Ilya Blokhin, Igor Nikolaevich Siberia Nekhaev, Lev Konstantinovich Shishkin, Vadim Stanislavovich Kazakov, Tatiana Krestianinova, Anna Sergeevna Budanova, Irina Grivtsova, Irina Nikolaevna Bukach |
+| Authors (as printed on the paper) | Denis Banchenko, Vlada Bilovodenko, Tatyana Viktorovna Burilova, Olena Mutsalkhanova-Yushchenko, Mykhailo Mykhailovich Kapustin, Ivan Savelev, Ilya Blokhin, Igor Nikolaevich Siberia Nekhaev, Lev Konstantinovich Shishkin, Vadim Stanislavovich Kazakov, Tatiana Krestianinova, Anna Sergeevna Budanova, Irina Grivtsova, Irina Nikolaevna Bukach |
 | DOI | [`10.33425/2690-8077.1119`](https://doi.org/10.33425/2690-8077.1119) |
 | ResearchGate ID (reference only) | `381995064` |
 | License | CC BY 4.0 ([source](https://doi.org/10.33425/2690-8077.1119)) |
@@ -34,10 +34,10 @@
 ## How to cite this page
 
 ```text
-Denis Banchenko, Vlada Bilovodenko, Tatyana Viktorovna Burilova, Olena Mutsalkhanova-Yushchenko, Mykhailo Mykhailovich Kapustin, Ivan Savelyev, Ilya Blokhin, Igor Nikolaevich Siberia Nekhaev, Lev Konstantinovich Shishkin, Vadim Stanislavovich Kazakov, Tatiana Krestianinova, Anna Sergeevna Budanova, Irina Grivtsova, Irina Nikolaevna Bukach. Forecasting via Banchenko-Technology (2024-07). Japan Journal of Research. https://doi.org/10.33425/2690-8077.1119
+Denis Banchenko, Vlada Bilovodenko, Tatyana Viktorovna Burilova, Olena Mutsalkhanova-Yushchenko, Mykhailo Mykhailovich Kapustin, Ivan Savelev, Ilya Blokhin, Igor Nikolaevich Siberia Nekhaev, Lev Konstantinovich Shishkin, Vadim Stanislavovich Kazakov, Tatiana Krestianinova, Anna Sergeevna Budanova, Irina Grivtsova, Irina Nikolaevna Bukach. Forecasting via Banchenko-Technology (2024-07). Japan Journal of Research. https://doi.org/10.33425/2690-8077.1119
 ```
 
-> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

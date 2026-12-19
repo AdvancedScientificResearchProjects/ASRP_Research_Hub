@@ -9,7 +9,7 @@ project:
   repository_id: ASRP_Research_Hub
   github: https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub
   level: research
-  role: registry hub — cross-references ASRP studies (Stream 1), ResearchGate (Stream 2) and the asrp.science journal (Stream 3); holds no study code
+  role: registry hub — cross-references ASRP studies (channel 1), ResearchGate (channel 2) and the asrp.science journal (channel 3); holds no study code
 control_plane:
   agent_hierarchy:
     status: FOUND

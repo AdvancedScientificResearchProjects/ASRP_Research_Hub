@@ -18,15 +18,15 @@ In each, the light and the dark theme.
 
 1. [`README.md`](../README.md) — the landing page with the banner.
 2. [`docs/studies/README.md`](studies/README.md) — the study map and the studies registry table.
-3. [`docs/streams/README.md`](streams/README.md) — the streams diagram; one study page and one publication page.
+3. [`docs/streams/README.md`](streams/README.md) — the channels diagram; one study page and one publication page.
 4. The same pages in Russian (`*.ru.md`).
 
 ## What to look at
 
-- **Figures.** The banner, the study map and the streams diagram open in their portrait variant (one column, large
+- **Figures.** The banner, the study map and the channels diagram open in their portrait variant (one column, large
   text), not as a shrunken desktop picture. Nothing is cut off at the edges.
 - **Figure description.** The folded "Figure description" line under each figure opens on a tap and lists what the
-  figure shows: every study with its visibility and patent number, every stream with its status.
+  figure shows: every study with its visibility and patent number, every channel with its status.
 - **Page width.** The page itself never scrolls sideways.
 - **Registry tables.** The studies and the families index tables show the row number on the left and the rest of the row
   stacked in one cell, in the same order as the column names in the header. They fit the screen with no sideways
@@ -40,11 +40,11 @@ In each, the light and the dark theme.
 - The team table of the README keeps its three columns, as on a desktop screen; fact sheets have two columns. On a phone the wider of them scroll sideways inside their own box; the page does not move. This
   is allowed by `ASRP_VISUAL_STANDARD.md` section 7 (a wide table may scroll in its own contained box).
 - On a desktop screen the pages show the original wide figures; the portrait variants appear only below 600 px.
-- The desktop banner and streams figure are animated; their portrait variants are static.
+- The desktop banner and channels figure are animated; their portrait variants are static.
 
 ## For maintainers
 
-- Figures are generated: `python3 tools/build_visuals.py` (banner, streams, icons) and `python3 tools/build_hub_figures.py`
+- Figures are generated: `python3 tools/build_visuals.py` (banner, channels, icons) and `python3 tools/build_hub_figures.py`
   (study map, outputs by family, timeline, family and study headers) write both the desktop figure `NAME.<lang>.svg`
   and its portrait twin `NAME-mobile.<lang>.svg`. Never edit the SVGs by hand.
 - `python3 tools/mobile_pictures.py` wraps every figure that has a twin in `<picture>` and writes the folded figure

@@ -19,7 +19,7 @@
 | Type | journal article |
 | Venue | American Journal of Medical and Clinical Research & Reviews |
 | Date | 2024-09 |
-| Authors (as printed on the paper) | Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelyev, Sofya Mykhailovna Reshetnyak |
+| Authors (as printed on the paper) | Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelev, Sofya Mykhailovna Reshetnyak |
 | DOI | [`10.58372/2835-6276.1206`](https://doi.org/10.58372/2835-6276.1206) |
 | OSF | [`osf.io/trbq5`](https://osf.io/trbq5) |
 | ResearchGate ID (reference only) | `394039715` |
@@ -34,10 +34,10 @@
 ## How to cite this page
 
 ```text
-Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelyev, Sofya Mykhailovna Reshetnyak. Grivtsova stress diagnostics (2024-09). American Journal of Medical and Clinical Research & Reviews. https://doi.org/10.58372/2835-6276.1206
+Irina Vladimirovna Grivtsova, Mykhailo Mykhailovich Kapustin, Ivan Viktorovich Savelev, Sofya Mykhailovna Reshetnyak. Grivtsova stress diagnostics (2024-09). American Journal of Medical and Clinical Research & Reviews. https://doi.org/10.58372/2835-6276.1206
 ```
 
-> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

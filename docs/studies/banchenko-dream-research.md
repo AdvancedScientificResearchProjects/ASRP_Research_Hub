@@ -4,17 +4,17 @@
 
 **[Studies](README.md)** · [Study families](../families/README.md) · [Publications](../publications/README.md) · [Patent applications](../patents/README.md) · [Where published](../streams/README.md) · [Knowledge views](../knowledge/README.md) · [Site map](../README.md)
 
-[ASRP Research Hub](../../README.md) › [Studies](README.md) › [Dream research](../families/dream-research.md) › **Banchenko Dream Research (foundation of GFS/GMS)**
+[ASRP Research Hub](../../README.md) › [Studies](README.md) › [Dream research](../families/dream-research.md) › **Banchenko Dream Research (proposed input to GFS/GMS)**
 
-# Banchenko Dream Research (foundation of GFS/GMS)
+# Banchenko Dream Research (proposed input to GFS/GMS)
 
-**Banchenko Dream Research (foundation of GFS/GMS)** is a research study of ASRP (Advanced Scientific Research Projects) in the **Dream research** family. Its repository is not yet published.
+**Banchenko Dream Research (proposed input to GFS/GMS)** is a research study of ASRP (Advanced Scientific Research Projects) in the **Dream research** family. Its repository is not yet published.
 
-<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-banchenko-dream-research-mobile.en.svg"><img src="../assets/visuals/study-banchenko-dream-research.en.svg" width="100%" alt="Banchenko Dream Research (foundation of GFS/GMS)"></picture>
+<picture><source media="(max-width: 600px)" srcset="../assets/visuals/study-banchenko-dream-research-mobile.en.svg"><img src="../assets/visuals/study-banchenko-dream-research.en.svg" width="100%" alt="Banchenko Dream Research (proposed input to GFS/GMS)"></picture>
 
 <details><summary>Figure description</summary>
 
-Dream research — Dream research. PRIVATE · not yet published; Planned; repository not yet published. Linked outputs: Dream-synchronisation methodology (journal, 2024); Banchenko-Market funding (blockchain/NFT) (journal, 2023); Lucid dreaming induction (Banchenko Algorithm) (journal, 2023)
+Dream research — Dream research. PRIVATE · not yet published; Planned; repository not yet published. Linked outputs: Dream-synchronization methodology (journal, 2024); Lucid dreaming induction (Banchenko Algorithm) (journal, 2023); Banchenko-Market funding (blockchain/NFT) (proposal, 2023)
 
 </details>
 
@@ -31,25 +31,25 @@ Dream research — Dream research. PRIVATE · not yet published; Planned; reposi
 
 ## What this study is
 
-A planned study that the registry describes as the foundation of GFS / GMS, its linked publications deal with lucid-dream induction and dream synchronisation. Its repository is not yet public, and no results are claimed here.
+A planned study, the author's proposed input to GFS / GMS; no results are claimed. Its linked publications deal with lucid-dream induction and dream synchronization. Its repository is not yet published.
 
 ## Publications linked to this study
 
-- [Dream-synchronisation methodology](../publications/banchenko-dream-synchronization.md) — 2024-01 · [`10.33140/iimj.02.01.06`](https://doi.org/10.33140/iimj.02.01.06)
+- [Dream-synchronization methodology](../publications/banchenko-dream-synchronization.md) — 2024-01 · [`10.33140/iimj.02.01.06`](https://doi.org/10.33140/iimj.02.01.06)
 - [Banchenko-Market funding (blockchain/NFT)](../publications/banchenko-market-nft-funding.md) ⚠ — 2023-08 · [`10.55186/2413046X_2023_8_8_414`](https://doi.org/10.55186/2413046X_2023_8_8_414)
 - [Lucid dreaming induction (Banchenko Algorithm)](../publications/banchenko-lucid-dreaming-induction.md) — 2023-03 · [`10.15761/JBN.1000134`](https://doi.org/10.15761/JBN.1000134)
 
 ## Knowledge views
 
-Findings, contradictions and evidence levels across studies: [Knowledge views](../knowledge/README.md).
+Planned: no findings recorded yet.
 
 ## How to cite this page
 
 ```text
-ASRP Research Hub. Banchenko Dream Research (foundation of GFS/GMS) (banchenko-dream-research). https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.md
+ASRP Research Hub. Banchenko Dream Research (proposed input to GFS/GMS) (banchenko-dream-research). https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/banchenko-dream-research.md
 ```
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

@@ -10,7 +10,7 @@
 
 The **Dream research** family groups 1 ASRP study.
 
-Lucid-dream induction, mnemonic dream synchronisation, and the economics of transcendental-state markets. These are small studies and conceptual papers by the authors, who use them as the starting point for the GFS/GMS concepts; none has been independently replicated.
+Lucid-dream induction, mnemonic dream synchronization, and the economics of transcendental-state markets — the author's proposed input to GFS/GMS; no results claimed. These are small studies and conceptual papers by the authors; none has been independently replicated.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-dream-research-mobile.en.svg"><img src="../assets/visuals/family-dream-research.en.svg" width="100%" alt="Dream research"></picture>
 
@@ -22,16 +22,16 @@ Dream research: 1 study · 0 public · 1 private · 4 linked outputs. Dream rese
 
 ## Studies in this family
 
-- [Banchenko Dream Research (foundation of GFS/GMS)](../studies/banchenko-dream-research.md) — Private — not yet published · Planned
+- [Banchenko Dream Research (proposed input to GFS/GMS)](../studies/banchenko-dream-research.md) — Private — not yet published · Planned
 
 ## Publications
 
 - [Grivtsova stress diagnostics](../publications/grivtsova-stress-diagnostics.md) ⚠ — 2024-09
-- [Dream-synchronisation methodology](../publications/banchenko-dream-synchronization.md) — 2024-01
+- [Dream-synchronization methodology](../publications/banchenko-dream-synchronization.md) — 2024-01
 - [Banchenko-Market funding (blockchain/NFT)](../publications/banchenko-market-nft-funding.md) ⚠ — 2023-08
 - [Lucid dreaming induction (Banchenko Algorithm)](../publications/banchenko-lucid-dreaming-induction.md) — 2023-03
 
-> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.
+> **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---
 

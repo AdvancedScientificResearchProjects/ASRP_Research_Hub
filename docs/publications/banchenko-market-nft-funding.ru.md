@@ -8,7 +8,7 @@
 
 # Финансирование через блокчейн/NFT («Banchenko-Market»)
 
-**Финансирование через блокчейн/NFT («Banchenko-Market»)** — журнальная статья (2023-08) в реестре Научного хаба ASRP, связанная с исследованием [Исследование сновидений Банченко (фундамент GFS/GMS)](../studies/banchenko-dream-research.ru.md).
+**Финансирование через блокчейн/NFT («Banchenko-Market»)** — предложение или концептуальная статья (опубликована в журнале; не исследовательская статья) (2023-08) в реестре Научного хаба ASRP, связанная с исследованием [Исследование сновидений Банченко (предлагаемый вклад в GFS/GMS)](../studies/banchenko-dream-research.ru.md).
 
 > ⚠ **Оговорка.** Предлагаемая бизнес-модель NFT-финансирования; PDF в этом репозитории пока не хранится.
 
@@ -16,7 +16,7 @@
 
 | Поле | Значение |
 |---|---|
-| Тип | журнальная статья |
+| Тип | предложение или концептуальная статья (опубликована в журнале; не исследовательская статья) |
 | Издание | Moscow Economic Journal |
 | Дата | 2023-08 |
 | Авторы (как напечатано в статье) | Denis Banchenko, Igor Nikolaevich Siberia Nekhaev, Olena Mutsalkhanova-Yushchenko, Tatyana Viktorovna Burilova, Lev Konstantinovich Shishkin, Prokofieva Olga Viktorovna |
@@ -37,7 +37,7 @@
 Denis Banchenko, Igor Nikolaevich Siberia Nekhaev, Olena Mutsalkhanova-Yushchenko, Tatyana Viktorovna Burilova, Lev Konstantinovich Shishkin, Prokofieva Olga Viktorovna. Финансирование через блокчейн/NFT («Banchenko-Market») (2023-08). Moscow Economic Journal. https://doi.org/10.55186/2413046X_2023_8_8_414
 ```
 
-> Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный импринт ASRP, рецензирование в его репозитории не документировано; патенты — заявки, а не выданные патенты; клинической валидации нет.
+> Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный импринт ASRP, рецензирование не описано; патенты — заявки, а не выданные патенты; клинической валидации нет.
 
 ---
 

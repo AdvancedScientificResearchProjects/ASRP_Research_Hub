@@ -18,7 +18,7 @@
 |---|---|
 | Application | `KZ 2026/0347.1` |
 | Note | Incoming number KZ 413554. Status after the 2026-08-18 reply deadline is unconfirmed. |
-| Grounds | [ASRP.drift (neurointegration core)](../studies/asrp-drift.md) |
+| Linked study (applicant's statement) | [ASRP.drift (neurointegration core)](../studies/asrp-drift.md) |
 | Repository | [Kazpatent_&#8203;Advanced_&#8203;Synchro_&#8203;Resonance_&#8203;Platform_&#8203;For_&#8203;Deep_&#8203;Resonant_&#8203;Patent](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
 
 <a id="kz-2025-1096-1"></a>
@@ -28,7 +28,7 @@
 | Field | Value |
 |---|---|
 | Application | `KZ 2025/1096.1` |
-| Grounds | [Global Forecasting System (GFS)](../studies/global-forecasting-system.md) |
+| Linked study (applicant's statement) | [Global Forecasting System (GFS)](../studies/global-forecasting-system.md) |
 | Repository | [Kazpatent_&#8203;Global_&#8203;Forecasting_&#8203;System_&#8203;Patent](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
 
 <a id="kz-2025-0592-1"></a>
@@ -39,7 +39,7 @@
 |---|---|
 | Application | `KZ 2025/0592.1` |
 | Note | PCT/KZ2026/000010 deemed withdrawn 2026-05-12 (fees not paid). |
-| Grounds | [Axionetic Sensing Reactions Platform in Art (ASRP.art)](../studies/axionetic-art.md) |
+| Linked study (applicant's statement) | [Axionetic Sensing Reactions Platform in Art (ASRP.art)](../studies/axionetic-art.md) |
 | Repository | [Kazpatent_&#8203;Axionetic_&#8203;Sensing_&#8203;Reactions_&#8203;Platform_&#8203;in_&#8203;Art_&#8203;Patent](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
 
 <a id="kz-2025-0914-1"></a>
@@ -49,7 +49,7 @@
 | Field | Value |
 |---|---|
 | Application | `KZ 2025/0914.1` |
-| Grounds | [Inspira-X (respiratory analysis)](../studies/inspira-x.md) |
+| Linked study (applicant's statement) | [Inspira-X (respiratory analysis)](../studies/inspira-x.md) |
 | Repository | [Kazpatent_&#8203;Inspira-X_&#8203;Respiratory_&#8203;Analysis_&#8203;Patent](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
 
 <a id="kz-2025-1095-1"></a>
@@ -60,7 +60,7 @@
 |---|---|
 | Application | `KZ 2025/1095.1` |
 | Note | Filed 2025-11-08; formal examination passed 2026-03-18, substantive examination as of 2026-07-14. The application text does not mention blood plasma, yeast or crystals; the link to these studies is the applicants' own statement. |
-| Grounds | [Hyperbolic Field — Agricultural](../studies/hyperbolic-agricultural.md), [Hyperbolic Field — Blood Plasma](../studies/hyperbolic-blood-plasma.md), [Hyperbolic Field — Saccharomyces cerevisiae](../studies/hyperbolic-saccharomyces.md), [Hyperbolic Field — DAAT Crystal](../studies/hyperbolic-daat-crystal.md), [Hyperbolic Field — Platform (theoretical umbrella)](../studies/hyperbolic-platform.md) |
+| Linked study (applicant's statement) | [Hyperbolic Field — Agricultural](../studies/hyperbolic-agricultural.md), [Hyperbolic Field — Blood Plasma](../studies/hyperbolic-blood-plasma.md), [Hyperbolic Field — Saccharomyces cerevisiae](../studies/hyperbolic-saccharomyces.md), [Hyperbolic Field — DAAT Crystal](../studies/hyperbolic-daat-crystal.md), [Hyperbolic Field — Platform (theoretical umbrella)](../studies/hyperbolic-platform.md) |
 | Repository | [Kazpatent_&#8203;Fractal_&#8203;Biomedical_&#8203;System_&#8203;Patent](https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent) |
 
 <a id="kz-2025-1097-1"></a>
@@ -70,7 +70,7 @@
 | Field | Value |
 |---|---|
 | Application | `KZ 2025/1097.1` |
-| Grounds | BCI / neural-interface and EEG diagnostics line |
+| Linked study (applicant's statement) | BCI / neural-interface and EEG diagnostics line |
 | Repository | [Kazpatent_&#8203;Biophotonic_&#8203;Neurodiagnostic_&#8203;System_&#8203;Patent](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
 
 

@@ -5,12 +5,12 @@
 {{GEN}}
 
 **ASRP Research Hub is the registry of research by Advanced Scientific Research Projects (ASRP).**
-It lists {{N}} study repositories ({{NPUB}} public, {{NPRIV}} not yet published) in {{NFAM}} families,
+It lists {{N}} studies ({{NPUB}} with a public repository, {{NPRIV}} not yet published) in {{NFAM}} families,
 {{NPUBS}} publications and reports, and {{NPAT}} patent applications, with one page per study, family and
 publication. The hub holds no study code; each study lives in its own repository.
 
-All results are preliminary: the asrp.science journal is ASRP's own imprint and peer review is not documented in
-its repository, patents are applications, not grants, and no clinical validation exists.
+All results are preliminary: the asrp.science journal is ASRP's own imprint and peer review is not described,
+patents are applications, not grants, and no clinical validation exists.
 
 <div align="center">
 {{HERO}}
@@ -26,8 +26,8 @@ its repository, patents are applications, not grants, and no clinical validation
 |   | Section |
 |:-:|---|
 | <img src="docs/assets/visuals/icons/studies.svg" width="44" height="44" alt=""> | **[Studies](docs/studies/README.md)**<br>Every study: by family, status, repository visibility, A–Z |
-| <img src="docs/assets/visuals/icons/families.svg" width="44" height="44" alt=""> | **[Study families](docs/families/README.md)**<br>One page per family with its studies, papers and patent applications |
-| <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" alt=""> | **[Publications](docs/publications/README.md)**<br>Papers and reports by year, DOI-keyed, with caveats |
+| <img src="docs/assets/visuals/icons/families.svg" width="44" height="44" alt=""> | **[Study families](docs/families/README.md)**<br>One page per family with its studies, publications and patent applications |
+| <img src="docs/assets/visuals/icons/publications.svg" width="44" height="44" alt=""> | **[Publications](docs/publications/README.md)**<br>Publications and reports by year, DOI-keyed, with caveats |
 | <img src="docs/assets/visuals/icons/patent.svg" width="44" height="44" alt=""> | **[Patent applications](docs/patents/README.md)**<br>Applications (not granted patents) and the studies they rest on |
 | <img src="docs/assets/visuals/icons/streams.svg" width="44" height="44" alt=""> | **[Where published](docs/streams/README.md)**<br>Where ASRP research appears: GitHub, ResearchGate, the asrp.science journal |
 | <img src="docs/assets/visuals/icons/knowledge.svg" width="44" height="44" alt=""> | **[Knowledge views](docs/knowledge/README.md)**<br>Findings, contradictions and evidence levels across studies |
@@ -56,7 +56,7 @@ The hub links them and uses the DOI as the key. Details: [Where published](docs/
 
 {{GLANCE}}
 
-All families with their studies, papers and planned items: **[Study families](docs/families/README.md)**.
+All families with their studies, publications and planned items: **[Study families](docs/families/README.md)**.
 
 ## Research registry — studies
 
@@ -81,9 +81,9 @@ hub links them and uses the DOI as the key.
 
 - **1 · [GitHub study repositories](docs/studies/README.md)** — code, data and method for each study.
   *Active:* {{NPUB}} public of {{N}}.
-- **2 · ResearchGate** — author profiles and papers. *Planned:* not connected yet.
+- **2 · ResearchGate** — author profiles and publications. *Planned:* not connected yet.
 - **3 · [asrp.science journal](docs/streams/README.md)** — ASRP's own imprint, DOI prefix `10.66082`. *Active:* {{NJOURNAL}} articles with DOI;
-  peer review not documented.
+  peer review not described.
 
 More: **[Where published](docs/streams/README.md)**.
 
@@ -93,7 +93,7 @@ More: **[Where published](docs/streams/README.md)**.
 |---|---|---|
 | **Denis Banchenko** | Program Director, Author of Research Methodology & Technology | Project coordination, methodology design |
 | **Valeria Ovseannicova** | CBE (Chief Biomedical Engineer), Founder of ASRP | Biomedical engineering |
-| **Ivan Savelyev** | Science Director & Editor-in-Chief of ASRP.science | Scientific methodology, editorial review |
+| **Ivan Savelev** | Science Director & Editor-in-Chief of ASRP.science | Scientific methodology, editorial review |
 | **Mykhailo Kapustin** | CTO & Director of AI and IT Department | AI infrastructure, IT systems |
 
 > Publication author lists appear on each publication page and in `reports/<slug>/metadata.yaml`. They are public author bylines of record, not personal contact data.
@@ -110,9 +110,9 @@ ASRP_Research_Hub/
 ├── docs/agents/              how to read and how to change the registry
 ├── docs/knowledge/           knowledge views (generated); the graph is built by tools/build_knowledge_graph.py
 ├── knowledge/                the hub's knowledge corner: sources, findings, argument, cross-study claims
-├── studies/                  Stream 1 — study repositories as git submodules
+├── studies/                  channel 1 — study repositories as git submodules
 ├── reports/                  standalone PDFs of works with no dedicated study repository
-├── journal/documents/        Stream 3 — journal mirror (private submodule)
+├── journal/documents/        channel 3 — journal mirror (private submodule)
 ├── private/                  closed module (private submodule; never published)
 └── tools/                    generators: build_pages.py, build_visuals.py, check_links.py …
 ```
@@ -126,7 +126,7 @@ them by hand. Agents start at [`AGENTS.md`](AGENTS.md).
 
 How to report a problem and what never enters this repository: [`SECURITY.md`](SECURITY.md).
 
-**Licence:** text: CC BY 4.0 ([`LICENSE`](LICENSE)) · code in `tools/` and `tests/`: MIT ([`LICENSE-CODE`](LICENSE-CODE)) · third-party material: [`NOTICE`](NOTICE).
+**License:** text: CC BY 4.0 ([`LICENSE`](LICENSE)) · code in `tools/` and `tests/`: MIT ([`LICENSE-CODE`](LICENSE-CODE)) · third-party material: [`NOTICE`](NOTICE).
 
 ## ASRP ecosystem
 

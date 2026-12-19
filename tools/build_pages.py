@@ -13,7 +13,7 @@ Writes:
     docs/data/registry.jsonld                   schema.org @graph of every entity (agents, a future Pages site)
     README.md, README.ru.md                     the landing page, only when tools/templates/README.<lang>.md exists
 
-Inputs: metadata.yaml (schema v2) and reports/<id>/metadata.yaml (full title, venue, licence, author byline of a
+Inputs: metadata.yaml (schema v2) and reports/<id>/metadata.yaml (full title, venue, license, author byline of a
 stored report). Never reads private/ (the closed module) nor the study submodules. Hand-written prose lives only in
 the README templates; the wording of every other page is in the table L below.
 
@@ -66,16 +66,19 @@ L = {
         fam_context="Family context: {}",
         pubs_of="Publications linked to this study", pats_of="Patent applications", related="Other studies in this family",
         kn="Knowledge views", kn_text="Findings, contradictions and evidence levels across studies: {}.",
+        kn_none="No findings recorded yet.", kn_planned="Planned: no findings recorded yet.",
         cite="How to cite this page", caveat="Caveat",
         honest=("All results linked from this hub are preliminary. The asrp.science journal is ASRP's own "
-                "imprint and peer review is not documented in its repository; patents are applications, not grants; "
+                "imprint and peer review is not described; patents are applications, not grants; "
                 "no clinical validation exists."),
         lead_study="**{t}** is a research study of ASRP (Advanced Scientific Research Projects) in the **{f}** family. {v}",
         lead_pub="**{t}** is a {k} ({d}) in the ASRP Research Hub registry{s}.",
         lead_pub_studies=", linked to the study {}", lead_pub_family=", in the {} family",
         lead_fam="The **{f}** family groups {n} ASRP {w}.",
         v_public="Its repository is public.", v_private="Its repository is not yet published.",
-        kinds={"journal-article": "journal article", "self-published": "self-published article (ASRP Science)",
+        kinds={"journal-article": "journal article",
+               "proposal": "proposal or whitepaper (published in a journal; not a research article)",
+               "self-published": "self-published article (ASRP Science)",
                "technical-report": "technical report", "preprint": "preprint (not peer-reviewed)",
                None: "registry entry (type not recorded)"},
         venue="Venue", date="Date", doi="DOI", osf="OSF", rg="ResearchGate ID (reference only)", license="License",
@@ -93,7 +96,7 @@ L = {
                     "`10.33425/2690-8077.1119` belongs to the Forecasting paper, not to Inspira-X."),
         pat_note=("These are patent applications, not granted patents, and a patent application is not scientific "
                   "validation of the described effect. Confirm the current status in each linked repository."),
-        grounds="Grounds", application="Application", pat_status="Note", link="Repository", stream_status="Status",
+        grounds="Linked study (applicant's statement)", application="Application", pat_status="Note", link="Repository", stream_status="Status",
         sitemap_lead="Every page of the hub, generated from [`metadata.yaml`]({}).",
         agents="Guides for agents and maintainers", reading="Reading the registry", maintaining="Working with the registry",
         phone="Checking on a phone", machine="Machine-readable", sections="Sections",
@@ -119,16 +122,19 @@ L = {
         fam_context="Контекст семейства: {}",
         pubs_of="Публикации, связанные с исследованием", pats_of="Патентные заявки", related="Другие исследования семейства",
         kn="Представления знаний", kn_text="Находки, противоречия и уровни доказательности по всем исследованиям: {}.",
+        kn_none="Выводы пока не записаны.", kn_planned="Запланировано: выводы пока не записаны.",
         cite="Как цитировать эту страницу", caveat="Оговорка",
         honest=("Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный "
-                "импринт ASRP, рецензирование в его репозитории не документировано; патенты — заявки, а не выданные "
+                "импринт ASRP, рецензирование не описано; патенты — заявки, а не выданные "
                 "патенты; клинической валидации нет."),
         lead_study="**{t}** — исследование ASRP (Перспективные научно-исследовательские разработки) в семействе **{f}**. {v}",
         lead_pub="**{t}** — {k} ({d}) в реестре Научного хаба ASRP{s}.",
         lead_pub_studies=", связанная с исследованием {}", lead_pub_family=", семейство {}",
         lead_fam="Семейство **{f}** объединяет {n} {w} ASRP.",
         v_public="Его репозиторий публичный.", v_private="Его репозиторий ещё не опубликован.",
-        kinds={"journal-article": "журнальная статья", "self-published": "статья собственного издания (ASRP Science)",
+        kinds={"journal-article": "журнальная статья",
+               "proposal": "предложение или концептуальная статья (опубликована в журнале; не исследовательская статья)",
+               "self-published": "статья собственного издания (ASRP Science)",
                "technical-report": "технический отчёт", "preprint": "препринт (без рецензирования)",
                None: "запись реестра (тип не указан)"},
         venue="Издание", date="Дата", doi="DOI", osf="OSF", rg="ID ResearchGate (только справочно)", license="Лицензия",
@@ -146,7 +152,7 @@ L = {
                     "`10.33425/2690-8077.1119` относится к статье о прогнозировании, а не к Inspira-X."),
         pat_note=("Это патентные заявки, а не выданные патенты; патентная заявка не является научным подтверждением "
                   "описанного эффекта. Текущий статус уточняйте в связанном репозитории."),
-        grounds="Основание", application="Заявка", pat_status="Примечание", link="Репозиторий", stream_status="Статус",
+        grounds="Связанное исследование (по заявлению заявителя)", application="Заявка", pat_status="Примечание", link="Репозиторий", stream_status="Статус",
         sitemap_lead="Все страницы хаба, сгенерированные из [`metadata.yaml`]({}).",
         agents="Руководства для агентов и сопровождающих", reading="Как читать реестр", maintaining="Как работать с реестром",
         phone="Проверка на телефоне", machine="Машиночитаемо", sections="Разделы",
@@ -160,8 +166,10 @@ L = {
         orig_lang=" (на языке оригинала)",
     ),
 }
-STATUS = {"en": {"Available": "Available", "Planned": "Planned", "Not yet published": "Not yet published"},
-          "ru": {"Available": "Доступно", "Planned": "Запланировано", "Not yet published": "Ещё не опубликовано"}}
+STATUS = {"en": {"Available": "Available", "Planned, no results": "Planned, no results", "Planned": "Planned",
+                 "Not yet published": "Not yet published"},
+          "ru": {"Available": "Доступно", "Planned, no results": "Запланировано, результатов нет", "Planned": "Запланировано",
+                 "Not yet published": "Ещё не опубликовано"}}
 STREAM_ST = {"en": {"Active": "Active", "Planned": "Planned — not built"},
              "ru": {"Active": "Активен", "Planned": "Запланирован — не построен"}}
 
@@ -277,7 +285,17 @@ def load_model(root: Path) -> dict:
         for s in q["studies"]:
             s["pats"].append(q)
         pats.append(q)
-    return {"meta": meta, "families": fams, "studies": studies, "pubs": pubs, "patents": pats, "warnings": warnings}
+    # Public studies whose knowledge corner has findings (docs/knowledge/views.json, written by build_knowledge_views.py);
+    # any other study page says that no findings are recorded yet instead of pointing at the knowledge views.
+    kn_started = set()
+    vj = root / "docs" / "knowledge" / "views.json"
+    if vj.is_file():
+        public = {s["slug"] for s in studies if s["visibility"] == "public"}
+        for slug, started, _lv, tot, *_ in json.loads(vj.read_text(encoding="utf-8")).get("evidence_map", []):
+            if started and tot and slug in public:
+                kn_started.add(slug)
+    return {"meta": meta, "families": fams, "studies": studies, "pubs": pubs, "patents": pats, "warnings": warnings,
+            "kn_started": kn_started}
 
 
 # ------------------------------------------------------------------ page frame
@@ -398,7 +416,10 @@ def study_page(m, root, s, lang, prev, nxt):
     o += p.figure(f"study-{s['slug']}", title)
     repo = t["repo_public"].format(f"[{zw(s['repo'])}]({s['url']})") if public else t["repo_private"]
     if public and s.get("gitlink_size"):
-        repo += " · " + t["gitlink"].format(s["gitlink_size"])
+        size = s["gitlink_size"]
+        if lang == "ru":                                   # 948 MB -> 948 МБ, 2.4 GB -> 2,4 ГБ
+            size = size.replace(".", ",").replace("MB", "МБ").replace("GB", "ГБ")
+        repo += " · " + t["gitlink"].format(size)
     o += [f"## {t['fact']}", ""]
     o += p.facts([(t["family"], p.link(f"docs/families/{fam['id']}", fam_name(fam, lang))),
                   (t["status"], STATUS[lang][s["status"]]), (t["visibility"], repo),
@@ -420,7 +441,10 @@ def study_page(m, root, s, lang, prev, nxt):
     if s["pats"]:
         o += [f"## {t['pats_of']}", ""] + [f"- {pat_line(p, q)}" for q in s["pats"]] + ["", f"> {t['pat_note']}", ""]
     if (root / md("docs/knowledge/README", lang)).exists():
-        o += [f"## {t['kn']}", "", t["kn_text"].format(p.link("docs/knowledge/README", t["knowledge"])), ""]
+        if s["slug"] in m["kn_started"]:
+            o += [f"## {t['kn']}", "", t["kn_text"].format(p.link("docs/knowledge/README", t["knowledge"])), ""]
+        else:                                     # no findings of this study are shown in the hub
+            o += [f"## {t['kn']}", "", t["kn_planned"] if s["status"].startswith("Planned") else t["kn_none"], ""]
     sib = [x for x in fam["studies"] if x is not s]
     if sib:
         o += [f"## {t['related']}", ""] + [f"- {study_line(p, x)}" for x in sib] + [""]
@@ -448,7 +472,7 @@ def studies_index(m, root, lang):
                      f"{p.link('docs/families/' + f['id'], fam_name(f, lang))} · {vis_status(s, lang)} |")
     o.append("")
     o += [f"## {t['by_status']}", ""]
-    for st in ("Available", "Not yet published", "Planned"):
+    for st in STATUS["en"]:
         items = [p.link("docs/studies/" + s["slug"], s["short_" + lang]) for s in S if s["status"] == st]
         if items:
             o.append(f"- **{STATUS[lang][st]}** ({len(items)}): " + ", ".join(items))
@@ -642,8 +666,8 @@ def landing(m, root, lang):
         "STUDY_MAP": "\n".join(p.figure("study-map", t["fig_map"])).strip(),
         "EVIDENCE_FIG": "\n".join(p.figure("evidence-strip", t["fig_evidence"])).strip(),
         "HERO": "\n".join(p.figure("hero-banner", (
-            f"ASRP Research Hub: {len(S)} studies in {len(m['families'])} families ({npub} public), with "
-            f"{len(m['pubs'])} publications and {len(m['patents'])} patent applications linked to them" if lang == "en"
+            f"ASRP Research Hub: {len(S)} studies in {len(m['families'])} families ({npub} public), "
+            f"{len(m['pubs'])} publications and {len(m['patents'])} patent applications" if lang == "en"
             else f"Научный хаб ASRP: исследований — {len(S)} в {len(m['families'])} семействах (публичных — {npub}), "
                  f"публикаций — {len(m['pubs'])}, патентных заявок — {len(m['patents'])}"))).strip(),
     }
