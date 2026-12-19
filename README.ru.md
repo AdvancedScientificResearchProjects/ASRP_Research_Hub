@@ -53,20 +53,20 @@
 
 ## Навигация
 
-|  | Раздел · Что внутри · Статус |
-|:-:|---|
-| <img src="docs/assets/visuals/icons/overview.svg" width="28" alt=""> | **[Обзор](#обзор)**<br>Что такое хаб; три потока; честно о текущем состоянии<br>Доступно |
-| <img src="docs/assets/visuals/icons/studies.svg" width="28" alt=""> | **[Реестр исследований](#реестр-исследований)**<br>14 репо-исследований: 7 публичных, 7 приватных<br>Доступно |
-| <img src="docs/assets/visuals/icons/publications.svg" width="28" alt=""> | **[Реестр публикаций и отчётов](#реестр-публикаций-и-отчётов)**<br>DOI-сид статей + отдельные PDF-отчёты<br>В работе |
-| <img src="docs/assets/visuals/icons/families.svg" width="28" alt=""> | **[Семейства исследований](#семейства-исследований)**<br>Секции по семействам со ссылками на исследования<br>Доступно |
-| <img src="docs/assets/visuals/icons/streams.svg" width="28" alt=""> | **[Потоки (1 · 2 · 3)](#потоки-1--2--3)**<br>Потоки 1 и 3 активны; Поток 2 запланирован<br>Смешанный |
-| <img src="docs/assets/visuals/icons/team.svg" width="28" alt=""> | **[Исследовательская команда](#исследовательская-команда)**<br>Руководители программы, науки и технологий<br>Доступно |
-| <img src="docs/assets/visuals/icons/structure.svg" width="28" alt=""> | **[Структура](#структура)**<br>Дерево папок, субмодули, генерируемые визуалы<br>Доступно |
-| <img src="docs/assets/visuals/icons/security.svg" width="28" alt=""> | **[Безопасность](#безопасность)**<br>4-уровневая классификация данных; как сообщить о проблеме<br>Определено |
-| <img src="docs/assets/visuals/icons/ecosystem.svg" width="28" alt=""> | **[Экосистема ASRP](#экосистема-asrp)**<br>Связанные исследовательские репозитории<br>Определено |
-| <img src="docs/assets/visuals/icons/patent.svg" width="28" alt=""> | **[Патентная связь](#патентная-связь--патентный-портфель)**<br>Патентные заявки и исследования-основания<br>Определено |
-| <img src="docs/assets/visuals/icons/contact.svg" width="28" alt=""> | **[Контактная информация](#контактная-информация)**<br>Организация, сайт, эл. почта<br>Доступно |
-| <img src="docs/assets/visuals/icons/disclaimer.svg" width="28" alt=""> | **[Отказ от ответственности](#отказ-от-ответственности)**<br>Чем хаб не является; как читать ⚠<br>Определено |
+|   | Раздел | Что внутри | Статус |
+|:-:|---|---|---|
+| <img src="docs/assets/visuals/icons/overview.svg" width="28" alt=""> | **[Обзор](#обзор)** | Что такое хаб; три потока; честно о текущем состоянии | Доступно |
+| <img src="docs/assets/visuals/icons/studies.svg" width="28" alt=""> | **[Реестр исследований](#реестр-исследований)** | 14 репо-исследований: 7 публичных, 7 приватных | Доступно |
+| <img src="docs/assets/visuals/icons/publications.svg" width="28" alt=""> | **[Реестр публикаций и отчётов](#реестр-публикаций-и-отчётов)** | DOI-сид статей + отдельные PDF-отчёты | В работе |
+| <img src="docs/assets/visuals/icons/families.svg" width="28" alt=""> | **[Семейства исследований](#семейства-исследований)** | Секции по семействам со ссылками на исследования | Доступно |
+| <img src="docs/assets/visuals/icons/streams.svg" width="28" alt=""> | **[Потоки (1 · 2 · 3)](#потоки-1--2--3)** | Потоки 1 и 3 активны; Поток 2 запланирован | Смешанный |
+| <img src="docs/assets/visuals/icons/team.svg" width="28" alt=""> | **[Исследовательская команда](#исследовательская-команда)** | Руководители программы, науки и технологий | Доступно |
+| <img src="docs/assets/visuals/icons/structure.svg" width="28" alt=""> | **[Структура](#структура)** | Дерево папок, субмодули, генерируемые визуалы | Доступно |
+| <img src="docs/assets/visuals/icons/security.svg" width="28" alt=""> | **[Безопасность](#безопасность)** | 4-уровневая классификация данных; как сообщить о проблеме | Определено |
+| <img src="docs/assets/visuals/icons/ecosystem.svg" width="28" alt=""> | **[Экосистема ASRP](#экосистема-asrp)** | Связанные исследовательские репозитории | Определено |
+| <img src="docs/assets/visuals/icons/patent.svg" width="28" alt=""> | **[Патентная связь](#патентная-связь--патентный-портфель)** | Патентные заявки и исследования-основания | Определено |
+| <img src="docs/assets/visuals/icons/contact.svg" width="28" alt=""> | **[Контактная информация](#контактная-информация)** | Организация, сайт, эл. почта | Доступно |
+| <img src="docs/assets/visuals/icons/disclaimer.svg" width="28" alt=""> | **[Отказ от ответственности](#отказ-от-ответственности)** | Чем хаб не является; как читать ⚠ | Определено |
 
 ---
 
@@ -336,12 +336,12 @@ ASRP_Research_Hub/
 
 ### Классификация данных
 
-| Уровень · Доступ · Маркировка · Описание |
-|---|
-| **ПУБЛИЧНЫЙ**<br>Открытый · ЗЕЛЁНЫЙ<br>Общая информация |
-| **ИССЛЕДОВАТЕЛЬСКИЙ**<br>Только команда · ЖЁЛТЫЙ<br>Исследовательские данные |
-| **ОГРАНИЧЕННЫЙ**<br>Основная команда · КРАСНЫЙ<br>Конфиденциальный анализ |
-| **ВНУТРЕННИЙ**<br>Только директор · ЧЁРНЫЙ<br>Только обзор уровня директора |
+| Уровень | Доступ | Маркировка | Описание |
+|---|---|---|---|
+| **ПУБЛИЧНЫЙ** | Открытый | ЗЕЛЁНЫЙ | Общая информация |
+| **ИССЛЕДОВАТЕЛЬСКИЙ** | Только команда | ЖЁЛТЫЙ | Исследовательские данные |
+| **ОГРАНИЧЕННЫЙ** | Основная команда | КРАСНЫЙ | Конфиденциальный анализ |
+| **ВНУТРЕННИЙ** | Только директор | ЧЁРНЫЙ | Только обзор уровня директора |
 
 > Этот хаб — ПУБЛИЧНАЯ проекция; полные исходные данные находятся в (приватных)
 > репозиториях-исследованиях. Отчёты, содержащие медицинские/физиологические данные конкретного
@@ -357,12 +357,12 @@ ASRP_Research_Hub/
 
 </div>
 
-| Репозиторий | Направление · Ссылка |
-|---|---|
-| **Сельскохозяйственное исследование Hyperbolic Field** | Рост растений и семян<br>[Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
-| **Исследование плазмы крови Hyperbolic Field** | Свёртываемость плазмы<br>[Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) |
-| **Реверс-инжиниринг UAP** | UAP / кибернетика<br>[Просмотр](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
-| **ASRP.art** | Искусство и сознание<br>[Просмотр](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
+| Репозиторий | Направление | Ссылка |
+|---|---|---|
+| **Сельскохозяйственное исследование Hyperbolic Field** | Рост растений и семян | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
+| **Исследование плазмы крови Hyperbolic Field** | Свёртываемость плазмы | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) |
+| **Реверс-инжиниринг UAP** | UAP / кибернетика | [Просмотр](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
+| **ASRP.art** | Искусство и сознание | [Просмотр](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
 
 Машиночитаемые связи с контуром управления ASRP (иерархия агентов, хранилище моделей) и стандартом репозиториев: [`.asrp/project.yaml`](.asrp/project.yaml).
 
@@ -372,13 +372,13 @@ ASRP_Research_Hub/
 
 </div>
 
-| Патент | Заявка · Исследование-основание · Ссылка |
-|---|---|
-| **ПНИР.дрифт (ASRP.drift)** | KZ 413554<br>`studies/asrp-drift`<br>[Просмотр](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
-| **ГСП (GFS)** | KZ 2025/1096.1<br>`studies/global-forecasting-system`<br>[Просмотр](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
-| **ПНИР.искусство (ASRP.art)** | KZ 2025/0592.1 + PCT<br>`studies/axionetic-art`<br>[Просмотр](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
-| **Inspira-X** | KZ 2025/0914.1<br>`studies/inspira-x`<br>[Просмотр](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
-| **Биофотонная нейродиагностическая система** | KZ 2025/1097.1<br>Линия BCI / ЭЭГ-диагностики<br>[Просмотр](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
+| Патент | Заявка | Исследование-основание | Ссылка |
+|---|---|---|---|
+| **ПНИР.дрифт (ASRP.drift)** | KZ 413554 | `studies/asrp-drift` | [Просмотр](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
+| **ГСП (GFS)** | KZ 2025/1096.1 | `studies/global-forecasting-system` | [Просмотр](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
+| **ПНИР.искусство (ASRP.art)** | KZ 2025/0592.1 + PCT | `studies/axionetic-art` | [Просмотр](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
+| **Inspira-X** | KZ 2025/0914.1 | `studies/inspira-x` | [Просмотр](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
+| **Биофотонная нейродиагностическая система** | KZ 2025/1097.1 | Линия BCI / ЭЭГ-диагностики | [Просмотр](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
 
 > Номера заявок с суффиксом `/.` (напр. `KZ 2025/1096.1`) — **предварительные/на рассмотрении**;
 > про `KZ 413554` исследование-основание пишет: «KZ 413554 is an application, not a granted patent; its examination status is **not confirmed**» — это заявка, а не выданный патент, статус экспертизы не подтверждён (`studies/asrp-drift/README.md`; `studies/asrp-drift/metadata.yaml`, строка 37, `exam_status: TO VERIFY`). Текущий статус уточняйте в соответствующем репозитории Kazpatent. Исследования, не перечисленные выше, **пока не связаны с патентом**.

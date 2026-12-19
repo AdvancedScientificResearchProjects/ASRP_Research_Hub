@@ -53,20 +53,20 @@ ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of AS
 
 ## Navigation
 
-|  | Section · What is inside · Status |
-|:-:|---|
-| <img src="docs/assets/visuals/icons/overview.svg" width="28" alt=""> | **[Overview](#overview)**<br>What the hub is; the three streams; honest current state<br>Available |
-| <img src="docs/assets/visuals/icons/studies.svg" width="28" alt=""> | **[Research registry — studies](#research-registry--studies)**<br>14 study repos: 7 public, 7 private<br>Available |
-| <img src="docs/assets/visuals/icons/publications.svg" width="28" alt=""> | **[Research registry — publications and reports](#research-registry--publications-and-reports)**<br>DOI-keyed seed of papers + standalone PDF reports<br>In progress |
-| <img src="docs/assets/visuals/icons/families.svg" width="28" alt=""> | **[Study families](#study-families)**<br>Per-family sections linking each study<br>Available |
-| <img src="docs/assets/visuals/icons/streams.svg" width="28" alt=""> | **[Streams (1 · 2 · 3)](#streams-1--2--3)**<br>Streams 1 & 3 active; Stream 2 planned<br>Mixed |
-| <img src="docs/assets/visuals/icons/team.svg" width="28" alt=""> | **[Research team](#research-team)**<br>Program, science and technology leads<br>Available |
-| <img src="docs/assets/visuals/icons/structure.svg" width="28" alt=""> | **[Structure](#structure)**<br>Folder tree, submodules, generated visuals<br>Available |
-| <img src="docs/assets/visuals/icons/security.svg" width="28" alt=""> | **[Security](#security)**<br>4-tier data classification; how to report a problem<br>Defined |
-| <img src="docs/assets/visuals/icons/ecosystem.svg" width="28" alt=""> | **[ASRP ecosystem](#asrp-ecosystem)**<br>Related research repositories<br>Defined |
-| <img src="docs/assets/visuals/icons/patent.svg" width="28" alt=""> | **[Patent connection](#patent-connection--patent-portfolio)**<br>Patent applications and the studies they rest on<br>Defined |
-| <img src="docs/assets/visuals/icons/contact.svg" width="28" alt=""> | **[Contact information](#contact-information)**<br>Organization, website, e-mail<br>Available |
-| <img src="docs/assets/visuals/icons/disclaimer.svg" width="28" alt=""> | **[Disclaimer](#disclaimer)**<br>What the hub is not; how to read ⚠<br>Defined |
+|   | Section | What is inside | Status |
+|:-:|---|---|---|
+| <img src="docs/assets/visuals/icons/overview.svg" width="28" alt=""> | **[Overview](#overview)** | What the hub is; the three streams; honest current state | Available |
+| <img src="docs/assets/visuals/icons/studies.svg" width="28" alt=""> | **[Research registry — studies](#research-registry--studies)** | 14 study repos: 7 public, 7 private | Available |
+| <img src="docs/assets/visuals/icons/publications.svg" width="28" alt=""> | **[Research registry — publications and reports](#research-registry--publications-and-reports)** | DOI-keyed seed of papers + standalone PDF reports | In progress |
+| <img src="docs/assets/visuals/icons/families.svg" width="28" alt=""> | **[Study families](#study-families)** | Per-family sections linking each study | Available |
+| <img src="docs/assets/visuals/icons/streams.svg" width="28" alt=""> | **[Streams (1 · 2 · 3)](#streams-1--2--3)** | Streams 1 & 3 active; Stream 2 planned | Mixed |
+| <img src="docs/assets/visuals/icons/team.svg" width="28" alt=""> | **[Research team](#research-team)** | Program, science and technology leads | Available |
+| <img src="docs/assets/visuals/icons/structure.svg" width="28" alt=""> | **[Structure](#structure)** | Folder tree, submodules, generated visuals | Available |
+| <img src="docs/assets/visuals/icons/security.svg" width="28" alt=""> | **[Security](#security)** | 4-tier data classification; how to report a problem | Defined |
+| <img src="docs/assets/visuals/icons/ecosystem.svg" width="28" alt=""> | **[ASRP ecosystem](#asrp-ecosystem)** | Related research repositories | Defined |
+| <img src="docs/assets/visuals/icons/patent.svg" width="28" alt=""> | **[Patent connection](#patent-connection--patent-portfolio)** | Patent applications and the studies they rest on | Defined |
+| <img src="docs/assets/visuals/icons/contact.svg" width="28" alt=""> | **[Contact information](#contact-information)** | Organization, website, e-mail | Available |
+| <img src="docs/assets/visuals/icons/disclaimer.svg" width="28" alt=""> | **[Disclaimer](#disclaimer)** | What the hub is not; how to read ⚠ | Defined |
 
 ---
 
@@ -333,12 +333,12 @@ How to report a problem and what never enters this repository: [`SECURITY.md`](S
 
 ### Data classification
 
-| Level · Access · Marking · Description |
-|---|
-| **PUBLIC**<br>Open · GREEN<br>General information |
-| **RESEARCH**<br>Team only · YELLOW<br>Research data |
-| **RESTRICTED**<br>Core team · RED<br>Sensitive analysis |
-| **INTERNAL**<br>Director only · BLACK<br>Director-level review only |
+| Level | Access | Marking | Description |
+|---|---|---|---|
+| **PUBLIC** | Open | GREEN | General information |
+| **RESEARCH** | Team only | YELLOW | Research data |
+| **RESTRICTED** | Core team | RED | Sensitive analysis |
+| **INTERNAL** | Director only | BLACK | Director-level review only |
 
 > This hub is a PUBLIC projection; the full underlying data lives in the (private) study
 > repositories. Reports containing a named individual's health/medical data are **not** published here
@@ -354,12 +354,12 @@ How to report a problem and what never enters this repository: [`SECURITY.md`](S
 
 </div>
 
-| Repository | Direction · Link |
-|---|---|
-| **Hyperbolic Field Agricultural Study** | Plant & seed growth<br>[View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
-| **Hyperbolic Field Blood Plasma Study** | Blood plasma coagulation<br>[View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) |
-| **UAP Reverse Engineering Study** | UAP / cybernetics<br>[View](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
-| **ASRP.art** | Art & consciousness<br>[View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
+| Repository | Direction | Link |
+|---|---|---|
+| **Hyperbolic Field Agricultural Study** | Plant & seed growth | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_Agricultural_Study) |
+| **Hyperbolic Field Blood Plasma Study** | Blood plasma coagulation | [View](https://github.com/AdvancedScientificResearchProjects/Hyperbolic_Field_BloodPlasma_Study) |
+| **UAP Reverse Engineering Study** | UAP / cybernetics | [View](https://github.com/AdvancedScientificResearchProjects/UAP_Reverse_Engineering_Study) |
+| **ASRP.art** | Art & consciousness | [View](https://github.com/AdvancedScientificResearchProjects/Axionetic_Sensing_Reactions_Platform_in_Art) |
 
 Machine-readable links to the ASRP control plane (agent hierarchy, model vault) and the repository standard: [`.asrp/project.yaml`](.asrp/project.yaml).
 
@@ -369,13 +369,13 @@ Machine-readable links to the ASRP control plane (agent hierarchy, model vault) 
 
 </div>
 
-| Patent | Application · Grounds study · Link |
-|---|---|
-| **ASRP.drift** | KZ 413554<br>`studies/asrp-drift`<br>[View](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
-| **GFS** | KZ 2025/1096.1<br>`studies/global-forecasting-system`<br>[View](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
-| **ASRP.art** | KZ 2025/0592.1 + PCT<br>`studies/axionetic-art`<br>[View](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
-| **Inspira-X** | KZ 2025/0914.1<br>`studies/inspira-x`<br>[View](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
-| **Biophotonic Neurodiagnostic System** | KZ 2025/1097.1<br>BCI / EEG diagnostics line<br>[View](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
+| Patent | Application | Grounds study | Link |
+|---|---|---|---|
+| **ASRP.drift** | KZ 413554 | `studies/asrp-drift` | [View](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
+| **GFS** | KZ 2025/1096.1 | `studies/global-forecasting-system` | [View](https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent) |
+| **ASRP.art** | KZ 2025/0592.1 + PCT | `studies/axionetic-art` | [View](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
+| **Inspira-X** | KZ 2025/0914.1 | `studies/inspira-x` | [View](https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent) |
+| **Biophotonic Neurodiagnostic System** | KZ 2025/1097.1 | BCI / EEG diagnostics line | [View](https://github.com/denisbanchenko/Kazpatent_Biophotonic_Neurodiagnostic_System_Patent) |
 
 > Application numbers with a `/.` suffix (e.g. `KZ 2025/1096.1`) are **provisional/pending**;
 > for `KZ 413554` the grounding study says: "KZ 413554 is an application, not a granted patent; its examination status is **not confirmed**" (`studies/asrp-drift/README.md`; `studies/asrp-drift/metadata.yaml`, line 37, `exam_status: TO VERIFY`). Confirm current status in each linked Kazpatent repository. Studies not listed above are **not yet connected to a patent**.
