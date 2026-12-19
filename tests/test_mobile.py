@@ -163,15 +163,16 @@ class MobileTest(unittest.TestCase):
     # screen scrolls inside its own box, the page does not (ASRP_VISUAL_STANDARD.md section 7). Two tables are stacked
     # into "key | everything else" so that they fit with no sideways scroll at all; the others keep their columns and
     # are allowed to scroll in their box on a phone (docs/PHONE_CHECK.md, "Known in advance").
+    # The registry tables live on the generated index pages (docs/studies, docs/families) in the stacked form; the
+    # landing README keeps only the team table with three columns, allowed to scroll in its box on a phone.
     SCROLLING_TABLES = {
-        "README.md": ["|   | Section | What is inside | Status |", "| Stream | Surface | Status |",
-                      "| Name | Role | Responsibilities |", "| Level | Access | Marking | Description |",
-                      "| Repository | Direction | Link |", "| Patent | Application | Grounds study | Link |"],
-        "README.ru.md": ["|   | Раздел | Что внутри | Статус |", "| Поток | Поверхность | Статус |",
-                         "| ФИО | Роль | Обязанности |", "| Уровень | Доступ | Маркировка | Описание |",
-                         "| Репозиторий | Направление | Ссылка |",
-                         "| Патент | Заявка | Исследование-основание | Ссылка |"],
+        "README.md": ["| Name | Role | Responsibilities |"],
+        "README.ru.md": ["| ФИО | Роль | Обязанности |"],
     }
+    # Pages whose stacked tables are checked, with the number of stacked tables each must have.
+    STACKED_PAGES = {"README.md": 0, "README.ru.md": 0,
+                     "docs/studies/README.md": 1, "docs/studies/README.ru.md": 1,
+                     "docs/families/README.md": 1, "docs/families/README.ru.md": 1}
     # At 390 px the article is 358 px wide; minus the "#" column (~48 px) and the cell padding (26 px) the stacked
     # cell holds 284 px. Measured in Chromium with github-markdown-css, the widest unbreakable run of text was 0.50 em
     # per letter (proportional, 16 px) and 0.60 em (code, 13.6 px); the estimate below uses 0.62 em and 0.62 em.
@@ -207,7 +208,7 @@ class MobileTest(unittest.TestCase):
             self.assertNotIn("<wbr", read(os.path.join(ROOT, name)), name)
 
     def test_stacked_tables_fit_a_phone_and_wide_tables_are_declared(self):
-        for name in ("README.md", "README.ru.md"):
+        for name, expected in self.STACKED_PAGES.items():
             stacked = 0
             for table in self.readme_tables(name):
                 head = table[0]
@@ -221,9 +222,9 @@ class MobileTest(unittest.TestCase):
                             self.assertLessEqual(px, self.STACK_BUDGET_PX,
                                                  "%s: %r does not wrap at 390 px; add &#8203; break points" % (name, word))
                 elif cols >= 3:
-                    self.assertIn(head, self.SCROLLING_TABLES[name],
+                    self.assertIn(head, self.SCROLLING_TABLES.get(name, []),
                                   "%s: new wide table %r: stack it or declare it here and in PHONE_CHECK" % (name, head))
-            self.assertEqual(stacked, 2, name)                         # the studies and the publications registry
+            self.assertEqual(stacked, expected, name)
 
     def test_readmes_keep_the_same_table_shapes(self):
         """README.md and README.ru.md carry the same content: the same tables, with the same number of rows and columns."""
