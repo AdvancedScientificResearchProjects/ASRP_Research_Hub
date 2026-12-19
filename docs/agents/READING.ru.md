@@ -1,6 +1,8 @@
-# Чтение реестра — ASRP_Research_Hub
+**[English](READING.md) | Русский**
 
-🌐 [English](READING.md) · Русский
+[Научный хаб ASRP](../../README.ru.md) › [Карта сайта](../README.ru.md) › **Чтение реестра**
+
+# Чтение реестра — ASRP_Research_Hub
 
 [↑ AGENTS.md](../../AGENTS.md) · другая миссия: [Работа с реестром](MAINTAINING.ru.md)
 

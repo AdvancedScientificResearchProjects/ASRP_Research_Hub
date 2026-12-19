@@ -478,13 +478,15 @@
    "comment": "BlackRock attribution is as presented in the cited paper; not independently verified."
   },
   {
-   "@type": "CreativeWork",
+   "@type": "ScholarlyArticle",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/publications/banchenko-business-model-nft.md",
    "identifier": "banchenko-business-model-nft",
    "name": "Banchenko Business Model (NFT-funding)",
    "alternateName": "Бизнес-модель Банченко (NFT-финансирование)",
    "about": [],
-   "datePublished": "2024-06"
+   "datePublished": "2024-06-27",
+   "sameAs": "https://doi.org/10.31219/osf.io/3k7tn",
+   "additionalType": "preprint, not peer-reviewed"
   },
   {
    "@type": "ScholarlyArticle",

@@ -580,6 +580,9 @@ def icons() -> dict[str, str]:
                            f'<rect x="31" y="34" width="16" height="8" rx="2" stroke="{a}" {sw}/><rect x="31" y="44" width="16" height="8" rx="2" stroke="{a}" {sw}/>', im),
         "security": _icon(f'<path d="M32 12 L48 18 V31 Q48 45 32 52 Q16 45 16 31 V18 Z" stroke="{v}" {sw}/>'
                           f'<path d="M25 32 L30 37 L40 26" stroke="{v}" stroke-width="3" fill="none" stroke-linecap="round" stroke-linejoin="round"/>', v),
+        "knowledge": _icon(f'<path d="M14 50 H50" stroke="{mu}" {sw}/>'
+                           f'<rect x="16" y="38" width="6" height="10" rx="1.5" fill="{mu}"/><rect x="25" y="32" width="6" height="16" rx="1.5" fill="{a2}"/>'
+                           f'<rect x="34" y="24" width="6" height="24" rx="1.5" fill="{a}"/><rect x="43" y="16" width="6" height="32" rx="1.5" fill="none" stroke="{v}" stroke-width="2" stroke-dasharray="3 2"/>', a),
         "ecosystem": _icon(f'<path d="M32 32 L17 19 M32 32 L47 19 M32 32 L17 45 M32 32 L47 45 M17 19 L47 19 M17 45 L47 45" stroke="{mu}" stroke-width="2"/>'
                            f'<circle cx="32" cy="32" r="7" fill="{a}"/><circle cx="17" cy="19" r="4.5" fill="{v}"/><circle cx="47" cy="19" r="4.5" fill="{a2}"/>'
                            f'<circle cx="17" cy="45" r="4.5" fill="{im}"/><circle cx="47" cy="45" r="4.5" fill="{v}"/>', a),

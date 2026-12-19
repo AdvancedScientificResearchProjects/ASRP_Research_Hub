@@ -75,7 +75,8 @@ L = {
         lead_fam="The **{f}** family groups {n} ASRP {w}.",
         v_public="Its repository is public.", v_private="Its repository is not yet published.",
         kinds={"journal-article": "journal article", "self-published": "self-published article (ASRP Science)",
-               "technical-report": "technical report", None: "registry entry (type not recorded)"},
+               "technical-report": "technical report", "preprint": "preprint (not peer-reviewed)",
+               None: "registry entry (type not recorded)"},
         venue="Venue", date="Date", doi="DOI", osf="OSF", rg="ResearchGate ID (reference only)", license="License",
         authors="Authors (as printed on the paper)",
         fulltext="Full text", folder="Report folder", full_title="Full title", kind="Type", for_studies="Studies",
@@ -92,7 +93,8 @@ L = {
         grounds="Grounds", application="Application", pat_status="Note", link="Repository", stream_status="Status",
         sitemap_lead="Every page of the hub, generated from [`metadata.yaml`]({}).",
         agents="Guides for agents and maintainers", reading="Reading the registry", maintaining="Working with the registry",
-        phone="Checking on a phone", machine="Machine-readable",
+        phone="Checking on a phone", machine="Machine-readable", sections="Sections",
+        hub_link="ASRP Research Hub",
         count_line="{n} studies ({p} public, {q} not yet published) · {pb} publications · {pt} patent applications",
         orig_lang="",
     ),
@@ -119,7 +121,8 @@ L = {
         lead_fam="Семейство **{f}** объединяет {n} {w} ASRP.",
         v_public="Его репозиторий публичный.", v_private="Его репозиторий ещё не опубликован.",
         kinds={"journal-article": "журнальная статья", "self-published": "статья собственного издания (ASRP Science)",
-               "technical-report": "технический отчёт", None: "запись реестра (тип не указан)"},
+               "technical-report": "технический отчёт", "preprint": "препринт (без рецензирования)",
+               None: "запись реестра (тип не указан)"},
         venue="Издание", date="Дата", doi="DOI", osf="OSF", rg="ID ResearchGate (только справочно)", license="Лицензия",
         authors="Авторы (как напечатано в статье)",
         fulltext="Полный текст", folder="Папка отчёта", full_title="Полное название", kind="Тип", for_studies="Исследования",
@@ -136,7 +139,8 @@ L = {
         grounds="Основание", application="Заявка", pat_status="Примечание", link="Репозиторий", stream_status="Статус",
         sitemap_lead="Все страницы хаба, сгенерированные из [`metadata.yaml`]({}).",
         agents="Руководства для агентов и сопровождающих", reading="Как читать реестр", maintaining="Как работать с реестром",
-        phone="Проверка на телефоне", machine="Машиночитаемо",
+        phone="Проверка на телефоне", machine="Машиночитаемо", sections="Разделы",
+        hub_link="Научный хаб ASRP",
         count_line="Исследований: {n} (публичных: {p}, ещё не опубликованы: {q}) · публикаций: {pb} · патентных заявок: {pt}",
         orig_lang=" (на языке оригинала)",
     ),
@@ -145,6 +149,14 @@ STATUS = {"en": {"Available": "Available", "Planned": "Planned", "Not yet publis
           "ru": {"Available": "Доступно", "Planned": "Запланировано", "Not yet published": "Ещё не опубликовано"}}
 STREAM_ST = {"en": {"Active": "Active", "Planned": "Planned — not built"},
              "ru": {"Active": "Активен", "Planned": "Запланирован — не построен"}}
+
+
+# Top-level sections: (index page stem, wording key, icon in docs/assets/visuals/icons/, written by build_visuals.py).
+SECTIONS = (("docs/studies/README", "studies", "studies"), ("docs/families/README", "families", "families"),
+            ("docs/publications/README", "pubs", "publications"), ("docs/patents/README", "patents", "patent"),
+            ("docs/streams/README", "streams", "streams"), ("docs/knowledge/README", "knowledge", "knowledge"),
+            ("docs/README", "docs", "structure"))
+ALWAYS = {stem for stem, _, _ in SECTIONS if stem != "docs/knowledge/README"}   # generated here; knowledge is optional
 
 
 # ------------------------------------------------------------------ paths and words
@@ -254,9 +266,30 @@ class Page:
     def raw(self, target: str, text: str) -> str:
         return f"[{text}]({rel(self.path, target)})"
 
+    def icon(self, name: str) -> str:
+        """Decorative 20 px navigation icon (alt="": the label next to it carries the meaning)."""
+        return f'<img src="{rel(self.path, f"docs/assets/visuals/icons/{name}.svg")}" width="20" height="20" alt="">'
+
+    def bar(self) -> str:
+        """Section bar shown on every generated page: one icon + label per top-level section; the current one is bold.
+
+        Same order and icons as the "Start here" table of the landing page, so a reader meets one navigation scheme.
+        """
+        items = []
+        for stem, key, icon in SECTIONS:
+            if not (self.root / md(stem, self.lang)).exists() and stem not in ALWAYS:
+                continue
+            label = self.t[key]
+            inside = stem != "docs/README" and self.stem.startswith(stem.rsplit("/", 1)[0] + "/")
+            if self.stem == stem:                 # the index itself: bold, no link to itself
+                items.append(f"{self.icon(icon)}&nbsp;**{label}**")
+            else:                                 # a page inside the section: its index link is bold
+                items.append(f"{self.icon(icon)}&nbsp;" + (f"**{self.link(stem, label)}**" if inside else self.link(stem, label)))
+        return " · ".join(items)
+
     def head(self, crumbs: list[tuple[str, str]], title: str) -> list[str]:
         other = md(self.stem, "ru" if self.lang == "en" else "en")
-        out = [self.t["switch"].format(os.path.basename(other)), "", GEN, ""]
+        out = [self.t["switch"].format(os.path.basename(other)), "", GEN, "", self.bar(), ""]
         trail = [self.link(stem, text) for stem, text in crumbs] + [f"**{title}**"]
         return out + [" › ".join(trail), "", f"# {title}", ""]
 
@@ -271,7 +304,10 @@ class Page:
         out = ["", "---", ""]
         if nav:
             out += [" · ".join(nav), ""]
-        return out + [f"[↑ {self.t['top']}](#)", ""]
+        home = [f"[↑ {self.t['top']}](#)", self.link("README", self.t["hub_link"])]
+        if self.stem != "docs/README":
+            home.append(self.link("docs/README", self.t["docs"]))
+        return out + [" · ".join(home), ""]
 
     def figure(self, slot: str, alt: str) -> list[str]:
         """Figure slot: the figure when docs/assets/visuals/<slot>.<lang>.svg exists, otherwise an HTML comment.
@@ -535,16 +571,17 @@ def sitemap(m, root, lang):
     t = p.t
     o = p.head([("README", t["hub"])], t["docs"])
     o += [t["sitemap_lead"].format(rel(p.path, "metadata.yaml")), "", counts(m, lang), ""]
-    o += [f"- **{p.link('docs/studies/README', t['studies'])}** ({len(m['studies'])})"]
+    ic = {stem: p.icon(icon) + " " for stem, _, icon in SECTIONS}
+    o += [f"- {ic['docs/studies/README']}**{p.link('docs/studies/README', t['studies'])}** ({len(m['studies'])})"]
     o += ["  - " + p.link("docs/studies/" + s["slug"], s["title_" + lang]) for f in m["families"] for s in f["studies"]]
-    o += [f"- **{p.link('docs/families/README', t['families'])}** ({len(m['families'])})"]
+    o += [f"- {ic['docs/families/README']}**{p.link('docs/families/README', t['families'])}** ({len(m['families'])})"]
     o += ["  - " + p.link("docs/families/" + f["id"], fam_name(f, lang)) for f in m["families"]]
-    o += [f"- **{p.link('docs/publications/README', t['pubs'])}** ({len(m['pubs'])})"]
+    o += [f"- {ic['docs/publications/README']}**{p.link('docs/publications/README', t['pubs'])}** ({len(m['pubs'])})"]
     o += ["  - " + pub_line(p, q) for q in m["pubs"]]
-    o += [f"- **{p.link('docs/patents/README', t['patents'])}** ({len(m['patents'])})",
-          f"- **{p.link('docs/streams/README', t['streams'])}** ({len(m['meta']['streams'])})"]
+    o += [f"- {ic['docs/patents/README']}**{p.link('docs/patents/README', t['patents'])}** ({len(m['patents'])})",
+          f"- {ic['docs/streams/README']}**{p.link('docs/streams/README', t['streams'])}** ({len(m['meta']['streams'])})"]
     if (root / md("docs/knowledge/README", lang)).exists():
-        o.append(f"- **{p.link('docs/knowledge/README', t['knowledge'])}**")
+        o.append(f"- {ic['docs/knowledge/README']}**{p.link('docs/knowledge/README', t['knowledge'])}**")
     guides = [(stem, label) for stem, label in (("docs/agents/READING", t["reading"]), ("docs/agents/MAINTAINING", t["maintaining"]),
                                                 ("docs/PHONE_CHECK", t["phone"])) if (root / md(stem, lang)).exists()]
     if guides:
@@ -607,7 +644,9 @@ def jsonld(m) -> str:
         if q.get("kind") == "self-published":                                # ASRP's own Crossref imprint 10.66082
             n["publisher"] = publisher
             n["additionalType"] = "self-published (publisher's own imprint; not independent validation)"
-        if q.get("venue"):
+        if q.get("kind") == "preprint":
+            n["additionalType"] = "preprint, not peer-reviewed"
+        if q.get("venue") and q.get("kind") != "preprint":                   # a preprint server is not a periodical
             n["isPartOf"] = {"@type": "Periodical", "name": q["venue"]}
         if q.get("caveat_en"):
             n["comment"] = flat(q["caveat_en"])

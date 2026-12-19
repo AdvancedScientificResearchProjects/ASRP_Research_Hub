@@ -569,12 +569,13 @@ publications:
     caveat_ru: Издано через собственный Crossref-импринт ASRP (10.66082) — аффилированного с основателем издателя, это не независимая валидация.
   # README row 10 — was in both READMEs but missing from this file until schema v2.
   - id: banchenko-business-model-nft
-    schema_org: CreativeWork
-    kind: null   # type resolved 2026-12-19 via api.osf.io/v2/preprints/3k7tn: an OSF Preprint (provider osf; preprint DOI 10.31219/osf.io/3k7tn; published 2024-06-27; not peer-reviewed); set kind to a 'preprint' once build_pages.py supports it
+    kind: preprint   # OSF Preprint, not peer-reviewed; source: api.osf.io/v2/preprints/3k7tn (checked 2026-12-19)
     title_en: Banchenko Business Model (NFT-funding)
     title_ru: Бизнес-модель Банченко (NFT-финансирование)
+    venue: OSF Preprints
+    doi: 10.31219/osf.io/3k7tn
     osf: osf.io/3k7tn
-    date: 2024-06
+    date: 2024-06-27
 
 # Patent applications grounding studies in this hub. Application numbers are provisional/pending
 # unless shown as a granted serial; status should be confirmed in the linked Kazpatent repo.

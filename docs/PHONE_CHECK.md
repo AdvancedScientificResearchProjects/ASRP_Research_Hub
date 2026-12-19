@@ -1,6 +1,8 @@
-# Checking on a phone: what to open and what to look at
+**English | [Русский](PHONE_CHECK.ru.md)**
 
-**English | [Русская версия](PHONE_CHECK.ru.md)**
+[ASRP Research Hub](../README.md) › [Site map](README.md) › **Checking on a phone**
+
+# Checking on a phone: what to open and what to look at
 
 The automated checks (`python3 -m unittest discover -s tests`) look at the files, not at a screen. This page is a short
 list for a person with a phone in hand. It takes about 10 minutes.
@@ -30,7 +32,7 @@ In each, the light and the dark theme.
   stacked in one cell, in the same order as the column names in the header. They fit the screen with no sideways
   scroll.
 - **Long names.** Long repository names in the fact sheets of study and patent pages wrap inside the cell.
-- **Links.** The "Start here" table of the README leads to the index pages; every page has breadcrumbs and previous/next links.
+- **Links.** The "Start here" table of the README leads to the index pages; every generated page opens with the section bar (an icon and a label per section; it wraps onto two or three lines, the page does not scroll sideways) and breadcrumbs, and ends with previous/next links and "Back to top · ASRP Research Hub · Site map".
 
 ## Known in advance
 
