@@ -1,6 +1,6 @@
 # Безопасность / Security
 
-[asrp.research-hub](README.md) › Безопасность / Security
+[ASRP_Research_Hub](README.md) › Безопасность / Security
 
 ## РУССКАЯ ВЕРСИЯ
 

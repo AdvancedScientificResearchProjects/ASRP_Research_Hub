@@ -7,7 +7,7 @@
 </div>
 
 <!-- asrp.memory:passport -->
-> **Passport:** `asrp.research-hub` · status `active` · classification `INTERNAL` · mounted in [asrp.memory](https://github.com/AdvancedScientificResearchProjects/asrp.memory) at `sources/research-hub` · machine-readable: [`metadata.yaml`](./metadata.yaml)
+> **Passport:** `ASRP_Research_Hub` · status `active` · classification `INTERNAL` · mounted in [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory) at `sources/research-hub` · machine-readable: [`metadata.yaml`](./metadata.yaml)
 
 **A registry hub that cross-references one body of ASRP scientific work across three parallel surfaces — a multi-stream research registry.**
 
@@ -17,7 +17,7 @@
 
 | Repository | Status |
 |---|---|
-| `asrp.research-hub` | ACTIVE |
+| `ASRP_Research_Hub` | ACTIVE |
 
 **Organization:** Advanced Scientific Research Projects (ASRP)
 
@@ -254,7 +254,7 @@ only, and no `researchgate/` infrastructure exists in this repository yet.
 ## Structure
 
 ```
-asrp.research-hub/
+ASRP_Research_Hub/
 │
 ├── README.md                         # Hub entry point (English)
 ├── README.ru.md                      # Hub entry point (Russian)
