@@ -660,6 +660,7 @@ def landing(m, root, lang):
         "N": len(S), "NPUB": npub, "NPRIV": len(S) - npub, "NPUBS": len(m["pubs"]), "NPAT": len(m["patents"]),
         "NFAM": len(m["families"]), "NJOURNAL": sum(q.get("kind") == "self-published" for q in m["pubs"]), "GEN": GEN, "GLANCE": "\n".join(glance), "COUNTS": counts(m, lang),
         "LATEST": "\n".join(f"- {pub_line(p, q)}" for q in m["pubs"][:5]),
+        "ECOSYSTEM": "\n".join(f"- [{e['repo']}]({ORG}/{e['repo']}): {e['role_' + lang]}" for e in hub.get("ecosystem", []) if e.get("public")),
         "HUB_VISIBILITY": hub.get("visibility", "private"), "HUB_STATUS": str(hub.get("status", "")).lower(),
         "OVERVIEW_FIG": "\n".join(p.figure("hub-overview", t["fig_overview"])).strip(),
         "STREAMS_FIG": "\n".join(p.figure("streams", t["fig_streams"])).strip(),
@@ -678,8 +679,8 @@ def landing(m, root, lang):
 def jsonld(m) -> str:
     g = [{"@type": "Dataset", "@id": f"{HUB_URL}#hub", "name": "ASRP Research Hub", "alternateName": "Научный хаб ASRP",
           "url": HUB_URL, "inLanguage": ["en", "ru"],
-          "creator": {"@type": "Organization", "@id": ROR, "name": "Advanced Scientific Research Projects LLC",
-                      "alternateName": "ASRP", "url": m["meta"]["hub"]["website"], "identifier": ROR, "sameAs": ROR}}]
+          "creator": {"@type": "Organization", "@id": ROR, "name": "Advanced Scientific Research Projects",
+                      "legalName": m["meta"]["hub"]["organization"], "alternateName": m["meta"]["hub"]["organization_alternate"], "url": m["meta"]["hub"]["website"], "identifier": ROR, "sameAs": ROR}}]
     for f in m["families"]:
         g.append({"@type": "CreativeWorkSeries", "@id": f"{BLOB}/docs/families/{f['id']}.md", "identifier": f["id"],
                   "name": f["name_en"], "alternateName": f["name_ru"], "isPartOf": {"@id": f"{HUB_URL}#hub"}})
@@ -697,7 +698,9 @@ def jsonld(m) -> str:
              "@id": f"{BLOB}/docs/publications/{q['id']}.md", "identifier": q["id"], "name": q["title_en"],
              "alternateName": q["title_ru"], "about": [{"@id": f"{BLOB}/docs/studies/{s['slug']}.md"} for s in q["studies"]]}
         if q.get("authors"):
-            n["author"] = [{"@type": "Person", "name": a} for a in q["authors"]]
+            orcid = m["meta"]["hub"].get("author_orcid") or {}
+            n["author"] = [dict({"@type": "Person", "name": a}, **({"sameAs": f"https://orcid.org/{orcid[a]}"} if a in orcid else {}))
+                           for a in q["authors"]]
         if q["date"]:
             n["datePublished"] = q["date"]
         if q.get("doi"):
@@ -709,8 +712,11 @@ def jsonld(m) -> str:
             n["additionalType"] = "preprint, not peer-reviewed"
         if q.get("venue") and q.get("kind") != "preprint":                   # a preprint server is not a periodical
             n["isPartOf"] = {"@type": "Periodical", "name": q["venue"]}
-        if q.get("caveat_en"):
-            n["comment"] = flat(q["caveat_en"])
+        notes = [flat(q["caveat_en"])] if q.get("caveat_en") else []
+        if q.get("crossref_type"):
+            notes.append(f"Crossref registers this DOI as record type \"{q['crossref_type']}\".")
+        if notes:
+            n["comment"] = " ".join(notes)
         g.append(n)
     for q in m["patents"]:
         n = {"@type": "CreativeWork", "@id": f"{BLOB}/docs/patents/README.md#{q['id']}", "identifier": q["application"],

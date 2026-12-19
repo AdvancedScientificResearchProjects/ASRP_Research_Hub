@@ -14,7 +14,30 @@ hub:
   status: Active               # hub maintenance status; stream statuses are per-stream below
   visibility: public           # real GitHub visibility of THIS repository; made public 2026-12-19
   version: 1.0
-  organization: Advanced Scientific Research Projects (ASRP)
+  organization: Advanced Scientific Research Projects LLC
+  organization_alternate: ASRP
+  author_orcid:                # public ORCID iDs of publication authors (sameAs on their Person nodes in registry.jsonld)
+    Denis Banchenko: 0000-0002-1286-2981
+    Mykhailo Kapustin: 0009-0004-6680-7349
+  # Public repositories of the ASRP ecosystem, rendered as the "ASRP ecosystem" block (README EN/RU, llms.txt).
+  # Flip a closed repo to public by changing `public: false` to `true`: it appears in the next build.
+  ecosystem:
+    - repo: ASRP_Ecosystem_Marketing
+      public: true
+      role_en: "the ASRP ecosystem hub, covering what the group has built, what backs it, and how to partner or support"
+      role_ru: "хаб экосистемы ASRP — что построено, чем это подкреплено, как стать партнёром или поддержать"
+    - repo: ASRP_ASRP.media_Documents
+      public: true
+      role_en: "media catalogue, interviews, articles and research pieces about ASRP"
+      role_ru: "медиакаталог: интервью, статьи и материалы об ASRP"
+    - repo: ASRP_ASRP.press_Documents      # not public yet
+      public: false
+      role_en: "press and publication documents"
+      role_ru: "документы прессы и публикаций"
+    - repo: ASRP_Arcanum12th_Documents     # not public yet
+      public: false
+      role_en: "Arcanum 12th documents"
+      role_ru: "документы Arcanum 12th"
   website: https://asrp.tech
   email: info@asrp.tech
   description_en: >
@@ -453,6 +476,7 @@ publications:
     title_ru: Клиническая валидация Inspira-X (Clinical Validation of Inspira-X)
     venue: ASRP Science
     doi: 10.66082/asrp-2026-001
+    crossref_type: dataset   # Crossref registers this DOI as record type "dataset" (checked 2026-12-19); the schema.org type below is kept
     full_title: "Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback"
     authors: ["Valeria Ovseannicova", "Alexandr Ovseannicov", "Galina Ovseannicova", "Denis Banchenko", "Ivan Savelev", "Mykhailo Kapustin"]
     date: 2026
@@ -562,6 +586,7 @@ publications:
     title_ru: Реинкарнация как объект междисциплинарного исследования
     venue: ASRP Science
     doi: 10.66082/asrp-2026-002
+    crossref_type: dataset   # Crossref registers this DOI as record type "dataset" (checked 2026-12-19); the schema.org type below is kept
     full_title: "Reincarnation as an Object of Interdisciplinary Research and Its Legal, Social, and Political Implications: A Scientific Paradigm in the “Mirror” of Reincarnation — From Theoretical and Philosophical Concepts to Scientific Analysis, Research, and Verification"
     authors: ["Denis Banchenko", "Valeria Ovseannicova", "Mykhailo Kapustin", "Kyryl Zmiienko", "Nikolai Khorev", "Ivan Savelev", "Uladzislau Semiletau"]
     date: 2026
@@ -576,6 +601,7 @@ publications:
     short_title_ru: Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях
     venue: ASRP Science
     doi: 10.66082/asrp-2026-003
+    crossref_type: dataset   # Crossref registers this DOI as record type "dataset" (checked 2026-12-19); the schema.org type below is kept
     full_title: "Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)"
     authors: ["Denis Banchenko", "Valeria Ovseannicova", "Mykhailo Kapustin", "Kyryl Zmiienko"]
     date: 2026
@@ -655,11 +681,12 @@ patents:
 # --- asrp.memory uniform passport (common keys; see asrp.memory index.md § Источники) ---
 id: ASRP_Research_Hub
 title: "ASRP Research Hub"
-title_ru: "Исследовательский хаб ASRP"
-organization: AdvancedScientificResearchProjects
+title_ru: "Научный хаб ASRP"
+organization: Advanced Scientific Research Projects LLC
+github_org: AdvancedScientificResearchProjects
 type: hub
 status: active
-data_classification: INTERNAL
+data_classification: PUBLIC
 description: "Publication registry keyed by DOI, study repositories (studies/), standalone PDF reports (reports/), journal."
 description_ru: "Реестр публикаций по DOI, репозитории исследований (studies/), отдельные PDF-отчёты (reports/), журнал."
 language: [en, ru]

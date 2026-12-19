@@ -168,6 +168,11 @@ How to report a problem and what never enters this repository: [`SECURITY.md`](S
 Each study links to its own repository from its page ([Studies](docs/studies/README.md)). Machine-readable links to
 the ASRP ecosystem: [`.asrp/project.yaml`](.asrp/project.yaml).
 
+Other public ASRP repositories:
+
+- [ASRP_Ecosystem_Marketing](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing): the ASRP ecosystem hub, covering what the group has built, what backs it, and how to partner or support
+- [ASRP_ASRP.media_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.media_Documents): media catalogue, interviews, articles and research pieces about ASRP
+
 ## Patent applications
 
 <a id="patent-connection--patent-portfolio"></a>

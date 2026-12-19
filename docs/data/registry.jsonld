@@ -14,7 +14,8 @@
    "creator": {
     "@type": "Organization",
     "@id": "https://ror.org/03v7hjb52",
-    "name": "Advanced Scientific Research Projects LLC",
+    "name": "Advanced Scientific Research Projects",
+    "legalName": "Advanced Scientific Research Projects LLC",
     "alternateName": "ASRP",
     "url": "https://asrp.tech",
     "identifier": "https://ror.org/03v7hjb52",
@@ -286,7 +287,8 @@
     },
     {
      "@type": "Person",
-     "name": "Denis Banchenko"
+     "name": "Denis Banchenko",
+     "sameAs": "https://orcid.org/0000-0002-1286-2981"
     },
     {
      "@type": "Person",
@@ -294,7 +296,8 @@
     },
     {
      "@type": "Person",
-     "name": "Mykhailo Kapustin"
+     "name": "Mykhailo Kapustin",
+     "sameAs": "https://orcid.org/0009-0004-6680-7349"
     }
    ],
    "datePublished": "2026",
@@ -307,7 +310,7 @@
     "@type": "Periodical",
     "name": "ASRP Science"
    },
-   "comment": "Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher; not independently reviewed. It is not a clinical validation in the regulatory sense, whatever its title says."
+   "comment": "Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher; not independently reviewed. It is not a clinical validation in the regulatory sense, whatever its title says. Crossref registers this DOI as record type \"dataset\"."
   },
   {
    "@type": "ScholarlyArticle",
@@ -319,7 +322,8 @@
    "author": [
     {
      "@type": "Person",
-     "name": "Denis Banchenko"
+     "name": "Denis Banchenko",
+     "sameAs": "https://orcid.org/0000-0002-1286-2981"
     },
     {
      "@type": "Person",
@@ -327,7 +331,8 @@
     },
     {
      "@type": "Person",
-     "name": "Mykhailo Kapustin"
+     "name": "Mykhailo Kapustin",
+     "sameAs": "https://orcid.org/0009-0004-6680-7349"
     },
     {
      "@type": "Person",
@@ -356,7 +361,7 @@
     "@type": "Periodical",
     "name": "ASRP Science"
    },
-   "comment": "Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation."
+   "comment": "Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation. Crossref registers this DOI as record type \"dataset\"."
   },
   {
    "@type": "ScholarlyArticle",
@@ -378,7 +383,8 @@
    "author": [
     {
      "@type": "Person",
-     "name": "Denis Banchenko"
+     "name": "Denis Banchenko",
+     "sameAs": "https://orcid.org/0000-0002-1286-2981"
     },
     {
      "@type": "Person",
@@ -386,7 +392,8 @@
     },
     {
      "@type": "Person",
-     "name": "Mykhailo Kapustin"
+     "name": "Mykhailo Kapustin",
+     "sameAs": "https://orcid.org/0009-0004-6680-7349"
     },
     {
      "@type": "Person",
@@ -403,7 +410,7 @@
     "@type": "Periodical",
     "name": "ASRP Science"
    },
-   "comment": "Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation. The text itself calls its result preliminary."
+   "comment": "Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation. The text itself calls its result preliminary. Crossref registers this DOI as record type \"dataset\"."
   },
   {
    "@type": "Report",
@@ -419,7 +426,8 @@
    "author": [
     {
      "@type": "Person",
-     "name": "Denis Banchenko"
+     "name": "Denis Banchenko",
+     "sameAs": "https://orcid.org/0000-0002-1286-2981"
     },
     {
      "@type": "Person",
@@ -449,7 +457,8 @@
    "author": [
     {
      "@type": "Person",
-     "name": "Denis Banchenko"
+     "name": "Denis Banchenko",
+     "sameAs": "https://orcid.org/0000-0002-1286-2981"
     },
     {
      "@type": "Person",
@@ -531,7 +540,8 @@
    "author": [
     {
      "@type": "Person",
-     "name": "Denis Banchenko"
+     "name": "Denis Banchenko",
+     "sameAs": "https://orcid.org/0000-0002-1286-2981"
     },
     {
      "@type": "Person",
@@ -647,7 +657,8 @@
     },
     {
      "@type": "Person",
-     "name": "Denis Banchenko"
+     "name": "Denis Banchenko",
+     "sameAs": "https://orcid.org/0000-0002-1286-2981"
     }
    ],
    "datePublished": "2024-01",
@@ -671,7 +682,8 @@
    "author": [
     {
      "@type": "Person",
-     "name": "Denis Banchenko"
+     "name": "Denis Banchenko",
+     "sameAs": "https://orcid.org/0000-0002-1286-2981"
     },
     {
      "@type": "Person",

@@ -133,6 +133,10 @@ How to report a problem and what never enters this repository: [`SECURITY.md`](S
 Each study links to its own repository from its page ([Studies](docs/studies/README.md)). Machine-readable links to
 the ASRP ecosystem: [`.asrp/project.yaml`](.asrp/project.yaml).
 
+Other public ASRP repositories:
+
+{{ECOSYSTEM}}
+
 ## Patent applications
 
 <a id="patent-connection--patent-portfolio"></a>
