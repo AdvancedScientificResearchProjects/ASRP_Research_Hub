@@ -31,9 +31,7 @@ Emitter programs — Hyperbolic Field. PRIVATE · not yet published; Planned; re
 
 ## What this study is
 
-A summary of this study has not been written into the registry yet; it will be taken from the study's own repository.
-
-Family context: Field studies of the "Hyperbolic Field" hypothesis across biological substrates — plant/seed growth, blood-plasma coagulation, yeast, crystal structure.
+A planned study in the Hyperbolic Field family on emitter programs. Its repository is not yet public, so the hub records only its title and planned status. No results are claimed here.
 
 ## Knowledge views
 

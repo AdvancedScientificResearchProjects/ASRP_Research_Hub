@@ -19,16 +19,19 @@
 | Type | self-published article (ASRP Science) |
 | Venue | ASRP Science |
 | Date | 2026 |
+| Authors (as printed on the paper) | Valeria Ovseannicova, Alexandr Ovseannicov, Galina Ovseannicova, Denis Banchenko, Ivan Savelev, Mykhailo Kapustin |
 | DOI | [`10.66082/asrp-2026-001`](https://doi.org/10.66082/asrp-2026-001) |
 | Full text | asrp.science journal mirror (private repository; no public link) |
 | Studies | [Inspira-X](../studies/inspira-x.md) |
 | Family | [Respiratory, clinical](../families/respiratory-clinical.md) |
 | ID | `inspira-x-clinical-validation` |
 
+**Full title**: Clinical Validation of the Inspira-X System: A Methodology for Correcting Breathing Patterns via Biofeedback
+
 ## How to cite this page
 
 ```text
-Clinical Validation of Inspira-X (2026). ASRP Science. https://doi.org/10.66082/asrp-2026-001
+Valeria Ovseannicova, Alexandr Ovseannicov, Galina Ovseannicova, Denis Banchenko, Ivan Savelev, Mykhailo Kapustin. Clinical Validation of Inspira-X (2026). ASRP Science. https://doi.org/10.66082/asrp-2026-001
 ```
 
 > All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not documented in its repository; patents are applications, not grants; no clinical validation exists.

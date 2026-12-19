@@ -31,9 +31,7 @@ Dream research — Dream research. PRIVATE · not yet published; Planned; reposi
 
 ## What this study is
 
-A summary of this study has not been written into the registry yet; it will be taken from the study's own repository.
-
-Family context: Lucid-dream induction, mnemonic dream synchronisation, and the economics of transcendental-state markets — the empirical foundation beneath GFS/GMS.
+A planned study that the registry describes as the foundation of GFS / GMS, its linked publications deal with lucid-dream induction and dream synchronisation. Its repository is not yet public, and no results are claimed here.
 
 ## Publications linked to this study
 
