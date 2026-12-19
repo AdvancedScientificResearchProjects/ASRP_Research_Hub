@@ -51,7 +51,7 @@ git submodule add ../<RepoName>.git studies/<descriptive-kebab-slug>
 `<code>…</code>`); URL ссылки не трогайте. Не используйте `<wbr>`: санитайзер GitHub его вырезает.
 Остальные таблицы сохраняют обычные столбцы и на телефоне могут прокручиваться внутри своего блока;
 новая широкая таблица объявляется в `tests/test_mobile.py` (`SCROLLING_TABLES`). См.
-[`docs/PHONE_CHECK.md`](../PHONE_CHECK.md).
+[`docs/PHONE_CHECK.ru.md`](../PHONE_CHECK.ru.md).
 
 - **DOI**: сверяйте с реальной страницей статьи/журнала, а не с догадкой агрегатора цитирований: у
   этого репозитория задокументирована история неверно приписанных DOI (см. **DOI provenance note**

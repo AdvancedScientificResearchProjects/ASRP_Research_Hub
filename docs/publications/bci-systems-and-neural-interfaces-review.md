@@ -37,6 +37,6 @@ Denis Banchenko, Valeria Ovseannicova, Ivan Savelyev. BCI Systems & Neural Inter
 
 ---
 
-← Previous: [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants](chrono-regulatory-hyperbolic-field.md) · ↑ [Publications](README.md) · Next: [GMS/GFS architectural whitepaper](gms-gfs-architectural-whitepaper.md) →
+← Previous: [Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (Combined report on three experimental studies)](chrono-regulatory-hyperbolic-field.md) · ↑ [Publications](README.md) · Next: [GMS/GFS architectural whitepaper](gms-gfs-architectural-whitepaper.md) →
 
 [↑ Back to top](#) · [ASRP Research Hub](../../README.md) · [Site map](../README.md)

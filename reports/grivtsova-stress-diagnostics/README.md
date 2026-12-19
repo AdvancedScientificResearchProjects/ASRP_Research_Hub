@@ -49,11 +49,11 @@ exception to "the hub stores no PDF" (see `CLAUDE.md`).
   исследованной группе.
 
 > ⚠ **Claim + data-provenance caveat / Оговорка к утверждениям и происхождению данных (spec B2/B4):**
-> This is a **peer-reviewed, openly-licensed (CC BY 4.0) publication** in which Grivtsova is a named
+> This is a **openly-licensed (CC BY 4.0) journal publication** (venue review status not confirmed) in which Grivtsova is a named
 > co-author — the EEG/stress figures reproduced here are the same figures already public in the
 > published paper (DOI above), not an internal or unpublished data leak. Clinical/physiological
 > findings are **as reported in the cited paper, not independently re-verified by ASRP**.
-> / Это **рецензируемая публикация с открытой лицензией (CC BY 4.0)**, где Гривцова — заявленный
+> / Это **журнальная публикация с открытой лицензией (CC BY 4.0)** (статус рецензирования в журнале не подтверждён), где Гривцова — заявленный
 > соавтор; воспроизведённые здесь ЭЭГ/стресс-рисунки — те же рисунки, что уже опубликованы в статье
 > (DOI выше), а не внутренняя или неопубликованная утечка данных. Клинические/физиологические
 > результаты приведены **как сообщается в цитируемой статье, независимо ASRP не перепроверялись**.

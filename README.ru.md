@@ -95,7 +95,7 @@
 
 - [Клиническая валидация Inspira-X (Clinical Validation of Inspira-X)](docs/publications/inspira-x-clinical-validation.ru.md) ⚠ — 2026
 - [Реинкарнация как объект междисциплинарного исследования](docs/publications/reincarnation-interdisciplinary-research.ru.md) ⚠ — 2026
-- [Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях](docs/publications/chrono-regulatory-hyperbolic-field.ru.md) ⚠ — 2026
+- [Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях (Сводный отчёт по трём экспериментальным исследованиям)](docs/publications/chrono-regulatory-hyperbolic-field.ru.md) ⚠ — 2026
 - [Обзор BCI-систем и нейроинтерфейсов (технологический обзор)](docs/publications/bci-systems-and-neural-interfaces-review.ru.md) — 2025-10
 - [Архитектурный whitepaper GMS/GFS](docs/publications/gms-gfs-architectural-whitepaper.ru.md) ⚠ — 2025-01
 
