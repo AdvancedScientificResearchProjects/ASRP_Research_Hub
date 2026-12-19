@@ -244,6 +244,7 @@ only, and no `researchgate/` infrastructure exists in this repository yet.
 | Name | Role | Responsibilities |
 |---|---|---|
 | **Denis Banchenko** | Program Director, Author of Research Methodology & Technology | Project coordination, methodology design |
+| **Valeria Ovseannicova** | CBE (Chief Biomedical Engineer), Founder of ASRP | Biomedical engineering |
 | **Ivan Savelyev** | Science Director & Editor-in-Chief of ASRP.science | Scientific methodology, peer review |
 | **Mykhailo Kapustin** | CTO & Director of AI and IT Department | AI infrastructure, IT systems |
 
