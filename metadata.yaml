@@ -31,38 +31,27 @@ hub:
 # Streams / Потоки — three independent surfaces for the same body of work.
 streams:
   stream_1_study_repos:
-    name_en: Stream 1 — GitHub study repositories
-    name_ru: Поток 1 — GitHub-исследования
+    name_en: GitHub study repositories (stream 1)
+    name_ru: GitHub-репозитории исследований (поток 1)
     status: Active              # material present and navigable
-    note_en: 14 study repositories connected as git submodules under studies/. Two heavy ones (blood-plasma 948 MB, saccharomyces 2.4 GB) are gitlink-only (no bytes cloned).
-    note_ru: 14 репозиториев-исследований подключены как git-субмодули в studies/. Два тяжёлых (blood-plasma 948 МБ, saccharomyces 2.4 ГБ) подключены gitlink-указателем (байты не клонируются).
+    note_en: Each study has its own repository with the code, data and method. The hub links them under studies/; some are public, the rest are private and not yet published. Two very large ones are linked by pointer only.
+    note_ru: У каждого исследования свой репозиторий с кодом, данными и методом. Хаб ссылается на них из папки studies/; часть публичные, остальные приватные и ещё не опубликованы. Два очень больших подключены только указателем.
   stream_2_researchgate:
-    name_en: Stream 2 — ResearchGate profiles
-    name_ru: Поток 2 — профили ResearchGate
+    name_en: ResearchGate (stream 2)
+    name_ru: ResearchGate (поток 2)
     status: Planned             # reserved, not yet built
-    note_en: Not implemented. ResearchGate blocks automated requests (HTTP 403); snapshots are manual, by the owner. RG ID is reference-only.
-    note_ru: Не реализовано. ResearchGate блокирует автоматические запросы (HTTP 403); снапшоты ручные, от владельца. RG ID — только справочно.
+    note_en: Author profiles and papers on ResearchGate. Planned, not connected yet; nothing from it is shown in the hub.
+    note_ru: Профили авторов и статьи на ResearchGate. Запланировано, пока не подключено; ничего из этого в хабе не показано.
   stream_3_journal:
-    name_en: Stream 3 — asrp.science journal
-    name_ru: Поток 3 — журнал asrp.science
-    status: Active               # connected 2026-07-19
+    name_en: asrp.science journal (stream 3)
+    name_ru: Журнал asrp.science (поток 3)
+    status: Active
     submodule: journal/documents
     repo: asrp.science-documents
     url: https://github.com/AdvancedScientificResearchProjects/asrp.science-documents
     visibility: private
-    note_en: >
-      Connected 2026-07-19 as the journal/documents submodule. The asrp.science documents
-      database was confirmed genuinely thin (9 rows, only 2 active/published/DOI-bearing
-      articles) before any extraction pipeline was built, then cross-checked twice more —
-      the live site and the public GraphQL API (asrp.science/public-graphql) both
-      independently agree. ASRP is its own Crossref publisher, DOI prefix 10.66082 ("ASRP Science").
-    note_ru: >
-      Подключено 2026-07-19 как субмодуль journal/documents. БД документов asrp.science
-      подтверждена действительно тонкой (9 строк, только 2 активные/опубликованные статьи
-      с DOI) ещё до построения пайплайна извлечения, затем дважды дополнительно сверена —
-      живой сайт и публичный GraphQL API (asrp.science/public-graphql) независимо
-      подтверждают то же самое. ASRP — собственный Crossref-издатель, DOI-префикс 10.66082
-      («ASRP Science»).
+    note_en: ASRP's own journal and imprint. It issues its own DOIs under the prefix 10.66082 ("ASRP Science"). Its peer-review process is not documented here.
+    note_ru: Собственный журнал и издательская марка ASRP. Выдаёт собственные DOI с префиксом 10.66082 («ASRP Science»). Процесс рецензирования здесь не описан.
 
 
 # Study families / Семейства исследований. `studies[].family` refers to `id`. name_* is the display name used by

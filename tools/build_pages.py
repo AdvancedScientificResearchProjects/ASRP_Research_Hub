@@ -9,7 +9,7 @@ Writes:
     docs/families/README(.ru).md, <id>(.ru).md  family index and one page per family
     docs/publications/README(.ru).md, <id>...   index by year and one page per publication
     docs/patents/README(.ru).md                 patent applications (one anchor per application)
-    docs/streams/README(.ru).md                 the three streams
+    docs/streams/README(.ru).md                 where ASRP research is published (3 channels)
     docs/data/registry.jsonld                   schema.org @graph of every entity (agents, a future Pages site)
     README.md, README.ru.md                     the landing page, only when tools/templates/README.<lang>.md exists
 
@@ -55,7 +55,7 @@ L = {
     "en": dict(
         switch="**English | [Русский]({})**", hub="ASRP Research Hub", docs="Site map",
         studies="Studies", families="Study families", pubs="Publications", patents="Patent applications",
-        streams="Streams", knowledge="Knowledge views", prev="Previous", next="Next", top="Back to top",
+        streams="Where published", knowledge="Knowledge views", prev="Previous", next="Next", top="Back to top",
         public="Public", private="Private — not yet published", fact="Fact sheet", field="Field", value="Value",
         family="Family", status="Status", visibility="Repository", repo_public="public repository {}",
         repo_private="not yet published (no public link)", gitlink="gitlink-only, {}",
@@ -105,7 +105,7 @@ L = {
     "ru": dict(
         switch="**[English]({}) | Русский**", hub="Научный хаб ASRP", docs="Карта сайта",
         studies="Исследования", families="Семейства исследований", pubs="Публикации", patents="Патентные заявки",
-        streams="Потоки", knowledge="Представления знаний", prev="Назад", next="Дальше", top="Наверх",
+        streams="Где публикуется", knowledge="Представления знаний", prev="Назад", next="Дальше", top="Наверх",
         public="Публичное", private="Приватное — ещё не опубликовано", fact="Паспорт", field="Поле", value="Значение",
         family="Семейство", status="Статус", visibility="Репозиторий", repo_public="публичный репозиторий {}",
         repo_private="ещё не опубликован (публичной ссылки нет)", gitlink="только gitlink, {}",
@@ -568,7 +568,7 @@ def streams_page(m, root, lang):
     p = Page(root, "docs/streams/README", lang)
     t = p.t
     o = p.head([("README", t["hub"])], t["streams"])
-    o += p.figure("streams", "Three streams flowing into the registry hub" if lang == "en" else "Три потока, впадающие в хаб-реестр")
+    o += p.figure("streams", "Three publication channels linked by the registry hub" if lang == "en" else "Три канала публикации, связанные хабом-реестром")
     for s in m["meta"]["streams"].values():
         o += [f"## {s['name_' + lang]}", "", f"**{t['stream_status']}:** {STREAM_ST[lang][s['status']]}", "",
               flat(s.get(f"note_{lang}")), ""]
@@ -616,7 +616,7 @@ def landing(m, root, lang):
     hub = m["meta"]["hub"]
     vals = {
         "N": len(S), "NPUB": npub, "NPRIV": len(S) - npub, "NPUBS": len(m["pubs"]), "NPAT": len(m["patents"]),
-        "NFAM": len(m["families"]), "GEN": GEN, "GLANCE": "\n".join(glance), "COUNTS": counts(m, lang),
+        "NFAM": len(m["families"]), "NJOURNAL": sum(q.get("kind") == "self-published" for q in m["pubs"]), "GEN": GEN, "GLANCE": "\n".join(glance), "COUNTS": counts(m, lang),
         "LATEST": "\n".join(f"- {pub_line(p, q)}" for q in m["pubs"][:5]),
         "HUB_VISIBILITY": hub.get("visibility", "private"), "HUB_STATUS": str(hub.get("status", "")).lower(),
         "OVERVIEW_FIG": "\n".join(p.figure("hub-overview", t["fig_overview"])).strip(),
