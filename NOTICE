@@ -1,0 +1,23 @@
+ASRP_Research_Hub - third-party material and licence boundaries
+
+The original content of this repository is by Advanced Scientific Research Projects LLC
+(Florida, USA; Kazakhstan entity: ТОО ПНИР) and is licensed under CC BY 4.0 (see LICENSE);
+code in tools/ and tests/ is licensed under MIT (see LICENSE-CODE).
+
+The following is NOT covered by that grant and keeps its own copyright and licence terms:
+
+1. Git submodules (journal/documents and the study repositories under studies/) are separate
+   works. Each is governed by the licence stated in its own repository. This hub only links to
+   them; it does not relicense them. Some are private or not cloned by default.
+2. Papers, figures and other material under reports/ that were published by third-party publishers
+   or co-authors keep their original terms. For example, reports/grivtsova-stress-diagnostics/ is
+   licensed under CC BY 4.0, as stated in its README and metadata.yaml. See each reports/<slug>/
+   README.md and metadata.yaml for the terms of that item.
+3. Cited works, titles, abstracts, DOIs and bibliographic data listed in the registry remain the
+   property of their authors and publishers; the registry cites them for identification only.
+4. Knowledge material under docs/knowledge/ and knowledge/ (including any third-party libraries
+   or files in them) is covered by the notices that accompany it there, where present.
+5. The private/ submodule is restricted and is not part of the public grant.
+6. Names, logos and trademarks are not licensed.
+
+Where a file or folder carries its own licence statement, that statement prevails for that item.

@@ -1,19 +1,28 @@
-ASRP Proprietary License Notice
+Creative Commons Attribution 4.0 International (CC BY 4.0)
 
-Copyright (c) 2023-2026 Advanced Scientific Research Projects LLP.
-All rights reserved.
+Copyright (c) 2023-2026 Advanced Scientific Research Projects LLC (Florida, USA).
 
-This repository is the research registry hub of Advanced Scientific Research Projects
-(ASRP / ТОО «Перспективные Научно-Исследовательские Разработки»). No permission to copy,
-modify, distribute, sublicense, or use its contents outside ASRP is granted unless a
-separate written agreement says otherwise.
+Unless stated otherwise, the original text, tables, diagrams, metadata and documentation in this
+repository are licensed under the Creative Commons Attribution 4.0 International License.
 
-Third-party material keeps its own copyright and license terms. In particular:
+You are free to:
+  Share  - copy and redistribute the material in any medium or format, for any purpose, even commercially.
+  Adapt  - remix, transform, and build upon the material for any purpose, even commercially.
 
-- Study repositories connected as git submodules under studies/ and journal/ are separate
-  works under their own licenses; this notice does not change their licensing.
-- Papers, figures and other material under reports/ that were published by third-party
-  publishers or co-authors keep their original terms. For example,
-  reports/grivtsova-stress-diagnostics/ is licensed under CC BY 4.0, as stated in its
-  README and metadata.yaml.
-- Cited works listed in this registry remain the property of their authors and publishers.
+Under the following terms:
+  Attribution - You must give appropriate credit (for example, "Advanced Scientific Research
+  Projects LLC, ASRP_Research_Hub, https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub"),
+  provide a link to the license, and indicate if changes were made. You may do so in any reasonable
+  manner, but not in any way that suggests the licensor endorses you or your use.
+  No additional restrictions - You may not apply legal terms or technological measures that legally
+  restrict others from doing anything the license permits.
+
+Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
+Human-readable summary: https://creativecommons.org/licenses/by/4.0/
+
+Exceptions
+  - Source code in tools/ and tests/ is licensed under the MIT License: see LICENSE-CODE.
+  - Third-party material keeps its own copyright and license terms: see NOTICE.
+
+The licence covers the contents of this repository only. It grants no rights in the names,
+logos or trademarks of Advanced Scientific Research Projects LLC or its affiliates.
