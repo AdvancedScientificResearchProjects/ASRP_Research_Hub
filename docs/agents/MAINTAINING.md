@@ -109,7 +109,7 @@ by `tools/build_visuals.py`. `evidence-strip` draws public studies only and is n
 
 ## Closed module `private/`
 
-`private/` is the git submodule [`ASRP_Research_Hub_Sensitive`](https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub_Sensitive)
+`private/` is the git submodule `ASRP_Research_Hub_Sensitive` (private repository; access for ASRP members only)
 (RESTRICTED, never published). It holds private-study knowledge, third-party full texts under NC or unclear
 licences, documents with unresolved image rights, and raw self-audit data. `.gitmodules` sets `update = none`,
 so a public clone does not fetch it; people with access run `git submodule update --init private`. Public

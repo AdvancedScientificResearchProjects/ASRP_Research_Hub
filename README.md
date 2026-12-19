@@ -23,7 +23,7 @@ ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of AS
 </div>
 
 <!-- asrp.memory:passport -->
-> **Passport:** `ASRP_Research_Hub` · status `active` · repository visibility `private` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/registry.jsonld`](docs/data/registry.jsonld)
+> **Passport:** `ASRP_Research_Hub` · status `active` · repository visibility `public` · machine-readable: [`metadata.yaml`](metadata.yaml) · [`docs/data/registry.jsonld`](docs/data/registry.jsonld)
 
 ## Start here
 
@@ -52,13 +52,7 @@ Which study families produced which kinds of output. Hyperbolic Field → own im
 
 </details>
 
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/evidence-strip-mobile.en.svg"><img src="docs/assets/visuals/evidence-strip.en.svg" width="100%" alt="Evidence strength: findings of public studies by evidence level"></picture>
-
-<details><summary>Figure description</summary>
-
-1319 recorded findings in 5 knowledge corners, by evidence level. All corners: E0 403 · E1 898 · E2 18 · E3 0 · E4 0. Agricultural: E0 22 · E1 183 · E2 8 · E3 0 · E4 0 (213 findings); Blood plasma: E0 87 · E1 204 · E2 0 · E3 0 · E4 0 (291 findings); Yeast (S. cerevisiae): E0 61 · E1 167 · E2 4 · E3 0 · E4 0 (232 findings); UAP reverse engineering: E0 216 · E1 312 · E2 6 · E3 0 · E4 0 (534 findings); QTDSA sensor array: E0 17 · E1 32 · E2 0 · E3 0 · E4 0 (49 findings). Counts of findings by the level of support recorded for them (ADR-0006). This is a map of how strongly things are shown, not a verdict that they are true.
-
-</details>
+<!-- figure-slot: evidence-strip — no docs/assets/visuals/evidence-strip.en.svg yet; page figures are written by tools/build_hub_figures.py -->
 
 ## Overview
 

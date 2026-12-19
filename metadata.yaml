@@ -12,7 +12,7 @@ hub:
   title_ru: Научный хаб ASRP
   type: registry-hub           # navigation index, not a content store / навигационный индекс, не хранилище
   status: Active               # hub maintenance status; stream statuses are per-stream below
-  visibility: private          # real GitHub visibility of THIS repository (2026-12-19); the owner flips it when the hub is published
+  visibility: public           # real GitHub visibility of THIS repository; made public 2026-12-19
   version: 1.0
   organization: Advanced Scientific Research Projects (ASRP)
   website: https://asrp.tech

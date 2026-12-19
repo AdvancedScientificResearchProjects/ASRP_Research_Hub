@@ -28,8 +28,8 @@
   breathing techniques, diet (no sugar, spirulina/chlorella, raw chocolate), light therapy to
   restore pineal function, hemisphere-synchronisation exercises, the "subjective minute" technique,
   forward/backward step counting.
-- **Results (as reported in the paper):** the method is effective regardless of geography, health
-  status or participants' baseline predisposition to lucid dreams; 90% of participants reported
+- **Results (as reported in the paper; not independently verified, not medical advice):** the authors
+  report that the method worked across geography and participants' baseline predisposition to lucid dreams; 90% of participants reported
   better sleep quality and more vivid dreams, 10% reported increased anxiety (linked to external
   factors). Peak practice activity was in December, when participants recognised the techniques'
   importance. Lucid-dream states coincide statistically significantly with above-average PWB
