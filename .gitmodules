@@ -45,3 +45,8 @@
 [submodule "journal/documents"]
 	path = journal/documents
 	url = ../asrp.science-documents.git
+[submodule "private"]
+	path = private
+	url = ../ASRP_Research_Hub_Sensitive.git
+	update = none
+	branch = main

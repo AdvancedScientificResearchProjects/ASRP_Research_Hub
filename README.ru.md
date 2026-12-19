@@ -288,6 +288,7 @@ ASRP_Research_Hub/
 ├── metadata.yaml                     # Машиночитаемый источник истины
 ├── .asrp/project.yaml                # Связи с экосистемой ASRP (контур управления, стандарт)
 ├── .gitmodules                       # Указатели субмодулей Потоков 1 и 3
+├── private/                          → ASRP_Research_Hub_Sensitive (закрытый модуль, PRIVATE; не публикуется)
 │
 ├── archive/                          # Байт-в-байт копии файлов до правки формулировок
 │
