@@ -7,7 +7,7 @@
 
 <details><summary>Описание рисунка</summary>
 
-ПЕРСПЕКТИВНЫЕ НАУЧНО-ИССЛЕДОВАТЕЛЬСКИЕ РАЗРАБОТКИ. ASRP Научный хаб. Одна совокупность исследований ASRP, связанная через три потока. 14 исследований; 7 публичных · 7 приватных; 7 отчётов; 2 DOI журнала.
+ПЕРСПЕКТИВНЫЕ НАУЧНО-ИССЛЕДОВАТЕЛЬСКИЕ РАЗРАБОТКИ. ASRP Научный хаб. Одна совокупность исследований ASRP, связанная через три потока. 14 исследований; 5 публичных · 9 приватных; 7 отчётов; 2 DOI журнала.
 
 </details>
 </div>
@@ -56,7 +56,7 @@
 |   | Раздел | Что внутри | Статус |
 |:-:|---|---|---|
 | <img src="docs/assets/visuals/icons/overview.svg" width="28" alt=""> | **[Обзор](#обзор)** | Что такое хаб; три потока; честно о текущем состоянии | Доступно |
-| <img src="docs/assets/visuals/icons/studies.svg" width="28" alt=""> | **[Реестр исследований](#реестр-исследований)** | 14 репо-исследований: 7 публичных, 7 приватных | Доступно |
+| <img src="docs/assets/visuals/icons/studies.svg" width="28" alt=""> | **[Реестр исследований](#реестр-исследований)** | 14 репо-исследований: 5 публичных, 9 приватных | Доступно |
 | <img src="docs/assets/visuals/icons/publications.svg" width="28" alt=""> | **[Реестр публикаций и отчётов](#реестр-публикаций-и-отчётов)** | DOI-сид статей + отдельные PDF-отчёты | В работе |
 | <img src="docs/assets/visuals/icons/families.svg" width="28" alt=""> | **[Семейства исследований](#семейства-исследований)** | Секции по семействам со ссылками на исследования | Доступно |
 | <img src="docs/assets/visuals/icons/streams.svg" width="28" alt=""> | **[Потоки (1 · 2 · 3)](#потоки-1--2--3)** | Потоки 1 и 3 активны; Поток 2 запланирован | Смешанный |
@@ -89,7 +89,7 @@ ASRP живёт на трёх параллельных поверхностях,
 Этот README — **навигационный хаб**: две таблицы реестра (Исследования и Публикации и отчёты) —
 центральные точки входа; каждое исследование ссылается на свой репозиторий с полным материалом.
 
-**Честно о текущем состоянии.** Из 14 зарегистрированных репозиториев-исследований **7 публичные и 7
+**Честно о текущем состоянии.** Из 14 зарегистрированных репозиториев-исследований **5 публичные и 9
 приватные (ещё не опубликованы)** — реестр отмечает реальную видимость каждого, поэтому приватная
 запись никогда не подаётся как доступная. **Поток 3 подключён** (субмодуль `journal/documents`,
 2026-07-19) — БД журнала подтверждена действительно тонкой (9 строк, 2 активные/опубликованные, с DOI),
@@ -101,7 +101,7 @@ ASRP живёт на трёх параллельных поверхностях,
 ## Реестр исследований
 
 Поток 1 — 14 репозиториев-исследований GitHub, подключены как git-субмодули в `studies/`.
-**Видимость** — реальная текущая видимость каждого репо на GitHub (проверено 2026-07-17). Записи с
+**Видимость** — реальная текущая видимость каждого репо на GitHub (проверено 2026-12-19). Записи с
 отметкой **Приватное — ещё не опубликовано** недоступны публичному читателю; они перечислены, чтобы
 был виден охват программы, а не чтобы подразумевать их доступность. Тяжёлые исследования
 (`hyperbolic-blood-plasma` ~948 МБ, `hyperbolic-saccharomyces` ~2.4 ГБ) подключены gitlink-указателем —
@@ -111,7 +111,7 @@ ASRP живёт на трёх параллельных поверхностях,
 
 <details><summary>Описание рисунка</summary>
 
-Карта исследований: 14 репозиториев в 8 семействах. Hyperbolic Field: Сельское хозяйство (публичное), Плазма крови (публичное), Дрожжи (S. cerevisiae) (публичное), Кристалл DAAT (публичное), Программы эмиттера (приватное · ещё не опубликовано), Платформа (зонтик) (приватное · ещё не опубликовано); UAP / кибернетика: Реверс-инжиниринг UAP (публичное); Квантовые сенсоры: Массив сенсоров QTDSA (публичное); Искусство и сознание: ASRP.art (публичное, патент KZ 2025/0592.1 + PCT); GMS / GFS: Система прогнозирования (приватное · ещё не опубликовано, патент KZ 2025/1096.1), Ментальная система (приватное · ещё не опубликовано); Дыхание, клиника: Inspira-X (приватное · ещё не опубликовано, патент KZ 2025/0914.1); Сновидения: Исследование сновидений (приватное · ещё не опубликовано); Нейроинтеграция: ASRP.drift (приватное · ещё не опубликовано, патент KZ 413554).
+Карта исследований: 14 репозиториев в 8 семействах. Hyperbolic Field: Сельское хозяйство (публичное), Плазма крови (публичное), Дрожжи (S. cerevisiae) (публичное), Кристалл DAAT (приватное · ещё не опубликовано), Программы эмиттера (приватное · ещё не опубликовано), Платформа (зонтик) (приватное · ещё не опубликовано); UAP / кибернетика: Реверс-инжиниринг UAP (публичное); Квантовые сенсоры: Массив сенсоров QTDSA (публичное); Искусство и сознание: ASRP.art (приватное · ещё не опубликовано, патент KZ 2025/0592.1 + PCT); GMS / GFS: Система прогнозирования (приватное · ещё не опубликовано, патент KZ 2025/1096.1), Ментальная система (приватное · ещё не опубликовано); Дыхание, клиника: Inspira-X (приватное · ещё не опубликовано, патент KZ 2025/0914.1); Сновидения: Исследование сновидений (приватное · ещё не опубликовано); Нейроинтеграция: ASRP.drift (приватное · ещё не опубликовано, патент KZ 413554).
 
 </details>
 
@@ -120,10 +120,10 @@ ASRP живёт на трёх параллельных поверхностях,
 | 1 | Hyperbolic Field — сельскохозяйственное<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;Agricultural_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study)<br>Публичное · Доступно<br>[`studies/hyperbolic-agricultural`](studies/hyperbolic-agricultural) |
 | 2 | Hyperbolic Field — плазма крови<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;BloodPlasma_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study)<br>Публичное (gitlink, 948 МБ) · Доступно<br>[`studies/hyperbolic-blood-plasma`](studies/hyperbolic-blood-plasma) |
 | 3 | Hyperbolic Field — дрожжи *Saccharomyces cerevisiae*<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;SaccharomycesCerevisiae_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study)<br>Публичное (gitlink, 2.4 ГБ) · Доступно<br>[`studies/hyperbolic-saccharomyces`](studies/hyperbolic-saccharomyces) |
-| 4 | Hyperbolic Field — кристалл DAAT<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;DAAT_&#8203;Crystal_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study)<br>Публичное · Доступно<br>[`studies/hyperbolic-daat-crystal`](studies/hyperbolic-daat-crystal) |
+| 4 | Hyperbolic Field — кристалл DAAT<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;DAAT_&#8203;Crystal_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_DAAT_Crystal_Study)<br>**Приватное — ещё не опубликовано** · Доступно<br>[`studies/hyperbolic-daat-crystal`](studies/hyperbolic-daat-crystal) |
 | 5 | Реверс-инжиниринг UAP<br>[ASRP_&#8203;UAP_&#8203;Reverse_&#8203;Engineering_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study)<br>Публичное · Доступно<br>[`studies/uap-reverse-engineering`](studies/uap-reverse-engineering) |
 | 6 | Квантовый массив сенсоров отклонения времени (QTDSA)<br>[ASRP_&#8203;Quantum-Grade_&#8203;Time_&#8203;Deviation_&#8203;Sensor_&#8203;Array-QTDSA](https://github.com/AdvancedScientificResearchProjects/ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA)<br>Публичное · Доступно<br>[`studies/qtdsa`](studies/qtdsa) |
-| 7 | Искусство и сознание (ASRP.art)<br>[ASRP_&#8203;Axionetic_&#8203;Sensing_&#8203;Reactions_&#8203;Platform_&#8203;in_&#8203;Art](https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art)<br>Публичное · Доступно<br>[`studies/axionetic-art`](studies/axionetic-art) |
+| 7 | Искусство и сознание (ASRP.art)<br>[ASRP_&#8203;Axionetic_&#8203;Sensing_&#8203;Reactions_&#8203;Platform_&#8203;in_&#8203;Art](https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art)<br>**Приватное — ещё не опубликовано** · Доступно<br>[`studies/axionetic-art`](studies/axionetic-art) |
 | 8 | Hyperbolic Field — программы эмиттера<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;Emitter_&#8203;Programs](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Emitter_Programs)<br>**Приватное — ещё не опубликовано** · Запланирован<br>[`studies/hyperbolic-emitter-programs`](studies/hyperbolic-emitter-programs) |
 | 9 | Hyperbolic Field — платформа (теоретический зонтик)<br>[ASRP_&#8203;Hyperbolic_&#8203;Field_&#8203;Platform_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Platform_Study)<br>**Приватное — ещё не опубликовано** · Запланирован<br>[`studies/hyperbolic-platform`](studies/hyperbolic-platform) |
 | 10 | Глобальная система прогнозирования (GFS)<br>[Global_&#8203;Forecasting_&#8203;System_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/Global_Forecasting_System_Study)<br>**Приватное — ещё не опубликовано** · Запланирован<br>[`studies/global-forecasting-system`](studies/global-forecasting-system) |
@@ -132,7 +132,7 @@ ASRP живёт на трёх параллельных поверхностях,
 | 13 | Исследование сновидений Банченко (фундамент GFS/GMS)<br>[Banchenko_&#8203;Dream_&#8203;Research_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/Banchenko_Dream_Research_Study)<br>**Приватное — ещё не опубликовано** · Запланирован<br>[`studies/banchenko-dream-research`](studies/banchenko-dream-research) |
 | 14 | ASRP.drift (ядро нейроинтеграции)<br>[ASRP_&#8203;Drift_&#8203;Study](https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study)<br>**Приватное — ещё не опубликовано** · Запланирован<br>[`studies/asrp-drift`](studies/asrp-drift) |
 
-7 публичных · 7 приватных (ещё не опубликованы). Потоки 2 (ResearchGate) и 3 (журнал) ссылаются на те же работы на других поверхностях.
+5 публичных · 9 приватных (ещё не опубликованы). Потоки 2 (ResearchGate) и 3 (журнал) ссылаются на те же работы на других поверхностях.
 
 ---
 
@@ -189,7 +189,7 @@ Inspira-X.
 - [`studies/hyperbolic-agricultural`](studies/hyperbolic-agricultural) — публичное
 - [`studies/hyperbolic-blood-plasma`](studies/hyperbolic-blood-plasma) — публичное, gitlink 948 МБ
 - [`studies/hyperbolic-saccharomyces`](studies/hyperbolic-saccharomyces) — публичное, gitlink 2.4 ГБ
-- [`studies/hyperbolic-daat-crystal`](studies/hyperbolic-daat-crystal) — публичное
+- [`studies/hyperbolic-daat-crystal`](studies/hyperbolic-daat-crystal) — **приватное — ещё не опубликовано**
 - [`studies/hyperbolic-emitter-programs`](studies/hyperbolic-emitter-programs) — **приватное — ещё не опубликовано**
 - [`studies/hyperbolic-platform`](studies/hyperbolic-platform) — **приватное — ещё не опубликовано** (теоретический зонтик над семейством)
 
@@ -221,11 +221,11 @@ Inspira-X.
 - [`studies/asrp-drift`](studies/asrp-drift) — **приватное — ещё не опубликовано**
 - Отчёт: [`bci-systems-and-neural-interfaces-review`](reports/bci-systems-and-neural-interfaces-review/)
 
-### Другие публичные исследования
+### Другие исследования
 
 - [`studies/uap-reverse-engineering`](studies/uap-reverse-engineering) — реверс-инжиниринг UAP — публичное
 - [`studies/qtdsa`](studies/qtdsa) — квантовый массив сенсоров отклонения времени — публичное
-- [`studies/axionetic-art`](studies/axionetic-art) — ASRP.art, искусство и сознание — публичное
+- [`studies/axionetic-art`](studies/axionetic-art) — ASRP.art, искусство и сознание — **приватное — ещё не опубликовано**
 - [`reports/forecasting-banchenko-technology`](reports/forecasting-banchenko-technology/) — прогнозирование по Banchenko-Technology (⚠ атрибуция BlackRock приведена как в статье, независимо не проверена)
 
 ### Запланировано, репозитория пока нет
@@ -241,13 +241,13 @@ Inspira-X.
 
 <details><summary>Описание рисунка</summary>
 
-Три потока, один реестр. Хаб связывает одну и ту же работу на трёх поверхностях. Главный ключ — DOI. Поток 1, GitHub-исследования: 14 репо: 7 публичных, 7 приватных (активен); Поток 2, Профили ResearchGate: RG блокирует ботов (HTTP 403) (запланирован · не построен); Поток 3, Журнал asrp.science: 2 активные статьи с DOI (10.66082) (активен). Каждый поток направлен в хаб ASRP\_Research\_Hub (реестр, а не хранилище); хаб ведёт к: Реестр исследований (14 строк · studies/); Реестр публикаций (сид по DOI); Отчёты (7 работ · reports/).
+Три потока, один реестр. Хаб связывает одну и ту же работу на трёх поверхностях. Главный ключ — DOI. Поток 1, GitHub-исследования: 14 репо: 5 публичных, 9 приватных (активен); Поток 2, Профили ResearchGate: RG блокирует ботов (HTTP 403) (запланирован · не построен); Поток 3, Журнал asrp.science: 2 активные статьи с DOI (10.66082) (активен). Каждый поток направлен в хаб ASRP\_Research\_Hub (реестр, а не хранилище); хаб ведёт к: Реестр исследований (14 строк · studies/); Реестр публикаций (сид по DOI); Отчёты (7 работ · reports/).
 
 </details>
 
 | Поток | Поверхность | Статус |
 |---|---|---|
-| **Поток 1** | GitHub-исследования (субмодули `studies/`) | **Активен** — 7 публичных, 7 приватных |
+| **Поток 1** | GitHub-исследования (субмодули `studies/`) | **Активен** — 5 публичных, 9 приватных |
 | **Поток 2** | Профили ResearchGate — ручной снапшот, RG блокирует ботов (403) | **Запланирован — не построен** |
 | **Поток 3** | Журнал `asrp.science` (DOI-префикс `10.66082`) | **Активен — подключён** (субмодуль `journal/documents`, 2 активные статьи с DOI) |
 
@@ -303,10 +303,10 @@ ASRP_Research_Hub/
 │   ├── hyperbolic-agricultural/      → ASRP_Hyperbolic_Field_Agricultural_Study       (ПУБЛИЧНОЕ)
 │   ├── hyperbolic-blood-plasma/      → ASRP_Hyperbolic_Field_BloodPlasma_Study        (ПУБЛИЧНОЕ, gitlink 948 МБ, update=none)
 │   ├── hyperbolic-saccharomyces/     → ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study (ПУБЛИЧНОЕ, gitlink 2.4 ГБ, update=none)
-│   ├── hyperbolic-daat-crystal/      → ASRP_Hyperbolic_Field_DAAT_Crystal_Study       (ПУБЛИЧНОЕ)
+│   ├── hyperbolic-daat-crystal/      → ASRP_Hyperbolic_Field_DAAT_Crystal_Study       (ПРИВАТНОЕ — ещё не опубликовано)
 │   ├── uap-reverse-engineering/      → ASRP_UAP_Reverse_Engineering_Study             (ПУБЛИЧНОЕ)
 │   ├── qtdsa/                        → ASRP_Quantum-Grade_Time_Deviation_Sensor_Array-QTDSA (ПУБЛИЧНОЕ)
-│   ├── axionetic-art/                → ASRP_Axionetic_Sensing_Reactions_Platform_in_Art    (ПУБЛИЧНОЕ)
+│   ├── axionetic-art/                → ASRP_Axionetic_Sensing_Reactions_Platform_in_Art    (ПРИВАТНОЕ — ещё не опубликовано)
 │   ├── hyperbolic-emitter-programs/  → ASRP_Hyperbolic_Field_Emitter_Programs         (ПРИВАТНОЕ — ещё не опубликовано)
 │   ├── hyperbolic-platform/          → ASRP_Hyperbolic_Field_Platform_Study           (ПРИВАТНОЕ — ещё не опубликовано)
 │   ├── global-forecasting-system/    → Global_Forecasting_System_Study                (ПРИВАТНОЕ — ещё не опубликовано)
@@ -364,7 +364,7 @@ ASRP_Research_Hub/
 | **Сельскохозяйственное исследование Hyperbolic Field** | Рост растений и семян | [Просмотр](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study) |
 | **Исследование плазмы крови Hyperbolic Field** | Свёртываемость плазмы | [Просмотр](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study) |
 | **Реверс-инжиниринг UAP** | UAP / кибернетика | [Просмотр](https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study) |
-| **ASRP.art** | Искусство и сознание | [Просмотр](https://github.com/AdvancedScientificResearchProjects/ASRP_Axionetic_Sensing_Reactions_Platform_in_Art) |
+| **ASRP.art** | Искусство и сознание | Приватное — ещё не опубликовано |
 
 Машиночитаемые связи с контуром управления ASRP (иерархия агентов, хранилище моделей) и стандартом репозиториев: [`.asrp/project.yaml`](.asrp/project.yaml).
 
@@ -429,7 +429,7 @@ ASRP_Research_Hub/
 
 **Версия:** 1.1 (структура хаба-реестра; двуязычное разделение на `README.md` / `README.ru.md`)
 **Последнее обновление:** декабрь 2026
-**Статус:** хаб индексирует 14 исследований (7 публичных, 7 приватных), верифицированный сид публикаций и зеркало Потока 3 journal/documents (2 активные статьи с DOI); Поток 2 остаётся запланированным, не построенным.
+**Статус:** хаб индексирует 14 исследований (5 публичных, 9 приватных), верифицированный сид публикаций и зеркало Потока 3 journal/documents (2 активные статьи с DOI); Поток 2 остаётся запланированным, не построенным.
 
 ---
 
