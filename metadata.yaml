@@ -30,8 +30,8 @@ hub:
       public: true
       role_en: "media catalogue, interviews, articles and research pieces about ASRP"
       role_ru: "медиакаталог: интервью, статьи и материалы об ASRP"
-    - repo: ASRP_ASRP.press_Documents      # not public yet
-      public: false
+    - repo: ASRP_ASRP.press_Documents      # public since 2026-12-19
+      public: true
       role_en: "press and publication documents"
       role_ru: "документы прессы и публикаций"
     - repo: ASRP_Arcanum12th_Documents     # not public yet
