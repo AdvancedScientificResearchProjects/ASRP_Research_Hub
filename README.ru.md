@@ -176,6 +176,7 @@ ASRP_Research_Hub/
 - [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents): документы Arcanum 12th
 - [ASRP_Courses_Catalog](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog): каталог курсов ASRP и Arcanum 12th
 - [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub): реестр патентных заявок и регистраций авторских прав ASRP
+- [ASRP_All_Memory](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory): общая память ASRP: сущности, факты с источниками и связи между ними
 
 ## Патентные заявки
 
