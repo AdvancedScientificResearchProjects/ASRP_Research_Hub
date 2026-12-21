@@ -38,7 +38,7 @@
 | Field | Value |
 |---|---|
 | Application | `KZ 2025/0592.1` |
-| Note | PCT/KZ2026/000010 deemed withdrawn 2026-05-12 (fees not paid). |
+| Note | Separate international filing PCT/KZ2026/000010 is deemed withdrawn since 2026-05-12, per the office notice of that date; no later document is recorded. This does not state the stage of national application KZ 2025/0592.1; see the dated cards in ASRP_Patents_Hub. |
 | Linked study (applicant's statement) | [Axionetic Sensing Reactions Platform in Art (ASRP.art)](../studies/axionetic-art.md) |
 | Repository | [Kazpatent_&#8203;Axionetic_&#8203;Sensing_&#8203;Reactions_&#8203;Platform_&#8203;in_&#8203;Art_&#8203;Patent](https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent) |
 

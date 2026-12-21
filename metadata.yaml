@@ -657,8 +657,8 @@ patents:
     name: ASRP.art (Axionetic Sensing Reactions Platform in Art)
     name_ru: ПНИР.искусство (ASRP.art)
     application: KZ 2025/0592.1
-    note_en: PCT/KZ2026/000010 deemed withdrawn 2026-05-12 (fees not paid).   # ASRP_All_Memory brain/facts/patent-portfolio.yaml
-    note_ru: PCT/KZ2026/000010 признана отозванной 2026-05-12 (пошлины не оплачены).
+    note_en: Separate international filing PCT/KZ2026/000010 is deemed withdrawn since 2026-05-12, per the office notice of that date; no later document is recorded. This does not state the stage of national application KZ 2025/0592.1; see the dated cards in ASRP_Patents_Hub.
+    note_ru: Отдельная международная заявка PCT/KZ2026/000010 считается отозванной с 2026-05-12 по уведомлению ведомства от этой даты; более поздний документ не указан. Это не описание стадии национальной заявки KZ 2025/0592.1; см. датированные карточки в ASRP_Patents_Hub.
     url: https://github.com/denisbanchenko/Kazpatent_Axionetic_Sensing_Reactions_Platform_in_Art_Patent
     studies: [axionetic-art]
   - id: kz-2025-0914-1
