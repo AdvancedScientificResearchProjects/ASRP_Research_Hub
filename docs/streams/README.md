@@ -12,7 +12,7 @@
 
 <details><summary>Figure description</summary>
 
-Where ASRP research is published. Channel 1, GitHub study repositories (active): Code, data and method: one repository per study; 5 public of 14 repositories; 9 private · not yet published; Channel 2, ResearchGate (not linked yet): Author profiles, papers, lab page; not linked yet; none listed in the hub yet; Channel 3, asrp.science journal (active): ASRP's own imprint, DOI prefix 10.66082; 3 articles with DOI; peer review not documented. Channels 1 and 3 feed the hub; channel 2 exists but is not linked yet. The hub is ASRP\_Research\_Hub: registry that links the channels, not a content store; DOI = key; 14 studies · 11 publications, all venues · 7 PDF reports.
+Where ASRP research is published. Channel 1, GitHub study repositories (active): Code, data and method: one repository per study; 5 public of 14 repositories; 9 private · not yet published; Channel 2, ResearchGate (not linked yet): Author profiles, papers, lab page; not linked yet; none listed in the hub yet; Channel 3, asrp.science journal (active): ASRP's own imprint, DOI prefix 10.66082; 3 articles with DOI; peer review not documented. Channels 1 and 3 feed the hub; channel 2 exists but is not linked yet. The hub is ASRP\_Research\_Hub: registry that links the channels, not a content store; DOI = key; 14 studies · 11 publications, all venues · 6 PDF reports.
 
 </details>
 

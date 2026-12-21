@@ -44,7 +44,7 @@ N_STUDIES = len(STUDIES)
 N_PUBLIC = sum(1 for s in STUDIES if s["visibility"] == "public")
 N_PRIVATE = N_STUDIES - N_PUBLIC
 N_FAMILIES = len({s["family"] for s in STUDIES})
-N_REPORTS = sum(1 for p in PUBLICATIONS if p.get("report"))
+N_REPORTS = sum(1 for p in PUBLICATIONS if p.get("report") and p.get("file"))  # PDFs actually stored
 N_PUBS = len(PUBLICATIONS)
 N_JOURNAL = sum(1 for p in PUBLICATIONS if p.get("kind") == "self-published")
 N_PATENTS = len(PATENTS)
