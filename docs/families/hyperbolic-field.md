@@ -35,7 +35,7 @@ Hyperbolic Field: 6 studies · 3 public · 3 private · 2 linked outputs. Agricu
 
 ## Patent applications
 
-- [KZ 2025/1095.1](../patents/README.md#kz-2025-1095-1) — FBHFS (Fractal Biomedical Hyperbolic Field System)
+- [KZ 2025/1095.1](../patents/README.md#kz-2025-1095-1) — Fractal Biomedical Hyperbolic Field System (FBHFS)
 
 ## Planned, no repository yet
 

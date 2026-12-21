@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-Global Forecasting System — GMS / GFS. PRIVATE · not yet published; Planned; repository not yet published. Patent application KZ 2025/1096.1 — not granted. Linked outputs: Forecasting via Banchenko-Technology (journal, 2024); GMS/GFS architectural whitepaper (proposal, 2025); GFS — KZ 2025/1096.1 (patent application, 2025)
+Global Forecasting System — GMS / GFS. PRIVATE · not yet published; Planned; repository not yet published. Patent application KZ 2025/1096.1 — not granted. Linked outputs: Forecasting via Banchenko-Technology (journal, 2024); GMS/GFS architectural whitepaper (proposal, 2025); Global Forecasting System — KZ 2025/1096.1 (patent application, 2025)
 
 </details>
 
@@ -40,7 +40,7 @@ A planned study of the Global Forecasting System (GFS), part of the GMS / GFS ar
 
 ## Patent applications
 
-- [KZ 2025/1096.1](../patents/README.md#kz-2025-1096-1) — GFS (Global Forecasting System)
+- [KZ 2025/1096.1](../patents/README.md#kz-2025-1096-1) — Global Forecasting System (GFS)
 
 > These are patent applications, not granted patents, and a patent application is not scientific validation of the described effect. Stages and the full registry (7 filings in 6 families): [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).
 

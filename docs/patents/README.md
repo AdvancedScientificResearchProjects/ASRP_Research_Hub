@@ -17,13 +17,13 @@
 | Field | Value |
 |---|---|
 | Application | `KZ 2026/0347.1` |
-| Note | Incoming number KZ 413554. Status after the 2026-08-18 reply deadline is unconfirmed. |
+| Note | Incoming number KZ 413554; its equivalence to KZ 2026/0347.1 is inferred from date and title (no single document shows both). Status after the 2026-08-18 reply deadline is unconfirmed. |
 | Linked study (applicant's statement) | [ASRP.drift (neurointegration core)](../studies/asrp-drift.md) |
 | Repository | [Kazpatent_&#8203;Advanced_&#8203;Synchro_&#8203;Resonance_&#8203;Platform_&#8203;For_&#8203;Deep_&#8203;Resonant_&#8203;Patent](https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent) |
 
 <a id="kz-2025-1096-1"></a>
 
-### KZ 2025/1096.1 — GFS (Global Forecasting System)
+### KZ 2025/1096.1 — Global Forecasting System (GFS)
 
 | Field | Value |
 |---|---|
@@ -54,7 +54,7 @@
 
 <a id="kz-2025-1095-1"></a>
 
-### KZ 2025/1095.1 — FBHFS (Fractal Biomedical Hyperbolic Field System)
+### KZ 2025/1095.1 — Fractal Biomedical Hyperbolic Field System (FBHFS)
 
 | Field | Value |
 |---|---|
