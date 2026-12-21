@@ -46,6 +46,10 @@ hub:
       public: true
       role_en: "registry of ASRP patent applications and copyright records"
       role_ru: "реестр патентных заявок и регистраций авторских прав ASRP"
+    - repo: ASRP_All_Memory                # public since 2026-12-21
+      public: true
+      role_en: "shared ASRP memory: curated entities, sourced facts and links between them"
+      role_ru: "общая память ASRP: сущности, факты с источниками и связи между ними"
   website: https://asrp.tech
   email: info@asrp.tech
   description_en: >
