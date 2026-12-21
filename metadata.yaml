@@ -642,14 +642,14 @@ patents:
     name_ru: ПНИР.дрифт (ASRP.drift)
     application: KZ 2026/0347.1
     incoming_number: KZ 413554   # incoming (вх.) number of the same application, not a separate filing
-    note_en: Incoming number KZ 413554. Status after the 2026-08-18 reply deadline is unconfirmed.
-    note_ru: Входящий номер KZ 413554. Статус после срока ответа 2026-08-18 не подтверждён.
+    note_en: Incoming number KZ 413554; its equivalence to KZ 2026/0347.1 is inferred from date and title (no single document shows both). Status after the 2026-08-18 reply deadline is unconfirmed.
+    note_ru: Входящий номер KZ 413554; его тождество с KZ 2026/0347.1 выведено по дате и названию (ни один документ не показывает оба номера). Статус после срока ответа 2026-08-18 не подтверждён.
     # source: ASRP_All_Memory brain/entities.yaml drift-patent, brain/facts/patent-portfolio.yaml
     url: https://github.com/denisbanchenko/Kazpatent_Advanced_Synchro_Resonance_Platform_For_Deep_Resonant_Patent
     studies: [asrp-drift]
   - id: kz-2025-1096-1
-    name: GFS (Global Forecasting System)
-    name_ru: ГСП (GFS)
+    name: Global Forecasting System (GFS)
+    name_ru: Глобальная система прогнозирования (GFS)
     application: KZ 2025/1096.1
     url: https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent
     studies: [global-forecasting-system]
@@ -668,8 +668,8 @@ patents:
     url: https://github.com/denisbanchenko/Kazpatent_Inspira-X_Respiratory_Analysis_Patent
     studies: [inspira-x]
   - id: kz-2025-1095-1
-    name: FBHFS (Fractal Biomedical Hyperbolic Field System)
-    name_ru: ФБСГП (Фрактальная биомедицинская система гиперболических полей)
+    name: Fractal Biomedical Hyperbolic Field System (FBHFS)
+    name_ru: Фрактальная биомедицинская система гиперболических полей (FBHFS)
     application: KZ 2025/1095.1
     note_en: >-
       Filed 2025-11-08; formal examination passed 2026-03-18, substantive examination as of 2026-07-14. The application

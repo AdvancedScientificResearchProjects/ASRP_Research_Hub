@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-Platform (umbrella) — Hyperbolic Field. PRIVATE · not yet published; Planned; repository not yet published. Patent application KZ 2025/1095.1 — not granted. Linked outputs: FBHFS — KZ 2025/1095.1 (patent application, 2025)
+Platform (umbrella) — Hyperbolic Field. PRIVATE · not yet published; Planned; repository not yet published. Patent application KZ 2025/1095.1 — not granted. Linked outputs: Fractal Biomedical Hyperbolic Field System — KZ 2025/1095.1 (patent application, 2025)
 
 </details>
 
@@ -35,7 +35,7 @@ A planned theoretical umbrella over the Hyperbolic Field studies; per the regist
 
 ## Patent applications
 
-- [KZ 2025/1095.1](../patents/README.md#kz-2025-1095-1) — FBHFS (Fractal Biomedical Hyperbolic Field System)
+- [KZ 2025/1095.1](../patents/README.md#kz-2025-1095-1) — Fractal Biomedical Hyperbolic Field System (FBHFS)
 
 > These are patent applications, not granted patents, and a patent application is not scientific validation of the described effect. Stages and the full registry (7 filings in 6 families): [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).
 

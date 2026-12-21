@@ -32,7 +32,7 @@ GMS / GFS: 2 studies · 0 public · 2 private · 3 linked outputs. Global Foreca
 
 ## Patent applications
 
-- [KZ 2025/1096.1](../patents/README.md#kz-2025-1096-1) — GFS (Global Forecasting System)
+- [KZ 2025/1096.1](../patents/README.md#kz-2025-1096-1) — Global Forecasting System (GFS)
 
 > **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 

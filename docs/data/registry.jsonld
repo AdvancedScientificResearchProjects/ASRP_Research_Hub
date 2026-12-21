@@ -763,14 +763,14 @@
      "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/studies/asrp-drift.md"
     }
    ],
-   "comment": "Incoming number KZ 413554. Status after the 2026-08-18 reply deadline is unconfirmed."
+   "comment": "Incoming number KZ 413554; its equivalence to KZ 2026/0347.1 is inferred from date and title (no single document shows both). Status after the 2026-08-18 reply deadline is unconfirmed."
   },
   {
    "@type": "CreativeWork",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-1096-1",
    "identifier": "KZ 2025/1096.1",
-   "name": "GFS (Global Forecasting System)",
-   "alternateName": "ГСП (GFS)",
+   "name": "Global Forecasting System (GFS)",
+   "alternateName": "Глобальная система прогнозирования (GFS)",
    "url": "https://github.com/denisbanchenko/Kazpatent_Global_Forecasting_System_Patent",
    "additionalType": "patent application (not a granted patent)",
    "about": [
@@ -812,8 +812,8 @@
    "@type": "CreativeWork",
    "@id": "https://github.com/AdvancedScientificResearchProjects/ASRP_Research_Hub/blob/main/docs/patents/README.md#kz-2025-1095-1",
    "identifier": "KZ 2025/1095.1",
-   "name": "FBHFS (Fractal Biomedical Hyperbolic Field System)",
-   "alternateName": "ФБСГП (Фрактальная биомедицинская система гиперболических полей)",
+   "name": "Fractal Biomedical Hyperbolic Field System (FBHFS)",
+   "alternateName": "Фрактальная биомедицинская система гиперболических полей (FBHFS)",
    "url": "https://github.com/denisbanchenko/Kazpatent_Fractal_Biomedical_System_Patent",
    "additionalType": "patent application (not a granted patent)",
    "about": [
