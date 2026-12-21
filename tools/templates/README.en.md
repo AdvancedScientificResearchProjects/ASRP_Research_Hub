@@ -141,8 +141,11 @@ Other public ASRP repositories:
 
 <a id="patent-connection--patent-portfolio"></a>
 
-Patent applications and the studies they rest on: **[Patent applications](docs/patents/README.md)**. They are
-applications, not granted patents.
+Patent applications and the studies they rest on: **[Patent applications](docs/patents/README.md)**. The hub lists the
+6 national Kazakhstan applications (one per invention family); the full registry, [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub), also
+counts the PCT application PCT/KZ2026/000010 (deemed withdrawn 2026-05-12): 7 filings in 6 families. They were filed by
+ASRP researchers as individuals; no assignment to the company is documented. An application is not a patent; no grant
+is documented.
 
 ## Contact information
 

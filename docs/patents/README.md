@@ -8,7 +8,7 @@
 
 # Patent applications
 
-> These are patent applications, not granted patents, and a patent application is not scientific validation of the described effect. Confirm the current status in each linked repository.
+> These are patent applications, not granted patents, and a patent application is not scientific validation of the described effect. Stages and the full registry (7 filings in 6 families): [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).
 
 <a id="kz-2026-0347-1"></a><a id="kz-413554"></a>
 
