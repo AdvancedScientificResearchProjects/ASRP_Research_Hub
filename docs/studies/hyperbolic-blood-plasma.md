@@ -41,7 +41,7 @@ An exploratory laboratory pilot, not a clinical study, in which plasma from 7 do
 
 - [KZ 2025/1095.1](../patents/README.md#kz-2025-1095-1) — FBHFS (Fractal Biomedical Hyperbolic Field System)
 
-> These are patent applications, not granted patents, and a patent application is not scientific validation of the described effect. Confirm the current status in each linked repository.
+> These are patent applications, not granted patents, and a patent application is not scientific validation of the described effect. Stages and the full registry (7 filings in 6 families): [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).
 
 ## Knowledge views
 

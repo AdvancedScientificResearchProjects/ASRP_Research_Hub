@@ -25,6 +25,6 @@
 - Results are preliminary.
 - Works with DOI prefix 10.66082 appear in asrp.science, ASRP's own imprint; peer review is not documented
   there. Other works appeared in external venues; see each publication page.
-- Patent entries are applications, not granted patents.
+- Patent entries are applications, not granted patents: 7 filings in 6 invention families (6 national Kazakhstan applications listed here, plus PCT/KZ2026/000010, deemed withdrawn 2026-05-12). Filed by ASRP researchers as individuals; no assignment to the company is documented. KZ 413554 is an incoming number; its equivalence to KZ 2026/0347.1 is inferred. Full registry: ASRP_Patents_Hub.
 - No claim here is clinically validated; nothing is medical advice.
 - Licence: CC BY 4.0 for text, MIT for code in tools/ and tests/; see LICENSE, LICENSE-CODE, NOTICE.

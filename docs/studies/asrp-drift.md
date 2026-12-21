@@ -41,7 +41,7 @@ A planned study of ASRP.drift, a planned neurointegration platform; no data in t
 
 - [KZ 2026/0347.1](../patents/README.md#kz-2026-0347-1) — ASRP.drift (Advanced Synchro-Resonance Platform)
 
-> These are patent applications, not granted patents, and a patent application is not scientific validation of the described effect. Confirm the current status in each linked repository.
+> These are patent applications, not granted patents, and a patent application is not scientific validation of the described effect. Stages and the full registry (7 filings in 6 families): [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub).
 
 ## Knowledge views
 
