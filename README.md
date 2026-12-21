@@ -126,7 +126,7 @@ More: **[Where published](docs/streams/README.md)**.
 
 | Name | Role | Responsibilities |
 |---|---|---|
-| **Denis Banchenko** | Program Director, Author of Research Methodology & Technology | Project coordination, methodology design |
+| **Denis Banchenko** | Founder & CEO; author of the research methodology and technology | Project coordination, methodology design |
 | **Valeria Ovseannicova** | CBE (Chief Biomedical Engineer), Founder of ASRP | Biomedical engineering |
 | **Ivan Savelev** | Science Director & Editor-in-Chief of ASRP.science | Scientific methodology, editorial review |
 | **Mykhailo Kapustin** | CTO & Director of AI and IT Department | AI infrastructure, IT systems |
