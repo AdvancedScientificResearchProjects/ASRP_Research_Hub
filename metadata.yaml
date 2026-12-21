@@ -38,6 +38,10 @@ hub:
       public: true
       role_en: "Arcanum 12th documents"
       role_ru: "документы Arcanum 12th"
+    - repo: ASRP_Courses_Catalog           # public since 2026-12-21
+      public: true
+      role_en: "catalogue of ASRP and Arcanum 12th courses"
+      role_ru: "каталог курсов ASRP и Arcanum 12th"
   website: https://asrp.tech
   email: info@asrp.tech
   description_en: >
