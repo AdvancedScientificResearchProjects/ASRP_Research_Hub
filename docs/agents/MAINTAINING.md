@@ -115,7 +115,7 @@ by `tools/build_visuals.py`. `evidence-strip` draws public studies only and is n
 licenses, documents with unresolved image rights, and raw self-audit data. `.gitmodules` sets `update = none`,
 so a public clone does not fetch it; people with access run `git submodule update --init private`. Public
 generators (visuals, knowledge views, the Pages build) must not read `private/`; only an internal build may.
-One home per item: move content there in a pair of PRs (add there, remove here).
+One home per item: move content there in a pair of PRs (add there, remove here). What goes where: [PUBLISHING.md](PUBLISHING.md).
 
 ## Language rule
 
