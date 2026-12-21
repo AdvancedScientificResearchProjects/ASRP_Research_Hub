@@ -175,6 +175,7 @@ Other public ASRP repositories:
 - [ASRP_ASRP.press_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.press_Documents): press and publication documents
 - [ASRP_Arcanum12th_Documents](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents): Arcanum 12th documents
 - [ASRP_Courses_Catalog](https://github.com/AdvancedScientificResearchProjects/ASRP_Courses_Catalog): catalogue of ASRP and Arcanum 12th courses
+- [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub): registry of ASRP patent applications and copyright records
 
 ## Patent applications
 
