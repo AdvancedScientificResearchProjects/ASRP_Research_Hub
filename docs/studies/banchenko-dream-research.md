@@ -31,7 +31,7 @@ Dream research — Dream research. PRIVATE · not yet published; Planned; reposi
 
 ## What this study is
 
-A planned study, the author's proposed input to GFS / GMS; no results are claimed. Its linked publications deal with lucid-dream induction and dream synchronization. Its repository is not yet published.
+A planned study, the author's proposed input to GFS / GMS; no results are claimed. Its linked publications deal with lucid-dream induction and dream synchronization. Consent for one pilot does not establish permission for another pilot, publication of diaries, model training or commercial reuse. The available materials do not establish those permissions. Its repository is not yet published.
 
 ## Publications linked to this study
 
