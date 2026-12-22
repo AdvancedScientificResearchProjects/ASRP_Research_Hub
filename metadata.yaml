@@ -426,13 +426,13 @@ studies:
       A planned study on respiratory analysis (Inspira-X). Linked are patent application KZ 2025/0914.1,
       an application rather than a granted patent, and the paper "Clinical Validation of Inspira-X",
       self-published via ASRP's own imprint and not independently reviewed; it is not a clinical validation
-      in the regulatory sense. The study repository is
+      in the regulatory sense. The title alone does not establish treatment benefit or superiority over other devices. The available materials do not allow verification of ethics review or the basis for children’s participation. The study repository is
       not yet published.
     summary_ru: >-
       Планируемое исследование по анализу дыхания (Inspira-X). С ним связаны патентная заявка KZ
       2025/0914.1 — заявка, а не выданный патент, — и статья «Clinical Validation of Inspira-X», изданная
       самостоятельно через собственный импринт ASRP и независимо не рецензировавшаяся; это не клиническая
-      валидация в регуляторном смысле. Репозиторий исследования
+      валидация в регуляторном смысле. Заголовок сам по себе не подтверждает лечебную пользу или превосходство над другими устройствами. Представленные материалы не позволяют проверить этическую оценку и основания участия детей. Репозиторий исследования
       пока не опубликован.
   - slug: banchenko-dream-research
     repo: Banchenko_Dream_Research_Study
@@ -447,10 +447,10 @@ studies:
     # source: hub registry only (private study repo): title, family, status Planned, linked publication rows 5-9 (titles only); no internal content used
     summary_en: >-
       A planned study, the author's proposed input to GFS / GMS; no results are claimed. Its linked publications
-      deal with lucid-dream induction and dream synchronization. Its repository is not yet published.
+      deal with lucid-dream induction and dream synchronization. Consent for one pilot does not establish permission for another pilot, publication of diaries, model training or commercial reuse. The available materials do not establish those permissions. Its repository is not yet published.
     summary_ru: >-
       Планируемое исследование, предлагаемый автором вклад в GFS / GMS; результатов не заявляется. Связанные с
-      ним публикации посвящены индукции осознанных сновидений и синхронизации снов. Его репозиторий пока не опубликован.
+      ним публикации посвящены индукции осознанных сновидений и синхронизации снов. Согласие на один пилот не подтверждает согласия на участие в другом, публикацию дневников, обучение моделей или коммерческое использование. Представленные материалы не подтверждают таких разрешений. Его репозиторий пока не опубликован.
   - slug: asrp-drift
     repo: ASRP_Drift_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_Drift_Study
