@@ -140,12 +140,12 @@ GMS — «Глобальная ментальная система», GFS — «
 - Текст 2025 года: статья Г. Клетечки (G. Kletetschka) в журнале *Reports in Advances of Physical Sciences*. Это не работа ASRP [f:three-dimensional-time.kletetschka-record-2026-11-20](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-record-2026-11-20). Более ранних текстов ASRP об этой теории не найдено.
 
 **Что утверждали**
-- На странице экосистемы ASRP сказано, что теория даёт «строгую физическую основу» идее ASRP о сдвиге биологического времени ([строка 179, на английском](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/whitepaper/README.md?plain=1#L179)). Страница приводит теорию как внешнюю опору, а не как работу ASRP.
+- На странице экосистемы ASRP сказано, что теория даёт «строгую физическую основу» идее ASRP о сдвиге биологического времени ([строка 179, на английском](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/14b87692f8901f6ffeda93c9ac70379be228727e/whitepaper/README.md?plain=1#L179)). Страница приводит теорию как внешнюю опору, а не как работу ASRP.
 
 **Что проверили**
 - Запись о публикации настоящая, отметок об отзыве или исправлении нет [f:three-dimensional-time.kletetschka-record-2026-11-20](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-record-2026-11-20).
 - Поиск 20.11.2026 не нашёл ни независимого подтверждения, ни опубликованного опровержения [f:three-dimensional-time.kletetschka-reception](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception).
-- Другая страница того же проекта помечает связь с биологией как непроверенную и называет её собственной трактовкой проекта ([строка 134, на английском](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PATHS_TO_MONEY_RESEARCH.md?plain=1#L134)).
+- Другая страница того же проекта помечает связь с биологией как непроверенную и называет её собственной трактовкой проекта ([строка 134, на английском](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/14b87692f8901f6ffeda93c9ac70379be228727e/docs/PATHS_TO_MONEY_RESEARCH.md?plain=1#L134)).
 - Опытов ASRP по трёхмерному времени не найдено. Статья ASRP о гиперболическом поле сама оговаривает, что не имеет в виду воздействие на физическое время как таковое ([строка 23, на английском](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/documents/chrono-regulatory-hyperbolic-field/content.en.md?plain=1#L23)).
 
 **Что изменилось и почему**

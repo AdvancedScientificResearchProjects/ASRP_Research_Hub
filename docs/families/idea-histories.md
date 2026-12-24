@@ -140,12 +140,12 @@ GMS is the Global Mental System, GFS the Global Forecasting System.
 - Text 2025: an article by G. Kletetschka in *Reports in Advances of Physical Sciences*. It is not an ASRP work [f:three-dimensional-time.kletetschka-record-2026-11-20](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-record-2026-11-20). No earlier ASRP text on this theory was found.
 
 **What was stated**
-- An ASRP ecosystem page says that the theory gives "a rigorous physical backbone" to ASRP's idea of a shift in biological time ([line 179](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/whitepaper/README.md?plain=1#L179)). It cites the theory as outside support, not as ASRP's own work.
+- An ASRP ecosystem page says that the theory gives "a rigorous physical backbone" to ASRP's idea of a shift in biological time ([line 179](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/14b87692f8901f6ffeda93c9ac70379be228727e/whitepaper/README.md?plain=1#L179)). It cites the theory as outside support, not as ASRP's own work.
 
 **What was checked**
 - The publication record is genuine and carries no retraction or correction notice [f:three-dimensional-time.kletetschka-record-2026-11-20](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-record-2026-11-20).
 - A search on 2026-11-20 found neither independent confirmation nor a published rebuttal [f:three-dimensional-time.kletetschka-reception](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception).
-- Another page of the same project marks the link to biology as "NOT VERIFIED" and calls it "the project's own interpretation" ([line 134](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PATHS_TO_MONEY_RESEARCH.md?plain=1#L134)).
+- Another page of the same project marks the link to biology as "NOT VERIFIED" and calls it "the project's own interpretation" ([line 134](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/14b87692f8901f6ffeda93c9ac70379be228727e/docs/PATHS_TO_MONEY_RESEARCH.md?plain=1#L134)).
 - No ASRP experiment on three-dimensional time was found. ASRP's own article on the hyperbolic field says that it does not mean "an effect on physical time as such" ([line 23](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/blob/7adc9fcadf006ed456ca8b0c30e3040d92cbd8e3/documents/chrono-regulatory-hyperbolic-field/content.en.md?plain=1#L23)).
 
 **What changed and why**
