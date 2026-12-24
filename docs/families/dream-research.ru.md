@@ -31,6 +31,12 @@
 - [Финансирование через блокчейн/NFT («Banchenko-Market»)](../publications/banchenko-market-nft-funding.ru.md) ⚠ — 2023-08
 - [Индукция осознанных сновидений (алгоритм Банченко)](../publications/banchenko-lucid-dreaming-induction.ru.md) — 2023-03
 
+## История и пересмотры
+
+- [История семи идей](idea-histories.ru.md)
+- [Досье по синхронизации снов](dream-synchronisation-dossier.ru.md)
+- [Как ASRP пересматривала свои выводы](../how-asrp-revised-its-conclusions.ru.md)
+
 > **Оговорка.** Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный импринт ASRP, рецензирование не описано; патенты — заявки, а не выданные патенты; клинической валидации нет.
 
 ---

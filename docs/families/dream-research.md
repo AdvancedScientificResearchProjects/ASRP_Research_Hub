@@ -31,6 +31,12 @@ Dream research: 1 study · 0 public · 1 private · 4 linked outputs. Dream rese
 - [Banchenko-Market funding (blockchain/NFT)](../publications/banchenko-market-nft-funding.md) ⚠ — 2023-08
 - [Lucid dreaming induction (Banchenko Algorithm)](../publications/banchenko-lucid-dreaming-induction.md) — 2023-03
 
+## History and revisions
+
+- [History of seven ideas](idea-histories.md)
+- [Dream synchronisation dossier](dream-synchronisation-dossier.md)
+- [How ASRP revised its conclusions](../how-asrp-revised-its-conclusions.md)
+
 > **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 
 ---

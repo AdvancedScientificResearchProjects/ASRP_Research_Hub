@@ -1,0 +1,186 @@
+**English | [Русский](idea-histories.ru.md)**
+
+[ASRP Research Hub](../../README.md) › [Study families](README.md) › **History of seven ideas**
+
+# History of seven ideas
+
+Where seven ASRP ideas come from, what was said about them, what was checked, what changed and where they stand now. Checked on 2026-12-24.
+
+**How to read the dates.** *Text* is the date a document was published or written. *Event* is the date of what the document describes. They are given separately because they often differ by months. "Earliest found" means the earliest text found in ASRP's public archives, not the first mention anywhere.
+
+**How to read the links.** `f:` links lead to a fact in ASRP's public memory, with its status: *proven* means that the document says so, *stated* means that somebody claims it, *refuted* means that a check contradicted it. "Revised" is used only where a document records the revision.
+
+**On this page:** [Lucid dreaming](#1-lucid-dreaming) · [Dream synchronisation](#2-dream-synchronisation) · [GMS and GFS](#3-gms-and-gfs) · [Neurointegration](#4-neurointegration) · [Hyperbolic field](#5-hyperbolic-field) · [Three-dimensional time](#6-three-dimensional-time) · [DAAT crystal](#7-daat-crystal)
+
+## Summary
+
+- **Lucid dreaming.** Earliest record found: a school course of June–August 2020. One small study without a comparison group. The course is offered as a practice.
+- **Dream synchronisation.** Earliest claim found: November 2020. One pilot with 8 people. The word "confirmed" in the press goes further than the data.
+- **GMS and GFS.** Earliest record: August 2018. A concept with one exploratory paper. Forecasting ability has not been shown.
+- **Neurointegration.** Earliest use of the word found: March 2026, in a patent application. No ASRP data.
+- **Hyperbolic field.** Earliest ASRP text: July 2024. Preliminary signals in 2026, no independent replication.
+- **Three-dimensional time.** An outside author's theory of 2025, not an ASRP result.
+- **DAAT crystal.** The name dates to October 2020. A product concept without a published measurement.
+
+## 1. Lucid dreaming
+
+**Earliest found**
+- Event 2020-06-27 to 2020-08-08: the school course "The Art of Dreaming – The First Gates", known from later texts [f:era-2020-school.first-gates-course-2020](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/era-2020-school.md#era-2020-school.first-gates-course-2020).
+- Text 2020-09-28: a school lecture on the "dimensions" of consciousness, from the course "The Art of Dreaming" [f:art-of-dreaming-first-gates-2020.eleven-dimensions-thesis](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.eleven-dimensions-thesis). The lecture also carries health claims that ASRP's memory marks as not to be repeated [f:art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.eleven-dimensions-health-claims).
+
+**What was stated**
+- Text 2021-11-17, press interview: a lucid dreamer can influence their health, "even to the point of rejuvenating their body" [f:public-claims.lucid-rejuvenation-2021](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.lucid-rejuvenation-2021). No clinical evidence supports this.
+- Text 2023-03-24, journal article; event: a 68-day course. The article presents a set of practices, the "Banchenko Algorithm", for inducing lucid dreams [f:pub-lucid-dreaming-induction.submit-accept-publish-2023](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.submit-accept-publish-2023).
+
+**What was checked**
+- 18 people started and 7 finished [f:pub-lucid-dreaming-induction.sample-and-dropout](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.sample-and-dropout). The seven reported 19 lucid dreams [f:pub-lucid-dreaming-induction.lucid-dream-counts-table2](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.lucid-dream-counts-table2).
+- The "control group" is the people who dropped out [f:pub-lucid-dreaming-induction.control-group-is-dropouts](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.control-group-is-dropouts).
+- Lucidity was self-reported, without EEG [f:pub-lucid-dreaming-induction.no-eeg-self-report](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.no-eeg-self-report). None of the twelve hypotheses was measured separately [f:pub-lucid-dreaming-induction.twelve-hypotheses-none-measured](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.twelve-hypotheses-none-measured).
+
+**What changed and why**
+- The article itself calls its results open to being considered subjective and asks for work with EEG [f:pub-lucid-dreaming-induction.no-eeg-self-report](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.no-eeg-self-report). No later ASRP document that withdraws or repeats the study was found.
+- The publication year is still unsettled: the article prints 2023, Crossref gives 2022 [f:pub-lucid-dreaming-induction.date-2023-vs-2022](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-lucid-dreaming-induction.md#pub-lucid-dreaming-induction.date-2023-vs-2022).
+
+**Now**
+- The course is on sale in a group named "consciousness and practice" (as of 2026-12-21) [f:lucid-dreams.public-catalog-entry-2026-12-21](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/lucid-dreams.md#lucid-dreams.public-catalog-entry-2026-12-21). The study shows that seven people who followed the course reported lucid dreams. It does not show that the course caused them.
+
+## 2. Dream synchronisation
+
+The full record is in the [dossier](dream-synchronisation-dossier.md).
+
+**Earliest found**
+- Text 2020-11-14: a school lecture says that the brains of sleeping people are joined "into a single network" [f:art-of-dreaming-first-gates-2020.dreams-lecture-network-claim](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/art-of-dreaming-first-gates-2020.md#art-of-dreaming-first-gates-2020.dreams-lecture-network-claim). This is the author's assertion, not a result.
+
+**What was stated**
+- Text 2023-09-05, before the article: a press piece says the hypothesis "was confirmed" [f:public-claims.dream-sync-confirmed-2023](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023).
+- Text 2024-01-29, journal article; event: dreams collected from 2023-05-05 to 2023-07-30 [f:banchenko-dream-research.sync-viewing-dates-2023](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-viewing-dates-2023).
+
+**What was checked**
+- 8 people, 366 dreams: 164 before the shared viewing and 202 after [f:banchenko-dream-research.dream-sync-experiment-2023](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/banchenko-dream-research.md#banchenko-dream-research.dream-sync-experiment-2023). Dreams that feature the group rose from 21 to 55 [f:banchenko-dream-research.sync-pilot-adherence](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/banchenko-dream-research.md#banchenko-dream-research.sync-pilot-adherence).
+- Lucid dreams did not increase: 62 before, 48 after [f:pub-dream-synchronisation.lucid-dreams-did-not-rise](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.lucid-dreams-did-not-rise).
+- There was no comparison group. The article names diary training as another possible explanation [f:pub-dream-synchronisation.own-alternative-explanation](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-dream-synchronisation.md#pub-dream-synchronisation.own-alternative-explanation).
+
+**What changed and why**
+- ASRP's memory now marks the press claim of a confirmed hypothesis as refuted, because the article does not support it [f:public-claims.dream-sync-confirmed-2023](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023). No published correction of the press piece was found.
+
+**Now**
+- One small pilot. It cannot show that synchronisation caused the change [f:banchenko-dream-research.k-pilot-small-uncontrolled](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/banchenko-dream-research.md#banchenko-dream-research.k-pilot-small-uncontrolled).
+
+## 3. GMS and GFS
+
+GMS is the Global Mental System, GFS the Global Forecasting System.
+
+**Earliest found**
+- Text 2018-08-27: a US copyright registration of a work titled "Global Foresight System." [f:copyright-txu002114560.registration](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/copyright-txu002114560.md#copyright-txu002114560.registration). A copyright covers a text, not the working of a system.
+
+**What was stated**
+- Text 2024-06-10, press interview: a "market of dreams" linked to global markets [f:gfs.media-precursor-2024-06-10](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/gfs.md#gfs.media-precursor-2024-06-10).
+- Text 2024-07-04, journal article on forecasting events from dreams; event: dream observations over three years from late 2017 [f:gfs.paper-2024-dream-count-breakdown](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/gfs.md#gfs.paper-2024-dream-count-breakdown).
+- Text January 2025: a whitepaper on the architecture of GMS and GFS [f:pub-gms-gfs-whitepaper.published-2025-01](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.published-2025-01).
+
+**What was checked**
+- Of 158 dreams, the article relates 16 to the supposed near future. The three groups it lists add up to 136, and the other 22 are not explained [f:gfs.paper-2024-dream-count-breakdown](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/gfs.md#gfs.paper-2024-dream-count-breakdown).
+- The regression uses ten rows. No predictor reaches significance [f:pub-forecasting-banchenko-technology.regression-tables-values](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-forecasting-banchenko-technology.md#pub-forecasting-banchenko-technology.regression-tables-values).
+- The article itself says that matches between dreams and events attract attention "mainly because many other predictions do not come true and are simply forgotten" [f:gfs.paper-2024-self-critique](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/gfs.md#gfs.paper-2024-self-critique).
+
+**What changed and why**
+- The name differs between documents: the 2018 registration says "Foresight", later texts say "Forecasting" [f:gfs.mf59-title](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/gfs.md#gfs.mf59-title). No document that explains the change was found.
+- A claim that GFS won the Theta EuroCon 2025 hackathon is refuted: the linked page shows no award [f:theta-hackathon-berlin.c12-win](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.c12-win). ASRP reports only that a demo video was shown on 2025-09-11 [f:theta-hackathon-berlin.gfs-presented-2025-09-11](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.gfs-presented-2025-09-11).
+- The whitepaper had been cited with the wrong DOI. The hub now carries a [provenance note](../publications/README.md) on it [f:pub-gms-gfs-whitepaper.p9khu-not-article-doi](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.p9khu-not-article-doi).
+
+**Now**
+- The hub describes GMS/GFS as a proposed architecture that is [not deployed](../publications/gms-gfs-architectural-whitepaper.md). The [GFS patent application](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/main/docs/applications/kz-2025-1096-1.md) is an application, not a granted patent.
+
+## 4. Neurointegration
+
+**Earliest found**
+- Text 2026-03-24 ([filing date](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md?plain=1#L63)): patent application KZ 2026/0347.1, whose title in English translation is ["Platform of neurointegrative isomorphic resonance…"](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/docs/applications/kz-2026-0347-1.md?plain=1#L32) [f:drift-patent.application-number](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/drift-patent.md#drift-patent.application-number). The same card notes that "transcommunication", also in the title, is the applicants' own term and not a recognised neuroscience term.
+
+**What was stated**
+- Text 2024-10-06, media interview, and text 2024-12-05, press article: neurointerfaces that match a candidate to a team. The press article gives no sample size, validation or error rate [f:press-2024-12-05-tproger-hr-neurointerfaces.claims](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/press-2024-12-05-tproger-hr-neurointerfaces.md#press-2024-12-05-tproger-hr-neurointerfaces.claims). Neither text is linked by a document to the 2026 application; the closeness is one of topic.
+- ASRP's memory defines its neurointerface as a "transfer of states of consciousness between biological subjects" [f:neurointerface.definition](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/neurointerface.md#neurointerface.definition). That is a definition of an aim, not a measured effect.
+
+**What was checked**
+- A 184-page review of brain–computer interfaces, dated October 2025, describes the technology of others [f:pub-bci-neural-review.what-it-is](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-bci-neural-review.md#pub-bci-neural-review.what-it-is). It is a technical report without a DOI [f:pub-bci-neural-review.no-doi](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-bci-neural-review.md#pub-bci-neural-review.no-doi).
+- No experiment by ASRP on neurointegration was found.
+
+**What changed and why**
+- No documented revision was found.
+
+**Now**
+- The study is [planned](../studies/asrp-drift.md) and its repository is not public. The application is not a granted patent.
+
+## 5. Hyperbolic field
+
+**Earliest found**
+- Text 2024-07-04: the forecasting article offers "Brain as a H-field antenna" as a hypothesis and credits the field to Pavlov and Kokarev, who are outside authors [f:hyperbolic-field-theory.first-appearance-asrp-text](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-field-theory.md#hyperbolic-field-theory.first-appearance-asrp-text), [article, p. 12](../../reports/forecasting-banchenko-technology/forecasting-banchenko-technology.pdf#page=12).
+
+**What was stated**
+- Text 2025-03-12, interview with Dmitry Pavlov. He says of the theory: "we have not yet fully created" it [f:asrp-media.giza-theory-unfinished](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/asrp-media.md#asrp-media.giza-theory-unfinished).
+- Text 2025-09-29: a school article says that claims about "hyperbolic fields" have no stable experimental support at present and should be marked as hypothetical ([line 105, in Russian](https://github.com/AdvancedScientificResearchProjects/ASRP_Arcanum12th_Documents/blob/8c9d2df19e2e84f397ba4410f35be7c88e0eb692/documents/crystals-and-their-possible-interaction-with-the-so-called-human-energy-centers-chakras-an-attempt-at-scientif/content.ru.md?plain=1#L105)).
+- Text 2025-11-08 ([filing date](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/e22f82573bbdcb16fa4f37515974261408a302fc/README.md?plain=1#L58)): patent application [KZ 2025/1095.1](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub/blob/main/docs/applications/kz-2025-1095-1.md), an application and not a granted patent.
+- Text 2026-07-19, self-published article on plasma, yeast and plants: "a reproducible but preliminary cross-system signal, not proof" [f:pub-chrono-regulatory.self-verdict-not-proof](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.self-verdict-not-proof).
+
+**What was checked**
+- **Plasma.** Event: photographs taken from 2026-01-24 to 2026-02-07 [f:hyperbolic-blood-plasma.data-collection-2026-01-24](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.data-collection-2026-01-24). The value p = 0.027 is one run of one model; the other models are at chance level [f:hyperbolic-blood-plasma.c19-pvalue](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue). It does not survive correction for multiple tests [f:pub-chrono-regulatory.caveat-p-0.027-multiplicity](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-p-0.027-multiplicity).
+- **Yeast.** Event: photographs dated 2026-04-19 to 2026-04-22 [f:hyperbolic-saccharomyces.imaging-2026-04-19](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-saccharomyces.md#hyperbolic-saccharomyces.imaging-2026-04-19). Channel 17 shows 83% more cells in cycles 2 and 3, and cycle 1 reverses the order [f:pub-chrono-regulatory.caveat-yeast-ch17](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-yeast-ch17).
+- **Plants.** Event: photographs from 2026-05-02 to 2026-06-10 [f:hyperbolic-agricultural.photo-window-2026](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.photo-window-2026). Two sets of microscope frames can be told apart, but leakage between frames inflates the result, and a blind panel of models was at chance [f:hyperbolic-agricultural.s-agr-3](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.s-agr-3). The planned randomised trial was not run [f:pub-chrono-regulatory.caveat-plants-rct-empty](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.caveat-plants-rct-empty).
+
+**What changed and why**
+- The front pages of the plasma and yeast studies were rewritten on 2026-11-19 with weaker wording. See [How ASRP revised its conclusions](../how-asrp-revised-its-conclusions.md).
+- The claim that the field changes plasma coagulation, with an effect that was "reproduced", is marked refuted in the memory [f:hyperbolic-blood-plasma.c19-claim](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-claim).
+
+**Now**
+- No independent replication exists. The emitter is closed, so an outside group cannot repeat the work from the published data [f:hyperbolic-field.no-independent-replication](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-field.md#hyperbolic-field.no-independent-replication). The effect is not proven [f:hyperbolic-field-theory.definition](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-field-theory.md#hyperbolic-field-theory.definition).
+
+## 6. Three-dimensional time
+
+**Earliest found**
+- Text 2025: an article by G. Kletetschka in *Reports in Advances of Physical Sciences*. It is not an ASRP work [f:three-dimensional-time.kletetschka-record-2026-11-20](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-record-2026-11-20). No earlier ASRP text on this theory was found.
+
+**What was stated**
+- An ASRP ecosystem page says that the theory gives "a rigorous physical backbone" to ASRP's idea of a shift in biological time ([line 179](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/whitepaper/README.md?plain=1#L179)). It cites the theory as outside support, not as ASRP's own work.
+
+**What was checked**
+- The publication record is genuine and carries no retraction or correction notice [f:three-dimensional-time.kletetschka-record-2026-11-20](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-record-2026-11-20).
+- A search on 2026-11-20 found neither independent confirmation nor a published rebuttal [f:three-dimensional-time.kletetschka-reception](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception).
+- Another page of the same project marks the link to biology as "NOT VERIFIED" and calls it "the project's own interpretation" ([line 134](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/PATHS_TO_MONEY_RESEARCH.md?plain=1#L134)).
+- No ASRP experiment on three-dimensional time was found. ASRP's own article on the hyperbolic field says that it does not mean "an effect on physical time as such" («sci-003|not an effect on physical time as such|line {n}»).
+
+**What changed and why**
+- No documented revision was found. The ecosystem page still uses the wording above, although the other page marks the link as not verified.
+
+**Now**
+- An outside, untested proposal that ASRP refers to [f:three-dimensional-time.definition](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/three-dimensional-time.md#three-dimensional-time.definition). It should not be presented as an ASRP result or as evidence for the hyperbolic field. The older "three-dimensional time" of Pavlov's school shares only the name [f:three-dimensional-time.kletetschka-reception](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/three-dimensional-time.md#three-dimensional-time.kletetschka-reception).
+
+## 7. DAAT crystal
+
+**Earliest found**
+- Text 2020-10-09: an article mentions the auction of an artifact named "Daat or Artificial Sephira". It does not identify it with the later product [f:era-2020-school.daat-artifact-auction-2020](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/era-2020-school.md#era-2020-school.daat-artifact-auction-2020).
+- Text 2020-10-21: a lecture shows a "Crystal DAAT Ver. 2.0", described as grown by "special magical technology" [f:artifacts.daat-ver-2-origin-story](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/artifacts.md#artifacts.daat-ver-2-origin-story).
+
+**What was stated**
+- Text 2025-09-29: an article on crystals and "chakras". It never names DAAT. The DAAT study lists it as one of its texts [f:hyperbolic-daat-crystal.first-appearance-crystal-chakras](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.first-appearance-crystal-chakras).
+- Text 2026-01-11: a two-part hypothesis on crystals and biological systems, listed by the study in the same way.
+- The website presents the DAAT Crystal as a product based on the hyperbolic-field system [f:daat-crystal.definition](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/daat-crystal.md#daat-crystal.definition).
+
+**What was checked**
+- The 2025 article says that 18 of 20 people reacted to a crystal in an EEG study by other authors. The original paper reports 11 up, 7 down and 2 unchanged, without a control object [f:crystals-chakras-article-2025.lai-2012-checked-against-primary](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary).
+- An identifier cited as the DAAT protocol leads to a user account, not to a protocol [f:hyperbolic-daat-crystal.osf-m9h6g](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g).
+- No measurement on the DAAT crystal has been published.
+
+**What changed and why**
+- The tone moves from assertion in 2020 to hypothesis with stated limits in 2025–2026 [f:era-2020-school.thread-2020-to-2026](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/era-2020-school.md#era-2020-school.thread-2020-to-2026). This is an observation of ASRP's memory; no document declares it a revision.
+- The status of sales on ASRP's own money map went from "realised" to "orders, shipment pending". The orders are reported by the owner and not verified [f:direct-sales-daat.c6-realised](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/direct-sales-daat.md#direct-sales-daat.c6-realised).
+
+**Now**
+- A product concept, not a verified product [f:daat-crystal.definition](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/daat-crystal.md#daat-crystal.definition). The [study](../studies/hyperbolic-daat-crystal.md) claims no results. No document found says that the 2020 artifact and the present product are the same thing.
+
+## What is not known
+
+- Private correspondence, closed repositories and deleted posts were not used, so earlier mentions may exist.
+- Dates of the 2020 school texts are import dates of the school site and are approximate [f:era-2020-school.first-published-on-medium-facebook](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/era-2020-school.md#era-2020-school.first-published-on-medium-facebook).
+
+---
+
+↑ [Study families](README.md) · [Dream synchronisation dossier](dream-synchronisation-dossier.md) · [How ASRP revised its conclusions](../how-asrp-revised-its-conclusions.md) · [Site map](../README.md)

@@ -9,6 +9,9 @@
 ## [Не выпущено]
 
 ### Добавлено
+- Три страницы на двух языках, написанные вручную: `docs/families/idea-histories.ru.md` (семь идей: самый ранний текст,
+  утверждения, проверки, нынешнее состояние), `docs/families/dream-synchronisation-dossier.ru.md` и
+  `docs/how-asrp-revised-its-conclusions.ru.md`. На них ведут карта сайта и страница о сновидениях.
 - `knowledge/grounds.yaml`: на что опираются фразы реестра; каждая связь привязана к коммиту и хешу текста
   (ADR-0018 в ASRP_All_Memory). Невидимые метки утверждений в шаблонах README; привязки в `knowledge/claims.yaml`.
 
