@@ -71,10 +71,12 @@ def main() -> int:
     strict = a.strict or meta.get("hub", {}).get("visibility") == "public"
     private_repos = {s["repo"].lower() for s in meta["studies"] if s["visibility"] != "public"}
     private_repos |= {r[len("asrp_"):] for r in private_repos if r.startswith("asrp_")}
-    private_repos |= {meta["streams"]["stream_3_journal"]["repo"].lower(), "asrp_research_hub_sensitive"}
+    journal = meta["streams"]["stream_3_journal"]
+    journal_closed = journal["visibility"] != "public"
+    private_repos |= {"asrp_research_hub_sensitive", "asrp.science-documents"} | ({journal["repo"].lower()} if journal_closed else set())
     gh_repo = re.compile(r"^https?://github\.com/AdvancedScientificResearchProjects/([^/#?]+)", re.I)
     private_paths = [f"studies/{s['slug']}" for s in meta["studies"] if s["visibility"] != "public"]
-    private_paths += ["journal/documents", "private"]
+    private_paths += ["private"] + (["journal/documents"] if journal_closed else [])
     submodules = [f"studies/{s['slug']}" for s in meta["studies"]] + ["journal/documents", "private"]
 
     pages = [ROOT / "README.md", ROOT / "README.ru.md", *sorted((ROOT / "docs").rglob("*.md")),

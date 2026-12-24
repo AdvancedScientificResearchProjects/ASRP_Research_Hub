@@ -77,7 +77,7 @@ DOI/RG ID reference is sufficient until that channel is actually built out.
 Readers do not see these on `docs/streams/`, but they matter when working on the registry:
 
 - ResearchGate blocks bots (HTTP 403); profile snapshots are taken manually by the owner, RG ID is reference-only.
-- The asrp.science journal was connected 2026-07-19 as the private submodule `journal/documents`. Its documents
+- The asrp.science journal was connected 2026-07-19 as the submodule `journal/documents`; since 2026-12-22 it is the public repository `ASRP_ASRP.science_Documents`. Its documents
   database is genuinely thin; its active articles with DOI are the `kind: self-published` entries of
   `metadata.yaml` (the README count is generated from them), checked against the live site and the public GraphQL API
   (`asrp.science/public-graphql`). No extraction pipeline is needed.

@@ -147,7 +147,7 @@ ASRP_Research_Hub/
 ├── knowledge/                the hub's knowledge corner: sources, findings, argument, cross-study claims
 ├── studies/                  channel 1 — study repositories as git submodules
 ├── reports/                  standalone PDFs of works with no dedicated study repository
-├── journal/documents/        channel 3 — journal mirror (private submodule)
+├── journal/documents/        channel 3 — the journal's public repository (submodule)
 ├── private/                  closed module (private submodule; never published)
 └── tools/                    generators: build_pages.py, build_visuals.py, check_links.py …
 ```
