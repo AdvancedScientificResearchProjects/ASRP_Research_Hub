@@ -222,6 +222,10 @@ def v_contradictions(h: Hub):
     return rows
 
 
+WORDS = {False: {'proven': 'documented'},
+         True: {'proven': 'задокументировано', 'stated': 'заявлено', 'open': 'открыто', 'refuted': 'опровергнуто'}}  # readers do not see `proven`
+
+
 def v_blast(h: Hub):
     """For every finding something rests on: premises and theses that would fall with it."""
     rows = []
@@ -443,9 +447,9 @@ def render(h: Hub, lang: str) -> str:
     hb = ["finding", "status", "critical premises", "other premises", "theses at risk"] if not ru else \
         ["вывод", "статус", "критичные посылки", "прочие посылки", "тезисы под угрозой"]
     L += [f"## {t('blast', lang)}", "", t("blast_r", lang), "",
-          table(hb, [[g, s, ", ".join(c), ", ".join(o), ", ".join(th)] for g, s, c, o, th in refuted], no),
+          table(hb, [[g, WORDS[bool(ru)].get(s, s), ", ".join(c), ", ".join(o), ", ".join(th)] for g, s, c, o, th in refuted], no),
           t("blast_t", lang), "",
-          table(hb, [[g, s, ", ".join(c), ", ".join(o), ", ".join(th)] for g, s, c, o, th in top], no)]
+          table(hb, [[g, WORDS[bool(ru)].get(s, s), ", ".join(c), ", ".join(o), ", ".join(th)] for g, s, c, o, th in top], no)]
     L += [f"## {t('gaps', lang)}", "",
           table(["finding", "claim", "used by", "semantic check"] if not ru else ["вывод", "формулировка", "опор", "смысловая проверка"],
                 [[g, h.text(g, lang), n, s] for g, n, s in v_gaps(h)], no)]
@@ -485,7 +489,7 @@ def render(h: Hub, lang: str) -> str:
         L += [f"### {slug}", ""]
         for g, ext, lvl, st in items:
             mark = "" if ext == "ok" else (" *(with caveat)*" if not ru else " *(с оговоркой)*")
-            L += [f"- {h.text(g, lang)} — `{g}` · {st}/{lvl}{mark}"]
+            L += [f"- {h.text(g, lang)} — `{g}` · {WORDS[bool(ru)].get(st, st)}/{lvl}{mark}"]
         L += [""]
     L += page.foot(up=("docs/README", page.t["docs"]))
     return "\n".join(L).rstrip() + "\n"

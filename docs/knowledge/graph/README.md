@@ -43,7 +43,7 @@ vendored once, unmodified; their MIT notices are in [`libs/THIRD_PARTY_LICENSES.
   - red: at least one study undermines the claim;
   - amber: the claim is only qualified.
 - **Ring of a finding:**
-  - green: proven;
+  - green: documented (a document says so, not that it is true; stored as `proven`);
   - purple: failed the strict check;
   - dark red: refuted.
 - **Ring of a source:** citation fidelity (cited correctly, overstated or misreported).

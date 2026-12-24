@@ -72,31 +72,31 @@ graph LR
 
 | вывод | статус | критичные посылки | прочие посылки | тезисы под угрозой |
 |---|---|---|---|---|
-| research-hub:f-p3-forecasting-purpose-hypothetical-asrp-basis | stated | research-hub:pr-self-published | research-hub:pr-conceptual-not-deployed, research-hub:pr-programme-claims | research-hub |
-| research-hub:f-p1-dream-sync-nft-no-field-measurement | stated | research-hub:pr-no-data-above-e1 | research-hub:pr-mechanism-motivation | research-hub |
-| research-hub:f-p1-dream-sync-nft-analysis-window-vs-periods | stated |  | research-hub:pr-internal-inconsistency |  |
-| research-hub:f-p1-dream-sync-nft-banchenko-algorithm-effective | stated | research-hub:pr-programme-claims |  | research-hub |
-| research-hub:f-p1-dream-sync-nft-caveat-recall-training | proven | research-hub:pr-no-data-above-e1 |  | research-hub |
+| research-hub:f-p3-forecasting-purpose-hypothetical-asrp-basis | заявлено | research-hub:pr-self-published | research-hub:pr-conceptual-not-deployed, research-hub:pr-programme-claims | research-hub |
+| research-hub:f-p1-dream-sync-nft-no-field-measurement | заявлено | research-hub:pr-no-data-above-e1 | research-hub:pr-mechanism-motivation | research-hub |
+| research-hub:f-p1-dream-sync-nft-analysis-window-vs-periods | заявлено |  | research-hub:pr-internal-inconsistency |  |
+| research-hub:f-p1-dream-sync-nft-banchenko-algorithm-effective | заявлено | research-hub:pr-programme-claims |  | research-hub |
+| research-hub:f-p1-dream-sync-nft-caveat-recall-training | задокументировано | research-hub:pr-no-data-above-e1 |  | research-hub |
 | research-hub:f-p1-dream-sync-nft-cell-seven-vs-eight | failed-check |  | research-hub:pr-internal-inconsistency |  |
 | research-hub:f-p1-dream-sync-nft-citation-number-mismatch | failed-check |  | research-hub:pr-internal-inconsistency |  |
-| research-hub:f-p1-dream-sync-nft-claim-whole-group-100pct | stated |  | research-hub:pr-no-data-above-e1 |  |
-| research-hub:f-p1-dream-sync-nft-conclusion-sync-affects-content | proven | research-hub:pr-programme-claims |  | research-hub |
-| research-hub:f-p1-dream-sync-nft-dna-holographic-plate | proven |  | research-hub:pr-literature-adjacent |  |
-| research-hub:f-p1-dream-sync-nft-dreaming-cell-concept | proven |  | research-hub:pr-mechanism-motivation |  |
-| research-hub:f-p1-dream-sync-nft-duane-first-eeg | stated | research-hub:pr-literature-adjacent |  | research-hub |
-| research-hub:f-p1-dream-sync-nft-em-hypothesis-lucid | proven |  | research-hub:pr-mechanism-motivation |  |
-| research-hub:f-p1-dream-sync-nft-group-dreams-lucid-share-fell | stated | research-hub:pr-no-data-above-e1 |  | research-hub |
-| research-hub:f-p1-dream-sync-nft-hive-seven-minimum | proven |  | research-hub:pr-mechanism-motivation |  |
-| research-hub:f-p1-dream-sync-nft-kox-sympathetic-immune | stated | research-hub:pr-literature-adjacent |  | research-hub |
-| research-hub:f-p1-dream-sync-nft-laberge-nagel-occipital | stated | research-hub:pr-literature-adjacent |  | research-hub |
-| research-hub:f-p1-dream-sync-nft-ld-not-increased-vs-abstract | stated | research-hub:pr-no-data-above-e1 |  | research-hub |
-| research-hub:f-p1-dream-sync-nft-ld-percent-mismatch | stated |  | research-hub:pr-internal-inconsistency |  |
-| research-hub:f-p1-dream-sync-nft-limitation-subjects | proven | research-hub:pr-no-data-above-e1 |  | research-hub |
-| research-hub:f-p1-dream-sync-nft-literature-gap-co-presence | stated | research-hub:pr-literature-adjacent |  | research-hub |
-| research-hub:f-p1-dream-sync-nft-literature-pilots-synchrony | stated | research-hub:pr-literature-adjacent |  | research-hub |
-| research-hub:f-p1-dream-sync-nft-literature-teacher-student | stated | research-hub:pr-literature-adjacent |  | research-hub |
-| research-hub:f-p1-dream-sync-nft-nft-proposal-not-deployed | stated |  | research-hub:pr-conceptual-not-deployed |  |
-| research-hub:f-p1-dream-sync-nft-result-dream-count | proven |  | research-hub:pr-no-data-above-e1 |  |
+| research-hub:f-p1-dream-sync-nft-claim-whole-group-100pct | заявлено |  | research-hub:pr-no-data-above-e1 |  |
+| research-hub:f-p1-dream-sync-nft-conclusion-sync-affects-content | задокументировано | research-hub:pr-programme-claims |  | research-hub |
+| research-hub:f-p1-dream-sync-nft-dna-holographic-plate | задокументировано |  | research-hub:pr-literature-adjacent |  |
+| research-hub:f-p1-dream-sync-nft-dreaming-cell-concept | задокументировано |  | research-hub:pr-mechanism-motivation |  |
+| research-hub:f-p1-dream-sync-nft-duane-first-eeg | заявлено | research-hub:pr-literature-adjacent |  | research-hub |
+| research-hub:f-p1-dream-sync-nft-em-hypothesis-lucid | задокументировано |  | research-hub:pr-mechanism-motivation |  |
+| research-hub:f-p1-dream-sync-nft-group-dreams-lucid-share-fell | заявлено | research-hub:pr-no-data-above-e1 |  | research-hub |
+| research-hub:f-p1-dream-sync-nft-hive-seven-minimum | задокументировано |  | research-hub:pr-mechanism-motivation |  |
+| research-hub:f-p1-dream-sync-nft-kox-sympathetic-immune | заявлено | research-hub:pr-literature-adjacent |  | research-hub |
+| research-hub:f-p1-dream-sync-nft-laberge-nagel-occipital | заявлено | research-hub:pr-literature-adjacent |  | research-hub |
+| research-hub:f-p1-dream-sync-nft-ld-not-increased-vs-abstract | заявлено | research-hub:pr-no-data-above-e1 |  | research-hub |
+| research-hub:f-p1-dream-sync-nft-ld-percent-mismatch | заявлено |  | research-hub:pr-internal-inconsistency |  |
+| research-hub:f-p1-dream-sync-nft-limitation-subjects | задокументировано | research-hub:pr-no-data-above-e1 |  | research-hub |
+| research-hub:f-p1-dream-sync-nft-literature-gap-co-presence | заявлено | research-hub:pr-literature-adjacent |  | research-hub |
+| research-hub:f-p1-dream-sync-nft-literature-pilots-synchrony | заявлено | research-hub:pr-literature-adjacent |  | research-hub |
+| research-hub:f-p1-dream-sync-nft-literature-teacher-student | заявлено | research-hub:pr-literature-adjacent |  | research-hub |
+| research-hub:f-p1-dream-sync-nft-nft-proposal-not-deployed | заявлено |  | research-hub:pr-conceptual-not-deployed |  |
+| research-hub:f-p1-dream-sync-nft-result-dream-count | задокументировано |  | research-hub:pr-no-data-above-e1 |  |
 
 ## 4. Пробелы — на это опираются несколько посылок, но не проверено
 

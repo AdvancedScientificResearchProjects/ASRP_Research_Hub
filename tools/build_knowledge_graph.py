@@ -51,7 +51,7 @@ VERDICTS = {
     "supported":   {"color": "#22C55E", "en": "claim: studies agree", "ru": "утверждение: исследования согласны"},
     "contested":   {"color": "#EF4444", "en": "claim: studies disagree", "ru": "утверждение: исследования спорят"},
     "qualified":   {"color": "#F59E0B", "en": "claim: only qualified", "ru": "утверждение: только уточнено"},
-    "proven":      {"color": "#16A34A", "en": "finding: proven", "ru": "вывод: доказано"},
+    "proven":      {"color": "#16A34A", "en": "finding: documented (a document says so)", "ru": "вывод: задокументировано (так написано в документе)"},
     "failed":      {"color": "#A21CAF", "en": "finding: failed the strict check", "ru": "вывод: не прошёл строгую проверку"},
     "refuted":     {"color": "#7F1D1D", "en": "finding: refuted", "ru": "вывод: опровергнуто"},
     "matches":     {"color": "#22C55E", "en": "source: cited correctly", "ru": "источник: процитирован верно"},
