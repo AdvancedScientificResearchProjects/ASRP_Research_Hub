@@ -21,7 +21,7 @@
 | Дата | 2026 |
 | Авторы (как напечатано в статье) | Valeria Ovseannicova, Alexandr Ovseannicov, Galina Ovseannicova, Denis Banchenko, Ivan Savelev, Mykhailo Kapustin |
 | DOI | [`10.66082/asrp-2026-001`](https://doi.org/10.66082/asrp-2026-001) |
-| Полный текст | зеркало журнала asrp.science (приватный репозиторий; публичной ссылки нет) |
+| Полный текст | [`documents/inspira-x`](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/tree/main/documents/inspira-x) в публичном репозитории журнала asrp.science |
 | Исследования | [Inspira-X](../studies/inspira-x.ru.md) |
 | Семейство | [Анализ дыхания](../families/respiratory-clinical.ru.md) |
 | ID | `inspira-x-clinical-validation` |
