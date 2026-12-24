@@ -87,7 +87,7 @@ statements:
 - id: s-patents-7-filings-6-families
   at: tools/templates/README.en.md
   kind: number
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: asrp:fact/kazpatent.hub-7-applications-6-families
@@ -495,8 +495,8 @@ statements:
     checked:
       by: agent:opus:evidence_reviewer
       at: 2026-12-24
-      verdict: holds
-    note_en: The germination experiment has no growth-stage result.
+      verdict: proposed
+    note_en: 'Covers only: the germination experiment has no growth-stage result.'
 - id: s-agri-application-not-grant
   at: metadata.yaml
   field:
@@ -798,8 +798,8 @@ statements:
     checked:
       by: agent:opus:evidence_reviewer
       at: 2026-12-24
-      verdict: holds
-    note_en: Three cycles.
+      verdict: proposed
+    note_en: 'Covers only: three cycles.'
 - id: s-yeast-ch17-more-cells-two-cycles-one-reversed
   at: metadata.yaml
   field:
@@ -951,7 +951,7 @@ statements:
     en: patent application KZ 2025/0914.1, an application rather than a granted patent
     ru: патентная заявка KZ 2025/0914.1 — заявка, а не выданный патент
   kind: claim
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: asrp:fact/inspira-x.kz-2025-0914-1-filing-open
@@ -1237,7 +1237,7 @@ statements:
       by: agent:opus:evidence_reviewer
       at: 2026-12-24
       verdict: holds
-    note_en: The study has one session with descriptive results.
+    note_en: The study's results are descriptive, not validation.
 - id: s-uap-multitrack-hub-11-tracks-question
   at: metadata.yaml
   field:
@@ -1327,8 +1327,8 @@ statements:
     checked:
       by: agent:opus:evidence_reviewer
       at: 2026-12-24
-      verdict: holds
-    note_en: The only experiment.
+      verdict: proposed
+    note_en: 'Covers only: the only experiment.'
 - id: s-uap-results-descriptive-not-validation
   at: metadata.yaml
   field:
@@ -1584,7 +1584,8 @@ statements:
     checked:
       by: agent:opus:evidence_reviewer
       at: 2026-12-24
-      verdict: holds
+      verdict: proposed
+    note_en: 'Covers only: a proposed NFT-creator model for funding lucid-dream research.'
 - id: s-market-doi
   at: metadata.yaml
   field: publications[banchenko-market-nft-funding].doi
@@ -1627,7 +1628,7 @@ statements:
       at: 2026-12-24
       verdict: holds
     note_en: The origin of this fact is closed; it does not count as a root.
-  - rel: relies_on
+  - rel: cites
     target: asrp:fact/pub-bci-neural-review.what-it-is
     pin:
       commit: cd30e0a7beab5949382209b2c1995a745b4f79c2
@@ -1635,9 +1636,9 @@ statements:
         en: h1:73053af6b18f19217a1886d49105a170c1adc1c895008e2fb566b2441dde72a2
         ru: null
     checked:
-      by: agent:sonnet:grounds-research-second-read
+      by: agent:opus:evidence_reviewer
       at: 2026-12-24
-      verdict: proposed
+      verdict: holds
     note_en: 'Covers only: is a technical report.'
 - id: s-bci-title-technological-review
   at: reports/bci-systems-and-neural-interfaces-review/metadata.yaml
@@ -2299,7 +2300,8 @@ statements:
     checked:
       by: agent:opus:evidence_reviewer
       at: 2026-12-24
-      verdict: holds
+      verdict: proposed
+    note_en: 'Covers only: mnemonic dream synchronization.'
 - id: s-family-dream-small-studies-not-replicated
   at: metadata.yaml
   field:
@@ -2527,7 +2529,7 @@ statements:
     ru: Отдельная международная заявка PCT/KZ2026/000010 считается отозванной с 2026-05-12 по уведомлению ведомства от этой
       даты; более поздний документ не указан.
   kind: claim
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: asrp:fact/kazpatent.pct-deemed-withdrawn-2026-05-12
@@ -2687,7 +2689,7 @@ statements:
 - id: s-hub-patents-6-national-plus-pct
   at: tools/templates/README.en.md
   kind: claim
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: asrp:fact/kazpatent.hub-7-applications-6-families
@@ -2748,6 +2750,7 @@ statements:
       by: agent:opus:evidence_reviewer
       at: 2026-12-24
       verdict: holds
+    note_en: ROR lists Baikonur, Kazakhstan; the question is open.
 - id: s-hub-does-not-validate-listed-works
   at: tools/templates/README.en.md
   kind: claim

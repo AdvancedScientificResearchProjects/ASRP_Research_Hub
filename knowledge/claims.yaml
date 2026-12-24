@@ -27,11 +27,11 @@ claims:
   - finding: hyperbolic-agricultural:f-radish-blind-llm-mirror-invariant-confound-open
     pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:8c422f6702983f149134344da5f49f076ae97beaab48505561b12996d1b72e39', ru: 'h1:08a984f93cc4c047fcfa8ff8a588c4ac64e62cb1383bbd1f2a3108782de67d66'}}
     relation: supports
-  notes_en: Same weakness in three corners, each found by the study's own audit.
+  notes_en: Same weakness in two corners, each found by the study's own audit.
   verification:
     semantic: pass
-    verified_by: agent:opus:run-research-hub-0702
-    verified_at: '2026-12-07'
+    verified_by: agent:opus:evidence_reviewer
+    verified_at: '2026-12-24'
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701
 - id: c-blind-llm-panels-near-chance-on-field-images
@@ -73,8 +73,8 @@ claims:
     (density scoring) and narrows the scope.'
   verification:
     semantic: pass
-    verified_by: agent:opus:run-research-hub-0702
-    verified_at: '2026-12-07'
+    verified_by: agent:opus:evidence_reviewer
+    verified_at: '2026-12-24'
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701
 - id: c-unblinded-llm-image-analysis-label-primed
@@ -161,8 +161,8 @@ claims:
     note_en: Cycle 1 used a different imaging protocol.
   verification:
     semantic: pass
-    verified_by: agent:opus:run-research-hub-0702
-    verified_at: '2026-12-07'
+    verified_by: agent:opus:evidence_reviewer
+    verified_at: '2026-12-24'
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701
 - id: c-percipient-sessions-lack-blinding-and-baseline
@@ -258,7 +258,7 @@ claims:
     tests orientation, another does not.'
   verification:
     semantic: pass
-    verified_by: agent:opus:run-research-hub-0702
-    verified_at: '2026-12-07'
+    verified_by: agent:opus:evidence_reviewer
+    verified_at: '2026-12-24'
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701
