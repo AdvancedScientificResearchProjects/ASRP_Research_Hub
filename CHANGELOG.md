@@ -9,6 +9,9 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 ## [Unreleased]
 
 ### Added
+- Three hand-written pages in both languages: `docs/families/idea-histories.md` (seven ideas: earliest text, claims, checks,
+  present state), `docs/families/dream-synchronisation-dossier.md` and `docs/how-asrp-revised-its-conclusions.md`. The site
+  map and the dream research page link to them.
 - `knowledge/grounds.yaml`: what the sentences of the registry rest on, each link pinned to a commit and a text hash
   (ADR-0018 of ASRP_All_Memory). Invisible claim marks in the README templates; pins in `knowledge/claims.yaml`.
 

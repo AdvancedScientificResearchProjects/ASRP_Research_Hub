@@ -51,6 +51,10 @@
 - <img src="assets/visuals/icons/patent.svg" width="20" height="20" alt=""> **[Патентные заявки](patents/README.ru.md)** (6)
 - <img src="assets/visuals/icons/streams.svg" width="20" height="20" alt=""> **[Где публикуются исследования ASRP](streams/README.ru.md)** (3)
 - <img src="assets/visuals/icons/knowledge.svg" width="20" height="20" alt=""> **[Представления знаний](knowledge/README.ru.md)**
+- **История и пересмотры**
+  - [История семи идей](families/idea-histories.ru.md)
+  - [Досье по синхронизации снов](families/dream-synchronisation-dossier.ru.md)
+  - [Как ASRP пересматривала свои выводы](how-asrp-revised-its-conclusions.ru.md)
 - Руководства для агентов и сопровождающих: [Как читать реестр](agents/READING.ru.md), [Как работать с реестром](agents/MAINTAINING.ru.md), [Проверка на телефоне](PHONE_CHECK.ru.md)
 - Машиночитаемо: [`metadata.yaml`](../metadata.yaml) · [`docs/data/registry.jsonld`](data/registry.jsonld)
 

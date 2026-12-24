@@ -51,6 +51,10 @@ Every page of the hub, generated from [`metadata.yaml`](../metadata.yaml).
 - <img src="assets/visuals/icons/patent.svg" width="20" height="20" alt=""> **[Patent applications](patents/README.md)** (6)
 - <img src="assets/visuals/icons/streams.svg" width="20" height="20" alt=""> **[Where published](streams/README.md)** (3)
 - <img src="assets/visuals/icons/knowledge.svg" width="20" height="20" alt=""> **[Knowledge views](knowledge/README.md)**
+- **History and revisions**
+  - [History of seven ideas](families/idea-histories.md)
+  - [Dream synchronisation dossier](families/dream-synchronisation-dossier.md)
+  - [How ASRP revised its conclusions](how-asrp-revised-its-conclusions.md)
 - Guides for agents and maintainers: [Reading the registry](agents/READING.md), [Working with the registry](agents/MAINTAINING.md), [Checking on a phone](PHONE_CHECK.md)
 - Machine-readable: [`metadata.yaml`](../metadata.yaml) · [`docs/data/registry.jsonld`](data/registry.jsonld)
 

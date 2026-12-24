@@ -496,6 +496,17 @@ def studies_index(m, root, lang):
     return p.path, o
 
 
+HISTORIES = (("docs/families/idea-histories", {"en": "History of seven ideas", "ru": "История семи идей"}),
+             ("docs/families/dream-synchronisation-dossier", {"en": "Dream synchronisation dossier", "ru": "Досье по синхронизации снов"}),
+             ("docs/how-asrp-revised-its-conclusions", {"en": "How ASRP revised its conclusions", "ru": "Как ASRP пересматривала свои выводы"}))
+HISTORIES_HEAD = {"en": "History and revisions", "ru": "История и пересмотры"}
+
+
+def histories(p, root, lang):
+    """Links to the hand-written history pages that exist (docs/families/idea-histories.md and its companions)."""
+    return [p.link(stem, label[lang]) for stem, label in HISTORIES if (root / md(stem, lang)).exists()]
+
+
 def family_page(m, root, f, lang, prev, nxt):
     p = Page(root, f"docs/families/{f['id']}", lang)
     t, name, n = p.t, fam_name(f, lang), len(f["studies"])
@@ -514,6 +525,8 @@ def family_page(m, root, f, lang, prev, nxt):
         o += [f"## {t['patents']}", ""] + [f"- {pat_line(p, q)}" for q in fpat] + [""]
     if f.get(f"planned_{lang}"):
         o += [f"## {t['planned']}", ""] + [f"- {x}" for x in f[f"planned_{lang}"]] + [""]
+    if f["id"] == "dream-research" and histories(p, root, lang):
+        o += [f"## {HISTORIES_HEAD[lang]}", ""] + [f"- {x}" for x in histories(p, root, lang)] + [""]
     o += [f"> **{t['caveat']}.** {t['honest']}"]
     o += p.foot(prev, nxt, ("docs/families/README", t["families"]))
     return p.path, o
@@ -646,6 +659,8 @@ def sitemap(m, root, lang):
           f"- {ic['docs/streams/README']}**{p.link('docs/streams/README', t['streams'])}** ({len(m['meta']['streams'])})"]
     if (root / md("docs/knowledge/README", lang)).exists():
         o.append(f"- {ic['docs/knowledge/README']}**{p.link('docs/knowledge/README', t['knowledge'])}**")
+    if histories(p, root, lang):
+        o += [f"- **{HISTORIES_HEAD[lang]}**"] + [f"  - {x}" for x in histories(p, root, lang)]
     guides = [(stem, label) for stem, label in (("docs/agents/READING", t["reading"]), ("docs/agents/MAINTAINING", t["maintaining"]),
                                                 ("docs/PHONE_CHECK", t["phone"])) if (root / md(stem, lang)).exists()]
     if guides:
