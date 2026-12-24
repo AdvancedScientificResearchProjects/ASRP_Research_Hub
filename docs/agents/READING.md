@@ -61,7 +61,7 @@ clone.
 - Patents are **applications**, not granted patents, unless a source shows the grant.
 - **Private** and **planned** studies are not available; say so.
 - The ResearchGate figures are a dated snapshot (reference only), not live numbers.
-- The full truth rules (proven / stated / open / refuted, wording that must not be used outside)
+- The full truth rules (documented / stated / open / refuted, wording that must not be used outside)
   are in `ASRP_All_Memory` → `START.md` and `rules/speech.yaml`. Before writing text for outside use,
   follow them.
 
