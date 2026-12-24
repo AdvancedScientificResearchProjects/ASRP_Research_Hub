@@ -13,7 +13,6 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
   (ADR-0018 of ASRP_All_Memory). Invisible claim marks in the README templates; pins in `knowledge/claims.yaml`.
 
 ### Changed
-- Notes in `knowledge/findings.yaml` name a non-public finding as `closed`.
 - `knowledge/claims.yaml`: four relations corrected and two links removed after review; the claim that blinded LLM panels
   perform near chance is now shown as supported, no longer as contested.
 
