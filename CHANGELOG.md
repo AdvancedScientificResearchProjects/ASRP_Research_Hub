@@ -13,6 +13,8 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
   (ADR-0018 of ASRP_All_Memory). Invisible claim marks in the README templates; pins in `knowledge/claims.yaml`.
 
 ### Changed
+- The asrp.science journal is shown as public: `journal/documents` now points to the public repository
+  `ASRP_ASRP.science_Documents`, no longer to a private one.
 - `knowledge/claims.yaml`: four relations corrected and two links removed after review; the claim that blinded LLM panels
   perform near chance is now shown as supported, no longer as contested.
 - `knowledge/findings.yaml`: links to closed findings now stand in `knowledge/grounds.yaml` as `closed` with a random key.

@@ -44,7 +44,7 @@
 	url = ../ASRP_Hyperbolic_Field_Platform_Study.git
 [submodule "journal/documents"]
 	path = journal/documents
-	url = ../asrp.science-documents.git
+	url = ../ASRP_ASRP.science_Documents.git
 [submodule "private"]
 	path = private
 	url = ../ASRP_Research_Hub_Sensitive.git

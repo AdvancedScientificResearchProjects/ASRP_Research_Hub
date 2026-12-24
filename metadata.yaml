@@ -82,9 +82,9 @@ streams:
     name_ru: Журнал asrp.science (канал 3)
     status: Active
     submodule: journal/documents
-    repo: asrp.science-documents
-    url: https://github.com/AdvancedScientificResearchProjects/asrp.science-documents
-    visibility: private
+    repo: ASRP_ASRP.science_Documents
+    url: https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents
+    visibility: public
     note_en: ASRP's own journal and imprint. It issues its own DOIs under the prefix 10.66082 ("ASRP Science"). Its peer-review process is not documented here.
     note_ru: Собственный журнал и издательская марка ASRP. Выдаёт собственные DOI с префиксом 10.66082 («ASRP Science»). Процесс рецензирования здесь не описан.
 
@@ -478,7 +478,7 @@ studies:
 #           | self-published (ASRP's own Crossref imprint 10.66082) | technical-report | preprint
 #   studies: study slugs the work belongs to (the README "Stream 1" column); family: only when no study is named
 #   report: folder under reports/ that holds this work's files; file: its PDF there (null = PDF not stored)
-#   journal_document: path inside the private journal/documents submodule (Stream 3)
+#   journal_document: path inside the public journal/documents submodule (Stream 3)
 #   schema_org: optional type for docs/data/registry.jsonld (default: Report for technical reports, else ScholarlyArticle)
 #   Venue and full title of a stored report come from reports/<id>/metadata.yaml.
 publications:
