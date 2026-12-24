@@ -53,7 +53,7 @@ statements:
     en: an application whose status after the 2026-08-18 reply deadline is unconfirmed
     ru: статус которой после срока ответа 2026-08-18 не подтверждён
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: cites
     target: asrp:fact/drift-patent.application-number
@@ -67,10 +67,21 @@ statements:
       at: 2026-12-24
       verdict: proposed
     note_en: 'Covers only: application KZ 2026/0347.1 exists for ASRP.drift.'
+  - rel: relies_on
+    target: patents-hub:f-kz-2026-0347-1-stage
+    pin:
+      commit: e22f82573bbdcb16fa4f37515974261408a302fc
+      sha:
+        en: h1:b08db4688fda93f8f9c8b34a817e499a6ae173ba0dfc1c8e693daa35b9a966f0
+        ru: h1:7b5e0167c7165afa40c17482dbe802cc8d196d0d64503b4d29f6c388028e7400
+    checked:
+      by: agent:fable-run
+      at: 2026-12-24
+      verdict: proposed
 - id: s-patents-applications-not-grants
   at: tools/templates/README.en.md
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: asrp:fact/kazpatent.no-grant-documented
@@ -84,6 +95,17 @@ statements:
       at: 2026-12-24
       verdict: proposed
     note_en: 'Covers only: applications, not granted patents.'
+  - rel: relies_on
+    target: patents-hub:c-no-application-granted
+    pin:
+      commit: e22f82573bbdcb16fa4f37515974261408a302fc
+      sha:
+        en: h1:cb62c4d3a9f819734d2573b60e3c6a278e9dfb804e9a56df865afe8404a74640
+        ru: h1:685a00635c0100ba54c4c70d60d9a5144586c2bfd9a5031ebed2691f45a844b3
+    checked:
+      by: agent:fable-run
+      at: 2026-12-24
+      verdict: proposed
 - id: s-patents-7-filings-6-families
   at: tools/templates/README.en.md
   kind: number
@@ -163,7 +185,7 @@ statements:
     ru: хаб связывает его с патентной заявкой KZ 2025/0592.1 — заявкой, а не выданным патентом. Никаких результатов здесь
       не заявляется.
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: asrp:fact/kazpatent.no-grant-documented
@@ -174,6 +196,18 @@ statements:
         ru: null
     checked:
       by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: KZ 2025/0592.1 is an application, not a granted patent.'
+  - rel: relies_on
+    target: patents-hub:f-kz-2025-0592-1-not-granted
+    pin:
+      commit: e22f82573bbdcb16fa4f37515974261408a302fc
+      sha:
+        en: h1:c58ad8d89031ca12856ec28e59f5a521c6c459c8618587a6f4cf2f7f6e60a3eb
+        ru: h1:ea232ff43be5d0c5c51a345f869b3bd0cb5f4751fc7cf49805ee7eda4f9088a1
+    checked:
+      by: agent:fable-run
       at: 2026-12-24
       verdict: proposed
     note_en: 'Covers only: KZ 2025/0592.1 is an application, not a granted patent.'
@@ -286,7 +320,7 @@ statements:
     en: The hub links it to patent application KZ 2025/1096.1, an application rather than a granted patent.
     ru: Хаб связывает его с патентной заявкой KZ 2025/1096.1 — заявкой, а не выданным патентом.
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: asrp:fact/kazpatent.no-grant-documented
@@ -300,6 +334,17 @@ statements:
       at: 2026-12-24
       verdict: proposed
     note_en: 'Covers only: the linked filing is not a granted patent.'
+  - rel: relies_on
+    target: patents-hub:f-kz-2025-1096-1-not-granted
+    pin:
+      commit: e22f82573bbdcb16fa4f37515974261408a302fc
+      sha:
+        en: h1:8b13eae20e3ae88dbb9f56179c8669ff6fa3d379fcd73dedf855b622e4b45cff
+        ru: h1:62d0144d815e2f519da3f0baee5bf367310587381abe290ed309936beda2ad2a
+    checked:
+      by: agent:fable-run
+      at: 2026-12-24
+      verdict: proposed
 - id: s-gms-study-status-planned
   at: metadata.yaml
   field: studies[gms].status
@@ -506,7 +551,7 @@ statements:
     en: The related patent application KZ 2025/1095.1 is an application, not a granted patent.
     ru: Связанная патентная заявка KZ 2025/1095.1 — заявка, а не выданный патент.
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: asrp:fact/kazpatent.no-grant-documented
@@ -519,6 +564,17 @@ statements:
       by: agent:sonnet:grounds-research-second-read
       at: 2026-12-24
       verdict: holds
+  - rel: relies_on
+    target: patents-hub:f-kz-2025-1095-1-not-granted
+    pin:
+      commit: e22f82573bbdcb16fa4f37515974261408a302fc
+      sha:
+        en: h1:b395512cb766e7507a878ab4d168b7a3dbc882b06db190c0b1ab0fe171c40c20
+        ru: h1:906e74798f99d3029eb4eb82131dd3749fb90614934908e9700115dd6e6f5505
+    checked:
+      by: agent:fable-run
+      at: 2026-12-24
+      verdict: proposed
 - id: s-plasma-status-available
   at: metadata.yaml
   field: studies[hyperbolic-blood-plasma].status
@@ -664,7 +720,7 @@ statements:
     en: The linked patent application KZ 2025/1095.1 is an application, not a granted patent.
     ru: Связанная патентная заявка KZ 2025/1095.1 — заявка, а не выданный патент.
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: asrp:fact/kazpatent.no-grant-documented
@@ -677,6 +733,17 @@ statements:
       by: agent:sonnet:grounds-research-second-read
       at: 2026-12-24
       verdict: holds
+  - rel: relies_on
+    target: patents-hub:f-kz-2025-1095-1-not-granted
+    pin:
+      commit: e22f82573bbdcb16fa4f37515974261408a302fc
+      sha:
+        en: h1:b395512cb766e7507a878ab4d168b7a3dbc882b06db190c0b1ab0fe171c40c20
+        ru: h1:906e74798f99d3029eb4eb82131dd3749fb90614934908e9700115dd6e6f5505
+    checked:
+      by: agent:fable-run
+      at: 2026-12-24
+      verdict: proposed
 - id: s-daat-status-unpublished
   at: metadata.yaml
   field: studies[hyperbolic-daat-crystal].visibility
@@ -1410,7 +1477,7 @@ statements:
   at: metadata.yaml
   field: publications[banchenko-dream-synchronization].date
   kind: number
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: asrp:fact/pub-dream-synchronisation.submit-accept-publish-2024
@@ -1423,11 +1490,23 @@ statements:
       by: agent:sonnet:grounds-research-second-read
       at: 2026-12-24
       verdict: holds
+  - rel: relies_on
+    target: asrp:fact/pub-dream-synchronisation.venue-status-2026-11-20
+    pin:
+      commit: 8476ce98eb55e7b563b872c576af5f88ec4d9dbe
+      sha:
+        en: h1:6e35eea9bbcc4e779dae20282ee85875d0aa75b64b6094a70d9c3782f822c771
+        ru: null
+    checked:
+      by: agent:fable-run
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: Crossref gives the issue date 2024-01-29.'
 - id: s-dreamsync-doi
   at: metadata.yaml
   field: publications[banchenko-dream-synchronization].doi
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: asrp:fact/pub-dream-synchronisation.doi
@@ -1440,6 +1519,18 @@ statements:
       by: agent:sonnet:grounds-research-second-read
       at: 2026-12-24
       verdict: holds
+  - rel: relies_on
+    target: asrp:fact/pub-dream-synchronisation.venue-status-2026-11-20
+    pin:
+      commit: 8476ce98eb55e7b563b872c576af5f88ec4d9dbe
+      sha:
+        en: h1:6e35eea9bbcc4e779dae20282ee85875d0aa75b64b6094a70d9c3782f822c771
+        ru: null
+    checked:
+      by: agent:fable-run
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: the DOI is registered in Crossref for this article (web check 2026-11-20).'
 - id: s-dreamsync-title-method-and-ai-model
   at: reports/banchenko-dream-synchronization/metadata.yaml
   field: title
@@ -1492,7 +1583,7 @@ statements:
   at: metadata.yaml
   field: publications[banchenko-lucid-dreaming-induction].doi
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: asrp:fact/pub-lucid-dreaming-induction.doi
@@ -1505,6 +1596,18 @@ statements:
       by: agent:sonnet:grounds-research-second-read
       at: 2026-12-24
       verdict: holds
+  - rel: relies_on
+    target: asrp:fact/pub-lucid-dreaming-induction.venue-status-2026-11-20
+    pin:
+      commit: 8476ce98eb55e7b563b872c576af5f88ec4d9dbe
+      sha:
+        en: h1:ca5b8903dddd0879e102661cfb29c481b924b02be6444d2c913c93c6e61cce57
+        ru: null
+    checked:
+      by: agent:fable-run
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: the DOI is registered in Crossref for this article (web check 2026-11-20).'
 - id: s-induction-title-methods
   at: reports/banchenko-lucid-dreaming-induction/metadata.yaml
   field: title
@@ -1589,7 +1692,7 @@ statements:
   at: metadata.yaml
   field: publications[banchenko-market-nft-funding].doi
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: asrp:fact/pub-banchenko-market.doi
@@ -1602,6 +1705,18 @@ statements:
       by: agent:sonnet:grounds-research-second-read
       at: 2026-12-24
       verdict: holds
+  - rel: relies_on
+    target: asrp:fact/pub-banchenko-market.venue-status-2026-11-20
+    pin:
+      commit: 8476ce98eb55e7b563b872c576af5f88ec4d9dbe
+      sha:
+        en: h1:a8fc75a8648ee3f8590ab2e11f6a44dbba928677a767c769fcd1bed68950c1ec
+        ru: null
+    checked:
+      by: agent:fable-run
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: the DOI is registered in Crossref for this article (web check 2026-11-20).'
 - id: s-market-title-blockchain-funding
   at: reports/banchenko-market-nft-funding/metadata.yaml
   field: title
@@ -1831,7 +1946,7 @@ statements:
   at: metadata.yaml
   field: publications[forecasting-banchenko-technology].doi
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: asrp:fact/pub-forecasting-banchenko-technology.doi
@@ -1844,6 +1959,18 @@ statements:
       by: agent:sonnet:grounds-research-second-read
       at: 2026-12-24
       verdict: holds
+  - rel: relies_on
+    target: asrp:fact/pub-forecasting-banchenko-technology.venue-status-2026-11-20
+    pin:
+      commit: 8476ce98eb55e7b563b872c576af5f88ec4d9dbe
+      sha:
+        en: h1:b9ba5c56148c0ac61f32998bcb7c4adbd53ded0d68ebe013868bfd46a4ee3171
+        ru: null
+    checked:
+      by: agent:fable-run
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: the DOI is registered in Crossref for this article (web check 2026-11-20).'
 - id: s-forecasting-title-events
   at: reports/forecasting-banchenko-technology/metadata.yaml
   field: title
@@ -1915,7 +2042,7 @@ statements:
   at: metadata.yaml
   field: publications[gms-gfs-architectural-whitepaper].doi
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: asrp:fact/pub-gms-gfs-whitepaper.doi
@@ -1928,6 +2055,18 @@ statements:
       by: agent:sonnet:grounds-research-second-read
       at: 2026-12-24
       verdict: holds
+  - rel: relies_on
+    target: asrp:fact/pub-gms-gfs-whitepaper.published-2025-01
+    pin:
+      commit: 8476ce98eb55e7b563b872c576af5f88ec4d9dbe
+      sha:
+        en: h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f
+        ru: null
+    checked:
+      by: agent:fable-run
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: the journal DOI of the article.'
 - id: s-whitepaper-title-gms-gfs-formation
   at: reports/gms-gfs-architectural-whitepaper/metadata.yaml
   field: title
@@ -1951,7 +2090,7 @@ statements:
   at: metadata.yaml
   field: publications[grivtsova-stress-diagnostics].date
   kind: number
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: asrp:fact/pub-grivtsova-stress.dates-and-pages
@@ -2023,7 +2162,7 @@ statements:
   at: metadata.yaml
   field: publications[grivtsova-stress-diagnostics].doi
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: asrp:fact/pub-grivtsova-stress.doi
@@ -2503,7 +2642,7 @@ statements:
     ru: Входящий номер KZ 413554; его тождество с KZ 2026/0347.1 выведено по дате и названию (ни один документ не показывает
       оба номера).
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: cites
     target: asrp:fact/drift-patent.application-number
@@ -2517,6 +2656,17 @@ statements:
       at: 2026-12-24
       verdict: proposed
     note_en: 'Covers only: KZ 2026/0347.1 is the drift application number.'
+  - rel: relies_on
+    target: patents-hub:f-kz-2026-0347-1-number-history
+    pin:
+      commit: e22f82573bbdcb16fa4f37515974261408a302fc
+      sha:
+        en: h1:b2aeb9143c50df7452d474992ae86bb9e94e2bef7ac9706655113ee9219dcf0f
+        ru: h1:b5258bc30da292a246af65a6d018a69de7d0557138da5b165d015ad1dc6e6eea
+    checked:
+      by: agent:fable-run
+      at: 2026-12-24
+      verdict: proposed
 - id: s-patent-art-pct-withdrawn-2026-05-12
   at: metadata.yaml
   field:
@@ -2562,7 +2712,7 @@ statements:
     en: Filed 2025-11-08; formal examination passed 2026-03-18, substantive examination as of 2026-07-14.
     ru: Подана 2025-11-08; формальная экспертиза пройдена 2026-03-18, на 2026-07-14 — экспертиза по существу.
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: cites
     target: science-documents:f-chrono4-patent-exam-status
@@ -2588,6 +2738,30 @@ statements:
       at: 2026-12-24
       verdict: proposed
     note_en: 'Covers only: formal examination passed, substantive examination ongoing.'
+  - rel: relies_on
+    target: patents-hub:f-kz-2025-1095-1-filed
+    pin:
+      commit: e22f82573bbdcb16fa4f37515974261408a302fc
+      sha:
+        en: h1:8d4b603ef8d5034310ce89807a7ffa33475db3e1b44bdf552e3958f0b7760aa4
+        ru: h1:9b32a3c01c11b6b1ec865db80887b6fffd71a1225f5cd1d97c0ceca483087af7
+    checked:
+      by: agent:fable-run
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: the filing date 2025-11-08.'
+  - rel: relies_on
+    target: patents-hub:f-kz-2025-1095-1-stage
+    pin:
+      commit: e22f82573bbdcb16fa4f37515974261408a302fc
+      sha:
+        en: h1:8cbed58ae9aa59610ec4bc033c7794e69c276990165d2d475cb7a4ff6dffdd18
+        ru: h1:3a584ba7133192a61a4725ad11e961916db11b4ffd70bd13c09ec5dbd568735f
+    checked:
+      by: agent:fable-run
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: formal examination passed 2026-03-18; substantive examination as of 2026-07-14.'
 - id: s-patent-1095-text-no-plasma-yeast-crystals
   at: metadata.yaml
   field:
@@ -2720,7 +2894,7 @@ statements:
 - id: s-hub-patents-no-grant-documented
   at: tools/templates/README.en.md
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
   - rel: relies_on
     target: asrp:fact/kazpatent.no-grant-documented
@@ -2733,6 +2907,17 @@ statements:
       by: agent:sonnet:grounds-research-second-read
       at: 2026-12-24
       verdict: holds
+  - rel: relies_on
+    target: patents-hub:c-no-application-granted
+    pin:
+      commit: e22f82573bbdcb16fa4f37515974261408a302fc
+      sha:
+        en: h1:cb62c4d3a9f819734d2573b60e3c6a278e9dfb804e9a56df865afe8404a74640
+        ru: h1:685a00635c0100ba54c4c70d60d9a5144586c2bfd9a5031ebed2691f45a844b3
+    checked:
+      by: agent:fable-run
+      at: 2026-12-24
+      verdict: proposed
 - id: s-hub-organisation-llc-florida
   at: tools/templates/README.en.md
   kind: claim
