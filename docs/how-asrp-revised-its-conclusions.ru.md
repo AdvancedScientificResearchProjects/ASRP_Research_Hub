@@ -16,11 +16,12 @@
 
 ## 1. Записано в исследовании или реестре
 
-### Плазма крови: слово «воспроизводимый» снято
+### Плазма крови: слова о воспроизводимости и свёртывании сняты
 
-- **Было.** На главной странице p = 0,027 названо «значимым», а сигнал «воспроизводимым» ([старая страница, строка 84](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/fb44dbf2790c47bddb3e294a04c39bee4a693795/archive/README_2026-11-19_pre-showcase.md?plain=1#L84)).
+- **Было.** На главной странице p = 0,027 названо «значимым», а сигнал «воспроизводимым» ([старая страница, строка 84](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/fb44dbf2790c47bddb3e294a04c39bee4a693795/archive/README_2026-11-19_pre-showcase.md?plain=1#L84), [строка 448](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/fb44dbf2790c47bddb3e294a04c39bee4a693795/archive/README_2026-11-19_pre-showcase.md?plain=1#L448)).
 - **Стало, 19.11.2026.** «Собственные отчёты репозитория этого не подтверждают» ([строка 49](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/fb44dbf2790c47bddb3e294a04c39bee4a693795/README.md?plain=1#L49)).
-- **Почему.** Число получено в одном прогоне одной модели, остальные модели на уровне случая [f:hyperbolic-blood-plasma.c19-pvalue](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue).
+- **Почему.** Число получено в одном прогоне одной модели, остальные модели на уровне случайного угадывания [f:hyperbolic-blood-plasma.c19-pvalue](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue).
+- **Свёртывание.** С той же даты на главной странице сказано, что измерений свёртывания в репозитории нет ([строка 84](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/fb44dbf2790c47bddb3e294a04c39bee4a693795/README.md?plain=1#L84)). Утверждение о влиянии на свёртывание память помечает как опровергнутое [f:hyperbolic-blood-plasma.c19-claim](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-claim).
 
 ### Дрожжи: от «воспроизводимого» к «ещё нет»
 
@@ -28,9 +29,9 @@
 - **Стало, 19.11.2026.** «Ещё не воспроизводимый эффект» ([строка 50](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/README.md?plain=1#L50)).
 - **Почему.** Цикл 1 даёт обратный порядок каналов. В отчёте исследования это было сказано раньше ([отчёт, строка 205](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L205)), и главную страницу привели в соответствие с ним.
 
-### Дрожжи: прогноз для канала 19 не сбылся
+### Дрожжи: прогноз для канала 19 не подтвердился
 
-- **Было.** Исследование ожидало, что на канале 19 клетки будут тоньше, а деление быстрее.
+- **Было.** Исследование ожидало, что на канале 19 клетки будут тоньше, а деление быстрее ([отчёт, строка 19](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L19)).
 - **Стало, вторая версия отчёта, 09.06.2026.** На этом наборе снимков прогноз «не подтверждён» ([отчёт, строка 13](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L13)).
 - **Почему.** Клетки оказались примерно на 7,6% меньше, но не более вытянутыми.
 
@@ -44,7 +45,7 @@
 
 - **Было.** На 8 кадрах под микроскопом обработанные листья были «зеленее» ([отчёт от 02.07.2026, строка 14](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/8562be5db4065723c6a92eeb5679a802307ed826/reports/2026-07-02_microscopy-cell-structure/report_en.md?plain=1#L14)).
 - **Стало, отчёт от 03.07.2026.** На 52 кадрах это «не повторяется» ([отчёт, строка 71](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/8562be5db4065723c6a92eeb5679a802307ed826/reports/2026-07-03_pattern-embedding-analysis/report_en.md?plain=1#L71)).
-- **Почему.** На большем наборе разницы в цвете нет.
+- **Почему.** На большем наборе разницы в цвете нет. Это не точный повтор: в первом наборе обрабатывали каналом 17, частично вместе с каналом 18 и фракталом ([строка 7](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/8562be5db4065723c6a92eeb5679a802307ed826/reports/2026-07-02_microscopy-cell-structure/report_en.md?plain=1#L7)), во втором — каналами 17 и 19 с фракталом ([строка 6](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/8562be5db4065723c6a92eeb5679a802307ed826/reports/2026-07-03_pattern-embedding-analysis/report_en.md?plain=1#L6)).
 
 ### Фрагмент UAP: 0,98 было оценкой обрезанного снимка
 
@@ -55,19 +56,19 @@
 ### Этот хаб: статусы и связи между утверждениями
 
 - **Исследование UAP.** Вместо «Запланировано, результатов нет» теперь «Описательные результаты», потому что одна сессия на самом деле состоялась ([история изменений](../CHANGELOG.ru.md)).
-- **Связи между утверждениями.** После ревью исправлены четыре связи. Утверждение, что слепые панели языковых моделей работают на уровне случая, теперь показано как поддержанное, а не спорное ([история изменений](../CHANGELOG.ru.md)).
+- **Связи между утверждениями.** После ревью исправлены четыре связи. Утверждение, что слепые панели языковых моделей работают на уровне случайного угадывания, теперь показано как поддержанное, а не спорное ([история изменений](../CHANGELOG.ru.md)).
 
 ### Страницы экосистемы: статусы исследований смягчены
 
-- **Стало, 19.12.2026.** Статусы смягчили до формулировок хаба; для плазмы крови это «поисковый пилот, вывод не сделан» ([история изменений, строка 13](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/CHANGELOG.md?plain=1#L13)).
+- **Было.** На главной странице у исследования плазмы стояло «Лабораторные результаты опубликованы» ([старая страница, строка 175](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/archive/README_2026-11-17_pre-marketing-update.md?plain=1#L175)).
+- **Стало, 19.12.2026.** Статусы смягчили до формулировок хаба; для плазмы крови это «разведочный пилот, вывод не сделан» ([история изменений, строка 13](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/CHANGELOG.md?plain=1#L13)).
 - **Почему.** Страницы согласовали с этим хабом, где хранятся статусы исследований.
 
 ## 2. Опровергнуто проверкой
 
-Это итоги проверок для памяти ASRP. Исправлений от самих авторов или издателей не найдено.
+Это итоги проверок для памяти ASRP. Исправлений от самих авторов или издателей не найдено; исключение — идентификатор P9KHU, его исправил этот хаб.
 
 - **Синхронизация снов «подтвердилась»** (пресса, 05.09.2023). В статье 2024 года нет группы сравнения и названо другое объяснение [f:public-claims.dream-sync-confirmed-2023](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023). См. [досье](families/dream-synchronisation-dossier.ru.md).
-- **Поле меняет свёртывание плазмы, эффект «воспроизведён»**. За этим нет ни одного измерения свёртывания [f:hyperbolic-blood-plasma.c19-claim](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-claim), [f:hyperbolic-blood-plasma.readme-no-coagulation-measure](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.readme-no-coagulation-measure).
 - **Полевые испытания и двойной слепой метод в исследовании растений**. Таких результатов в репозитории нет [f:hyperbolic-agricultural.c21-claim](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-claim).
 - **GFS выиграла хакатон Theta EuroCon 2025**. На странице по ссылке награды нет [f:theta-hackathon-berlin.c12-win](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.c12-win).
 - **Inspira-X «клинически валидирован»**. Статья этого не подтверждает [f:pub-inspira-x-validation.c18-validated](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-validated).

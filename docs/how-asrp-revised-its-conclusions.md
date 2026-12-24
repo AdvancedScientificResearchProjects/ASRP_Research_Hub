@@ -16,11 +16,12 @@ The page keeps three groups apart:
 
 ## 1. Recorded by the study or the registry
 
-### Blood plasma: "reproducible" withdrawn
+### Blood plasma: "reproducible" and coagulation withdrawn
 
-- **Before.** The front page listed p = 0.027 as "Significant" and spoke of a "reproducible" signal ([old page, line 84](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/fb44dbf2790c47bddb3e294a04c39bee4a693795/archive/README_2026-11-19_pre-showcase.md?plain=1#L84)).
+- **Before.** The front page listed p = 0.027 as "Significant" and spoke of a "reproducible" signal ([old page, line 84](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/fb44dbf2790c47bddb3e294a04c39bee4a693795/archive/README_2026-11-19_pre-showcase.md?plain=1#L84), [line 448](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/fb44dbf2790c47bddb3e294a04c39bee4a693795/archive/README_2026-11-19_pre-showcase.md?plain=1#L448)).
 - **After, 2026-11-19.** "The repository's own reports do not support that" ([line 49](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/fb44dbf2790c47bddb3e294a04c39bee4a693795/README.md?plain=1#L49)).
 - **Why.** The value comes from one run of one model, and the other models are at chance level [f:hyperbolic-blood-plasma.c19-pvalue](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-pvalue).
+- **Coagulation.** Since the same date the front page says that nothing in the repository measures clotting ([line 84](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_BloodPlasma_Study/blob/fb44dbf2790c47bddb3e294a04c39bee4a693795/README.md?plain=1#L84)). The memory marks the claim of an effect on coagulation as refuted [f:hyperbolic-blood-plasma.c19-claim](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-claim).
 
 ### Yeast: from "reproducible" to "not yet"
 
@@ -28,9 +29,9 @@ The page keeps three groups apart:
 - **After, 2026-11-19.** "Not yet a reproducible effect" ([line 50](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/README.md?plain=1#L50)).
 - **Why.** Cycle 1 reverses the order of the channels. The study report had already said so ([report, line 205](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L205)), and the front page was brought into line with it.
 
-### Yeast: the prediction for channel 19 did not hold
+### Yeast: the prediction for channel 19 was not supported
 
-- **Before.** The study expected thinner cells and faster division under channel 19.
+- **Before.** The study expected thinner cells and faster division under channel 19 ([report, line 19](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L19)).
 - **After, report version 2, 2026-06-09.** The prediction is "not supported" on this set of images ([report, line 13](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L13)).
 - **Why.** The cells were about 7.6% smaller but not more elongated.
 
@@ -44,7 +45,7 @@ The page keeps three groups apart:
 
 - **Before.** On 8 microscope frames the treated leaves were "greener" ([report of 2026-07-02, line 14](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/8562be5db4065723c6a92eeb5679a802307ed826/reports/2026-07-02_microscopy-cell-structure/report_en.md?plain=1#L14)).
 - **After, report of 2026-07-03.** On 52 frames the lean "does not replicate" ([report, line 71](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/8562be5db4065723c6a92eeb5679a802307ed826/reports/2026-07-03_pattern-embedding-analysis/report_en.md?plain=1#L71)).
-- **Why.** The larger set shows no difference in colour.
+- **Why.** The larger set shows no difference in colour. It is not an exact repeat: the treatment in the first set was channel 17, partly with channel 18 and a fractal ([line 7](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/8562be5db4065723c6a92eeb5679a802307ed826/reports/2026-07-02_microscopy-cell-structure/report_en.md?plain=1#L7)), and in the second set channels 17 and 19 with a fractal ([line 6](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_Agricultural_Study/blob/8562be5db4065723c6a92eeb5679a802307ed826/reports/2026-07-03_pattern-embedding-analysis/report_en.md?plain=1#L6)).
 
 ### UAP fragment: 0.98 was the score of a cropped picture
 
@@ -59,15 +60,15 @@ The page keeps three groups apart:
 
 ### Ecosystem pages: softer study statuses
 
+- **Before.** The main page listed the plasma study as ["Lab results published", old page, line 175](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/archive/README_2026-11-17_pre-marketing-update.md?plain=1#L175).
 - **After, 2026-12-19.** The statuses were "softened to the hub's wording"; blood plasma became "exploratory pilot, inconclusive" ([changelog, line 13](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/CHANGELOG.md?plain=1#L13)).
 - **Why.** The pages were aligned with this hub, which holds the research statuses.
 
 ## 2. Refuted by a check
 
-These are results of checks made for ASRP's memory. No correction by the original author or publisher was found.
+These are results of checks made for ASRP's memory. No correction by the original author or publisher was found, except for the P9KHU identifier, which this hub has corrected.
 
 - **Dream synchronisation "confirmed"** (press, 2023-09-05). The article of 2024 has no comparison group and names another explanation [f:public-claims.dream-sync-confirmed-2023](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023). See the [dossier](families/dream-synchronisation-dossier.md).
-- **The field changes plasma coagulation, "reproduced"**. No measurement of coagulation stands behind it [f:hyperbolic-blood-plasma.c19-claim](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.c19-claim), [f:hyperbolic-blood-plasma.readme-no-coagulation-measure](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-blood-plasma.md#hyperbolic-blood-plasma.readme-no-coagulation-measure).
 - **Field trials and double-blind work in the plant study**. The repository has no such results [f:hyperbolic-agricultural.c21-claim](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-claim).
 - **GFS won the Theta EuroCon 2025 hackathon**. The linked page shows no award [f:theta-hackathon-berlin.c12-win](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.c12-win).
 - **Inspira-X is "clinically validated"**. The article does not support this [f:pub-inspira-x-validation.c18-validated](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-validated).
