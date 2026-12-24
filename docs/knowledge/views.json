@@ -44,9 +44,7 @@
     ],
     "qualifies": [
      "hyperbolic-agricultural",
-     "hyperbolic-blood-plasma"
-    ],
-    "undermines": [
+     "hyperbolic-blood-plasma",
      "hyperbolic-saccharomyces"
     ]
    },
@@ -72,8 +70,7 @@
      "hyperbolic-agricultural"
     ],
     "supports": [
-     "hyperbolic-agricultural",
-     "hyperbolic-saccharomyces"
+     "hyperbolic-agricultural"
     ]
    },
    "best": "—",
@@ -116,13 +113,15 @@
    "rel": {
     "same": [
      "hyperbolic-agricultural",
-     "hyperbolic-blood-plasma",
      "hyperbolic-saccharomyces"
     ],
     "supports": [
      "hyperbolic-agricultural",
      "hyperbolic-blood-plasma",
      "hyperbolic-saccharomyces"
+    ],
+    "qualifies": [
+     "hyperbolic-blood-plasma"
     ]
    },
    "best": "—",
@@ -145,8 +144,7 @@
      "hyperbolic-blood-plasma"
     ],
     "qualifies": [
-     "hyperbolic-agricultural",
-     "hyperbolic-blood-plasma"
+     "hyperbolic-agricultural"
     ]
    },
    "best": "—",
@@ -230,21 +228,9 @@
  "contradictions": [
   [
    "claim",
-   "c-blind-llm-panels-near-chance-on-field-images",
-   [
-    "hyperbolic-agricultural",
-    "hyperbolic-blood-plasma"
-   ],
-   [
-    "hyperbolic-saccharomyces"
-   ]
-  ],
-  [
-   "claim",
    "c-blinded-llm-scoring-position-and-orientation-confound",
    [
-    "hyperbolic-agricultural",
-    "hyperbolic-saccharomyces"
+    "hyperbolic-agricultural"
    ],
    [
     "hyperbolic-agricultural",

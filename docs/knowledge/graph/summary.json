@@ -1,8 +1,8 @@
 {
  "counts": {
   "claims_by_verdict": {
-   "contested": 2,
-   "supported": 6
+   "contested": 1,
+   "supported": 7
   },
   "edges": 276,
   "edges_by_type": {
@@ -37,7 +37,7 @@
  },
  "hub_public": true,
  "sha256": {
-  "data": "8ea57273326eb0ff4220eb9d5770ff74f32d7af1598360e5b922766551b3e2e1",
+  "data": "331b2c84648616c3de845da0399ab9e93626f09a7a64238bc69f49a3d280ffeb",
   "libs": {
    "cose-base.js": "7cae9509bd36235a63a85e71c8d9fa2cd0bc1d0c1ecc5b5a737976f39d040ddf",
    "cytoscape-fcose.js": "4b1cab218d74996aa59cd8473f9239cc6398b8c1774d84d7e59ad9a68959cb57",

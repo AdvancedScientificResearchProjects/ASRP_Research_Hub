@@ -17,18 +17,16 @@ claims:
     relation: supports
     note_en: Letter map fixed, never shuffled.
   - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-p-exact-0024
-    relation: qualifies
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:764b7dc4f0d9066f7e5971101f0b4133e9e87a64df72350973805b899bb60795', ru: 'h1:2d787876952e2afe94ccb68b620f142a28ce149f70dbcb95d7768f85d21f4e48'}}
+    relation: supports
     note_en: p=0.024 is one run, one-sided, uncorrected.
   - finding: hyperbolic-agricultural:f-radish-blind-llm-flip-verdict-mirrors
     pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:ae99d279fb2c895581c471d55449035935ff29689fba80ff6ec733276d6e797b', ru: 'h1:a6cee74b8d59f817856899c4339bdbd60a37fd6d6008b7efe5acd8a1fe1024c0'}}
     relation: qualifies
-    note_en: Verdict mirrors with the image, so it tracks side, not necessarily plants.
+    note_en: Verdict mirrors with the image, so it follows frame content, not a fixed side; not necessarily the plants.
   - finding: hyperbolic-agricultural:f-radish-blind-llm-mirror-invariant-confound-open
     pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:8c422f6702983f149134344da5f49f076ae97beaab48505561b12996d1b72e39', ru: 'h1:08a984f93cc4c047fcfa8ff8a588c4ac64e62cb1383bbd1f2a3108782de67d66'}}
     relation: supports
-  - finding: hyperbolic-agricultural:f-radish-blind-llm-descriptive-binomial-p
-    relation: qualifies
-    note_en: 10 runs on one frame are not independent.
   notes_en: Same weakness in three corners, each found by the study's own audit.
   verification:
     semantic: pass
@@ -68,10 +66,11 @@ claims:
     relation: qualifies
     note_en: 11 of 19 for ch19, confounded with letter B.
   - finding: hyperbolic-saccharomyces:f-p2-density-results-llm-order
-    relation: undermines
+    pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:f4b049c73be50b688a386e26afc6c3188c63670daa77c17a5fdb4ee5beee6a37', ru: 'h1:54410d788dcd957ed38362eb5c8f94c9184a6de2b3015f82da96df4ef02b4cd4'}}
+    relation: qualifies
     note_en: Blind LLM ranks CH17 highest, CH21 lowest.
-  notes_en: 'Contradiction between corners and inside the agricultural corner: chance-level panels against 10/10 and the yeast
-    ordering.'
+  notes_en: 'Tension inside the agricultural corner: chance-level panels against 10/10. The yeast ordering is a different task
+    (density scoring) and narrows the scope.'
   verification:
     semantic: pass
     verified_by: agent:opus:run-research-hub-0702
@@ -143,7 +142,8 @@ claims:
     pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:193c317ba4e3a7891efb67926243a8acd846c0e074a8ebd8891581a892fc541a', ru: 'h1:b81abf974a0b6bb74ba9983bd4a23e72c08cb020762fd170ead07eada89aac3b'}}
     relation: supports
   - finding: hyperbolic-blood-plasma:f-issues-protocol-and-publication-limitation-photo-angles-noise
-    relation: same
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:f5c807eedcbe3f6e3981840b96daff412e4a140078517ebd089162a93d541143', ru: 'h1:a19eaf15a17168daaaa84d958c476bdf7ae6b1d016a1d84c107c6afc35e0785f'}}
+    relation: qualifies
   - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-dino-signal-maybe-confound
     pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:d0b29612f8d843e4eeb4d8e49ee4e72728cc7ee5c9d795c5bfb0e35d3874f26d', ru: 'h1:ae73bc12f48fd1ed9125fe0d2f7183469e07cfe4997735c730e32fd15624c6b2'}}
     relation: supports
@@ -243,7 +243,8 @@ claims:
     pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:1bbf2b0c171f14fbfc22d46fe46ac95fafb8af5a9b5fabd69618693e6cc4ab23', ru: 'h1:1f127fc27d44f3a9869461425a8dac3a3b9e077d49d693b154c0ee86ca7abb36'}}
     relation: supports
   - finding: hyperbolic-agricultural:f-radish-blind-llm-single-model-family
-    relation: undermines
+    pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:2a534a7f404fbe560fccd75903ef705f70339b39a2b46d389f0a26baf3924adb', ru: 'h1:c52a5759b1bd93c969ec7399f944ced30b68c90e227c8c627f783cd0279de5b8'}}
+    relation: qualifies
   - finding: hyperbolic-agricultural:f-radish-blind-llm-single-frame-no-replication
     pin: {commit: 33aa51b282291f7beb0c541798bd2e323719288f, sha: {en: 'h1:40c1ee5bd46e57df23dd7a6ebefd5a554d3907525d6ab722f56b6af7661a3e33', ru: 'h1:25b3ba64be94b1e20a6052ccf67c915f8e08f8d6f7d3df3ae29553198d29df40'}}
     relation: undermines
@@ -253,8 +254,6 @@ claims:
   - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-blinding-at-scoring-only
     pin: {commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912, sha: {en: 'h1:a0ccc4bde93375333cb2d7c157491c2b00d20642f55a618816d84211444be935', ru: 'h1:7a66a18112f70dc5fd35a05858b77e266682604904c42749dc4c95650b35f49e'}}
     relation: undermines
-  - finding: hyperbolic-saccharomyces:f-p2-density-results-llm-order
-    relation: supports
   notes_en: 'Same method weakness in three corners: fixed letter map, single model family, blinding at scoring only; one study
     tests orientation, another does not.'
   verification:
