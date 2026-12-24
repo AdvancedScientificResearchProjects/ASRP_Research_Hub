@@ -31,7 +31,7 @@
 
 ### Дрожжи: прогноз для канала 19 не подтвердился
 
-- **Было.** Исследование ожидало, что на канале 19 клетки будут тоньше, а деление быстрее ([отчёт, строка 19](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L19)).
+- **Было.** Исследование ожидало, что на канале 19 клетки будут тоньше, а деление быстрее ([отчёт, строка 19](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L19), [строка 201](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L201)).
 - **Стало, вторая версия отчёта, 09.06.2026.** На этом наборе снимков прогноз «не подтверждён» ([отчёт, строка 13](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L13)).
 - **Почему.** Клетки оказались примерно на 7,6% меньше, но не более вытянутыми.
 
@@ -66,10 +66,10 @@
 
 ## 2. Опровергнуто проверкой
 
-Это итоги проверок для памяти ASRP. Исправлений от самих авторов или издателей не найдено; исключение — идентификатор P9KHU, его исправил этот хаб.
+Это итоги проверок для памяти ASRP. Исправлений от самих авторов или издателей не найдено; исключений два: идентификатор P9KHU исправил этот хаб, а утверждение об исследовании растений исправлено частично.
 
 - **Синхронизация снов «подтвердилась»** (пресса, 05.09.2023). В статье 2024 года нет группы сравнения и названо другое объяснение [f:public-claims.dream-sync-confirmed-2023](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023). См. [досье](families/dream-synchronisation-dossier.ru.md).
-- **Полевые испытания и двойной слепой метод в исследовании растений**. Таких результатов в репозитории нет [f:hyperbolic-agricultural.c21-claim](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-claim).
+- **Полевые испытания и двойной слепой метод в исследовании растений**. Таких результатов в репозитории нет [f:hyperbolic-agricultural.c21-claim](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-claim). Главная страница экосистемы теперь пишет «Запланировано, результатов нет» ([строка 334](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md?plain=1#L334)), но на странице достижений по-прежнему говорится о двойном слепом методе ([строка 32](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/TRACK_RECORD.md?plain=1#L32)).
 - **GFS выиграла хакатон Theta EuroCon 2025**. На странице по ссылке награды нет [f:theta-hackathon-berlin.c12-win](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.c12-win).
 - **Inspira-X «клинически валидирован»**. Статья этого не подтверждает [f:pub-inspira-x-validation.c18-validated](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-validated).
 - **QTDSA — «биохрональная сенсорная линия»**. Репозиторий описывает метрологическую концепцию [f:qtdsa.c24-biochronal](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/qtdsa.md#qtdsa.c24-biochronal).

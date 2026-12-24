@@ -31,7 +31,7 @@ The page keeps three groups apart:
 
 ### Yeast: the prediction for channel 19 was not supported
 
-- **Before.** The study expected thinner cells and faster division under channel 19 ([report, line 19](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L19)).
+- **Before.** The study expected thinner cells and faster division under channel 19 ([report, line 19](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L19), [line 201](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L201)).
 - **After, report version 2, 2026-06-09.** The prediction is "not supported" on this set of images ([report, line 13](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L13)).
 - **Why.** The cells were about 7.6% smaller but not more elongated.
 
@@ -66,10 +66,10 @@ The page keeps three groups apart:
 
 ## 2. Refuted by a check
 
-These are results of checks made for ASRP's memory. No correction by the original author or publisher was found, except for the P9KHU identifier, which this hub has corrected.
+These are results of checks made for ASRP's memory. No correction by the original author or publisher was found, with two exceptions: this hub has corrected the P9KHU identifier, and the claim about the plant study has been corrected in part.
 
 - **Dream synchronisation "confirmed"** (press, 2023-09-05). The article of 2024 has no comparison group and names another explanation [f:public-claims.dream-sync-confirmed-2023](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023). See the [dossier](families/dream-synchronisation-dossier.md).
-- **Field trials and double-blind work in the plant study**. The repository has no such results [f:hyperbolic-agricultural.c21-claim](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-claim).
+- **Field trials and double-blind work in the plant study**. The repository has no such results [f:hyperbolic-agricultural.c21-claim](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-agricultural.md#hyperbolic-agricultural.c21-claim). The ecosystem's main page now says "Planned, no results" ([line 334](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/README.md?plain=1#L334)), but its track-record page still speaks of "Double-blind activation" ([line 32](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/d22a2c86451815960ce5183c91a6d600b5b1e29b/docs/TRACK_RECORD.md?plain=1#L32)).
 - **GFS won the Theta EuroCon 2025 hackathon**. The linked page shows no award [f:theta-hackathon-berlin.c12-win](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.c12-win).
 - **Inspira-X is "clinically validated"**. The article does not support this [f:pub-inspira-x-validation.c18-validated](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-validated).
 - **QTDSA is a "biochronal sensor line"**. The repository describes a metrology concept [f:qtdsa.c24-biochronal](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/qtdsa.md#qtdsa.c24-biochronal).
