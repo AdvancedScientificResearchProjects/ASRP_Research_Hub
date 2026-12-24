@@ -35,7 +35,7 @@ statements:
   - rel: cites
     target: asrp:fact/pub-bci-neural-review.what-it-is
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:73053af6b18f19217a1886d49105a170c1adc1c895008e2fb566b2441dde72a2
         ru: null
@@ -58,7 +58,7 @@ statements:
   - rel: cites
     target: asrp:fact/drift-patent.application-number
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:51e2c0f59f828016c65f7ada9f5ca57bc0ead8d61654dd30e71f24b04cd83356
         ru: null
@@ -75,7 +75,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/kazpatent.no-grant-documented
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628
         ru: null
@@ -92,7 +92,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/kazpatent.hub-7-applications-6-families
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298
         ru: null
@@ -112,7 +112,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/asrp-science.self-published-journal
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79
         ru: null
@@ -123,7 +123,7 @@ statements:
   - rel: contradicts
     target: asrp:fact/public-claims.journal-peer-reviewed
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:c2a47a3c1d08a3605f129fd11fe72b782eee41e5796c3f76d40dfe75eb0e3611
         ru: null
@@ -139,7 +139,7 @@ statements:
   - rel: contradicts
     target: asrp:fact/pub-inspira-x-validation.c18-validated
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:1e54b398fd62c9a2b59d555908259699bbbdbd8e303f051611943a56011d11f8
         ru: null
@@ -168,7 +168,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/kazpatent.no-grant-documented
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628
         ru: null
@@ -206,7 +206,7 @@ statements:
   - rel: cites
     target: asrp:fact/gfs.publication-chain-cites
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:0b2299963039f0b289971fc1656a4394a240c867d914c97b236cfccea90bb515
         ru: null
@@ -241,7 +241,7 @@ statements:
   - rel: qualifies
     target: asrp:fact/banchenko-dream-research.induction-paper-consent-line
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:b4985e6372527bea59dabc743ad6d12f2bf1ef07c5649f8e6eecbcfa23b7f6c8
         ru: null
@@ -269,7 +269,7 @@ statements:
   - rel: relies_on
     target: research-hub:pr-conceptual-not-deployed
     pin:
-      commit: 296c706021998b5ae09f25d79a4d11dbabc0ea0c
+      commit: da823e9ecfb4d226e8babd9ce502386a2c710c37
       sha:
         en: h1:3a2835eaebe27a42e3406f7cf42a5fb3264da5d3041c53bc08508da575435b13
         ru: h1:58e2154316834cbcb4beacd3205b5f276ce1f2757cc4c86053abedcd8f4038fb
@@ -291,7 +291,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/kazpatent.no-grant-documented
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628
         ru: null
@@ -316,7 +316,7 @@ statements:
   - rel: cites
     target: asrp:fact/gms.definition
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:73a295eb4f77bb4ad6b76e47dafc61e036b324cf17aaaafd17919331a1dfe548
         ru: null
@@ -335,7 +335,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/hyperbolic-agricultural.c21-no-results
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:60b29df9deb9c9808d7efc345263e1b61198d5c1be3e02ae0ae1660dd9eaa916
         ru: null
@@ -346,7 +346,7 @@ statements:
   - rel: relies_on
     target: hyperbolic-agricultural:p-no-rct-data
     pin:
-      commit: 33aa51b282291f7beb0c541798bd2e323719288f
+      commit: 718ce29fc26c38e98df707507907eb771175a7af
       sha:
         en: h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf
         ru: h1:c652097b0391d6ca97b45d2412cfc730bcc38e24a3fccd32b7b2142efd3d6afc
@@ -370,7 +370,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/hyperbolic-agricultural.s-agr-4
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:49f02ff4e2dfbef9f0a38c0890daeba57ad966c701061d882c634069130b13b2
         ru: null
@@ -382,7 +382,7 @@ statements:
   - rel: relies_on
     target: hyperbolic-agricultural:p-design
     pin:
-      commit: 33aa51b282291f7beb0c541798bd2e323719288f
+      commit: 718ce29fc26c38e98df707507907eb771175a7af
       sha:
         en: h1:523e670168383e68739324128c7535fa7a56fbd7902b1f71a0ad8ebfbb5218b5
         ru: h1:6df42eaf2bb292568b6690122295bcb4e86a641e2275e8211b2d702dc6bf6653
@@ -394,7 +394,7 @@ statements:
   - rel: relies_on
     target: hyperbolic-agricultural:t-main
     pin:
-      commit: 33aa51b282291f7beb0c541798bd2e323719288f
+      commit: 718ce29fc26c38e98df707507907eb771175a7af
       sha:
         en: h1:2c617600b6ba0020ab1b385ba06a26d715a6d23d3aba96d37fd46259bc513697
         ru: h1:7ef357517ae9464c6120ee07fb26afb779b76b88ce9bc6653538f19d8a04d605
@@ -417,7 +417,7 @@ statements:
   - rel: relies_on
     target: hyperbolic-agricultural:p-no-rct-data
     pin:
-      commit: 33aa51b282291f7beb0c541798bd2e323719288f
+      commit: 718ce29fc26c38e98df707507907eb771175a7af
       sha:
         en: h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf
         ru: h1:c652097b0391d6ca97b45d2412cfc730bcc38e24a3fccd32b7b2142efd3d6afc
@@ -428,7 +428,7 @@ statements:
   - rel: contradicts
     target: asrp:fact/hyperbolic-agricultural.c21-claim
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:6e66297baa916a1502e46835ece967a97b43dc352c9b3d34d6f2e2f3fcf8fa88
         ru: null
@@ -464,7 +464,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/hyperbolic-agricultural.photo-set-labelled-pair
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:23601d37bf9fb5dd0ef45016916464423f045f2eeda310f714d70755ec1506d3
         ru: null
@@ -476,7 +476,7 @@ statements:
   - rel: relies_on
     target: hyperbolic-agricultural:p-pilot-preliminary
     pin:
-      commit: 33aa51b282291f7beb0c541798bd2e323719288f
+      commit: 718ce29fc26c38e98df707507907eb771175a7af
       sha:
         en: h1:ba07753889c1b0538bf49840f9037808f95630362b859c98bae3c890bf8c6197
         ru: h1:cd06c24a1f6ec6cbebd94a1ef3f5ff924b1fa5556ce232ff9d67c2910727f8dc
@@ -488,7 +488,7 @@ statements:
   - rel: relies_on
     target: hyperbolic-agricultural:p-no-rct-data
     pin:
-      commit: 33aa51b282291f7beb0c541798bd2e323719288f
+      commit: 718ce29fc26c38e98df707507907eb771175a7af
       sha:
         en: h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf
         ru: h1:c652097b0391d6ca97b45d2412cfc730bcc38e24a3fccd32b7b2142efd3d6afc
@@ -511,7 +511,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/kazpatent.no-grant-documented
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628
         ru: null
@@ -557,7 +557,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/hyperbolic-blood-plasma.c19-data
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:7cb9cf832b77b86aa3796810c5e46d122fe7fc7ebb45480676f2e45b886b2204
         ru: null
@@ -613,7 +613,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/hyperbolic-blood-plasma.s-blp-3
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:7c73e10b8241bc788035acbf1d77677f89c4b720e433cfc834253fb0d1dce4c6
         ru: null
@@ -646,7 +646,7 @@ statements:
   - rel: cites
     target: asrp:fact/hyperbolic-blood-plasma.c19-claim
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a
         ru: null
@@ -669,7 +669,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/kazpatent.no-grant-documented
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628
         ru: null
@@ -745,7 +745,7 @@ statements:
   - rel: relies_on
     target: hyperbolic-saccharomyces:t-main
     pin:
-      commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912
+      commit: 10d22dda71232189de264dcbea95cd10fd34852f
       sha:
         en: h1:48f0bc360d68da0055b3b39108499aec5110db6c6ae47d84530e05b676909afa
         ru: h1:a686d1846c78fc01cfe765fb1b5780c2e9c3067ede3e7f8b7b6db05e16704eeb
@@ -767,7 +767,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/hyperbolic-saccharomyces.s-sac-7
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:187ff5c445c89f1d0de384f449d8076e5f4c157784ee63f57c9f46971dd654cd
         ru: null
@@ -779,7 +779,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/hyperbolic-saccharomyces.s-sac-6
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:75207fe09a073cbdb79401483abd628464027f1175919c33260d147edb1d1760
         ru: null
@@ -791,7 +791,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/hyperbolic-saccharomyces.c20-flip
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:ac471ff5f540e0ace2b9bfad401a872302defd9f5ca001cba9f1e262cc6a4486
         ru: null
@@ -814,7 +814,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/hyperbolic-saccharomyces.c20-flip
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:ac471ff5f540e0ace2b9bfad401a872302defd9f5ca001cba9f1e262cc6a4486
         ru: null
@@ -826,7 +826,7 @@ statements:
   - rel: relies_on
     target: hyperbolic-saccharomyces:p-density-order
     pin:
-      commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912
+      commit: 10d22dda71232189de264dcbea95cd10fd34852f
       sha:
         en: h1:0b1a47d15d371641143e57e571a6f94c39583350b7a260d0067431ce28d0f99b
         ru: h1:d775285cc0561c2424cc4a8ef90d03ea1a946b98c6a95e97a17e7ca2d6e46346
@@ -861,7 +861,7 @@ statements:
   - rel: relies_on
     target: hyperbolic-saccharomyces:p-status-preliminary
     pin:
-      commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912
+      commit: 10d22dda71232189de264dcbea95cd10fd34852f
       sha:
         en: h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da
         ru: h1:f0851032dfcd90edf669093553417d439b3c3f2533a2335cb18afdb4c7e0378a
@@ -872,7 +872,7 @@ statements:
   - rel: qualifies
     target: asrp:fact/hyperbolic-saccharomyces.oq-sac-2
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:6c288908e9469a7285addbd6de6caf1ef645c434a885e941548cb38f19f77b02
         ru: null
@@ -895,7 +895,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/hyperbolic-saccharomyces.s-sac-3
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:d8603774815b32e6e134b3f63f46e5e3fc5172b391dce3839a4483d1488392dd
         ru: null
@@ -907,7 +907,7 @@ statements:
   - rel: contradicts
     target: asrp:fact/hyperbolic-saccharomyces.c20-claim
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:ee23f26b47e2d11093e40e69c3f4e30a4c59a5c00cd7dc620aaacd30b8d80523
         ru: null
@@ -919,7 +919,7 @@ statements:
   - rel: relies_on
     target: hyperbolic-saccharomyces:p-status-preliminary
     pin:
-      commit: 8ef3b993c6ee1b13afd8e7fc70ae9d15e80be912
+      commit: 10d22dda71232189de264dcbea95cd10fd34852f
       sha:
         en: h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da
         ru: h1:f0851032dfcd90edf669093553417d439b3c3f2533a2335cb18afdb4c7e0378a
@@ -956,7 +956,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/inspira-x.kz-2025-0914-1-filing-open
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:44b47ae7d974156cc9489b62d950bfb9155c72c2266836792a84a26496e4b6f6
         ru: null
@@ -967,7 +967,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/kazpatent.no-grant-documented
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628
         ru: null
@@ -989,7 +989,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/asrp-science.self-published-journal
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79
         ru: null
@@ -1012,7 +1012,7 @@ statements:
   - rel: contradicts
     target: asrp:fact/public-claims.inspira-x-clinical-validation-2026
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:8e304a4f6ba6d6e7ad6f481019359c42ab28b4c70a96eb2e234fb26742acc3e7
         ru: null
@@ -1023,7 +1023,7 @@ statements:
   - rel: contradicts
     target: asrp:fact/pub-inspira-x-validation.c18-validated
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:1e54b398fd62c9a2b59d555908259699bbbdbd8e303f051611943a56011d11f8
         ru: null
@@ -1057,7 +1057,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/inspira-x.k-3
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:29ceb9a033f5bf0d3b94a834efa9e69b7952c137bc2ec73c16b66df0c9975425
         ru: null
@@ -1092,7 +1092,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-inspira-x-validation.sample-composition
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:62309b509eea59918bb923b433b1f05faed157188ca4f189b01475fd033c3239
         ru: null
@@ -1130,7 +1130,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/qtdsa.definition
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:a4bbffcff1f2636fb51d10458d05a2b32651243e9d7de7f82288b73d5d383821
         ru: null
@@ -1166,7 +1166,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/qtdsa.s-qtd-1
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:bd288150edd972567e61a945d9f6a44ce2bfa73de0ce15209134b7288b7f7b14
         ru: null
@@ -1178,7 +1178,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/qtdsa.c24-readme-only
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:91705ce9e905ac20131d98675ff72c996f12763a2ec5094d042d9602fd0fb0ad
         ru: null
@@ -1212,7 +1212,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/qtdsa.s-qtd-2
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:bdd0a0078682e8c60f9df272dfd91e690021c9372da7417a566df9d24ee3f68b
         ru: null
@@ -1220,16 +1220,16 @@ statements:
       by: agent:sonnet:grounds-research-second-read
       at: 2026-12-24
       verdict: holds
-- id: s-uap-status-planned-no-results
+- id: s-uap-status-descriptive-results
   at: metadata.yaml
   field: studies[uap-reverse-engineering].status
   kind: claim
-  basis: missing
+  basis: grounded
   grounds:
-  - rel: qualifies
+  - rel: relies_on
     target: uap-reverse-engineering:p-no-validation
     pin:
-      commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6
+      commit: bf271b6600b7005ef95388654e1e7f97787829ec
       sha:
         en: h1:799e9711ff9ca6f5afff237325f02ecb2ad3c8b38993f33265a465391cf0435a
         ru: h1:f895430e4acb48efff36cf793a48fe00b5b7247fc0eb2b32b77d69d6b543cf82
@@ -1237,7 +1237,6 @@ statements:
       by: agent:opus:evidence_reviewer
       at: 2026-12-24
       verdict: holds
-    note_en: The study's results are descriptive, not validation.
 - id: s-uap-multitrack-hub-11-tracks-question
   at: metadata.yaml
   field:
@@ -1254,7 +1253,7 @@ statements:
   - rel: relies_on
     target: uap-reverse-engineering:t-main
     pin:
-      commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6
+      commit: bf271b6600b7005ef95388654e1e7f97787829ec
       sha:
         en: h1:31fb81b9b97474185b5d77bbff0899d3c6991e1ed0acec4953fcf24d042aa943
         ru: h1:abf6f08d9267e1195e8161d6d7efadf62a3b433080fe53e9e144c1336c9c0989
@@ -1265,7 +1264,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/uap-reverse-engineering.tracks-eleven
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:e003b282cb276173e629174e0d6dcab6b31c35accadbc6c91520c6b9c0238530
         ru: null
@@ -1298,7 +1297,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/uap-reverse-engineering.s-uap-1
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:94565cbcc89152802e8c519f51bbc761e1825b07b25b95fb1771f5a1a755ffeb
         ru: null
@@ -1309,7 +1308,7 @@ statements:
   - rel: qualifies
     target: asrp:fact/uap-reverse-engineering.oq-uap-2
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:77c536ee2000625f329316f55127b54058515f061fca8e686b09a54c9c4d58e3
         ru: null
@@ -1320,7 +1319,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/uap-reverse-engineering.tracks-eleven
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:e003b282cb276173e629174e0d6dcab6b31c35accadbc6c91520c6b9c0238530
         ru: null
@@ -1343,7 +1342,7 @@ statements:
   - rel: relies_on
     target: uap-reverse-engineering:p-no-validation
     pin:
-      commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6
+      commit: bf271b6600b7005ef95388654e1e7f97787829ec
       sha:
         en: h1:799e9711ff9ca6f5afff237325f02ecb2ad3c8b38993f33265a465391cf0435a
         ru: h1:f895430e4acb48efff36cf793a48fe00b5b7247fc0eb2b32b77d69d6b543cf82
@@ -1365,7 +1364,7 @@ statements:
   - rel: relies_on
     target: uap-reverse-engineering:p-no-validation
     pin:
-      commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6
+      commit: bf271b6600b7005ef95388654e1e7f97787829ec
       sha:
         en: h1:799e9711ff9ca6f5afff237325f02ecb2ad3c8b38993f33265a465391cf0435a
         ru: h1:f895430e4acb48efff36cf793a48fe00b5b7247fc0eb2b32b77d69d6b543cf82
@@ -1382,7 +1381,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-banchenko-business-model.osf-preprint-registered-2024-06-27
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:53d20c9cb5e325d7932eed1cc5c556104ea700d8a52bb7c7f17cfa364303a0d4
         ru: null
@@ -1399,7 +1398,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-banchenko-business-model.osf-doi
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:ca0a360939366d2bf3a41a5aea2bc5674783c75e9ae9d0f4174f666ff3ce061d
         ru: null
@@ -1416,7 +1415,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-dream-synchronisation.submit-accept-publish-2024
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:946ba89db7c32aa914a854e1337d391dcc2bdb164954d05e2210ebeca190254b
         ru: null
@@ -1433,7 +1432,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-dream-synchronisation.doi
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:b5e50440a9928662eb001f2ca7e716bc8a9246d8dee697b5550602bcde3ad6a1
         ru: null
@@ -1452,7 +1451,7 @@ statements:
   - rel: announces
     target: asrp:fact/mnemonic-dream-synchronization.definition
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:7650662db3bf649e835162b7192ff87f6931096b9d6e491528f5aa680bf1775f
         ru: null
@@ -1470,7 +1469,7 @@ statements:
   - rel: qualifies
     target: asrp:fact/pub-lucid-dreaming-induction.published-2023
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:2e7ddbb4b60844da5b6e776cbf5defcfcd9e635095a1d2df2d8db4de6e19dd8c
         ru: null
@@ -1481,7 +1480,7 @@ statements:
   - rel: qualifies
     target: asrp:fact/pub-lucid-dreaming-induction.date-2023-vs-2022
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:a5641f087dcf3f4010504d8b602f98fe0afec39fd0b2d34b6dc84b62d84abc93
         ru: null
@@ -1498,7 +1497,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-lucid-dreaming-induction.doi
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012
         ru: null
@@ -1517,7 +1516,7 @@ statements:
   - rel: cites
     target: asrp:fact/public-claims.induction-paper-doi
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:62861095f1d513178d1695d3e8d42e00a2f561b1de1cd08c95fc3fd1c1eb3b4a
         ru: null
@@ -1534,7 +1533,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-banchenko-market.published-2023-08
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:0b00a9130978840423f80c40929c9d350c9414b1897bccbdae58013698951726
         ru: null
@@ -1546,7 +1545,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-banchenko-market.what-it-is
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b
         ru: null
@@ -1566,7 +1565,7 @@ statements:
   - rel: qualifies
     target: asrp:fact/pub-banchenko-market.full-text-located
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:082188bb360adad3213ed9a11f34fcb06e3e34483cd5fc7d8ac94b62ea531478
         ru: null
@@ -1577,7 +1576,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-banchenko-market.what-it-is
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b
         ru: null
@@ -1595,7 +1594,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-banchenko-market.doi
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:8bcca664eced6111066ad79fcaec6e47ad10fbecf5284d2b41a06bb2abae059e
         ru: null
@@ -1619,7 +1618,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-bci-neural-review.dated-2025-10
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:5dcbfad2d2957ef722f8f6d291032e8313e02a0088b1cd8ea0fadc2ad0df0c6c
         ru: null
@@ -1631,7 +1630,7 @@ statements:
   - rel: cites
     target: asrp:fact/pub-bci-neural-review.what-it-is
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:73053af6b18f19217a1886d49105a170c1adc1c895008e2fb566b2441dde72a2
         ru: null
@@ -1651,7 +1650,7 @@ statements:
   - rel: qualifies
     target: research-hub:pr-bci-vendor-specs
     pin:
-      commit: 296c706021998b5ae09f25d79a4d11dbabc0ea0c
+      commit: da823e9ecfb4d226e8babd9ce502386a2c710c37
       sha:
         en: h1:daac0bf58dac6a7eb5d0b4f5ccae28ea2e153f957dc7eab8c45c94006ca78006
         ru: h1:fc37a2bce8451cf0e41ce84da4951a11a8bf99a65c14bcb47132d84e8838d1ad
@@ -1668,7 +1667,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-chrono-regulatory.published-2026-07-19
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:178c3f1a84ccf7f9ec9c97579e058b14a1d74352a006556eb5213b005a4a32fc
         ru: null
@@ -1680,7 +1679,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/asrp-science.three-doi-articles
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:717226493986ba2ca35fa846ee57586f3b7ab30c13ce307cf6539f6e4c73b2a5
         ru: null
@@ -1704,7 +1703,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/hyperbolic-field.no-independent-replication
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:3399e29039d2bfa614bb21503bac3a348841de7cdd8e8d834497a4ef34834c8b
         ru: null
@@ -1717,7 +1716,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/asrp-science.crossref-records-typed-dataset
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:36294d1db864e1ae524b20114c11fe6bbc35b39e5136b2e133c69eb588405e22
         ru: null
@@ -1739,7 +1738,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-chrono-regulatory.self-verdict-not-proof
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:9c10b9d1862d080e99f0e3768d1503a9c2945a2727c74a12ded24d0257b38bce
         ru: null
@@ -1772,7 +1771,7 @@ statements:
   - rel: qualifies
     target: asrp:fact/public-claims.chrono-reproducible-signal-2026
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:3cae74b8ffc71ec5eb6158229281266d3e3c87e549a5c0cc53f450a8c67d659a
         ru: null
@@ -1783,7 +1782,7 @@ statements:
   - rel: cites
     target: asrp:fact/pub-chrono-regulatory.doi-first-hyperbolic-pub
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:f3104a1df127317082431fc8b0a00f62338b850bf2e675f84f330fdeaa474116
         ru: null
@@ -1800,7 +1799,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-forecasting-banchenko-technology.submit-accept-publish-2024
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:43032b657271753b7af6b385c56a1b4fd55aaafa72f905a660be724789f78870
         ru: null
@@ -1819,7 +1818,7 @@ statements:
   - rel: cites
     target: research-hub:f-p3-forecasting-gfs-dominance
     pin:
-      commit: 296c706021998b5ae09f25d79a4d11dbabc0ea0c
+      commit: da823e9ecfb4d226e8babd9ce502386a2c710c37
       sha:
         en: h1:e74a277e79b3a855fe4ec73f932a25bb2c31371987a124cb4064e31f21fa936c
         ru: h1:c0ed75e11c5947758332502895e629982d8cf76b6646040e5e4d280b55ae33dc
@@ -1837,7 +1836,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-forecasting-banchenko-technology.doi
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:cc73b5c89975a6242423ee63fa08321660077812520b1a725d51b4ab3ec9da3f
         ru: null
@@ -1856,7 +1855,7 @@ statements:
   - rel: qualifies
     target: asrp:fact/global-forecasting-system.k-only-test-null
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:47e92c8f9dfc1df9b8233ee0feb0f94dcb32e1df2fd0a3b87efc556e7f00f9b1
         ru: null
@@ -1873,7 +1872,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-gms-gfs-whitepaper.published-2025-01
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f
         ru: null
@@ -1884,7 +1883,7 @@ statements:
   - rel: cites
     target: asrp:fact/pub-gms-gfs-whitepaper.marketing-date-oct-2024
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:fa808e3cd4f623ad0e8ea1ef786e9d31976f82c9b9dca9ee98373065ce3a2866
         ru: null
@@ -1903,7 +1902,7 @@ statements:
   - rel: relies_on
     target: research-hub:pr-conceptual-not-deployed
     pin:
-      commit: 296c706021998b5ae09f25d79a4d11dbabc0ea0c
+      commit: da823e9ecfb4d226e8babd9ce502386a2c710c37
       sha:
         en: h1:3a2835eaebe27a42e3406f7cf42a5fb3264da5d3041c53bc08508da575435b13
         ru: h1:58e2154316834cbcb4beacd3205b5f276ce1f2757cc4c86053abedcd8f4038fb
@@ -1921,7 +1920,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-gms-gfs-whitepaper.doi
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:63de3863b5915d1d410961fd5351c7af2539d48635f528992c8dd4e7a6cd110a
         ru: null
@@ -1940,7 +1939,7 @@ statements:
   - rel: qualifies
     target: research-hub:pr-conceptual-not-deployed
     pin:
-      commit: 296c706021998b5ae09f25d79a4d11dbabc0ea0c
+      commit: da823e9ecfb4d226e8babd9ce502386a2c710c37
       sha:
         en: h1:3a2835eaebe27a42e3406f7cf42a5fb3264da5d3041c53bc08508da575435b13
         ru: h1:58e2154316834cbcb4beacd3205b5f276ce1f2757cc4c86053abedcd8f4038fb
@@ -1957,7 +1956,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-grivtsova-stress.dates-and-pages
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:a1e7820720f29e0a73fe83c749285248429da7508f48c42336aaf14af0b75c5e
         ru: null
@@ -1989,7 +1988,7 @@ statements:
   - rel: qualifies
     target: asrp:fact/pub-grivtsova-stress.no-group-statistics
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:dbde209c6ea7f6f7824288915cbf91a7b014accf5bf0582ba9138ae66062d918
         ru: null
@@ -2011,7 +2010,7 @@ statements:
   - rel: cites
     target: asrp:fact/pub-grivtsova-stress.doi
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:484d28ee4d1c1e789250dac5348908092219f11e7099526b11d166734e98a9f1
         ru: null
@@ -2029,7 +2028,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-grivtsova-stress.doi
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:484d28ee4d1c1e789250dac5348908092219f11e7099526b11d166734e98a9f1
         ru: null
@@ -2046,7 +2045,7 @@ statements:
   - rel: announces
     target: asrp:fact/pub-grivtsova-stress.osf-trbq5-dead
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:7e963f82e7b5d23f4624fbfb70a53893327ece2372f843a4d54f9735203c82b4
         ru: null
@@ -2065,7 +2064,7 @@ statements:
   - rel: contradicts
     target: asrp:fact/pub-grivtsova-stress.state-transfer-not-tested
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:b1c7ad9bb1e6de22dbbd13d7a9852b52201b3379e0ab58f7c2b2c90ef19dc4f4
         ru: null
@@ -2082,7 +2081,7 @@ statements:
   - rel: qualifies
     target: asrp:fact/pub-inspira-x-validation.journal-record-2026-04-11
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:04a257244b797428287db2ccb6c73b237f0b0f9c080dc4ca59fedf6784749372
         ru: null
@@ -2093,7 +2092,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-inspira-x-validation.doi
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:56452d56a40a34e3086029a48a75665ff298993c3a9639a4934e4b81a9a1f58a
         ru: null
@@ -2115,7 +2114,7 @@ statements:
   - rel: contradicts
     target: asrp:fact/public-claims.inspira-x-clinical-validation-2026
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:8e304a4f6ba6d6e7ad6f481019359c42ab28b4c70a96eb2e234fb26742acc3e7
         ru: null
@@ -2126,7 +2125,7 @@ statements:
   - rel: contradicts
     target: asrp:fact/pub-inspira-x-validation.c18-validated
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:1e54b398fd62c9a2b59d555908259699bbbdbd8e303f051611943a56011d11f8
         ru: null
@@ -2155,7 +2154,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-inspira-x-validation.doi
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:56452d56a40a34e3086029a48a75665ff298993c3a9639a4934e4b81a9a1f58a
         ru: null
@@ -2172,7 +2171,7 @@ statements:
   - rel: announces
     target: asrp:fact/public-claims.inspira-x-clinical-validation-2026
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:8e304a4f6ba6d6e7ad6f481019359c42ab28b4c70a96eb2e234fb26742acc3e7
         ru: null
@@ -2189,7 +2188,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-reincarnation.published-2026-05-17
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:6e61f96812e352d3797d0d54456caab4c053147d553950ee1d36e1944626e96e
         ru: null
@@ -2211,7 +2210,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/asrp-science.self-published-journal
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79
         ru: null
@@ -2229,7 +2228,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/pub-reincarnation.doi
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:bc77c88949eab01c5c0befc805b0c8fe4659e37a2682cead00898ca9eb4a4d82
         ru: null
@@ -2259,7 +2258,7 @@ statements:
   - rel: qualifies
     target: asrp:fact/asrp-science.s-jrn-5
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:e5bc5f0abf447e7b1b688717b3f7d6059ce0a6b1413535b7f4c1c5834133077a
         ru: null
@@ -2281,7 +2280,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/banchenko-market.definition
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:e4ff79b52a2bea9e6387f30023c95701daba2309750be36f670375890f9bd106
         ru: null
@@ -2293,7 +2292,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/mnemonic-dream-synchronization.definition
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:7650662db3bf649e835162b7192ff87f6931096b9d6e491528f5aa680bf1775f
         ru: null
@@ -2316,7 +2315,7 @@ statements:
   - rel: cites
     target: research-hub:pr-no-data-above-e1
     pin:
-      commit: 296c706021998b5ae09f25d79a4d11dbabc0ea0c
+      commit: da823e9ecfb4d226e8babd9ce502386a2c710c37
       sha:
         en: h1:6a59090881ce91513eb385765a7cd0ace0a2c831bafd3d7c1996375a14275372
         ru: h1:ae2fa50eb479dd84a62518f25f9946f5de300974772dbfbb13fc1c3fa1505d87
@@ -2328,7 +2327,7 @@ statements:
   - rel: cites
     target: asrp:fact/banchenko-dream-research.k-pilot-small-uncontrolled
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:f100b979a6132d933f0ab4edecec46639d2a5dfe5b0abf3a935db4ab774acd4e
         ru: null
@@ -2353,7 +2352,7 @@ statements:
   - rel: cites
     target: research-hub:pr-conceptual-not-deployed
     pin:
-      commit: 296c706021998b5ae09f25d79a4d11dbabc0ea0c
+      commit: da823e9ecfb4d226e8babd9ce502386a2c710c37
       sha:
         en: h1:3a2835eaebe27a42e3406f7cf42a5fb3264da5d3041c53bc08508da575435b13
         ru: h1:58e2154316834cbcb4beacd3205b5f276ce1f2757cc4c86053abedcd8f4038fb
@@ -2376,7 +2375,7 @@ statements:
   - rel: cites
     target: research-hub:pr-conceptual-not-deployed
     pin:
-      commit: 296c706021998b5ae09f25d79a4d11dbabc0ea0c
+      commit: da823e9ecfb4d226e8babd9ce502386a2c710c37
       sha:
         en: h1:3a2835eaebe27a42e3406f7cf42a5fb3264da5d3041c53bc08508da575435b13
         ru: h1:58e2154316834cbcb4beacd3205b5f276ce1f2757cc4c86053abedcd8f4038fb
@@ -2399,7 +2398,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/hyperbolic-field-theory.definition
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:45c389f6b882032535d7f7362d6de7460f4ff03a319255f04e2be25fdf87676b
         ru: null
@@ -2420,7 +2419,7 @@ statements:
   - rel: qualifies
     target: asrp:fact/hyperbolic-field.osf-jgt3h-live-2026-11-20
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:9da9a00098cdea7dc6117bdbd59a698e585bde543b64fe9a86f5c0c5711b58e6
         ru: null
@@ -2439,7 +2438,7 @@ statements:
   - rel: qualifies
     target: asrp:fact/hyperbolic-field.osf-jgt3h-live-2026-11-20
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:9da9a00098cdea7dc6117bdbd59a698e585bde543b64fe9a86f5c0c5711b58e6
         ru: null
@@ -2485,7 +2484,7 @@ statements:
   - rel: relies_on
     target: uap-reverse-engineering:p-archives-record-not-validate
     pin:
-      commit: e5c7d22b1b800872b6c3ad6e4ee6aadaa00f06a6
+      commit: bf271b6600b7005ef95388654e1e7f97787829ec
       sha:
         en: h1:e6f3c0dc880392c55c85db0a86e9079df1c2477a9d042617a678f98cb8cf2e9a
         ru: h1:cebf1b3176a636a50db1c02c7cf460aac9dc75ab8487f3e8097e84edcaec3fa4
@@ -2509,7 +2508,7 @@ statements:
   - rel: cites
     target: asrp:fact/drift-patent.application-number
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:51e2c0f59f828016c65f7ada9f5ca57bc0ead8d61654dd30e71f24b04cd83356
         ru: null
@@ -2534,7 +2533,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/kazpatent.pct-deemed-withdrawn-2026-05-12
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:f01d25ce27c2fbef86d1e49754a237e6f761d369e9ffa0b68d0282c8658f393e
         ru: null
@@ -2611,7 +2610,7 @@ statements:
   - rel: cites
     target: asrp:fact/kazpatent.hub-7-applications-6-families
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298
         ru: null
@@ -2636,7 +2635,7 @@ statements:
   - rel: qualifies
     target: asrp:fact/kazpatent.hub-7-applications-6-families
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298
         ru: null
@@ -2657,7 +2656,7 @@ statements:
   - rel: cites
     target: asrp:fact/asrp-science.crossref-records-typed-dataset
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:36294d1db864e1ae524b20114c11fe6bbc35b39e5136b2e133c69eb588405e22
         ru: null
@@ -2674,7 +2673,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/asrp-science.crossref-records-typed-dataset
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:36294d1db864e1ae524b20114c11fe6bbc35b39e5136b2e133c69eb588405e22
         ru: null
@@ -2694,7 +2693,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/kazpatent.hub-7-applications-6-families
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298
         ru: null
@@ -2710,7 +2709,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/kazpatent.filed-by-individuals-no-assignment
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:ca691fcf137f0c12cf24d82733a39f09b90f27dee7de971a53c27075a73de33e
         ru: null
@@ -2726,7 +2725,7 @@ statements:
   - rel: relies_on
     target: asrp:fact/kazpatent.no-grant-documented
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628
         ru: null
@@ -2742,7 +2741,7 @@ statements:
   - rel: qualifies
     target: asrp:fact/asrp.ror-location-review
     pin:
-      commit: dc88ab98ec437469283f20f67afde03e2d853800
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
       sha:
         en: h1:bf002fe521433fa33b8f3c8170be1f0cb3eebbe10e533d961d0425db7b454320
         ru: null

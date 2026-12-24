@@ -67,6 +67,7 @@ L = {
         pubs_of="Publications linked to this study", pats_of="Patent applications", related="Other studies in this family",
         kn="Knowledge views", kn_text="Findings, contradictions and evidence levels across studies: {}.",
         kn_none="No findings recorded yet.", kn_planned="Planned: no findings recorded yet.",
+        kn_descriptive="The study reports descriptive results only; no findings are recorded in the hub yet.",
         cite="How to cite this page", caveat="Caveat",
         honest=("All results linked from this hub are preliminary. The asrp.science journal is ASRP's own "
                 "imprint and peer review is not described; patents are applications, not grants; "
@@ -124,6 +125,7 @@ L = {
         pubs_of="Публикации, связанные с исследованием", pats_of="Патентные заявки", related="Другие исследования семейства",
         kn="Представления знаний", kn_text="Находки, противоречия и уровни доказательности по всем исследованиям: {}.",
         kn_none="Выводы пока не записаны.", kn_planned="Запланировано: выводы пока не записаны.",
+        kn_descriptive="Исследование сообщает только описательные результаты; в хабе выводы пока не записаны.",
         cite="Как цитировать эту страницу", caveat="Оговорка",
         honest=("Все результаты, на которые ссылается хаб, предварительные. Журнал asrp.science — собственный "
                 "импринт ASRP, рецензирование не описано; патенты — заявки, а не выданные "
@@ -168,9 +170,11 @@ L = {
         orig_lang=" (на языке оригинала)",
     ),
 }
-STATUS = {"en": {"Available": "Available", "Planned, no results": "Planned, no results", "Planned": "Planned",
+STATUS = {"en": {"Available": "Available", "Descriptive results": "Descriptive results",
+                 "Planned, no results": "Planned, no results", "Planned": "Planned",
                  "Not yet published": "Not yet published"},
-          "ru": {"Available": "Доступно", "Planned, no results": "Запланировано, результатов нет", "Planned": "Запланировано",
+          "ru": {"Available": "Доступно", "Descriptive results": "Описательные результаты",
+                 "Planned, no results": "Запланировано, результатов нет", "Planned": "Запланировано",
                  "Not yet published": "Ещё не опубликовано"}}
 STREAM_ST = {"en": {"Active": "Active", "Not linked yet": "Not linked yet"},
              "ru": {"Active": "Активен", "Not linked yet": "Пока не подключён"}}
@@ -446,7 +450,8 @@ def study_page(m, root, s, lang, prev, nxt):
         if s["slug"] in m["kn_started"]:
             o += [f"## {t['kn']}", "", t["kn_text"].format(p.link("docs/knowledge/README", t["knowledge"])), ""]
         else:                                     # no findings of this study are shown in the hub
-            o += [f"## {t['kn']}", "", t["kn_planned"] if s["status"].startswith("Planned") else t["kn_none"], ""]
+            key = {"Planned": "kn_planned", "Descriptive": "kn_descriptive"}.get(s["status"].split(",")[0].split()[0], "kn_none")
+            o += [f"## {t['kn']}", "", t[key], ""]
     sib = [x for x in fam["studies"] if x is not s]
     if sib:
         o += [f"## {t['related']}", ""] + [f"- {study_line(p, x)}" for x in sib] + [""]

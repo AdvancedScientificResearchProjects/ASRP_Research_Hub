@@ -16,6 +16,8 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 - `knowledge/claims.yaml`: four relations corrected and two links removed after review; the claim that blinded LLM panels
   perform near chance is now shown as supported, no longer as contested.
 - `knowledge/findings.yaml`: links to closed findings now stand in `knowledge/grounds.yaml` as `closed` with a random key.
+- UAP Reverse Engineering: status "Planned, no results" replaced by "Descriptive results", in line with
+  the summary of the study (one session, not a validation).
 
 ## [2026-12-19]
 
