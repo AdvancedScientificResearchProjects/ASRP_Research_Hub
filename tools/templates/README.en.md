@@ -4,13 +4,13 @@
 
 {{GEN}}
 
-**ASRP Research Hub is the registry of research by Advanced Scientific Research Projects (ASRP).**
-It lists {{N}} studies ({{NPUB}} with a public repository, {{NPRIV}} not yet published) in {{NFAM}} families,
-{{NPUBS}} publications and reports, and {{NPAT}} patent applications, with one page per study, family and
-publication. The hub holds no study code; each study lives in its own repository.
+**ASRP Research Hub is the registry of research by Advanced Scientific Research Projects (ASRP).**<!-- /claim:s-hub-definition-registry --><!-- claim:s-hub-14-studies-5-public-8-families -->
+It lists {{N}} studies ({{NPUB}} with a public repository, {{NPRIV}} not yet published) in {{NFAM}} families,<!-- /claim:s-hub-14-studies-5-public-8-families --><!-- claim:s-hub-11-publications-6-applications -->
+{{NPUBS}} publications and reports, and {{NPAT}} patent applications<!-- /claim:s-hub-11-publications-6-applications -->, with one page per study, family and
+publication. <!-- claim:s-hub-holds-no-study-code -->The hub holds no study code; each study lives in its own repository.<!-- /claim:s-hub-holds-no-study-code -->
 
-All results are preliminary: the asrp.science journal is ASRP's own imprint and peer review is not described,
-patents are applications, not grants, and no clinical validation exists.
+All results are preliminary:<!-- /claim:s-hub-results-preliminary --> <!-- claim:s-journal-own-imprint-no-peer-review -->the asrp.science journal is ASRP's own imprint and peer review is not described<!-- /claim:s-journal-own-imprint-no-peer-review -->,<!-- claim:s-patents-applications-not-grants -->
+patents are applications, not grants<!-- /claim:s-patents-applications-not-grants -->, and <!-- claim:s-no-clinical-validation-exists -->no clinical validation exists<!-- /claim:s-no-clinical-validation-exists -->.
 
 <div align="center">
 {{HERO}}
@@ -44,8 +44,8 @@ patents are applications, not grants, and no clinical validation exists.
 
 ## Overview
 
-This repository is a **registry hub**, not a content store. The same body of ASRP work is published in three
-places: GitHub study repositories, ResearchGate (not linked yet) and the asrp.science journal (DOI prefix `10.66082`).
+This repository is a **registry hub**, not a content store. <!-- claim:s-hub-three-places-researchgate-unlinked -->The same body of ASRP work is published in three
+places: GitHub study repositories, ResearchGate (not linked yet) and the asrp.science journal (DOI prefix `10.66082`).<!-- /claim:s-hub-three-places-researchgate-unlinked -->
 The hub links them and uses the DOI as the key. Details: [Where published](docs/streams/README.md).
 
 ## Study families
@@ -81,8 +81,8 @@ hub links them and uses the DOI as the key.
 
 - **1 · [GitHub study repositories](docs/studies/README.md)** — code, data and method for each study.
   *Active:* {{NPUB}} public of {{N}}.
-- **2 · ResearchGate** — author profiles, papers and a lab page exist. *Not linked yet:* the hub lists none of them yet.
-- **3 · [asrp.science journal](docs/streams/README.md)** — ASRP's own imprint, DOI prefix `10.66082`. *Active:* {{NJOURNAL}} articles with DOI;
+- **2 · ResearchGate** — <!-- claim:s-hub-researchgate-profiles-exist -->author profiles, papers and a lab page exist.<!-- /claim:s-hub-researchgate-profiles-exist --> *Not linked yet:* the hub lists none of them yet.
+- **3 · [asrp.science journal](docs/streams/README.md)** — ASRP's own imprint, DOI prefix `10.66082`. *Active:* <!-- claim:s-hub-journal-3-articles-with-doi -->{{NJOURNAL}} articles with DOI<!-- /claim:s-hub-journal-3-articles-with-doi -->;
   peer review not described.
 
 More: **[Where published](docs/streams/README.md)**.
@@ -141,11 +141,11 @@ Other public ASRP repositories:
 
 <a id="patent-connection--patent-portfolio"></a>
 
-Patent applications and the studies they rest on: **[Patent applications](docs/patents/README.md)**. The hub lists the
-6 national Kazakhstan applications (one per invention family); the full registry, [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub), also
-counts the PCT application PCT/KZ2026/000010 (deemed withdrawn 2026-05-12): 7 filings in 6 families. They were filed by
-ASRP researchers as individuals; no assignment to the company is documented. An application is not a patent; no grant
-is documented.
+Patent applications and the studies they rest on: **[Patent applications](docs/patents/README.md)**. <!-- claim:s-hub-patents-6-national-plus-pct -->The hub lists the
+6 national Kazakhstan applications (one per invention family)<!-- /claim:s-hub-patents-6-national-plus-pct -->; <!-- claim:s-patents-7-filings-6-families -->the full registry, [ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub), also
+counts the PCT application PCT/KZ2026/000010 (deemed withdrawn 2026-05-12): 7 filings in 6 families<!-- /claim:s-patents-7-filings-6-families -->. <!-- claim:s-hub-patents-filed-as-individuals-no-assignment -->They were filed by
+ASRP researchers as individuals; no assignment to the company is documented.<!-- /claim:s-hub-patents-filed-as-individuals-no-assignment --> <!-- claim:s-hub-patents-no-grant-documented -->An application is not a patent; no grant
+is documented.<!-- /claim:s-hub-patents-no-grant-documented -->
 
 ## Contact information
 
@@ -153,16 +153,16 @@ is documented.
 
 | Field | Value |
 |---|---|
-| **Organization** | Advanced Scientific Research Projects LLC (ASRP LLC), Florida, USA |
+| **Organization** | <!-- claim:s-hub-organisation-llc-florida -->Advanced Scientific Research Projects LLC (ASRP LLC), Florida, USA<!-- /claim:s-hub-organisation-llc-florida --> |
 | **In Kazakhstan** | ТОО «Перспективные Научно-Исследовательские Разработки» (ТОО ПНИР) |
 | **Website** | [asrp.tech](https://asrp.tech) |
 | **E-mail** | info@asrp.tech — security issues: see [`SECURITY.md`](SECURITY.md) |
 
 ## Disclaimer
 
-This repository is a **registry and navigation hub**, not a publication: it lists works and does not review or
-validate them. All findings in the linked works are preliminary. Where a study is marked **not yet published** or **planned**, it is not available;
-where a claim is marked ⚠, it is presented as in the cited source and is **not independently verified**.
+This repository is a **registry and navigation hub**, not a publication: <!-- claim:s-hub-does-not-validate-listed-works -->it lists works and does not review or
+validate them.<!-- /claim:s-hub-does-not-validate-listed-works --> All findings in the linked works are preliminary. Where a study is marked **not yet published** or **planned**, it is not available;<!-- claim:s-hub-flagged-claims-not-independently-verified -->
+where a claim is marked ⚠, it is presented as in the cited source and is **not independently verified**.<!-- /claim:s-hub-flagged-claims-not-independently-verified -->
 
 ---
 

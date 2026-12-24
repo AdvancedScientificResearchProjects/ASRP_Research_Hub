@@ -8,6 +8,13 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 
 ## [Unreleased]
 
+### Added
+- `knowledge/grounds.yaml`: what the sentences of the registry rest on, each link pinned to a commit and a text hash
+  (ADR-0018 of ASRP_All_Memory). Invisible claim marks in the README templates; pins in `knowledge/claims.yaml`.
+
+### Changed
+- Notes in `knowledge/findings.yaml` name a non-public finding as `closed`.
+
 ## [2026-12-19]
 
 ### Changed

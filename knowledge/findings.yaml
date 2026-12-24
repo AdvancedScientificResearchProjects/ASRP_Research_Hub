@@ -38,7 +38,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding). Adversarial
+    notes: 'Cross-link: corner banchenko-dream-research, closed. Adversarial
       pass (run-research-hub-0004): quote extended to paper.txt:533 so it now covers all six countries; 2 + 6 = 8 matches
       the claim. Pass; quote is the paper''s own text in the stored file, so record_status proven.'
   external: 'no'
@@ -101,7 +101,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -157,7 +157,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -221,7 +221,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Derived arithmetic: 5 May-30 Jul inclusive = 87 days; 4-24 June inclusive = 21 days. Cross-link: corner banchenko-dream-research,
-      banchenko-dream-research:(private finding), banchenko-dream-research:(private finding). Day counts are
+      closed, closed. Day counts are
       the verifier arithmetic on printed dates (5 May-30 Jul = 87 d inclusive; 4-24 Jun = 21 d). 21 calendar days versus 16
       episodes is a mismatch only if no rest days are planned; kept as stated, wording is already hedged by the assumption.'
   external: 'no'
@@ -281,8 +281,8 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding),
-      banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed,
+      closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -331,7 +331,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Per-period counts 164 + 202 = 366. Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Per-period counts 164 + 202 = 366. Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -385,7 +385,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -445,7 +445,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding), banchenko-dream-research:(private finding).
+    notes: 'Cross-link: corner banchenko-dream-research, closed, closed.
       Adversarial pass (run-research-hub-0004): quotes for parameters 3-7 added (paper.txt:631, 635, 639); all seven names
       in the claim now match the quoted list. The definitions are descriptive labels only; no coding rule or inter-rater
       check is given in the paper. Pass, proven.'
@@ -496,7 +496,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding), banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -552,7 +552,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -616,8 +616,8 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding),
-      banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed,
+      closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -675,7 +675,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Cited source: blokhin-2014-cubbit-theory-teoriya (no stored text). Cross-link: corner banchenko-dream-research,
-      banchenko-dream-research:(private finding).'
+      closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -728,7 +728,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cited source: blokhin-2014-cubbit-theory-teoriya. Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cited source: blokhin-2014-cubbit-theory-teoriya. Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -784,7 +784,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: "Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding), banchenko-dream-research:(private finding). Also banchenko-dream-research:(private finding). Absence of mapping is a negative-existence claim; verifier found no mapping in the Methods text (paper.txt:492-500). Run 0901 fail: the claim that the paper does not explain how 8 participants map to 7-member cells is an absence claim that no quote shows; the quoted text says a hive needs 7 or more people, so a conflict with 8 participants is not shown."
+    notes: "Cross-link: corner banchenko-dream-research, closed, closed. Also closed. Absence of mapping is a negative-existence claim; verifier found no mapping in the Methods text (paper.txt:492-500). Run 0901 fail: the claim that the paper does not explain how 8 participants map to 7-member cells is an absence claim that no quote shows; the quoted text says a hive needs 7 or more people, so a conflict with 8 participants is not shown."
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -838,7 +838,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -896,7 +896,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -947,7 +947,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -1006,7 +1006,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Absence claim from reading Sections 2-3 of paper.txt. Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).
+    notes: 'Absence claim from reading Sections 2-3 of paper.txt. Cross-link: corner banchenko-dream-research, closed.
       Absence claim: rests on the extractor reading the whole paper. Verifier searched the Methods/Results text and found
       no field, optical or EEG measurement. Passed.'
   external: 'no'
@@ -1062,7 +1062,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -1119,7 +1119,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Cited source: agaltsov-1996-two-factor-excited (no stored text). Cross-link: corner banchenko-dream-research,
-      banchenko-dream-research:(private finding).'
+      closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -1235,8 +1235,8 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-corner: banchenko-dream-research:(private finding), banchenko-dream-research:(private finding).
-      Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-corner: closed, closed.
+      Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -1298,7 +1298,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-corner: banchenko-dream-research:(private finding).'
+    notes: 'Cross-corner: closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -1509,7 +1509,7 @@ findings:
     signed_by: []
     spot_checked: 'no'
     notes: 'Second evidence from the stored text of banchenko-lucid-dreaming-induction is left to the part that reads that
-      paper. Cross-corner: banchenko-dream-research:(private finding). Quote 174 is a fragment; the
+      paper. Cross-corner: closed. Quote 174 is a fragment; the
       "quickly prepare small and large groups" clause is at paper.txt:172-174. Kept stated: it is the authors'' own unsupported
       claim.'
   external: 'no'
@@ -1685,7 +1685,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: "Stored extraction of the PDF; see also banchenko-dream-research:(private finding). Run 0901 fail: the quotes do not show the three mismatches. The line 1043 quote shows Kox's study cited as [23], which matches the reference list, and no quote shows the [26] flight-crew sentence (line 340)."
+    notes: "Stored extraction of the PDF; see also closed. Run 0901 fail: the quotes do not show the three mismatches. The line 1043 quote shows Kox's study cited as [23], which matches the reference list, and no quote shows the [26] flight-crew sentence (line 340)."
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -1747,7 +1747,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-corner: banchenko-dream-research:(private finding) and (private finding).
+    notes: 'Cross-corner: closed and closed.
       Paper text (paper.txt:389) says "there were no studies conducted" and then cites Wikstrom; the internal tension is real
       and recorded in scope.'
   external: 'no'
@@ -1804,7 +1804,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-corner: banchenko-dream-research:(private finding) and (private finding).'
+    notes: 'Cross-corner: closed and closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -1865,7 +1865,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -1914,7 +1914,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -1971,7 +1971,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2028,7 +2028,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2093,7 +2093,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2153,7 +2153,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2213,8 +2213,8 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding),
-      banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed,
+      closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2271,7 +2271,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2332,8 +2332,8 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding),
-      banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed,
+      closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2401,8 +2401,8 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding),
-      banchenko-dream-research:(private finding). Claim is worded as what the paper concludes; the
+    notes: 'Cross-link: corner banchenko-dream-research, closed,
+      closed. Claim is worded as what the paper concludes; the
       paper has no control group, so the conclusion itself is weakly supported. Evidence level E1 is the cap.'
   external: 'no'
   as_of: '2026-12-07'
@@ -2457,7 +2457,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2513,7 +2513,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2590,7 +2590,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding), banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -2704,7 +2704,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).
+    notes: 'Cross-link: corner banchenko-dream-research, closed.
       Counts 1(1)/0 to 7(4)/0 are in the table row at paper.txt:887, not in the quoted lines; accepted because the same counts
       are quoted in f-p1-dream-sync-nft-table-tag-meme-counts. Paper wording is "suggests that trains ... also became a form
       of tag-meme"; claim says "declares" - acceptable.'
@@ -2774,7 +2774,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).
+    notes: 'Cross-link: corner banchenko-dream-research, closed.
       Adversarial pass (run-research-hub-0004): table row (paper.txt:832) and column header (paper.txt:745) added as quotes.
       Claim reworded: "explains it by" residence was an inference; the paper only notes the residence ("On the other hand
       ..."). Polarity changed from null to positive (a reported rise). Pass, proven.'
@@ -2838,7 +2838,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding). Adversarial
+    notes: 'Cross-link: corner banchenko-dream-research, closed. Adversarial
       pass (run-research-hub-0004): the bundled claim (locations + spaces + interior) was split; this record now holds only
       the spaces statement, with the full verb quoted and the "other spaces decreased or remained unchanged" part added.
       The locations and interior statements moved to f-p1-dream-sync-nft-table-locations-two-times and f-p1-dream-sync-nft-table-interior-all-dreamers
@@ -2980,7 +2980,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3029,7 +3029,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3085,7 +3085,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3141,7 +3141,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3199,7 +3199,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3251,7 +3251,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3309,7 +3309,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3366,8 +3366,8 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).
-      Cross-corner: banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.
+      Cross-corner: closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3418,7 +3418,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3469,7 +3469,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-link: corner banchenko-dream-research, banchenko-dream-research:(private finding).'
+    notes: 'Cross-link: corner banchenko-dream-research, closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3519,7 +3519,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Money item for the PR body. Cross-corner: banchenko-dream-research:(private finding). Money item
+    notes: 'Money item for the PR body. Cross-corner: closed. Money item
       for owner review. Read with nft-case-partly-funded.'
   external: 'no'
   as_of: '2026-12-07'
@@ -3572,7 +3572,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Money/legal-adjacent item for the PR body. Cross-corner: banchenko-dream-research:(private finding).'
+    notes: 'Money/legal-adjacent item for the PR body. Cross-corner: closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3627,7 +3627,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Legal/money item for the PR body. Cross-corner: banchenko-dream-research:(private finding).'
+    notes: 'Legal/money item for the PR body. Cross-corner: closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3677,7 +3677,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-corner: banchenko-dream-research:(private finding).'
+    notes: 'Cross-corner: closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3725,7 +3725,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Money item for the PR body. Cross-corner: banchenko-dream-research:(private finding).'
+    notes: 'Money item for the PR body. Cross-corner: closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3780,7 +3780,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Cross-corner: banchenko-dream-research:(private finding) and (private finding).'
+    notes: 'Cross-corner: closed and closed.'
   external: 'no'
   as_of: '2026-12-07'
   checked: '2026-12-07'
@@ -3836,7 +3836,7 @@ findings:
     verified_at: '2026-12-07'
     signed_by: []
     spot_checked: 'no'
-    notes: 'Money item for the PR body. Cross-corner: banchenko-dream-research:(private finding). Tension
+    notes: 'Money item for the PR body. Cross-corner: closed. Tension
       with f-p1-dream-sync-nft-no-funding-statement (dream paper: no funding). Not a contradiction if the NFT-funded case
       is another study, but the README does not say which. Money and named-organisation item for owner review.'
   external: 'no'
