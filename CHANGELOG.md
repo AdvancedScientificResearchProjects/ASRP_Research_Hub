@@ -20,6 +20,11 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 - `knowledge/findings.yaml`: links to closed findings now stand in `knowledge/grounds.yaml` as `closed` with a random key.
 - UAP Reverse Engineering: status "Planned, no results" replaced by "Descriptive results", in line with
   the summary of the study (one session, not a validation).
+- Hyperbolic Field family: "blood-plasma coagulation" replaced by "photographed blood-plasma samples"; the study did not
+  measure clotting parameters.
+- Dream-synchronization summary: the fall in lucid dreams (62 to 48) is given as 23%, with the paper's printed 33% named as
+  a mismatch; the authors' conclusion keeps their own caveats, limits are listed separately; the "share of dreamers" is
+  corrected to the ratio the paper gives.
 
 ## [2026-12-19]
 
