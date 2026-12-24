@@ -281,7 +281,7 @@ studies:
     repo: ASRP_UAP_Reverse_Engineering_Study
     url: https://github.com/AdvancedScientificResearchProjects/ASRP_UAP_Reverse_Engineering_Study
     visibility: public
-    status: Planned, no results   # public repository; no results recorded in the hub
+    status: Descriptive results   # one ECP session and one AI control test; the study calls its results descriptive, not a validation
     family: uap-cybernetics
     title_en: UAP Reverse Engineering
     title_ru: Реверс-инжиниринг UAP
