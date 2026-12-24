@@ -21,7 +21,7 @@
 | Дата | 2026 |
 | Авторы (как напечатано в статье) | Denis Banchenko, Valeria Ovseannicova, Mykhailo Kapustin, Kyryl Zmiienko, Nikolai Khorev, Ivan Savelev, Uladzislau Semiletau |
 | DOI | [`10.66082/asrp-2026-002`](https://doi.org/10.66082/asrp-2026-002) |
-| Полный текст | зеркало журнала asrp.science (приватный репозиторий; публичной ссылки нет) |
+| Полный текст | [`documents/reincarnation-interdisciplinary-research`](https://github.com/AdvancedScientificResearchProjects/ASRP_ASRP.science_Documents/tree/main/documents/reincarnation-interdisciplinary-research) в публичном репозитории журнала asrp.science |
 | ID | `reincarnation-interdisciplinary-research` |
 
 **Полное название** (на языке оригинала): Reincarnation as an Object of Interdisciplinary Research and Its Legal, Social, and Political Implications: A Scientific Paradigm in the “Mirror” of Reincarnation — From Theoretical and Philosophical Concepts to Scientific Analysis, Research, and Verification

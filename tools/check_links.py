@@ -10,8 +10,8 @@ and reports/*/README.md. Rules:
   3. Every page under docs/ (except docs/knowledge) and both READMEs have a language twin (X.md / X.ru.md) and a
      language switch in their first lines.
   4. Private-link guard: a hyperlink to a study repository whose metadata.yaml visibility is not public, to the
-     journal mirror, to the closed module or into one of their submodule folders. While metadata.yaml hub.visibility
-     is private these are reported as warnings; once it is public (or with --strict) they are errors, because such a
+     journal repository while its visibility is not public, to the closed module or into one of their submodule
+     folders. While metadata.yaml hub.visibility is private these are reported as warnings; once it is public (or with --strict) they are errors, because such a
      link is a 404 for readers and crawlers.
 
     python3 tools/check_links.py [--strict]       # exit 1 on any error

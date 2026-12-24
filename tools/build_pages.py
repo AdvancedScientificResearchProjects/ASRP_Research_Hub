@@ -89,6 +89,7 @@ L = {
         fulltext="Full text", folder="Report folder", full_title="Full title", kind="Type", for_studies="Studies",
         no_doi="no DOI", pdf_not_stored="PDF not stored in this repository",
         journal_private="asrp.science journal mirror (private repository; no public link)",
+        journal_public="{} in the public repository of the asrp.science journal",
         all_studies="All studies", by_family="By family", by_status="By status", by_vis="By repository visibility", az="A–Z",
         study_word="study", studies_word="studies", planned="Planned, no repository yet",
         pubs_by_year="By year", caveats_title="Caveats (label, don't assert)",
@@ -147,6 +148,7 @@ L = {
         fulltext="Полный текст", folder="Папка отчёта", full_title="Полное название", kind="Тип", for_studies="Исследования",
         no_doi="без DOI", pdf_not_stored="PDF в этом репозитории не хранится",
         journal_private="зеркало журнала asrp.science (приватный репозиторий; публичной ссылки нет)",
+        journal_public="{} в публичном репозитории журнала asrp.science",
         all_studies="Все исследования", by_family="По семействам", by_status="По статусу", by_vis="По видимости репозитория", az="А–Я",
         study_word="исследование", studies_word="исследований", planned="Запланировано, репозитория пока нет",
         pubs_by_year="По годам", caveats_title="Оговорки (помечать, а не утверждать)",
@@ -549,7 +551,10 @@ def pub_page(m, root, q, lang, prev, nxt):
     elif q.get("report"):
         full = t["pdf_not_stored"]
     elif q.get("journal_document"):
-        full = t["journal_private"]
+        ch = m["meta"]["streams"]["stream_3_journal"]
+        folder = q["journal_document"].removeprefix(ch["submodule"] + "/")
+        full = (t["journal_public"].format(f"[`{folder}`]({ch['url']}/tree/main/{folder})")
+                if ch["visibility"] == "public" else t["journal_private"])
     o += [f"## {t['fact']}", ""]
     o += p.facts([(t["kind"], t["kinds"][q.get("kind")]), (t["venue"], q.get("venue")), (t["date"], q["date"]),
                   (t["authors"], ", ".join(q.get("authors") or [])),
