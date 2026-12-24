@@ -16,13 +16,13 @@ Work on unidentified anomalous phenomena. The family's one study so far, UAP Rev
 
 <details><summary>Figure description</summary>
 
-UAP / cybernetics: 1 study · 1 public · 0 private · 0 linked outputs. UAP reverse engineering (PUBLIC, Planned, no results)
+UAP / cybernetics: 1 study · 1 public · 0 private · 0 linked outputs. UAP reverse engineering (PUBLIC, Descriptive results)
 
 </details>
 
 ## Studies in this family
 
-- [UAP Reverse Engineering](../studies/uap-reverse-engineering.md) — Public · Planned, no results
+- [UAP Reverse Engineering](../studies/uap-reverse-engineering.md) — Public · Descriptive results
 
 > **Caveat.** All results linked from this hub are preliminary. The asrp.science journal is ASRP's own imprint and peer review is not described; patents are applications, not grants; no clinical validation exists.
 

@@ -179,7 +179,7 @@ T = {
     "en": {
         "kicker": "ASRP RESEARCH HUB",
         "pub": "PUBLIC", "priv": "PRIVATE · not yet published",
-        "status": {"Available": "Available", "Planned, no results": "Planned, no results", "Planned": "Planned",
+        "status": {"Available": "Available", "Descriptive results": "Descriptive results", "Planned, no results": "Planned, no results", "Planned": "Planned",
                    "Not yet published": "Not yet published"},
         "kind": {"journal": "Journal article · external DOI",
                  "proposal": "Proposal / whitepaper · journal DOI",
@@ -248,7 +248,7 @@ T = {
     "ru": {
         "kicker": "НАУЧНЫЙ ХАБ ASRP",
         "pub": "ПУБЛИЧНЫЙ", "priv": "ПРИВАТНЫЙ · ещё не опубликован",
-        "status": {"Available": "Доступно", "Planned, no results": "Запланировано, результатов нет",
+        "status": {"Available": "Доступно", "Descriptive results": "Описательные результаты", "Planned, no results": "Запланировано, результатов нет",
                    "Planned": "Запланировано", "Not yet published": "Ещё не опубликовано"},
         "kind": {"journal": "Статья в журнале · внешний DOI",
                  "proposal": "Предложение / концепция · DOI журнала",

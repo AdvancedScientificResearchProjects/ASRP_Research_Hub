@@ -8,6 +8,10 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 
 ## [Unreleased]
 
+### Changed
+- UAP Reverse Engineering: status "Planned, no results" replaced by "Descriptive results", in line with
+  the summary of the study (one session, not a validation).
+
 ## [2026-12-19]
 
 ### Changed
