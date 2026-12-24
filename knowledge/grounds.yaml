@@ -2042,7 +2042,7 @@ statements:
   at: metadata.yaml
   field: publications[gms-gfs-architectural-whitepaper].doi
   kind: claim
-  basis: grounded
+  basis: missing
   grounds:
   - rel: relies_on
     target: asrp:fact/pub-gms-gfs-whitepaper.doi
@@ -2055,18 +2055,6 @@ statements:
       by: agent:sonnet:grounds-research-second-read
       at: 2026-12-24
       verdict: holds
-  - rel: relies_on
-    target: asrp:fact/pub-gms-gfs-whitepaper.published-2025-01
-    pin:
-      commit: 8476ce98eb55e7b563b872c576af5f88ec4d9dbe
-      sha:
-        en: h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f
-        ru: null
-    checked:
-      by: agent:fable-run
-      at: 2026-12-24
-      verdict: holds
-    note_en: 'Covers only: the journal DOI of the article.'
 - id: s-whitepaper-title-gms-gfs-formation
   at: reports/gms-gfs-architectural-whitepaper/metadata.yaml
   field: title
@@ -2175,6 +2163,18 @@ statements:
       by: agent:sonnet:grounds-research-second-read
       at: 2026-12-24
       verdict: holds
+  - rel: relies_on
+    target: asrp:fact/pub-grivtsova-stress.venue-status-2026-11-20
+    pin:
+      commit: 8476ce98eb55e7b563b872c576af5f88ec4d9dbe
+      sha:
+        en: h1:f6b14762668ccbfed986adfe994552393ca3e68de929661ee1d176913def9da7
+        ru: null
+    checked:
+      by: agent:fable-run
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: the DOI is registered in Crossref for this article (web check 2026-11-20).'
 - id: s-stress-osf-record-trbq5
   at: metadata.yaml
   field: publications[grivtsova-stress-diagnostics].osf
