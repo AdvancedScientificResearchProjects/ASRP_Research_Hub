@@ -2759,5 +2759,351 @@ statements:
   at: tools/templates/README.en.md
   kind: claim
   basis: own
-edges: []
+edges:
+- id: f-p1-dream-sync-nft-group-composition
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-b59e795dcbb3
+- id: f-p1-dream-sync-nft-group-adherence
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-9a3f51869bdb
+- id: f-p1-dream-sync-nft-design-two-periods
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-4ca7db6690da
+- id: f-p1-dream-sync-nft-analysis-window-vs-periods
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-c405988823d8
+  - rel: cites
+    target: closed
+    key: g-2be9ff51027a
+- id: f-p1-dream-sync-nft-intervention-protocol
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-4c63909f9841
+  - rel: cites
+    target: closed
+    key: g-00f5dcc5b40b
+- id: f-p1-dream-sync-nft-corpus-366
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-ab196e085b99
+- id: f-p1-dream-sync-nft-analysis-pipeline
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-cabe6c1fff5d
+- id: f-p1-dream-sync-nft-seven-parameters
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-a6c3f69b161a
+  - rel: cites
+    target: closed
+    key: g-c427cdd01c5e
+- id: f-p1-dream-sync-nft-definition-meme-tag-meme
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-71dc2f007cec
+  - rel: cites
+    target: closed
+    key: g-09962b1b52e2
+- id: f-p1-dream-sync-nft-group-selection-rationale
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-8bbcb2f5978c
+- id: f-p1-dream-sync-nft-hypotheses-h1-h2
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-284e5b925147
+  - rel: cites
+    target: closed
+    key: g-bfa7d32bf495
+- id: f-p1-dream-sync-nft-hive-seven-minimum
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-247b4621a786
+- id: f-p1-dream-sync-nft-dreaming-cell-concept
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-ee22ced01f1b
+- id: f-p1-dream-sync-nft-cell-seven-vs-eight
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-5a4d7b9600e8
+  - rel: cites
+    target: closed
+    key: g-b40afe921510
+  - rel: cites
+    target: closed
+    key: g-654a8dfa6a23
+- id: f-p1-dream-sync-nft-em-hypothesis-lucid
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-d63ed012c37b
+- id: f-p1-dream-sync-nft-schumann-resonance
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-0bc0cf857638
+- id: f-p1-dream-sync-nft-novelty-em-mediators
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-f32809f81c58
+- id: f-p1-dream-sync-nft-no-field-measurement
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-864374896adc
+- id: f-p1-dream-sync-nft-biological-medium-claim
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-8fa35aa3197c
+- id: f-p1-dream-sync-nft-dna-coherent-emission
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-657e4fd27bfc
+- id: f-p1-dream-sync-nft-voss-gamma-stimulation
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-486cafbcc673
+  - rel: cites
+    target: closed
+    key: g-72422860f432
+  - rel: cites
+    target: closed
+    key: g-5fcb2e8d6de5
+- id: f-p1-dream-sync-nft-kox-sympathetic-immune
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-9c5e9dde8c05
+- id: f-p1-dream-sync-nft-banchenko-algorithm-effective
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-2754019b7805
+- id: f-p1-dream-sync-nft-citation-number-mismatch
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-61ed77189d9f
+- id: f-p1-dream-sync-nft-literature-gap-co-presence
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-ce0bb9c0b596
+  - rel: cites
+    target: closed
+    key: g-17393b578317
+- id: f-p1-dream-sync-nft-duane-first-eeg
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-ba4f75409a30
+  - rel: cites
+    target: closed
+    key: g-630eade86652
+- id: f-p1-dream-sync-nft-result-dream-count
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-416f5ecc3bee
+- id: f-p1-dream-sync-nft-result-ld-count
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-6e84d6648451
+- id: f-p1-dream-sync-nft-ld-percent-mismatch
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-8fb563d1afe9
+- id: f-p1-dream-sync-nft-result-ld-share
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-5357f8941ae9
+- id: f-p1-dream-sync-nft-result-group-dreams
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-21a0ce27c92f
+- id: f-p1-dream-sync-nft-group-dreams-lucid-share-fell
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-6adb5dfbfa75
+- id: f-p1-dream-sync-nft-result-whole-group-ratio
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-61e517d9dae6
+  - rel: cites
+    target: closed
+    key: g-ea3f96e7bb9f
+- id: f-p1-dream-sync-nft-claim-whole-group-100pct
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-bb5c7cdaede4
+- id: f-p1-dream-sync-nft-ld-not-increased-vs-abstract
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-3aa158210acb
+  - rel: cites
+    target: closed
+    key: g-6db0a17d636d
+- id: f-p1-dream-sync-nft-conclusion-sync-affects-content
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-4ddd17c503fa
+  - rel: cites
+    target: closed
+    key: g-cc9e7d145b56
+- id: f-p1-dream-sync-nft-caveat-recall-training
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-1d6f5352ee0c
+- id: f-p1-dream-sync-nft-claim-journaling-affects-dreams
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-1fde4d44891c
+- id: f-p1-dream-sync-nft-table-tag-meme-counts
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-96c90337a945
+  - rel: cites
+    target: closed
+    key: g-99a501ec05e1
+- id: f-p1-dream-sync-nft-train-post-hoc-tag-meme
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-c0166793e739
+- id: f-p1-dream-sync-nft-sea-not-tag-meme
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-5b529eb99ba7
+- id: f-p1-dream-sync-nft-table-locations-spaces-interior
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-a249ddf4cf53
+- id: f-p1-dream-sync-nft-null-body-parts
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-df208f9cb5d7
+- id: f-p1-dream-sync-nft-null-activity
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-3702a8352bf8
+- id: f-p1-dream-sync-nft-emotions-less-described
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-6b14ce7eb18f
+- id: f-p1-dream-sync-nft-children-people
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-770d348461b4
+- id: f-p1-dream-sync-nft-indirect-engagement-detail
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-1c6faa3a9b16
+- id: f-p1-dream-sync-nft-prediction-team-cohesion
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-f282ac41b6f7
+- id: f-p1-dream-sync-nft-model-detects-objects
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-c2810a6b7894
+- id: f-p1-dream-sync-nft-kapustin-markers-attract
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-330cfc51f264
+  - rel: cites
+    target: closed
+    key: g-14af2437cc97
+- id: f-p1-dream-sync-nft-kapustin-quality-control-claim
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-789a84e1aad0
+- id: f-p1-dream-sync-nft-limitation-subjects
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-19fd361b009e
+- id: f-p1-dream-sync-nft-no-funding-statement
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-37d56f1702ef
+- id: f-p1-dream-sync-nft-nft-topic-business-model
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-ee6b0cec62fc
+- id: f-p1-dream-sync-nft-nft-proposal-not-deployed
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-76119d6daae9
+- id: f-p1-dream-sync-nft-nft-four-models
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-225d17ef45fa
+- id: f-p1-dream-sync-nft-nft-model-two-chosen
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-e983928ae887
+- id: f-p1-dream-sync-nft-nft-context-pepe-growth
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-7daff7cdf252
+  - rel: cites
+    target: closed
+    key: g-97eed48190eb
+- id: f-p1-dream-sync-nft-nft-case-partly-funded
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-729c788aeafd
 retired: []
