@@ -10,7 +10,7 @@
 
 The **Hyperbolic Field** family groups 6 ASRP studies.
 
-Field studies of the "Hyperbolic Field" hypothesis across biological substrates — plant/seed growth, blood-plasma coagulation, yeast, crystal structure.
+Field studies of the "Hyperbolic Field" hypothesis across biological substrates — plant/seed growth, photographed blood-plasma samples, yeast, crystal structure.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-hyperbolic-field-mobile.en.svg"><img src="../assets/visuals/family-hyperbolic-field.en.svg" width="100%" alt="Hyperbolic Field"></picture>
 
