@@ -1,4 +1,4 @@
-standard: asrp-knowledge/1.1
+standard: asrp-knowledge/1.4
 corner: research-hub
 # Hub claims whose members are all in public studies (ADR-0007 D9). Claims with a member in a non-public
 # study live in the closed module: private/knowledge/claims.yaml.
@@ -10,26 +10,28 @@ claims:
     ориентация кадра или текст промпта могут подсказывать ответ.
   members:
   - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-position-confounded-with-channel
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:178647cee78ac67820120c41d8c4d27525b06494d8025e16c5d94490b2cb90d7', ru: 'h1:c7eaf8f96593fa7bc421115281e5aed2f835bdcbefd3c96e24a3d371df52c688'}}
     relation: same
   - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-blind-mapping-fixed
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:2b65bbd7b8ec60f8f0f165a195288bc105d11c9a45a022762629fa828ae7cb01', ru: 'h1:54aa651dbdf8ff57e7fa87c799ee6f1e53d979329d858ed87b75242a7067f580'}}
     relation: supports
     note_en: Letter map fixed, never shuffled.
   - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-p-exact-0024
-    relation: qualifies
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:764b7dc4f0d9066f7e5971101f0b4133e9e87a64df72350973805b899bb60795', ru: 'h1:2d787876952e2afe94ccb68b620f142a28ce149f70dbcb95d7768f85d21f4e48'}}
+    relation: supports
     note_en: p=0.024 is one run, one-sided, uncorrected.
   - finding: hyperbolic-agricultural:f-radish-blind-llm-flip-verdict-mirrors
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:ae99d279fb2c895581c471d55449035935ff29689fba80ff6ec733276d6e797b', ru: 'h1:a6cee74b8d59f817856899c4339bdbd60a37fd6d6008b7efe5acd8a1fe1024c0'}}
     relation: qualifies
-    note_en: Verdict mirrors with the image, so it tracks side, not necessarily plants.
+    note_en: Verdict mirrors with the image, so it follows frame content, not a fixed side; not necessarily the plants.
   - finding: hyperbolic-agricultural:f-radish-blind-llm-mirror-invariant-confound-open
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:8c422f6702983f149134344da5f49f076ae97beaab48505561b12996d1b72e39', ru: 'h1:08a984f93cc4c047fcfa8ff8a588c4ac64e62cb1383bbd1f2a3108782de67d66'}}
     relation: supports
-  - finding: hyperbolic-agricultural:f-radish-blind-llm-descriptive-binomial-p
-    relation: qualifies
-    note_en: 10 runs on one frame are not independent.
-  notes_en: Same weakness in three corners, each found by the study's own audit.
+  notes_en: Same weakness in two corners, each found by the study's own audit.
   verification:
     semantic: pass
-    verified_by: agent:opus:run-research-hub-0702
-    verified_at: '2026-12-07'
+    verified_by: agent:opus:evidence_reviewer
+    verified_at: '2026-12-24'
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701
 - id: c-blind-llm-panels-near-chance-on-field-images
@@ -39,32 +41,40 @@ claims:
     редкие результаты выше случая - единичные прогоны или один кадр.
   members:
   - finding: hyperbolic-agricultural:f-pattern-embedding-llm-panel-chance-classification
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:0f28374e072b6e1b9c8430abcf3773ad224de6fbe2f8b05e0922016cc74689ed', ru: 'h1:b0efc3d51bbcf47b5fe6eb6871d2ff32b3f3c385b833a3f65f07f9559ec8e82e'}}
     relation: same
     note_en: 51% over 6 passes, 16 frames.
   - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-groq-comp-blinded-chance
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:7e15135fc4a184fe507d08824645325112d0ef8d49394025ed5650b4aaf5999e', ru: 'h1:cadf186e4ae28658a21c7e23ae74bb5fd9e8a4e96ad3c775be8494ee51ea1c94'}}
     relation: supports
   - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-gpt5-comp-blinded-ch21-bias
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:821f27e91ff6a5755d881eea4e550bd2689d9026c8c9965a75d9798049d127da', ru: 'h1:994b76a455c9374d73bb6f36d8728dd82bdefd29d2fc89b1ccf970608aa482f6'}}
     relation: supports
     note_en: Below chance for ch19.
   - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-perplexity-comp-blinded-36-4
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:ef4cabc690dea4c8b056a81757283732bdbac858578f625a5d6a6babc0a22937', ru: 'h1:fa3b3a11161c07f31b013a65d68e14aac38ba75531d0efadbf9200332edc2dc4'}}
     relation: supports
   - finding: hyperbolic-agricultural:f-microscopy-exp29-llm-panel-no-structure-difference
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:f99b4429176d1cbb0de65167829257d2f3c108b48448f24fc289a0c751b3ac81', ru: 'h1:4248fcee4693bb44277143b8442267031e44dbd63ad8ae71a7bf8bf55bd97f3a'}}
     relation: supports
   - finding: hyperbolic-agricultural:f-radish-blind-llm-ten-of-ten
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:1bbf2b0c171f14fbfc22d46fe46ac95fafb8af5a9b5fabd69618693e6cc4ab23', ru: 'h1:1f127fc27d44f3a9869461425a8dac3a3b9e077d49d693b154c0ee86ca7abb36'}}
     relation: qualifies
     note_en: 10 of 10 on one frame.
   - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-11-of-19-position
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:74e0a5882d4db10e1095d9d5aef2fef1fff0385479982ed7562a84658a5e1ea5', ru: 'h1:cd68d84f9e1092611954d03f4b611ebdbc714531d870258d12badfc3cacb53ce'}}
     relation: qualifies
     note_en: 11 of 19 for ch19, confounded with letter B.
   - finding: hyperbolic-saccharomyces:f-p2-density-results-llm-order
-    relation: undermines
+    pin: {commit: 10d22dda71232189de264dcbea95cd10fd34852f, sha: {en: 'h1:f4b049c73be50b688a386e26afc6c3188c63670daa77c17a5fdb4ee5beee6a37', ru: 'h1:54410d788dcd957ed38362eb5c8f94c9184a6de2b3015f82da96df4ef02b4cd4'}}
+    relation: qualifies
     note_en: Blind LLM ranks CH17 highest, CH21 lowest.
-  notes_en: 'Contradiction between corners and inside the agricultural corner: chance-level panels against 10/10 and the yeast
-    ordering.'
+  notes_en: 'Tension inside the agricultural corner: chance-level panels against 10/10. The yeast ordering is a different task
+    (density scoring) and narrows the scope.'
   verification:
     semantic: pass
-    verified_by: agent:opus:run-research-hub-0702
-    verified_at: '2026-12-07'
+    verified_by: agent:opus:evidence_reviewer
+    verified_at: '2026-12-24'
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701
 - id: c-unblinded-llm-image-analysis-label-primed
@@ -74,11 +84,14 @@ claims:
     вес имеют только слепые прогоны.
   members:
   - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-priming-unpredictable-blinding-needed
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:bac806543b7bfd13eeddeaef697447f8d3ecfa895238175a9eb68ffd11f9a3ed', ru: 'h1:5f69907523290fea86b73d732caa1683592869bab710abea5f34eeb34205f95a'}}
     relation: same
   - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-priming-batch-perplexity-0-vs-53
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:4bd88d8cc82dfc35c6916e30ce0a93e3275148af7b88d6c8f31f3ef711bb1bb1', ru: 'h1:8b37a55a3e7ff88fab854038a508cabcc2b5cf99ef1814c15a74f3bd7c484084'}}
     relation: supports
     note_en: 'Same images: 53% blinded, 0% unblinded.'
   - finding: hyperbolic-agricultural:f-channel17-series-not-blind-no-accuracy
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:68d41bf90f46123bd6b4d22fcc465b4cc967d4abed5f5bd91cc5a10b1a12f15c', ru: 'h1:5bac355a0e9f674f800f18a9ad0bf2679b5379a7c97f43ee61b010a6a6297b71'}}
     relation: supports
     note_en: Assistant knew the hypothesis, so no accuracy is computed.
   verification:
@@ -95,14 +108,19 @@ claims:
     данных: даты позже данных, зарегистрированные исходы не измерены или отличаются от анализируемых, либо регистрации нет.'
   members:
   - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-refuted-prereg-before-data-collection
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:ea876e241b67defc51e18017413d5ee14e1b4ae0e47490e8c5f99c005219ac60', ru: 'h1:3b41bc18f6fdce23b2aba93ba123719f967e4e78b18e964dcd1171bef7033ed0'}}
     relation: same
   - finding: hyperbolic-blood-plasma:f-design-protocol-prereg-null-registered-outcomes-not-measured
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:c814336ed74a331d3441d21b7d558202310c880ced70255253efd341e706ddf6', ru: 'h1:41cad8bf46db91eccd3c103b17ea889e929c6bb7ed7e5d21fba5f210085249c4'}}
     relation: supports
   - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-prereg-primary-outcomes-differ
+    pin: {commit: 10d22dda71232189de264dcbea95cd10fd34852f, sha: {en: 'h1:f052ff564323ae0220b26f3c197ba3ba0a4d4241f7c4921ca421ebca3baf7941', ru: 'h1:f4e24fdeaa6c7094fd3efa68b29735cd018a682c708bcf467c733285c46c9708'}}
     relation: supports
   - finding: hyperbolic-agricultural:f-channel17-series-critique-preregistration
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:cd4afab12763562f6f5ebaa367026f38fa708be582699ffb831a27b06c0a3b1d', ru: 'h1:2abc38f996762282d2ae7559452a6818d0c8b3b052788dc83540f590b7802790'}}
     relation: supports
   - finding: uap-reverse-engineering:f-track1-experiment-prereg-none
+    pin: {commit: bf271b6600b7005ef95388654e1e7f97787829ec, sha: {en: 'h1:35d1dc3468faaf50c4d83410422a3bbdd8a077d9e1b5246c5db631ea95636283', ru: 'h1:bd5e94527ceb3390c4830ff48a6a4f8e96c4270eed681641a9da49e0046adeea'}}
     relation: supports
     note_en: No registration ID.
   verification:
@@ -118,26 +136,33 @@ claims:
     экспозиция, ракурс, масштаб, время), поэтому различия на снимках могут отражать съёмку, а не воздействие.
   members:
   - finding: hyperbolic-agricultural:f-microscopy-exp29-greenness-capture-dependent
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:eee459aea08cee73a2d2857cb952799eddbc38ca70cdfbaa228d8abdb3a9d79d', ru: 'h1:a1c2945954d29316955a611f8dcf85c55c914b436829515d6be50a4fef49c990'}}
     relation: same
   - finding: hyperbolic-agricultural:f-ecosystem-open-photos-percipient-incoming-macro-no-scale-or-colour-reference
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:193c317ba4e3a7891efb67926243a8acd846c0e074a8ebd8891581a892fc541a', ru: 'h1:b81abf974a0b6bb74ba9983bd4a23e72c08cb020762fd170ead07eada89aac3b'}}
     relation: supports
   - finding: hyperbolic-blood-plasma:f-issues-protocol-and-publication-limitation-photo-angles-noise
-    relation: same
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:f5c807eedcbe3f6e3981840b96daff412e4a140078517ebd089162a93d541143', ru: 'h1:a19eaf15a17168daaaa84d958c476bdf7ae6b1d016a1d84c107c6afc35e0785f'}}
+    relation: qualifies
   - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-dino-signal-maybe-confound
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:d0b29612f8d843e4eeb4d8e49ee4e72728cc7ee5c9d795c5bfb0e35d3874f26d', ru: 'h1:ae73bc12f48fd1ed9125fe0d2f7183469e07cfe4997735c730e32fd15624c6b2'}}
     relation: supports
     note_en: Embeddings encode lighting and tube position.
   - finding: hyperbolic-blood-plasma:f-donor-sessions-d04-photos-inside-irradiation
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:ba0153e25a29a12cf0a3470e6abb5544314a545c1cddd99080588f0fae89adf5', ru: 'h1:508b06bb9c6ec9598a5e13f5a37a507e3f4ff98f074d3c80feca2e3634d2c71c'}}
     relation: supports
     note_en: EXIF times precede end of irradiation.
   - finding: hyperbolic-saccharomyces:f-p3-design-prereg-imaging-confound-endpoint
+    pin: {commit: 10d22dda71232189de264dcbea95cd10fd34852f, sha: {en: 'h1:0edb34a55a130645813bd4b58b943939079c414ec277b8069eef0def3dabad1f', ru: 'h1:d587c520ea65cfc8078d86b5aa5de0a41bdee96ca18bbfef2185ebdfdd4ab412'}}
     relation: same
   - finding: hyperbolic-saccharomyces:f-p2-density-results-cycle1-protocol
+    pin: {commit: 10d22dda71232189de264dcbea95cd10fd34852f, sha: {en: 'h1:c25c4f3dcb4926bce98f16a3097f5c2898c55e5c22f954db291c1509f7b17115', ru: 'h1:fbfc048c22285a06175557de4df15aee966fb6833152c0d808e8d945702ae68c'}}
     relation: supports
     note_en: Cycle 1 used a different imaging protocol.
   verification:
     semantic: pass
-    verified_by: agent:opus:run-research-hub-0702
-    verified_at: '2026-12-07'
+    verified_by: agent:opus:evidence_reviewer
+    verified_at: '2026-12-24'
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701
 - id: c-percipient-sessions-lack-blinding-and-baseline
@@ -147,12 +172,16 @@ claims:
     и без базовой вероятности, поэтому годятся лишь для генерации гипотез.
   members:
   - finding: uap-reverse-engineering:f-track1-experiment-ecp-blinding-compromised
+    pin: {commit: bf271b6600b7005ef95388654e1e7f97787829ec, sha: {en: 'h1:48fcbe3888028fd8d6e390c6543556e54e63ada89007b0dc8562c8d495177f10', ru: 'h1:08b3fa39dc8b31ec8029409acb1c7a676723d0a813cb87d149e07d12ba62138f'}}
     relation: same
   - finding: uap-reverse-engineering:f-track1-experiment-ecp-scoring-post-hoc-no-baseline
+    pin: {commit: bf271b6600b7005ef95388654e1e7f97787829ec, sha: {en: 'h1:298c8dd1727237ae1fa9d1deb5cd3dae1e014aaac9e3e2f4c71d2d622e41374f', ru: 'h1:4b66185fd3675a58f0e1df853abcfd58dd8c939148a35deb4b32bb8a94356da7'}}
     relation: supports
   - finding: uap-reverse-engineering:f-track1-experiment-ecp-hypothesis-generation-only
+    pin: {commit: bf271b6600b7005ef95388654e1e7f97787829ec, sha: {en: 'h1:d315b96e29563588dd147cf422e88334c58c6ed90a7d283e22e48361eb44c4b2', ru: 'h1:adacfac88ba6717834a3710ba395fb54ce816d30fa036cb3297396e7d1f1814d'}}
     relation: supports
   - finding: hyperbolic-agricultural:f-ecosystem-open-photos-percipient-percipient-only-plant-data-one-session
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:f67f9d902c91e0d26d096ead2860df71f58cef1b8a95b0c2dbdcd10dc81fa561', ru: 'h1:1f3de9e2965199a29c56df532038a2e2a4565869c93f5462f16203d9445b075c'}}
     relation: supports
     note_en: n=3 trays, researcher-assigned post-hoc codes.
   verification:
@@ -168,17 +197,22 @@ claims:
     могут читаться как проверка гипотез.
   members:
   - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-p-exact-0024
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:764b7dc4f0d9066f7e5971101f0b4133e9e87a64df72350973805b899bb60795', ru: 'h1:2d787876952e2afe94ccb68b620f142a28ce149f70dbcb95d7768f85d21f4e48'}}
     relation: same
     note_en: One run, one-sided, uncorrected.
   - finding: hyperbolic-agricultural:f-radish-blind-llm-descriptive-binomial-p
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:5eeed96d08b66a12c45ef205729b20c6b93a33354406f4b4b0bb0052ec7cba41', ru: 'h1:938160e1c95d70cbc4d7668b25cc16a7fea73ce6b49ccc10ad2cdd6e1b294641'}}
     relation: same
   - finding: hyperbolic-saccharomyces:f-p2-density-results-pseudoreplication
+    pin: {commit: 10d22dda71232189de264dcbea95cd10fd34852f, sha: {en: 'h1:5b6c3b7864f73d61c7d8e245e28ab0b20edafb7f390f5980ccd13639c5f453bb', ru: 'h1:6cfac93bcdba057da5079ac638062a4410ab32bd6514d15aa823b17801553872'}}
     relation: supports
     note_en: Per-field p-values inflated.
   - finding: hyperbolic-agricultural:f-pattern-embedding-nuclear-area-fraction-higher-treated
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:ee9989cac5c20eec33cd337e2e5aa03e36bc4d08c0ac8d07f0e033294a0e28b8', ru: 'h1:6daf2bdd6d9ddf79badd0d3fe5c1d268e3ebfc6eacb05dee1c1575dc4d395b2f'}}
     relation: supports
     note_en: Fails Bonferroni x3.
   - finding: hyperbolic-agricultural:f-pattern-embedding-coherence-density-survive-bonferroni
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:5c7282af0a042e7b83c84948d745efb7a505a940310dc7fc2a3a3c5988293290', ru: 'h1:8523f3fb2d0347e559ba30d94757428db6efa29f62461890ea891abca240281e'}}
     relation: qualifies
     note_en: Survives Bonferroni but treats frames as independent.
   verification:
@@ -192,33 +226,39 @@ claims:
   claim_ru: Выше-случайные вердикты слепой vision-LLM по снимкам обработанных и контрольных образцов показывают действие поля.
   members:
   - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-position-confounded-with-channel
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:178647cee78ac67820120c41d8c4d27525b06494d8025e16c5d94490b2cb90d7', ru: 'h1:c7eaf8f96593fa7bc421115281e5aed2f835bdcbefd3c96e24a3d371df52c688'}}
     relation: undermines
     note_en: Channel 19 is always letter B, so position preference looks like recognition.
     note_ru: Канал 19 всегда обозначен буквой B, поэтому предпочтение позиции выглядит как распознавание.
   - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-11-of-19-position
+    pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:74e0a5882d4db10e1095d9d5aef2fef1fff0385479982ed7562a84658a5e1ea5', ru: 'h1:cd68d84f9e1092611954d03f4b611ebdbc714531d870258d12badfc3cacb53ce'}}
     relation: undermines
   - finding: hyperbolic-agricultural:f-radish-blind-llm-flip-verdict-mirrors
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:ae99d279fb2c895581c471d55449035935ff29689fba80ff6ec733276d6e797b', ru: 'h1:a6cee74b8d59f817856899c4339bdbd60a37fd6d6008b7efe5acd8a1fe1024c0'}}
     relation: qualifies
     note_en: Mirroring the frame mirrored the verdict, guarding against pure position bias; but one frame, one model.
     note_ru: Зеркальное отражение кадра зеркально поменяло вердикт, что защищает от чистого эффекта позиции; но один кадр
       и одна модель.
   - finding: hyperbolic-agricultural:f-radish-blind-llm-ten-of-ten
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:1bbf2b0c171f14fbfc22d46fe46ac95fafb8af5a9b5fabd69618693e6cc4ab23', ru: 'h1:1f127fc27d44f3a9869461425a8dac3a3b9e077d49d693b154c0ee86ca7abb36'}}
     relation: supports
   - finding: hyperbolic-agricultural:f-radish-blind-llm-single-model-family
-    relation: undermines
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:2a534a7f404fbe560fccd75903ef705f70339b39a2b46d389f0a26baf3924adb', ru: 'h1:c52a5759b1bd93c969ec7399f944ced30b68c90e227c8c627f783cd0279de5b8'}}
+    relation: qualifies
   - finding: hyperbolic-agricultural:f-radish-blind-llm-single-frame-no-replication
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:40c1ee5bd46e57df23dd7a6ebefd5a554d3907525d6ab722f56b6af7661a3e33', ru: 'h1:25b3ba64be94b1e20a6052ccf67c915f8e08f8d6f7d3df3ae29553198d29df40'}}
     relation: undermines
   - finding: hyperbolic-agricultural:f-pattern-embedding-llm-panel-chance-classification
+    pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:0f28374e072b6e1b9c8430abcf3773ad224de6fbe2f8b05e0922016cc74689ed', ru: 'h1:b0efc3d51bbcf47b5fe6eb6871d2ff32b3f3c385b833a3f65f07f9559ec8e82e'}}
     relation: undermines
   - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-blinding-at-scoring-only
+    pin: {commit: 10d22dda71232189de264dcbea95cd10fd34852f, sha: {en: 'h1:a0ccc4bde93375333cb2d7c157491c2b00d20642f55a618816d84211444be935', ru: 'h1:7a66a18112f70dc5fd35a05858b77e266682604904c42749dc4c95650b35f49e'}}
     relation: undermines
-  - finding: hyperbolic-saccharomyces:f-p2-density-results-llm-order
-    relation: supports
   notes_en: 'Same method weakness in three corners: fixed letter map, single model family, blinding at scoring only; one study
     tests orientation, another does not.'
   verification:
     semantic: pass
-    verified_by: agent:opus:run-research-hub-0702
-    verified_at: '2026-12-07'
+    verified_by: agent:opus:evidence_reviewer
+    verified_at: '2026-12-24'
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701

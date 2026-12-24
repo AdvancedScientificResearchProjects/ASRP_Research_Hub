@@ -8,7 +8,14 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
 
 ## [Unreleased]
 
+### Added
+- `knowledge/grounds.yaml`: what the sentences of the registry rest on, each link pinned to a commit and a text hash
+  (ADR-0018 of ASRP_All_Memory). Invisible claim marks in the README templates; pins in `knowledge/claims.yaml`.
+
 ### Changed
+- `knowledge/claims.yaml`: four relations corrected and two links removed after review; the claim that blinded LLM panels
+  perform near chance is now shown as supported, no longer as contested.
+- `knowledge/findings.yaml`: links to closed findings now stand in `knowledge/grounds.yaml` as `closed` with a random key.
 - UAP Reverse Engineering: status "Planned, no results" replaced by "Descriptive results", in line with
   the summary of the study (one session, not a validation).
 

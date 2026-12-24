@@ -1,0 +1,3108 @@
+# What the hub's sentences rest on (ADR-0018 of ASRP_All_Memory, standard 1.4). Links of hub claims stay in claims.yaml.
+# README.md is generated, so its marks are in tools/templates/README.<lang>.md; every other sentence is a field of a data
+# file. A link whose only origin is this registry is circular and is not written (D15).
+standard: asrp-knowledge/1.4
+corner: research-hub
+enforce: warn
+marks: []
+statements:
+- id: s-drift-study-status-planned
+  at: metadata.yaml
+  field: studies[asrp-drift].status
+  kind: claim
+  basis: own
+- id: s-drift-study-definition
+  at: metadata.yaml
+  field:
+  - studies[asrp-drift].summary_en
+  - studies[asrp-drift].summary_ru
+  text:
+    en: A planned study of ASRP.drift, a planned neurointegration platform; no data in the hub.
+    ru: Планируемое исследование ASRP.drift — планируемой платформы нейроинтеграции; данных в хабе нет.
+  kind: claim
+  basis: own
+- id: s-drift-bci-review-written-around-study
+  at: metadata.yaml
+  field:
+  - studies[asrp-drift].summary_en
+  - studies[asrp-drift].summary_ru
+  text:
+    en: The BCI / neural-interface technical review is written around it.
+    ru: Технический обзор BCI / нейроинтерфейсов написан вокруг неё.
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: cites
+    target: asrp:fact/pub-bci-neural-review.what-it-is
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:73053af6b18f19217a1886d49105a170c1adc1c895008e2fb566b2441dde72a2
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: existence and nature of the BCI / neural-interface review.'
+- id: s-drift-application-status-unconfirmed
+  at: metadata.yaml
+  field:
+  - studies[asrp-drift].summary_en
+  - studies[asrp-drift].summary_ru
+  text:
+    en: an application whose status after the 2026-08-18 reply deadline is unconfirmed
+    ru: статус которой после срока ответа 2026-08-18 не подтверждён
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: asrp:fact/drift-patent.application-number
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:51e2c0f59f828016c65f7ada9f5ca57bc0ead8d61654dd30e71f24b04cd83356
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: application KZ 2026/0347.1 exists for ASRP.drift.'
+- id: s-patents-applications-not-grants
+  at: tools/templates/README.en.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/kazpatent.no-grant-documented
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: applications, not granted patents.'
+- id: s-patents-7-filings-6-families
+  at: tools/templates/README.en.md
+  kind: number
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/kazpatent.hub-7-applications-6-families
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-hub-results-preliminary
+  at: tools/templates/README.en.md
+  kind: claim
+  basis: missing
+- id: s-journal-own-imprint-no-peer-review
+  at: tools/templates/README.en.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/asrp-science.self-published-journal
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: contradicts
+    target: asrp:fact/public-claims.journal-peer-reviewed
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:c2a47a3c1d08a3605f129fd11fe72b782eee41e5796c3f76d40dfe75eb0e3611
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-no-clinical-validation-exists
+  at: tools/templates/README.en.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: asrp:fact/pub-inspira-x-validation.c18-validated
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:1e54b398fd62c9a2b59d555908259699bbbdbd8e303f051611943a56011d11f8
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-art-study-status-unpublished
+  at: metadata.yaml
+  field: studies[axionetic-art].visibility
+  kind: claim
+  basis: own
+- id: s-art-study-linked-application-no-results
+  at: metadata.yaml
+  field:
+  - studies[axionetic-art].summary_en
+  - studies[axionetic-art].summary_ru
+  text:
+    en: the hub links it to patent application KZ 2025/0592.1, an application rather than a granted patent. No results are
+      claimed here.
+    ru: хаб связывает его с патентной заявкой KZ 2025/0592.1 — заявкой, а не выданным патентом. Никаких результатов здесь
+      не заявляется.
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/kazpatent.no-grant-documented
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: KZ 2025/0592.1 is an application, not a granted patent.'
+- id: s-dream-study-status-planned
+  at: metadata.yaml
+  field: studies[banchenko-dream-research].status
+  kind: claim
+  basis: own
+- id: s-dream-study-proposed-input-no-results
+  at: metadata.yaml
+  field:
+  - studies[banchenko-dream-research].summary_en
+  - studies[banchenko-dream-research].summary_ru
+  text:
+    en: A planned study, the author's proposed input to GFS / GMS; no results are claimed.
+    ru: Планируемое исследование, предлагаемый автором вклад в GFS / GMS; результатов не заявляется.
+  kind: claim
+  basis: own
+- id: s-dream-publications-topic
+  at: metadata.yaml
+  field:
+  - studies[banchenko-dream-research].summary_en
+  - studies[banchenko-dream-research].summary_ru
+  text:
+    en: Its linked publications deal with lucid-dream induction and dream synchronization.
+    ru: Связанные с ним публикации посвящены индукции осознанных сновидений и синхронизации снов.
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: cites
+    target: asrp:fact/gfs.publication-chain-cites
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:0b2299963039f0b289971fc1656a4394a240c867d914c97b236cfccea90bb515
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: lucid-dream induction and dream-synchronisation papers exist.'
+- id: s-dream-consent-not-transferable
+  at: metadata.yaml
+  field:
+  - studies[banchenko-dream-research].summary_en
+  - studies[banchenko-dream-research].summary_ru
+  text:
+    en: Consent for one pilot does not establish permission for another pilot, publication of diaries, model training or
+      commercial reuse.
+    ru: Согласие на один пилот не подтверждает согласия на участие в другом, публикацию дневников, обучение моделей или
+      коммерческое использование.
+  kind: claim
+  basis: missing
+- id: s-dream-permissions-not-established
+  at: metadata.yaml
+  field:
+  - studies[banchenko-dream-research].summary_en
+  - studies[banchenko-dream-research].summary_ru
+  text:
+    en: The available materials do not establish those permissions.
+    ru: Представленные материалы не подтверждают таких разрешений.
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: asrp:fact/banchenko-dream-research.induction-paper-consent-line
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:b4985e6372527bea59dabc743ad6d12f2bf1ef07c5649f8e6eecbcfa23b7f6c8
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+    note_en: The 2023 paper states consent to data processing and publication of results.
+- id: s-gfs-study-status-planned
+  at: metadata.yaml
+  field: studies[global-forecasting-system].status
+  kind: claim
+  basis: own
+- id: s-gms-gfs-proposed-not-deployed
+  at: metadata.yaml
+  field:
+  - studies[global-forecasting-system].summary_en
+  - studies[global-forecasting-system].summary_ru
+  text:
+    en: which the hub lists as proposed and conceptual, not deployed
+    ru: которую хаб указывает как предлагаемую и концептуальную, не развёрнутую
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: research-hub:pr-conceptual-not-deployed
+    pin:
+      commit: da823e9ecfb4d226e8babd9ce502386a2c710c37
+      sha:
+        en: h1:3a2835eaebe27a42e3406f7cf42a5fb3264da5d3041c53bc08508da575435b13
+        ru: h1:58e2154316834cbcb4beacd3205b5f276ce1f2757cc4c86053abedcd8f4038fb
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-gfs-linked-application-kz-1096
+  at: metadata.yaml
+  field:
+  - studies[global-forecasting-system].summary_en
+  - studies[global-forecasting-system].summary_ru
+  text:
+    en: The hub links it to patent application KZ 2025/1096.1, an application rather than a granted patent.
+    ru: Хаб связывает его с патентной заявкой KZ 2025/1096.1 — заявкой, а не выданным патентом.
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/kazpatent.no-grant-documented
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: the linked filing is not a granted patent.'
+- id: s-gms-study-status-planned
+  at: metadata.yaml
+  field: studies[gms].status
+  kind: claim
+  basis: own
+- id: s-gms-study-definition-no-results
+  at: metadata.yaml
+  field:
+  - studies[gms].summary_en
+  - studies[gms].summary_ru
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: asrp:fact/gms.definition
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:73a295eb4f77bb4ad6b76e47dafc61e036b324cf17aaaafd17919331a1dfe548
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: GMS stands for Global Mental System. The origin of this fact is closed; it does not count as
+      a root.'
+- id: s-agri-status-planned-no-results
+  at: metadata.yaml
+  field: studies[hyperbolic-agricultural].status
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/hyperbolic-agricultural.c21-no-results
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:60b29df9deb9c9808d7efc345263e1b61198d5c1be3e02ae0ae1660dd9eaa916
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: relies_on
+    target: hyperbolic-agricultural:p-no-rct-data
+    pin:
+      commit: 718ce29fc26c38e98df707507907eb771175a7af
+      sha:
+        en: h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf
+        ru: h1:c652097b0391d6ca97b45d2412cfc730bcc38e24a3fccd32b7b2142efd3d6afc
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-agri-planned-rct-design
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-agricultural].summary_en
+  - studies[hyperbolic-agricultural].summary_ru
+  text:
+    en: a planned randomized trial of hyperbolic-field exposure on seed germination and plant growth (13 groups, 6 crops,
+      15,600 seeds)
+    ru: запланированное рандомизированное испытание воздействия гиперболического поля на всхожесть семян и рост растений
+      (13 групп, 6 культур, 15 600 семян)
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/hyperbolic-agricultural.s-agr-4
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:49f02ff4e2dfbef9f0a38c0890daeba57ad966c701061d882c634069130b13b2
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: RCT design numbers: 13 groups, 6 crops, 15,600 seeds.'
+  - rel: relies_on
+    target: hyperbolic-agricultural:p-design
+    pin:
+      commit: 718ce29fc26c38e98df707507907eb771175a7af
+      sha:
+        en: h1:523e670168383e68739324128c7535fa7a56fbd7902b1f71a0ad8ebfbb5218b5
+        ru: h1:6df42eaf2bb292568b6690122295bcb4e86a641e2275e8211b2d702dc6bf6653
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: paper trial with 13 groups, 6 crops, hyperbolic channels.'
+  - rel: relies_on
+    target: hyperbolic-agricultural:t-main
+    pin:
+      commit: 718ce29fc26c38e98df707507907eb771175a7af
+      sha:
+        en: h1:2c617600b6ba0020ab1b385ba06a26d715a6d23d3aba96d37fd46259bc513697
+        ru: h1:7ef357517ae9464c6120ee07fb26afb779b76b88ce9bc6653538f19d8a04d605
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: planned unexecuted 13-group hyperbolic-field trial on germination and growth.'
+- id: s-agri-no-rct-results
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-agricultural].summary_en
+  - studies[hyperbolic-agricultural].summary_ru
+  text:
+    en: No RCT results exist yet
+    ru: Результатов RCT пока нет
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: hyperbolic-agricultural:p-no-rct-data
+    pin:
+      commit: 718ce29fc26c38e98df707507907eb771175a7af
+      sha:
+        en: h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf
+        ru: h1:c652097b0391d6ca97b45d2412cfc730bcc38e24a3fccd32b7b2142efd3d6afc
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: contradicts
+    target: asrp:fact/hyperbolic-agricultural.c21-claim
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:6e66297baa916a1502e46835ece967a97b43dc352c9b3d34d6f2e2f3fcf8fa88
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: denies trial results claimed as live, double-blind field trials.'
+  - rel: relies_on
+    target: science-documents:f-chrono-plant-rct-empty
+    pin:
+      commit: dd67a87934cef4c36ba62de54f215386494e5621
+      sha:
+        en: h1:50694fb4323ce0c142f60655bc4d5f2aac6b0820aafa48aa54ee3870fa18427f
+        ru: h1:2a38f7aa83197d2f217a3f86f8102c9ed849bb496fd7400f96dff5cf65eb8627
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-agri-pilot-23-photos-no-effect
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-agricultural].summary_en
+  - studies[hyperbolic-agricultural].summary_ru
+  text:
+    en: the pilot material (among it 23 tray photos and one germination experiment without a result) is preliminary and
+      the study itself says no effect is established
+    ru: пилотные материалы (в том числе 23 фото лотков и один эксперимент по всхожести без результата) предварительны, и
+      само исследование указывает, что эффект не установлен
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/hyperbolic-agricultural.photo-set-labelled-pair
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:23601d37bf9fb5dd0ef45016916464423f045f2eeda310f714d70755ec1506d3
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: 23 tray photos, no measurements, confounded pair.'
+  - rel: relies_on
+    target: hyperbolic-agricultural:p-pilot-preliminary
+    pin:
+      commit: 718ce29fc26c38e98df707507907eb771175a7af
+      sha:
+        en: h1:ba07753889c1b0538bf49840f9037808f95630362b859c98bae3c890bf8c6197
+        ru: h1:cd06c24a1f6ec6cbebd94a1ef3f5ff924b1fa5556ce232ff9d67c2910727f8dc
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: pilot signals preliminary; study rejects them as proof of effect.'
+  - rel: relies_on
+    target: hyperbolic-agricultural:p-no-rct-data
+    pin:
+      commit: 718ce29fc26c38e98df707507907eb771175a7af
+      sha:
+        en: h1:4ddac3d21ab806da9dfba5a406c564ed3781723f82d7d574254e67c6e96297bf
+        ru: h1:c652097b0391d6ca97b45d2412cfc730bcc38e24a3fccd32b7b2142efd3d6afc
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: the germination experiment has no growth-stage result.'
+- id: s-agri-application-not-grant
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-agricultural].summary_en
+  - studies[hyperbolic-agricultural].summary_ru
+  text:
+    en: The related patent application KZ 2025/1095.1 is an application, not a granted patent.
+    ru: Связанная патентная заявка KZ 2025/1095.1 — заявка, а не выданный патент.
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/kazpatent.no-grant-documented
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-plasma-status-available
+  at: metadata.yaml
+  field: studies[hyperbolic-blood-plasma].status
+  kind: claim
+  basis: own
+- id: s-plasma-repo-gitlink-948mb
+  at: metadata.yaml
+  field: studies[hyperbolic-blood-plasma].gitlink_size
+  kind: number
+  basis: own
+- id: s-plasma-pilot-design-7-donors-101-photos
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-blood-plasma].summary_en
+  - studies[hyperbolic-blood-plasma].summary_ru
+  text:
+    en: An exploratory laboratory pilot, not a clinical study, in which plasma from 7 donors was split into an untreated
+      control and two hyperbolic-field emitter settings and photographed (101 photographs)
+    ru: 'Поисковый лабораторный пилот, не клиническое исследование: плазму 7 доноров разделили на контроль и две настройки
+      излучателя гиперболического поля и сфотографировали (101 снимок)'
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: hyperbolic-blood-plasma:t-main
+    pin:
+      commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7
+      sha:
+        en: h1:6b8b78638debbfd7270b8de69ca424fe40163d7e7b9c5b8b29b1c85c4df89e13
+        ru: h1:440c782b4f1aaf2d72fa4b9b383896a6d1e9f56cc848ab38a52c0cf4620f3f32
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: exploratory pilot, 7 donors, control and two channels, 101 photographs.'
+  - rel: relies_on
+    target: asrp:fact/hyperbolic-blood-plasma.c19-data
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:7cb9cf832b77b86aa3796810c5e46d122fe7fc7ebb45480676f2e45b886b2204
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: 7 patients and 101 images.'
+- id: s-plasma-scored-by-cv-and-vision-models
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-blood-plasma].summary_en
+  - studies[hyperbolic-blood-plasma].summary_ru
+  text:
+    en: then scored by computer vision and vision models
+    ru: затем оценили методами компьютерного зрения и визуальных моделей
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: hyperbolic-blood-plasma:p-other-models-at-chance
+    pin:
+      commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7
+      sha:
+        en: h1:32d3f642a441bc67efa78a83c454eac540a787288fe55f8eee6adc8a6fd286d3
+        ru: h1:93a8db5a5527faf3ff8bd1fe1ba9df3db40bd9f7569edd828055b581da0863ce
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-plasma-best-cv-inconclusive
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-blood-plasma].summary_en
+  - studies[hyperbolic-blood-plasma].summary_ru
+  text:
+    en: The study calls its best computer-vision result "suggestive but inconclusive"
+    ru: Само исследование называет свой лучший результат компьютерного зрения «наводящим, но неубедительным»
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: hyperbolic-blood-plasma:p-other-models-at-chance
+    pin:
+      commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7
+      sha:
+        en: h1:32d3f642a441bc67efa78a83c454eac540a787288fe55f8eee6adc8a6fd286d3
+        ru: h1:93a8db5a5527faf3ff8bd1fe1ba9df3db40bd9f7569edd828055b581da0863ce
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: relies_on
+    target: asrp:fact/hyperbolic-blood-plasma.s-blp-3
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:7c73e10b8241bc788035acbf1d77677f89c4b720e433cfc834253fb0d1dce4c6
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-plasma-no-clotting-measurement
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-blood-plasma].summary_en
+  - studies[hyperbolic-blood-plasma].summary_ru
+  text:
+    en: does not measure clotting parameters
+    ru: параметры свёртываемости в нём не измерялись
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: hyperbolic-blood-plasma:p-direct-measurement-absent
+    pin:
+      commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7
+      sha:
+        en: h1:de55cf8db676a58ad38c4b2512dec933ba16711ea76561562b1aa9d755545d68
+        ru: h1:c4bca1395b5b648f5b913dfc274906f1cfe046beaaee7bef46891ed8d3fd3811
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: cites
+    target: asrp:fact/hyperbolic-blood-plasma.c19-claim
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:5ef33be3967fb52e788daaf7e30c22acf1865203c4f52a581eea8080b4d7468a
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: no coagulation measurement behind the claimed coagulation change.'
+- id: s-plasma-application-not-grant
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-blood-plasma].summary_en
+  - studies[hyperbolic-blood-plasma].summary_ru
+  text:
+    en: The linked patent application KZ 2025/1095.1 is an application, not a granted patent.
+    ru: Связанная патентная заявка KZ 2025/1095.1 — заявка, а не выданный патент.
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/kazpatent.no-grant-documented
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-daat-status-unpublished
+  at: metadata.yaml
+  field: studies[hyperbolic-daat-crystal].visibility
+  kind: claim
+  basis: own
+- id: s-daat-title-only-no-results
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-daat-crystal].summary_en
+  - studies[hyperbolic-daat-crystal].summary_ru
+  text:
+    en: so the hub records only its title and place in the family. No results are claimed here.
+    ru: поэтому хаб фиксирует лишь название и место в семействе. Никаких результатов здесь не заявляется.
+  kind: claim
+  basis: own
+- id: s-emitter-programs-planned-no-results
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-emitter-programs].summary_en
+  - studies[hyperbolic-emitter-programs].summary_ru
+  text:
+    en: so the hub records only its title and planned status. No results are claimed here.
+    ru: поэтому хаб фиксирует лишь название и статус «запланировано». Никаких результатов здесь не заявляется.
+  kind: claim
+  basis: own
+- id: s-platform-planned-umbrella-definition
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-platform].summary_en
+  - studies[hyperbolic-platform].summary_ru
+  text:
+    en: A planned theoretical umbrella over the Hyperbolic Field studies; per the registry it does not duplicate the sub-studies'
+      data.
+    ru: Планируемый теоретический «зонтик» над исследованиями Hyperbolic Field; по данным реестра он не дублирует данные
+      подисследований.
+  kind: claim
+  basis: own
+- id: s-platform-status-planned
+  at: metadata.yaml
+  field: studies[hyperbolic-platform].status
+  kind: claim
+  basis: own
+- id: s-yeast-status-available
+  at: metadata.yaml
+  field: studies[hyperbolic-saccharomyces].status
+  kind: claim
+  basis: own
+- id: s-yeast-repo-gitlink-2-4gb
+  at: metadata.yaml
+  field: studies[hyperbolic-saccharomyces].gitlink_size
+  kind: number
+  basis: own
+- id: s-yeast-question-channels-division-fermentation
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-saccharomyces].summary_en
+  - studies[hyperbolic-saccharomyces].summary_ru
+  text:
+    en: asks whether exposure to the ASRP hyperbolic-field emitter (channels CH17, CH19, CH21 against a control) changes
+      how Saccharomyces cerevisiae divides and ferments
+    ru: меняет ли воздействие эмиттера гиперболического поля ASRP (каналы CH17, CH19, CH21 против контроля) деление и брожение
+      Saccharomyces cerevisiae
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: hyperbolic-saccharomyces:t-main
+    pin:
+      commit: 10d22dda71232189de264dcbea95cd10fd34852f
+      sha:
+        en: h1:48f0bc360d68da0055b3b39108499aec5110db6c6ae47d84530e05b676909afa
+        ru: h1:a686d1846c78fc01cfe765fb1b5780c2e9c3067ede3e7f8b7b6db05e16704eeb
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-yeast-data-990-images-3-cycles-density-only
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-saccharomyces].summary_en
+  - studies[hyperbolic-saccharomyces].summary_ru
+  text:
+    en: Its data are 990 microscopy images in 3 cycles, which give cell density only
+    ru: Данные — 990 микроскопических снимков в 3 циклах, они дают только плотность клеток
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/hyperbolic-saccharomyces.s-sac-7
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:187ff5c445c89f1d0de384f449d8076e5f4c157784ee63f57c9f46971dd654cd
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: 990 image files.'
+  - rel: relies_on
+    target: asrp:fact/hyperbolic-saccharomyces.s-sac-6
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:75207fe09a073cbdb79401483abd628464027f1175919c33260d147edb1d1760
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: images give cell density only, not viability.'
+  - rel: relies_on
+    target: asrp:fact/hyperbolic-saccharomyces.c20-flip
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:ac471ff5f540e0ace2b9bfad401a872302defd9f5ca001cba9f1e262cc6a4486
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: three cycles.'
+- id: s-yeast-ch17-more-cells-two-cycles-one-reversed
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-saccharomyces].summary_en
+  - studies[hyperbolic-saccharomyces].summary_ru
+  text:
+    en: in two cycles CH17 shows more cells than control, in one cycle the order reverses
+    ru: в двух циклах у CH17 клеток больше, чем в контроле, в одном порядок обратный
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/hyperbolic-saccharomyces.c20-flip
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:ac471ff5f540e0ace2b9bfad401a872302defd9f5ca001cba9f1e262cc6a4486
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: order flips in one of three cycles.'
+  - rel: relies_on
+    target: hyperbolic-saccharomyces:p-density-order
+    pin:
+      commit: 10d22dda71232189de264dcbea95cd10fd34852f
+      sha:
+        en: h1:0b1a47d15d371641143e57e571a6f94c39583350b7a260d0067431ce28d0f99b
+        ru: h1:d775285cc0561c2424cc4a8ef90d03ea1a946b98c6a95e97a17e7ca2d6e46346
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: CH17 shows more cells than control in two cycles.'
+  - rel: qualifies
+    target: science-documents:f-chrono4-yeast-needs-five-cycles
+    pin:
+      commit: dd67a87934cef4c36ba62de54f215386494e5621
+      sha:
+        en: h1:c9ae938f6f39b840161a579a8ac0323af3b30d8a632e8b172af6cc95c91f8874
+        ru: h1:5ee0ea442e1cc86cf84182c6c313fc416ef4623f996e9edfb654fe367335b7fa
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: signal preliminary, rests on two cycles.'
+- id: s-yeast-not-yet-reproducible
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-saccharomyces].summary_en
+  - studies[hyperbolic-saccharomyces].summary_ru
+  text:
+    en: the study itself calls this not yet a reproducible effect
+    ru: само исследование называет это пока не воспроизводимым эффектом
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: hyperbolic-saccharomyces:p-status-preliminary
+    pin:
+      commit: 10d22dda71232189de264dcbea95cd10fd34852f
+      sha:
+        en: h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da
+        ru: h1:f0851032dfcd90edf669093553417d439b3c3f2533a2335cb18afdb4c7e0378a
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: qualifies
+    target: asrp:fact/hyperbolic-saccharomyces.oq-sac-2
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:6c288908e9469a7285addbd6de6caf1ef645c434a885e941548cb38f19f77b02
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: report says not yet reproducible, README says reproducible.'
+- id: s-yeast-kinetics-viability-not-shown
+  at: metadata.yaml
+  field:
+  - studies[hyperbolic-saccharomyces].summary_en
+  - studies[hyperbolic-saccharomyces].summary_ru
+  text:
+    en: Fermentation kinetics and viability are not shown.
+    ru: Кинетика брожения и жизнеспособность не показаны.
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/hyperbolic-saccharomyces.s-sac-3
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:d8603774815b32e6e134b3f63f46e5e3fc5172b391dce3839a4483d1488392dd
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: fermentation kinetics not shown.'
+  - rel: contradicts
+    target: asrp:fact/hyperbolic-saccharomyces.c20-claim
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:ee23f26b47e2d11093e40e69c3f4e30a4c59a5c00cd7dc620aaacd30b8d80523
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: fermentation kinetics not shown.'
+  - rel: relies_on
+    target: hyperbolic-saccharomyces:p-status-preliminary
+    pin:
+      commit: 10d22dda71232189de264dcbea95cd10fd34852f
+      sha:
+        en: h1:06f4eae23cc0ca36d300f52becf0c6049ebcbbb18f36902ee0ff6927775826da
+        ru: h1:f0851032dfcd90edf669093553417d439b3c3f2533a2335cb18afdb4c7e0378a
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-inspira-study-status-planned
+  at: metadata.yaml
+  field: studies[inspira-x].status
+  kind: claim
+  basis: own
+- id: s-inspira-study-definition
+  at: metadata.yaml
+  field:
+  - studies[inspira-x].summary_en
+  - studies[inspira-x].summary_ru
+  text:
+    en: A planned study on respiratory analysis (Inspira-X).
+    ru: Планируемое исследование по анализу дыхания (Inspira-X).
+  kind: claim
+  basis: own
+- id: s-inspira-linked-application-not-grant
+  at: metadata.yaml
+  field:
+  - studies[inspira-x].summary_en
+  - studies[inspira-x].summary_ru
+  text:
+    en: patent application KZ 2025/0914.1, an application rather than a granted patent
+    ru: патентная заявка KZ 2025/0914.1 — заявка, а не выданный патент
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/inspira-x.kz-2025-0914-1-filing-open
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:44b47ae7d974156cc9489b62d950bfb9155c72c2266836792a84a26496e4b6f6
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: relies_on
+    target: asrp:fact/kazpatent.no-grant-documented
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-inspira-paper-self-published-not-reviewed
+  at: metadata.yaml
+  field:
+  - studies[inspira-x].summary_en
+  - studies[inspira-x].summary_ru
+  text:
+    en: self-published via ASRP's own imprint and not independently reviewed
+    ru: изданная самостоятельно через собственный импринт ASRP и независимо не рецензировавшаяся
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/asrp-science.self-published-journal
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: ASRP''s own imprint; peer review not documented.'
+- id: s-inspira-not-regulatory-validation
+  at: metadata.yaml
+  field:
+  - studies[inspira-x].summary_en
+  - studies[inspira-x].summary_ru
+  text:
+    en: it is not a clinical validation in the regulatory sense
+    ru: это не клиническая валидация в регуляторном смысле
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: asrp:fact/public-claims.inspira-x-clinical-validation-2026
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:8e304a4f6ba6d6e7ad6f481019359c42ab28b4c70a96eb2e234fb26742acc3e7
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: contradicts
+    target: asrp:fact/pub-inspira-x-validation.c18-validated
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:1e54b398fd62c9a2b59d555908259699bbbdbd8e303f051611943a56011d11f8
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: relies_on
+    target: science-documents:f-inx-clinical-label-vs-recruitment
+    pin:
+      commit: dd67a87934cef4c36ba62de54f215386494e5621
+      sha:
+        en: h1:500988ea33e36f3fe6a4cb2fd279fa3c9de6ec4df952b052053594b6d1d99cdf
+        ru: h1:29cf3df7307a85b126f4587a29494d8f19b37076a56aff4844271bcb3129f55f
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: observational pilot outside clinical settings despite ''clinical validation'' label.'
+- id: s-inspira-title-no-benefit-or-superiority
+  at: metadata.yaml
+  field:
+  - studies[inspira-x].summary_en
+  - studies[inspira-x].summary_ru
+  text:
+    en: The title alone does not establish treatment benefit or superiority over other devices.
+    ru: Заголовок сам по себе не подтверждает лечебную пользу или превосходство над другими устройствами.
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/inspira-x.k-3
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:29ceb9a033f5bf0d3b94a834efa9e69b7952c137bc2ec73c16b66df0c9975425
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: the article cannot establish efficacy; no comparison group.'
+- id: s-inspira-ethics-and-children-unverifiable
+  at: metadata.yaml
+  field:
+  - studies[inspira-x].summary_en
+  - studies[inspira-x].summary_ru
+  text:
+    en: The available materials do not allow verification of ethics review or the basis for children’s participation.
+    ru: Представленные материалы не позволяют проверить этическую оценку и основания участия детей.
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: science-documents:f-inx-sample-77
+    pin:
+      commit: dd67a87934cef4c36ba62de54f215386494e5621
+      sha:
+        en: h1:e9a5253a2caf08149220bef0fe519b3c23837011e09fccc4f6d1538defec1b09
+        ru: h1:b2682338cee3f4ca301a22363c5a751b7a6b4b31eda1b1eb0d2de123ec16aa17
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: children (5, aged 10-14) took part.'
+  - rel: relies_on
+    target: asrp:fact/pub-inspira-x-validation.sample-composition
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:62309b509eea59918bb923b433b1f05faed157188ca4f189b01475fd033c3239
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-qtdsa-status-available
+  at: metadata.yaml
+  field: studies[qtdsa].status
+  kind: claim
+  basis: own
+- id: s-qtdsa-proposes-oscillator-array-system
+  at: metadata.yaml
+  field:
+  - studies[qtdsa].summary_en
+  - studies[qtdsa].summary_ru
+  text:
+    en: a multi-channel system for measuring time and frequency deviations using arrays of heterogeneous oscillators
+    ru: многоканальную систему измерения отклонений времени и частоты на массивах разнородных осцилляторов
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: qtdsa:t-main
+    pin:
+      commit: 6bc3888551d22b72f0432f4a7c0479d094d833c1
+      sha:
+        en: h1:80851a0cdcc05dc1c0daa127f83caa9bc156e0ac19df98d1628f3b382d82c50d
+        ru: h1:cd9e6a5009e8df0d423bd975fcee715306074c7a0205f41990c09073c1b57e0c
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: relies_on
+    target: asrp:fact/qtdsa.definition
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:a4bbffcff1f2636fb51d10458d05a2b32651243e9d7de7f82288b73d5d383821
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: an instability detector for an oscillator array. The origin of this fact is closed; it does not
+      count as a root.'
+- id: s-qtdsa-concept-stage-no-hardware-or-data
+  at: metadata.yaml
+  field:
+  - studies[qtdsa].summary_en
+  - studies[qtdsa].summary_ru
+  text:
+    en: a specification and roadmap only, with no hardware built, no firmware and no measurement data
+    ru: только спецификация и дорожная карта, оборудование не построено, прошивки и измерительных данных нет
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: qtdsa:p-concept-stage
+    pin:
+      commit: 6bc3888551d22b72f0432f4a7c0479d094d833c1
+      sha:
+        en: h1:b666e75f7d710234d38bb7589943de08469274c159f7a8537bc78719f6adea84
+        ru: h1:9f13379446b9100daa641918740c1f1ca2e4594e32b8b61c45d3863efb01627e
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: no hardware, firmware or measurement data.'
+  - rel: relies_on
+    target: asrp:fact/qtdsa.s-qtd-1
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:bd288150edd972567e61a945d9f6a44ce2bfa73de0ce15209134b7288b7f7b14
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: no hardware, firmware or data in the repository.'
+  - rel: relies_on
+    target: asrp:fact/qtdsa.c24-readme-only
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:91705ce9e905ac20131d98675ff72c996f12763a2ec5094d042d9602fd0fb0ad
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: a specification only; no hardware, firmware or data.'
+- id: s-qtdsa-numbers-are-design-targets
+  at: metadata.yaml
+  field:
+  - studies[qtdsa].summary_en
+  - studies[qtdsa].summary_ru
+  text:
+    en: Numbers in it are design targets, not measurements.
+    ru: Приведённые числа — проектные цели, а не измерения.
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: qtdsa:p-concept-stage
+    pin:
+      commit: 6bc3888551d22b72f0432f4a7c0479d094d833c1
+      sha:
+        en: h1:b666e75f7d710234d38bb7589943de08469274c159f7a8537bc78719f6adea84
+        ru: h1:9f13379446b9100daa641918740c1f1ca2e4594e32b8b61c45d3863efb01627e
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: relies_on
+    target: asrp:fact/qtdsa.s-qtd-2
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:bdd0a0078682e8c60f9df272dfd91e690021c9372da7417a566df9d24ee3f68b
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-uap-status-descriptive-results
+  at: metadata.yaml
+  field: studies[uap-reverse-engineering].status
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: uap-reverse-engineering:p-no-validation
+    pin:
+      commit: bf271b6600b7005ef95388654e1e7f97787829ec
+      sha:
+        en: h1:799e9711ff9ca6f5afff237325f02ecb2ad3c8b38993f33265a465391cf0435a
+        ru: h1:f895430e4acb48efff36cf793a48fe00b5b7247fc0eb2b32b77d69d6b543cf82
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-uap-multitrack-hub-11-tracks-question
+  at: metadata.yaml
+  field:
+  - studies[uap-reverse-engineering].summary_en
+  - studies[uap-reverse-engineering].summary_ru
+  text:
+    en: A multi-track research hub (11 tracks) that asks whether an unusual object can be studied by combining percipient
+      reports, machine vision and archives
+    ru: Многонаправленный исследовательский хаб (11 направлений), который спрашивает, можно ли изучать необычный объект,
+      сочетая отчёты перципиентов, машинное зрение и архивы
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: uap-reverse-engineering:t-main
+    pin:
+      commit: bf271b6600b7005ef95388654e1e7f97787829ec
+      sha:
+        en: h1:31fb81b9b97474185b5d77bbff0899d3c6991e1ed0acec4953fcf24d042aa943
+        ru: h1:abf6f08d9267e1195e8161d6d7efadf62a3b433080fe53e9e144c1336c9c0989
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: relies_on
+    target: asrp:fact/uap-reverse-engineering.tracks-eleven
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:e003b282cb276173e629174e0d6dcab6b31c35accadbc6c91520c6b9c0238530
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: a multi-track hub with 11 tracks.'
+- id: s-uap-origin-narratives-evidence-filter
+  at: metadata.yaml
+  field:
+  - studies[uap-reverse-engineering].summary_en
+  - studies[uap-reverse-engineering].summary_ru
+  text:
+    en: which UAP origin narratives survive an evidence filter
+    ru: какие нарративы о происхождении UAP выдерживают проверку на доказательность
+  kind: claim
+  basis: missing
+- id: s-uap-single-session-blinding-compromised
+  at: metadata.yaml
+  field:
+  - studies[uap-reverse-engineering].summary_en
+  - studies[uap-reverse-engineering].summary_ru
+  text:
+    en: Its one experiment is a single session with 3 percipients with blinding compromised for 2 of 3
+    ru: Единственный эксперимент — одна сессия с 3 перципиентами, у 2 из 3 ослеплённость нарушена
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/uap-reverse-engineering.s-uap-1
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:94565cbcc89152802e8c519f51bbc761e1825b07b25b95fb1771f5a1a755ffeb
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: qualifies
+    target: asrp:fact/uap-reverse-engineering.oq-uap-2
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:77c536ee2000625f329316f55127b54058515f061fca8e686b09a54c9c4d58e3
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+  - rel: relies_on
+    target: asrp:fact/uap-reverse-engineering.tracks-eleven
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:e003b282cb276173e629174e0d6dcab6b31c35accadbc6c91520c6b9c0238530
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: the only experiment.'
+- id: s-uap-results-descriptive-not-validation
+  at: metadata.yaml
+  field:
+  - studies[uap-reverse-engineering].summary_en
+  - studies[uap-reverse-engineering].summary_ru
+  text:
+    en: the study itself says the results are descriptive and not a validation
+    ru: само исследование говорит, что результаты описательны и не являются валидацией
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: uap-reverse-engineering:p-no-validation
+    pin:
+      commit: bf271b6600b7005ef95388654e1e7f97787829ec
+      sha:
+        en: h1:799e9711ff9ca6f5afff237325f02ecb2ad3c8b38993f33265a465391cf0435a
+        ru: h1:f895430e4acb48efff36cf793a48fe00b5b7247fc0eb2b32b77d69d6b543cf82
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-uap-no-patent-filing
+  at: metadata.yaml
+  field:
+  - studies[uap-reverse-engineering].summary_en
+  - studies[uap-reverse-engineering].summary_ru
+  text:
+    en: The study has no patent filing.
+    ru: Патентной заявки по исследованию нет.
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: uap-reverse-engineering:p-no-validation
+    pin:
+      commit: bf271b6600b7005ef95388654e1e7f97787829ec
+      sha:
+        en: h1:799e9711ff9ca6f5afff237325f02ecb2ad3c8b38993f33265a465391cf0435a
+        ru: h1:f895430e4acb48efff36cf793a48fe00b5b7247fc0eb2b32b77d69d6b543cf82
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-bizmodel-preprint-2024-06-27
+  at: metadata.yaml
+  field: publications[banchenko-business-model-nft].date
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-banchenko-business-model.osf-preprint-registered-2024-06-27
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:53d20c9cb5e325d7932eed1cc5c556104ea700d8a52bb7c7f17cfa364303a0d4
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-bizmodel-osf-doi
+  at: metadata.yaml
+  field: publications[banchenko-business-model-nft].doi
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-banchenko-business-model.osf-doi
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:ca0a360939366d2bf3a41a5aea2bc5674783c75e9ae9d0f4174f666ff3ce061d
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-dreamsync-journal-article-2024-01
+  at: metadata.yaml
+  field: publications[banchenko-dream-synchronization].date
+  kind: number
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-dream-synchronisation.submit-accept-publish-2024
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:946ba89db7c32aa914a854e1337d391dcc2bdb164954d05e2210ebeca190254b
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-dreamsync-doi
+  at: metadata.yaml
+  field: publications[banchenko-dream-synchronization].doi
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-dream-synchronisation.doi
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:b5e50440a9928662eb001f2ca7e716bc8a9246d8dee697b5550602bcde3ad6a1
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-dreamsync-title-method-and-ai-model
+  at: reports/banchenko-dream-synchronization/metadata.yaml
+  field: title
+  text:
+    en: for the Joint Synchronization of Dream Elements (Including Lucid Dreams)
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: asrp:fact/mnemonic-dream-synchronization.definition
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:7650662db3bf649e835162b7192ff87f6931096b9d6e491528f5aa680bf1775f
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: a mnemonic method for synchronising dreams.'
+- id: s-induction-journal-article-2023-03
+  at: metadata.yaml
+  field: publications[banchenko-lucid-dreaming-induction].date
+  kind: number
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: asrp:fact/pub-lucid-dreaming-induction.published-2023
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:2e7ddbb4b60844da5b6e776cbf5defcfcd9e635095a1d2df2d8db4de6e19dd8c
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+  - rel: qualifies
+    target: asrp:fact/pub-lucid-dreaming-induction.date-2023-vs-2022
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:a5641f087dcf3f4010504d8b602f98fe0afec39fd0b2d34b6dc84b62d84abc93
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-induction-doi
+  at: metadata.yaml
+  field: publications[banchenko-lucid-dreaming-induction].doi
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-lucid-dreaming-induction.doi
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:99e565f6e3af409b41a7ad92b494b4aaa1edb2a462d49d106da2dd49702c4012
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-induction-title-methods
+  at: reports/banchenko-lucid-dreaming-induction/metadata.yaml
+  field: title
+  text:
+    en: Research on methods of inducing lucid dreaming
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: cites
+    target: asrp:fact/public-claims.induction-paper-doi
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:62861095f1d513178d1695d3e8d42e00a2f561b1de1cd08c95fc3fd1c1eb3b4a
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-market-paper-proposal-not-research-2023-08
+  at: metadata.yaml
+  field: publications[banchenko-market-nft-funding].date
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-banchenko-market.published-2023-08
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:0b00a9130978840423f80c40929c9d350c9414b1897bccbdae58013698951726
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: published in a journal, 2023-08.'
+  - rel: relies_on
+    target: asrp:fact/pub-banchenko-market.what-it-is
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: a proposal, not a research article.'
+- id: s-market-proposed-model-pdf-not-stored
+  at: metadata.yaml
+  field:
+  - publications[banchenko-market-nft-funding].caveat_en
+  - publications[banchenko-market-nft-funding].caveat_ru
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: asrp:fact/pub-banchenko-market.full-text-located
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:082188bb360adad3213ed9a11f34fcb06e3e34483cd5fc7d8ac94b62ea531478
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+  - rel: relies_on
+    target: asrp:fact/pub-banchenko-market.what-it-is
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:c9cfbd3790fbc3765f8a7d6122f183c57768ea9e65c9afff30a45817e6c34d2b
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: a proposed NFT-creator model for funding lucid-dream research.'
+- id: s-market-doi
+  at: metadata.yaml
+  field: publications[banchenko-market-nft-funding].doi
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-banchenko-market.doi
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:8bcca664eced6111066ad79fcaec6e47ad10fbecf5284d2b41a06bb2abae059e
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-market-title-blockchain-funding
+  at: reports/banchenko-market-nft-funding/metadata.yaml
+  field: title
+  text:
+    en: Funding for fundamental science research based on blockchain technologies
+  kind: announcement
+  basis: missing
+- id: s-bci-technical-report-2025-10
+  at: metadata.yaml
+  field: publications[bci-systems-and-neural-interfaces-review].date
+  kind: number
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-bci-neural-review.dated-2025-10
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:5dcbfad2d2957ef722f8f6d291032e8313e02a0088b1cd8ea0fadc2ad0df0c6c
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+    note_en: The origin of this fact is closed; it does not count as a root.
+  - rel: cites
+    target: asrp:fact/pub-bci-neural-review.what-it-is
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:73053af6b18f19217a1886d49105a170c1adc1c895008e2fb566b2441dde72a2
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+    note_en: 'Covers only: is a technical report.'
+- id: s-bci-title-technological-review
+  at: reports/bci-systems-and-neural-interfaces-review/metadata.yaml
+  field:
+  - title
+  - title_ru
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: research-hub:pr-bci-vendor-specs
+    pin:
+      commit: da823e9ecfb4d226e8babd9ce502386a2c710c37
+      sha:
+        en: h1:daac0bf58dac6a7eb5d0b4f5ccae28ea2e153f957dc7eab8c45c94006ca78006
+        ru: h1:fc37a2bce8451cf0e41ce84da4951a11a8bf99a65c14bcb47132d84e8838d1ad
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-chrono-self-published-2026
+  at: metadata.yaml
+  field: publications[chrono-regulatory-hyperbolic-field].date
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-chrono-regulatory.published-2026-07-19
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:178c3f1a84ccf7f9ec9c97579e058b14a1d74352a006556eb5213b005a4a32fc
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: an article published on asrp.science in 2026.'
+  - rel: relies_on
+    target: asrp:fact/asrp-science.three-doi-articles
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:717226493986ba2ca35fa846ee57586f3b7ab30c13ce307cf6539f6e4c73b2a5
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: an ASRP journal article with a DOI.'
+- id: s-chrono-imprint-not-independent-validation
+  at: metadata.yaml
+  field:
+  - publications[chrono-regulatory-hyperbolic-field].caveat_en
+  - publications[chrono-regulatory-hyperbolic-field].caveat_ru
+  text:
+    en: Self-published via ASRP's own Crossref imprint (10.66082) — a founder-affiliated publisher, not independent validation.
+    ru: Издано через собственный Crossref-импринт ASRP (10.66082) — аффилированного с основателем издателя, это не независимая
+      валидация.
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/hyperbolic-field.no-independent-replication
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:3399e29039d2bfa614bb21503bac3a348841de7cdd8e8d834497a4ef34834c8b
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: self-published article without independent validation. The origin of this fact is closed; it
+      does not count as a root.'
+  - rel: relies_on
+    target: asrp:fact/asrp-science.crossref-records-typed-dataset
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:36294d1db864e1ae524b20114c11fe6bbc35b39e5136b2e133c69eb588405e22
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-chrono-calls-result-preliminary
+  at: metadata.yaml
+  field:
+  - publications[chrono-regulatory-hyperbolic-field].caveat_en
+  - publications[chrono-regulatory-hyperbolic-field].caveat_ru
+  text:
+    en: The text itself calls its result preliminary.
+    ru: Сам текст называет результат предварительным.
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-chrono-regulatory.self-verdict-not-proof
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:9c10b9d1862d080e99f0e3768d1503a9c2945a2727c74a12ded24d0257b38bce
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: relies_on
+    target: science-documents:f-chrono-cross-signal-not-proof
+    pin:
+      commit: dd67a87934cef4c36ba62de54f215386494e5621
+      sha:
+        en: h1:9c9daa9adb25eadb2aab05dbc4f8c48baa945de8efacd98e823b423f2e8c9001
+        ru: h1:30382d0bf9aca58f15865edc5d4c0685c65427b822825fc3988ccced26409bb8
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-chrono-title-three-studies-effects
+  at: metadata.yaml
+  field:
+  - publications[chrono-regulatory-hyperbolic-field].title_en
+  - publications[chrono-regulatory-hyperbolic-field].title_ru
+  text:
+    en: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants
+    ru: Хроно-регуляторные эффекты гиперболического поля в плазме крови, дрожжах и растениях
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: asrp:fact/public-claims.chrono-reproducible-signal-2026
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:3cae74b8ffc71ec5eb6158229281266d3e3c87e549a5c0cc53f450a8c67d659a
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+  - rel: cites
+    target: asrp:fact/pub-chrono-regulatory.doi-first-hyperbolic-pub
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:f3104a1df127317082431fc8b0a00f62338b850bf2e675f84f330fdeaa474116
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-forecasting-journal-article-2024-07
+  at: metadata.yaml
+  field: publications[forecasting-banchenko-technology].date
+  kind: number
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-forecasting-banchenko-technology.submit-accept-publish-2024
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:43032b657271753b7af6b385c56a1b4fd55aaafa72f905a660be724789f78870
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-forecasting-compares-with-aladdin-blackrock-not-involved
+  at: metadata.yaml
+  field:
+  - publications[forecasting-banchenko-technology].caveat_en
+  - publications[forecasting-banchenko-technology].caveat_ru
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: research-hub:f-p3-forecasting-gfs-dominance
+    pin:
+      commit: da823e9ecfb4d226e8babd9ce502386a2c710c37
+      sha:
+        en: h1:e74a277e79b3a855fe4ec73f932a25bb2c31371987a124cb4064e31f21fa936c
+        ru: h1:c0ed75e11c5947758332502895e629982d8cf76b6646040e5e4d280b55ae33dc
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: the paper compares its concept with BlackRock''s Aladdin.'
+- id: s-forecasting-doi
+  at: metadata.yaml
+  field: publications[forecasting-banchenko-technology].doi
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-forecasting-banchenko-technology.doi
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:cc73b5c89975a6242423ee63fa08321660077812520b1a725d51b4ab3ec9da3f
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-forecasting-title-events
+  at: reports/forecasting-banchenko-technology/metadata.yaml
+  field: title
+  text:
+    en: Forecasting Social, Geopolitical, and Economic Events
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: asrp:fact/global-forecasting-system.k-only-test-null
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:47e92c8f9dfc1df9b8233ee0feb0f94dcb32e1df2fd0a3b87efc556e7f00f9b1
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-whitepaper-proposal-2025-01
+  at: metadata.yaml
+  field: publications[gms-gfs-architectural-whitepaper].date
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-gms-gfs-whitepaper.published-2025-01
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:69a3cce5523087c9350c799dd019b0c1299294f8eaadcd56a1abe72f3e66bb4f
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: cites
+    target: asrp:fact/pub-gms-gfs-whitepaper.marketing-date-oct-2024
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:fa808e3cd4f623ad0e8ea1ef786e9d31976f82c9b9dca9ee98373065ce3a2866
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-whitepaper-founder-disclosed-not-deployed
+  at: metadata.yaml
+  field:
+  - publications[gms-gfs-architectural-whitepaper].caveat_en
+  - publications[gms-gfs-architectural-whitepaper].caveat_ru
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: research-hub:pr-conceptual-not-deployed
+    pin:
+      commit: da823e9ecfb4d226e8babd9ce502386a2c710c37
+      sha:
+        en: h1:3a2835eaebe27a42e3406f7cf42a5fb3264da5d3041c53bc08508da575435b13
+        ru: h1:58e2154316834cbcb4beacd3205b5f276ce1f2757cc4c86053abedcd8f4038fb
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: proposed or conceptual architecture, not operating.'
+- id: s-whitepaper-doi
+  at: metadata.yaml
+  field: publications[gms-gfs-architectural-whitepaper].doi
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-gms-gfs-whitepaper.doi
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:63de3863b5915d1d410961fd5351c7af2539d48635f528992c8dd4e7a6cd110a
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-whitepaper-title-gms-gfs-formation
+  at: reports/gms-gfs-architectural-whitepaper/metadata.yaml
+  field: title
+  text:
+    en: Formation of GMS (Global Mental System) and GFS (Global Forecasting System)
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: research-hub:pr-conceptual-not-deployed
+    pin:
+      commit: da823e9ecfb4d226e8babd9ce502386a2c710c37
+      sha:
+        en: h1:3a2835eaebe27a42e3406f7cf42a5fb3264da5d3041c53bc08508da575435b13
+        ru: h1:58e2154316834cbcb4beacd3205b5f276ce1f2757cc4c86053abedcd8f4038fb
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-stress-journal-article-2024-09
+  at: metadata.yaml
+  field: publications[grivtsova-stress-diagnostics].date
+  kind: number
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-grivtsova-stress.dates-and-pages
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:a1e7820720f29e0a73fe83c749285248429da7508f48c42336aaf14af0b75c5e
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-stress-not-medical-tool
+  at: metadata.yaml
+  field:
+  - publications[grivtsova-stress-diagnostics].caveat_en
+  - publications[grivtsova-stress-diagnostics].caveat_ru
+  text:
+    en: Not a medical diagnostic tool and not medical advice.
+    ru: Это не инструмент медицинской диагностики и не медицинская рекомендация.
+  kind: claim
+  basis: missing
+- id: s-stress-findings-preliminary-unverified
+  at: metadata.yaml
+  field:
+  - publications[grivtsova-stress-diagnostics].caveat_en
+  - publications[grivtsova-stress-diagnostics].caveat_ru
+  text:
+    en: The findings are preliminary results that the authors interpret as a possible benefit; ASRP has not verified them.
+    ru: Результаты предварительные, авторы трактуют их как возможную пользу; ASRP их не проверял.
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: asrp:fact/pub-grivtsova-stress.no-group-statistics
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:dbde209c6ea7f6f7824288915cbf91a7b014accf5bf0582ba9138ae66062d918
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-stress-figures-public-via-doi
+  at: metadata.yaml
+  field:
+  - publications[grivtsova-stress-diagnostics].caveat_en
+  - publications[grivtsova-stress-diagnostics].caveat_ru
+  text:
+    en: The EEG/stress figures are already public via the DOI.
+    ru: Рисунки по ЭЭГ/стрессу уже публичны через DOI.
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: asrp:fact/pub-grivtsova-stress.doi
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:484d28ee4d1c1e789250dac5348908092219f11e7099526b11d166734e98a9f1
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: the article has a live DOI.'
+- id: s-stress-doi
+  at: metadata.yaml
+  field: publications[grivtsova-stress-diagnostics].doi
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-grivtsova-stress.doi
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:484d28ee4d1c1e789250dac5348908092219f11e7099526b11d166734e98a9f1
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-stress-osf-record-trbq5
+  at: metadata.yaml
+  field: publications[grivtsova-stress-diagnostics].osf
+  kind: number
+  basis: missing
+  grounds:
+  - rel: announces
+    target: asrp:fact/pub-grivtsova-stress.osf-trbq5-dead
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:7e963f82e7b5d23f4624fbfb70a53893327ece2372f843a4d54f9735203c82b4
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-stress-title-state-transfer
+  at: reports/grivtsova-stress-diagnostics/metadata.yaml
+  field: title
+  text:
+    en: serves as a means of transferring transcendental states of consciousness
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: asrp:fact/pub-grivtsova-stress.state-transfer-not-tested
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:b1c7ad9bb1e6de22dbbd13d7a9852b52201b3379e0ab58f7c2b2c90ef19dc4f4
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-inspira-article-self-published-2026
+  at: metadata.yaml
+  field: publications[inspira-x-clinical-validation].date
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: asrp:fact/pub-inspira-x-validation.journal-record-2026-04-11
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:04a257244b797428287db2ccb6c73b237f0b0f9c080dc4ca59fedf6784749372
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+  - rel: relies_on
+    target: asrp:fact/pub-inspira-x-validation.doi
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:56452d56a40a34e3086029a48a75665ff298993c3a9639a4934e4b81a9a1f58a
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-inspira-article-not-regulatory-whatever-title
+  at: metadata.yaml
+  field:
+  - publications[inspira-x-clinical-validation].caveat_en
+  - publications[inspira-x-clinical-validation].caveat_ru
+  text:
+    en: It is not a clinical validation in the regulatory sense, whatever its title says.
+    ru: Несмотря на название, это не клиническая валидация в регуляторном смысле.
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: contradicts
+    target: asrp:fact/public-claims.inspira-x-clinical-validation-2026
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:8e304a4f6ba6d6e7ad6f481019359c42ab28b4c70a96eb2e234fb26742acc3e7
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: contradicts
+    target: asrp:fact/pub-inspira-x-validation.c18-validated
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:1e54b398fd62c9a2b59d555908259699bbbdbd8e303f051611943a56011d11f8
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+  - rel: relies_on
+    target: science-documents:f-inx-clinical-label-vs-recruitment
+    pin:
+      commit: dd67a87934cef4c36ba62de54f215386494e5621
+      sha:
+        en: h1:500988ea33e36f3fe6a4cb2fd279fa3c9de6ec4df952b052053594b6d1d99cdf
+        ru: h1:29cf3df7307a85b126f4587a29494d8f19b37076a56aff4844271bcb3129f55f
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: title says validation; pilot observational, outside clinical settings.'
+- id: s-inspira-doi
+  at: metadata.yaml
+  field: publications[inspira-x-clinical-validation].doi
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-inspira-x-validation.doi
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:56452d56a40a34e3086029a48a75665ff298993c3a9639a4934e4b81a9a1f58a
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-inspira-full-title-biofeedback-validation
+  at: metadata.yaml
+  field: publications[inspira-x-clinical-validation].full_title
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: announces
+    target: asrp:fact/public-claims.inspira-x-clinical-validation-2026
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:8e304a4f6ba6d6e7ad6f481019359c42ab28b4c70a96eb2e234fb26742acc3e7
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-reinc-self-published-2026
+  at: metadata.yaml
+  field: publications[reincarnation-interdisciplinary-research].date
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-reincarnation.published-2026-05-17
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:6e61f96812e352d3797d0d54456caab4c053147d553950ee1d36e1944626e96e
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-reinc-imprint-not-independent-validation
+  at: metadata.yaml
+  field:
+  - publications[reincarnation-interdisciplinary-research].caveat_en
+  - publications[reincarnation-interdisciplinary-research].caveat_ru
+  text:
+    en: a founder-affiliated publisher, not independent validation.
+    ru: аффилированного с основателем издателя, это не независимая валидация.
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/asrp-science.self-published-journal
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:38f44a45c5728463f4c4b0f196280ace4f4166bb0cc5ec2d1d319136b7e04d79
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: publisher is ASRP''s own journal, peer review not documented.'
+- id: s-reinc-doi
+  at: metadata.yaml
+  field: publications[reincarnation-interdisciplinary-research].doi
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/pub-reincarnation.doi
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:bc77c88949eab01c5c0befc805b0c8fe4659e37a2682cead00898ca9eb4a4d82
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-reinc-title-analysis-and-verification
+  at: metadata.yaml
+  field: publications[reincarnation-interdisciplinary-research].full_title
+  text:
+    en: From Theoretical and Philosophical Concepts to Scientific Analysis, Research, and Verification
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: cites
+    target: science-documents:f-reinc-title-verification
+    pin:
+      commit: dd67a87934cef4c36ba62de54f215386494e5621
+      sha:
+        en: h1:d556c13a7d04ba5a6f0a173a3b8162f5d0e521c9990a465d34e8ea0cc58e4ec0
+        ru: h1:94573f1ca0158c06f19ee8c44658133e8f870e6df201c4f1eac325d774f35481
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+  - rel: qualifies
+    target: asrp:fact/asrp-science.s-jrn-5
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:e5bc5f0abf447e7b1b688717b3f7d6059ce0a6b1413535b7f4c1c5834133077a
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-family-dream-economics-of-states-markets
+  at: metadata.yaml
+  field:
+  - families[dream-research].summary_en
+  - families[dream-research].summary_ru
+  text:
+    en: mnemonic dream synchronization, and the economics of transcendental-state markets
+    ru: мнемоническая синхронизация сновидений и экономика рынков трансцендентальных состояний
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/banchenko-market.definition
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:e4ff79b52a2bea9e6387f30023c95701daba2309750be36f670375890f9bd106
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: economics of transcendental-state markets.'
+  - rel: relies_on
+    target: asrp:fact/mnemonic-dream-synchronization.definition
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:7650662db3bf649e835162b7192ff87f6931096b9d6e491528f5aa680bf1775f
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: mnemonic dream synchronization.'
+- id: s-family-dream-small-studies-not-replicated
+  at: metadata.yaml
+  field:
+  - families[dream-research].summary_en
+  - families[dream-research].summary_ru
+  text:
+    en: These are small studies and conceptual papers by the authors; none has been independently replicated.
+    ru: Это небольшие исследования и концептуальные статьи авторов; ни одно из них независимо не воспроизводилось.
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: research-hub:pr-no-data-above-e1
+    pin:
+      commit: da823e9ecfb4d226e8babd9ce502386a2c710c37
+      sha:
+        en: h1:6a59090881ce91513eb385765a7cd0ace0a2c831bafd3d7c1996375a14275372
+        ru: h1:ae2fa50eb479dd84a62518f25f9946f5de300974772dbfbb13fc1c3fa1505d87
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: small, uncontrolled studies.'
+  - rel: cites
+    target: asrp:fact/banchenko-dream-research.k-pilot-small-uncontrolled
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:f100b979a6132d933f0ab4edecec46639d2a5dfe5b0abf3a935db4ab774acd4e
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: one small uncontrolled study.'
+- id: s-family-gms-gfs-right-brain-architecture
+  at: metadata.yaml
+  field:
+  - families[gms-gfs].summary_en
+  - families[gms-gfs].summary_ru
+  text:
+    en: a proposed architecture for "right-brain technologies" built on biological consciousness carriers, AI, quantum computing
+      and blockchain
+    ru: предлагаемая архитектура «правополушарных технологий» на биологических носителях сознания, ИИ, квантовых вычислениях
+      и блокчейне
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: research-hub:pr-conceptual-not-deployed
+    pin:
+      commit: da823e9ecfb4d226e8babd9ce502386a2c710c37
+      sha:
+        en: h1:3a2835eaebe27a42e3406f7cf42a5fb3264da5d3041c53bc08508da575435b13
+        ru: h1:58e2154316834cbcb4beacd3205b5f276ce1f2757cc4c86053abedcd8f4038fb
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: GMS/GFS is a proposed, conceptual architecture.'
+- id: s-family-gms-gfs-not-validated
+  at: metadata.yaml
+  field:
+  - families[gms-gfs].summary_en
+  - families[gms-gfs].summary_ru
+  text:
+    en: conceptual, not deployed; not validated, as described by the author
+    ru: концептуально, не развёрнуто; не проверено, по описанию автора
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: research-hub:pr-conceptual-not-deployed
+    pin:
+      commit: da823e9ecfb4d226e8babd9ce502386a2c710c37
+      sha:
+        en: h1:3a2835eaebe27a42e3406f7cf42a5fb3264da5d3041c53bc08508da575435b13
+        ru: h1:58e2154316834cbcb4beacd3205b5f276ce1f2757cc4c86053abedcd8f4038fb
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: conceptual, not deployed.'
+- id: s-family-hyperbolic-substrates
+  at: metadata.yaml
+  field:
+  - families[hyperbolic-field].summary_en
+  - families[hyperbolic-field].summary_ru
+  text:
+    en: across biological substrates — plant/seed growth, blood-plasma coagulation, yeast, crystal structure
+    ru: на биологических субстратах — рост растений/семян, свёртываемость плазмы крови, дрожжи, структура кристалла
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/hyperbolic-field-theory.definition
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:45c389f6b882032535d7f7362d6de7460f4ff03a319255f04e2be25fdf87676b
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: studied substrates: plasma, yeast, plants. The origin of this fact is closed; it does not count
+      as a root.'
+- id: s-hyperbolic-plants-prereg-planned-2026-04-22
+  at: metadata.yaml
+  field:
+  - families[hyperbolic-field].planned_en[0]
+  - families[hyperbolic-field].planned_ru[0]
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: asrp:fact/hyperbolic-field.osf-jgt3h-live-2026-11-20
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:9da9a00098cdea7dc6117bdbd59a698e585bde543b64fe9a86f5c0c5711b58e6
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-hyperbolic-fish-caviar-prereg-planned-2026-04-22
+  at: metadata.yaml
+  field:
+  - families[hyperbolic-field].planned_en[1]
+  - families[hyperbolic-field].planned_ru[1]
+  kind: announcement
+  basis: missing
+  grounds:
+  - rel: qualifies
+    target: asrp:fact/hyperbolic-field.osf-jgt3h-live-2026-11-20
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:9da9a00098cdea7dc6117bdbd59a698e585bde543b64fe9a86f5c0c5711b58e6
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-family-quantum-no-hardware-no-measurements
+  at: metadata.yaml
+  field:
+  - families[quantum-sensors].summary_en
+  - families[quantum-sensors].summary_ru
+  text:
+    en: a concept and specification for an array of heterogeneous oscillators; no hardware has been built and no measurements
+      exist
+    ru: концепция и спецификация массива разнородных осцилляторов; оборудование не построено, измерений нет
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: qtdsa:p-concept-stage
+    pin:
+      commit: 6bc3888551d22b72f0432f4a7c0479d094d833c1
+      sha:
+        en: h1:b666e75f7d710234d38bb7589943de08469274c159f7a8537bc78719f6adea84
+        ru: h1:9f13379446b9100daa641918740c1f1ca2e4594e32b8b61c45d3863efb01627e
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: concept stage; no hardware, no measurements.'
+- id: s-family-uap-archives-record-not-validate
+  at: metadata.yaml
+  field:
+  - families[uap-cybernetics].summary_en
+  - families[uap-cybernetics].summary_ru
+  text:
+    en: its archives record claims without validating them
+    ru: архивы фиксируют утверждения, не подтверждая их
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: uap-reverse-engineering:p-archives-record-not-validate
+    pin:
+      commit: bf271b6600b7005ef95388654e1e7f97787829ec
+      sha:
+        en: h1:e6f3c0dc880392c55c85db0a86e9079df1c2477a9d042617a678f98cb8cf2e9a
+        ru: h1:cebf1b3176a636a50db1c02c7cf460aac9dc75ab8487f3e8097e84edcaec3fa4
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-patent-drift-incoming-number-equivalence-inferred
+  at: metadata.yaml
+  field:
+  - patents[kz-2026-0347-1].note_en
+  - patents[kz-2026-0347-1].note_ru
+  text:
+    en: Incoming number KZ 413554; its equivalence to KZ 2026/0347.1 is inferred from date and title (no single document
+      shows both).
+    ru: Входящий номер KZ 413554; его тождество с KZ 2026/0347.1 выведено по дате и названию (ни один документ не показывает
+      оба номера).
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: asrp:fact/drift-patent.application-number
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:51e2c0f59f828016c65f7ada9f5ca57bc0ead8d61654dd30e71f24b04cd83356
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: KZ 2026/0347.1 is the drift application number.'
+- id: s-patent-art-pct-withdrawn-2026-05-12
+  at: metadata.yaml
+  field:
+  - patents[kz-2025-0592-1].note_en
+  - patents[kz-2025-0592-1].note_ru
+  text:
+    en: Separate international filing PCT/KZ2026/000010 is deemed withdrawn since 2026-05-12, per the office notice of that
+      date; no later document is recorded.
+    ru: Отдельная международная заявка PCT/KZ2026/000010 считается отозванной с 2026-05-12 по уведомлению ведомства от этой
+      даты; более поздний документ не указан.
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/kazpatent.pct-deemed-withdrawn-2026-05-12
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:f01d25ce27c2fbef86d1e49754a237e6f761d369e9ffa0b68d0282c8658f393e
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: deemed withdrawn since 2026-05-12 per office notice. The Kazpatent cabinet of 2026-07-14 still
+      showed ''Registration''.'
+- id: s-patent-art-national-stage-not-stated
+  at: metadata.yaml
+  field:
+  - patents[kz-2025-0592-1].note_en
+  - patents[kz-2025-0592-1].note_ru
+  text:
+    en: This does not state the stage of national application KZ 2025/0592.1
+    ru: Это не описание стадии национальной заявки KZ 2025/0592.1
+  kind: claim
+  basis: own
+- id: s-patent-1095-filed-exam-stage
+  at: metadata.yaml
+  field:
+  - patents[kz-2025-1095-1].note_en
+  - patents[kz-2025-1095-1].note_ru
+  text:
+    en: Filed 2025-11-08; formal examination passed 2026-03-18, substantive examination as of 2026-07-14.
+    ru: Подана 2025-11-08; формальная экспертиза пройдена 2026-03-18, на 2026-07-14 — экспертиза по существу.
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: science-documents:f-chrono4-patent-exam-status
+    pin:
+      commit: dd67a87934cef4c36ba62de54f215386494e5621
+      sha:
+        en: h1:a4f5a1343cf1eedb9dd57fa1c42a4f54b62ecd4f036178acfbb8ddf4fcbb4631
+        ru: h1:14817af15b9a6132e3c8441456e0177aa2dd4f15ea6f4c1d92ea351c0e8b83a2
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: formal examination passed, substantive examination ongoing.'
+  - rel: cites
+    target: science-documents:f-chrono-patent-status
+    pin:
+      commit: dd67a87934cef4c36ba62de54f215386494e5621
+      sha:
+        en: h1:8e2e35a9f08b46651e0736edcb03f02991d69768c945186d76a5b31d5194ff38
+        ru: h1:ad4e7a01982cefb5c55d53fe4f2f4f720f133c4cea814cd5a693b6bcb3b7106d
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: formal examination passed, substantive examination ongoing.'
+- id: s-patent-1095-text-no-plasma-yeast-crystals
+  at: metadata.yaml
+  field:
+  - patents[kz-2025-1095-1].note_en
+  - patents[kz-2025-1095-1].note_ru
+  text:
+    en: The application text does not mention blood plasma, yeast or crystals; the link to these studies is the applicants'
+      own statement.
+    ru: Текст заявки не упоминает плазму крови, дрожжи или кристаллы; связь с этими исследованиями — утверждение самих заявителей.
+  kind: claim
+  basis: missing
+- id: s-patent-1097-biophotonic-neurodiagnostic-application
+  at: metadata.yaml
+  field:
+  - patents[kz-2025-1097-1].name
+  - patents[kz-2025-1097-1].name_ru
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: cites
+    target: asrp:fact/kazpatent.hub-7-applications-6-families
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: KZ 2025/1097.1 is a listed application.'
+- id: s-hub-definition-registry
+  at: tools/templates/README.en.md
+  kind: claim
+  basis: own
+- id: s-hub-14-studies-5-public-8-families
+  at: tools/templates/README.en.md
+  kind: claim
+  basis: own
+- id: s-hub-11-publications-6-applications
+  at: tools/templates/README.en.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: asrp:fact/kazpatent.hub-7-applications-6-families
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+    note_en: The full registry counts 7 filings, including one PCT application.
+- id: s-hub-holds-no-study-code
+  at: tools/templates/README.en.md
+  kind: claim
+  basis: own
+- id: s-hub-three-places-researchgate-unlinked
+  at: tools/templates/README.en.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: cites
+    target: asrp:fact/asrp-science.crossref-records-typed-dataset
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:36294d1db864e1ae524b20114c11fe6bbc35b39e5136b2e133c69eb588405e22
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: proposed
+    note_en: 'Covers only: asrp.science uses DOI prefix 10.66082.'
+- id: s-hub-journal-3-articles-with-doi
+  at: tools/templates/README.en.md
+  kind: number
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/asrp-science.crossref-records-typed-dataset
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:36294d1db864e1ae524b20114c11fe6bbc35b39e5136b2e133c69eb588405e22
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+- id: s-hub-researchgate-profiles-exist
+  at: tools/templates/README.en.md
+  kind: claim
+  basis: missing
+- id: s-hub-patents-6-national-plus-pct
+  at: tools/templates/README.en.md
+  kind: claim
+  basis: grounded
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/kazpatent.hub-7-applications-6-families
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:cc7864a3f56d15e8450949e2018ebb2136193a58b84298596de9082cff88d298
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-hub-patents-filed-as-individuals-no-assignment
+  at: tools/templates/README.en.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/kazpatent.filed-by-individuals-no-assignment
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:ca691fcf137f0c12cf24d82733a39f09b90f27dee7de971a53c27075a73de33e
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-hub-patents-no-grant-documented
+  at: tools/templates/README.en.md
+  kind: claim
+  basis: missing
+  grounds:
+  - rel: relies_on
+    target: asrp:fact/kazpatent.no-grant-documented
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:a5ad136c640b648ce5b9acee753a1e5639fae7d39e7d60b1ae70832a4ee1c628
+        ru: null
+    checked:
+      by: agent:sonnet:grounds-research-second-read
+      at: 2026-12-24
+      verdict: holds
+- id: s-hub-organisation-llc-florida
+  at: tools/templates/README.en.md
+  kind: claim
+  basis: own
+  grounds:
+  - rel: qualifies
+    target: asrp:fact/asrp.ror-location-review
+    pin:
+      commit: 2712f32369a2e9871f354df208ceba87665ee4b3
+      sha:
+        en: h1:bf002fe521433fa33b8f3c8170be1f0cb3eebbe10e533d961d0425db7b454320
+        ru: null
+    checked:
+      by: agent:opus:evidence_reviewer
+      at: 2026-12-24
+      verdict: holds
+    note_en: ROR lists Baikonur, Kazakhstan; the question is open.
+- id: s-hub-does-not-validate-listed-works
+  at: tools/templates/README.en.md
+  kind: claim
+  basis: own
+- id: s-hub-flagged-claims-not-independently-verified
+  at: tools/templates/README.en.md
+  kind: claim
+  basis: own
+edges:
+- id: f-p1-dream-sync-nft-group-composition
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-b59e795dcbb3
+- id: f-p1-dream-sync-nft-group-adherence
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-9a3f51869bdb
+- id: f-p1-dream-sync-nft-design-two-periods
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-4ca7db6690da
+- id: f-p1-dream-sync-nft-analysis-window-vs-periods
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-c405988823d8
+  - rel: cites
+    target: closed
+    key: g-2be9ff51027a
+- id: f-p1-dream-sync-nft-intervention-protocol
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-4c63909f9841
+  - rel: cites
+    target: closed
+    key: g-00f5dcc5b40b
+- id: f-p1-dream-sync-nft-corpus-366
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-ab196e085b99
+- id: f-p1-dream-sync-nft-analysis-pipeline
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-cabe6c1fff5d
+- id: f-p1-dream-sync-nft-seven-parameters
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-a6c3f69b161a
+  - rel: cites
+    target: closed
+    key: g-c427cdd01c5e
+- id: f-p1-dream-sync-nft-definition-meme-tag-meme
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-71dc2f007cec
+  - rel: cites
+    target: closed
+    key: g-09962b1b52e2
+- id: f-p1-dream-sync-nft-group-selection-rationale
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-8bbcb2f5978c
+- id: f-p1-dream-sync-nft-hypotheses-h1-h2
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-284e5b925147
+  - rel: cites
+    target: closed
+    key: g-bfa7d32bf495
+- id: f-p1-dream-sync-nft-hive-seven-minimum
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-247b4621a786
+- id: f-p1-dream-sync-nft-dreaming-cell-concept
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-ee22ced01f1b
+- id: f-p1-dream-sync-nft-cell-seven-vs-eight
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-5a4d7b9600e8
+  - rel: cites
+    target: closed
+    key: g-b40afe921510
+  - rel: cites
+    target: closed
+    key: g-654a8dfa6a23
+- id: f-p1-dream-sync-nft-em-hypothesis-lucid
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-d63ed012c37b
+- id: f-p1-dream-sync-nft-schumann-resonance
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-0bc0cf857638
+- id: f-p1-dream-sync-nft-novelty-em-mediators
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-f32809f81c58
+- id: f-p1-dream-sync-nft-no-field-measurement
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-864374896adc
+- id: f-p1-dream-sync-nft-biological-medium-claim
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-8fa35aa3197c
+- id: f-p1-dream-sync-nft-dna-coherent-emission
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-657e4fd27bfc
+- id: f-p1-dream-sync-nft-voss-gamma-stimulation
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-486cafbcc673
+  - rel: cites
+    target: closed
+    key: g-72422860f432
+  - rel: cites
+    target: closed
+    key: g-5fcb2e8d6de5
+- id: f-p1-dream-sync-nft-kox-sympathetic-immune
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-9c5e9dde8c05
+- id: f-p1-dream-sync-nft-banchenko-algorithm-effective
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-2754019b7805
+- id: f-p1-dream-sync-nft-citation-number-mismatch
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-61ed77189d9f
+- id: f-p1-dream-sync-nft-literature-gap-co-presence
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-ce0bb9c0b596
+  - rel: cites
+    target: closed
+    key: g-17393b578317
+- id: f-p1-dream-sync-nft-duane-first-eeg
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-ba4f75409a30
+  - rel: cites
+    target: closed
+    key: g-630eade86652
+- id: f-p1-dream-sync-nft-result-dream-count
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-416f5ecc3bee
+- id: f-p1-dream-sync-nft-result-ld-count
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-6e84d6648451
+- id: f-p1-dream-sync-nft-ld-percent-mismatch
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-8fb563d1afe9
+- id: f-p1-dream-sync-nft-result-ld-share
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-5357f8941ae9
+- id: f-p1-dream-sync-nft-result-group-dreams
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-21a0ce27c92f
+- id: f-p1-dream-sync-nft-group-dreams-lucid-share-fell
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-6adb5dfbfa75
+- id: f-p1-dream-sync-nft-result-whole-group-ratio
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-61e517d9dae6
+  - rel: cites
+    target: closed
+    key: g-ea3f96e7bb9f
+- id: f-p1-dream-sync-nft-claim-whole-group-100pct
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-bb5c7cdaede4
+- id: f-p1-dream-sync-nft-ld-not-increased-vs-abstract
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-3aa158210acb
+  - rel: cites
+    target: closed
+    key: g-6db0a17d636d
+- id: f-p1-dream-sync-nft-conclusion-sync-affects-content
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-4ddd17c503fa
+  - rel: cites
+    target: closed
+    key: g-cc9e7d145b56
+- id: f-p1-dream-sync-nft-caveat-recall-training
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-1d6f5352ee0c
+- id: f-p1-dream-sync-nft-claim-journaling-affects-dreams
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-1fde4d44891c
+- id: f-p1-dream-sync-nft-table-tag-meme-counts
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-96c90337a945
+  - rel: cites
+    target: closed
+    key: g-99a501ec05e1
+- id: f-p1-dream-sync-nft-train-post-hoc-tag-meme
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-c0166793e739
+- id: f-p1-dream-sync-nft-sea-not-tag-meme
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-5b529eb99ba7
+- id: f-p1-dream-sync-nft-table-locations-spaces-interior
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-a249ddf4cf53
+- id: f-p1-dream-sync-nft-null-body-parts
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-df208f9cb5d7
+- id: f-p1-dream-sync-nft-null-activity
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-3702a8352bf8
+- id: f-p1-dream-sync-nft-emotions-less-described
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-6b14ce7eb18f
+- id: f-p1-dream-sync-nft-children-people
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-770d348461b4
+- id: f-p1-dream-sync-nft-indirect-engagement-detail
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-1c6faa3a9b16
+- id: f-p1-dream-sync-nft-prediction-team-cohesion
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-f282ac41b6f7
+- id: f-p1-dream-sync-nft-model-detects-objects
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-c2810a6b7894
+- id: f-p1-dream-sync-nft-kapustin-markers-attract
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-330cfc51f264
+  - rel: cites
+    target: closed
+    key: g-14af2437cc97
+- id: f-p1-dream-sync-nft-kapustin-quality-control-claim
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-789a84e1aad0
+- id: f-p1-dream-sync-nft-limitation-subjects
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-19fd361b009e
+- id: f-p1-dream-sync-nft-no-funding-statement
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-37d56f1702ef
+- id: f-p1-dream-sync-nft-nft-topic-business-model
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-ee6b0cec62fc
+- id: f-p1-dream-sync-nft-nft-proposal-not-deployed
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-76119d6daae9
+- id: f-p1-dream-sync-nft-nft-four-models
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-225d17ef45fa
+- id: f-p1-dream-sync-nft-nft-model-two-chosen
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-e983928ae887
+- id: f-p1-dream-sync-nft-nft-context-pepe-growth
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-7daff7cdf252
+  - rel: cites
+    target: closed
+    key: g-97eed48190eb
+- id: f-p1-dream-sync-nft-nft-case-partly-funded
+  grounds:
+  - rel: cites
+    target: closed
+    key: g-729c788aeafd
+retired: []
