@@ -2529,8 +2529,8 @@ statements:
   - families[hyperbolic-field].summary_en
   - families[hyperbolic-field].summary_ru
   text:
-    en: across biological substrates — plant/seed growth, blood-plasma coagulation, yeast, crystal structure
-    ru: на биологических субстратах — рост растений/семян, свёртываемость плазмы крови, дрожжи, структура кристалла
+    en: across biological substrates — plant/seed growth, photographed blood-plasma samples, yeast, crystal structure
+    ru: на биологических субстратах — рост растений/семян, фотографии образцов плазмы крови, дрожжи, структура кристалла
   kind: claim
   basis: missing
   grounds:

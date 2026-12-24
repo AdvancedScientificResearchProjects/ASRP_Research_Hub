@@ -10,7 +10,7 @@
 
 Семейство **Hyperbolic Field** объединяет 6 исследований ASRP.
 
-Полевые исследования гипотезы «Hyperbolic Field» на биологических субстратах — рост растений/семян, свёртываемость плазмы крови, дрожжи, структура кристалла.
+Полевые исследования гипотезы «Hyperbolic Field» на биологических субстратах — рост растений/семян, фотографии образцов плазмы крови, дрожжи, структура кристалла.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-hyperbolic-field-mobile.ru.svg"><img src="../assets/visuals/family-hyperbolic-field.ru.svg" width="100%" alt="Hyperbolic Field"></picture>
 
