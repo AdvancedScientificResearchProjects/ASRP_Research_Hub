@@ -151,8 +151,10 @@ NC-лицензией или неясной лицензией, документ
   `python3 -m unittest discover -s tests` должен проходить.
 - Представления знаний (ADR-0006, стандарт знаний `asrp-knowledge/1.4` в `rules/` ASRP_All_Memory):
   после изменения `knowledge/` исследования (обновление субмодуля) или собственного `knowledge/` хаба
-  запустите (публичные исследования должны быть выгружены) `python3 tools/build_knowledge_views.py`, затем `--check` должен проходить. Никогда не
-  правьте `docs/knowledge/` вручную. Видимость — один флаг, `.asrp/knowledge-views.yaml` →
+  запустите `python3 tools/build_knowledge_views.py`, затем `--check` должен проходить. Никогда не
+  правьте `docs/knowledge/` вручную. Для представлений и графа публичные исследования должны быть выгружены,
+  иначе сборка останавливается с кодом 2 и печатает команду; `hyperbolic-saccharomyces` — 2,4 ГБ,
+  `hyperbolic-blood-plasma` — 948 МБ (читается только `knowledge/`). Видимость — один флаг, `.asrp/knowledge-views.yaml` →
   `hub_public`; он равен `true` (ADR-0007 D9) и должен оставаться `true` в каждом коммите: непубличное
   исследование тогда — заглушка с одним названием. Утверждения хаба с участником из непубличного
   исследования идут в закрытый модуль (`private/knowledge/claims.yaml`), а не в `knowledge/claims.yaml`.

@@ -22,6 +22,10 @@ python3 tools/build_knowledge_graph.py --check  # exit 1 if summary.json is stal
 python3 tools/build_knowledge_graph.py --kumu   # also knowledge_kumu.json (Kumu blueprint) in the build folder
 ```
 
+The public studies must be checked out (`git submodule update --init --checkout --filter=blob:none -- studies/<slug>`);
+if one is missing, the build and `--check` stop with exit code 2 and print the command. Two of them are large:
+`hyperbolic-saccharomyces` 2.4 GB and `hyperbolic-blood-plasma` 948 MB. Only their `knowledge/` folders are read.
+
 Only `summary.json` (counts and SHA-256 digests of the data, the template and the libraries) is committed, so
 `--check` proves that the committed corners still produce the same graph. The libraries in [`libs/`](libs/) are
 vendored once, unmodified; their MIT notices are in [`libs/THIRD_PARTY_LICENSES.md`](libs/THIRD_PARTY_LICENSES.md).

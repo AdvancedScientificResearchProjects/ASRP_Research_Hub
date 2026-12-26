@@ -73,7 +73,7 @@ claims:
   notes_en: 'Tension inside the agricultural corner: chance-level panels against 10/10. The yeast ordering is a different task (density scoring) and narrows the scope.'
   verification:
     semantic: pass
-    verified_by: agent:opus:hub-fixes-2026-12-26
+    verified_by: agent:opus:hub-review-2026-12-26
     verified_at: '2026-12-26'
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701
@@ -186,7 +186,7 @@ claims:
     note_en: n=3 trays, researcher-assigned post-hoc codes.
   verification:
     semantic: pass
-    verified_by: agent:opus:hub-fixes-2026-12-26
+    verified_by: agent:opus:hub-review-2026-12-26
     verified_at: '2026-12-26'
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701
@@ -237,8 +237,7 @@ claims:
     pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:ae99d279fb2c895581c471d55449035935ff29689fba80ff6ec733276d6e797b', ru: 'h1:a6cee74b8d59f817856899c4339bdbd60a37fd6d6008b7efe5acd8a1fe1024c0'}}
     relation: qualifies
     note_en: Mirroring the frame mirrored the verdict, guarding against pure position bias; but one frame, one model.
-    note_ru: Зеркальное отражение кадра зеркально поменяло вердикт, что защищает от чистого эффекта позиции; но один кадр
-      и одна модель.
+    note_ru: Зеркальное отражение кадра зеркально поменяло вердикт, что защищает от чистого эффекта позиции; но один кадр и одна модель.
   - finding: hyperbolic-agricultural:f-radish-blind-llm-ten-of-ten
     pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:1bbf2b0c171f14fbfc22d46fe46ac95fafb8af5a9b5fabd69618693e6cc4ab23', ru: 'h1:1f127fc27d44f3a9869461425a8dac3a3b9e077d49d693b154c0ee86ca7abb36'}}
     relation: qualifies
@@ -251,14 +250,15 @@ claims:
   - finding: hyperbolic-agricultural:f-pattern-embedding-llm-panel-chance-classification
     pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:0f28374e072b6e1b9c8430abcf3773ad224de6fbe2f8b05e0922016cc74689ed', ru: 'h1:b0efc3d51bbcf47b5fe6eb6871d2ff32b3f3c385b833a3f65f07f9559ec8e82e'}}
     relation: supports
+    note_en: 'Indirect support only: this panel scored 51%, at chance level, so it gives no above-chance verdict to explain.'
+    note_ru: 'Только косвенная поддержка: эта панель дала 51 %, на уровне случая, то есть вердикта выше случая здесь нет.'
   - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-blinding-at-scoring-only
     pin: {commit: 10d22dda71232189de264dcbea95cd10fd34852f, sha: {en: 'h1:a0ccc4bde93375333cb2d7c157491c2b00d20642f55a618816d84211444be935', ru: 'h1:7a66a18112f70dc5fd35a05858b77e266682604904c42749dc4c95650b35f49e'}}
     relation: supports
-  notes_en: 'Same method weakness in three corners: fixed letter map, single model family, blinding at scoring only; one study
-    tests orientation, another does not.'
+  notes_en: 'Same method weakness in three corners: fixed letter map, single model family, blinding at scoring only; one study tests orientation, another does not.'
   verification:
     semantic: pass
-    verified_by: agent:opus:hub-fixes-2026-12-26
+    verified_by: agent:opus:hub-review-2026-12-26
     verified_at: '2026-12-26'
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701

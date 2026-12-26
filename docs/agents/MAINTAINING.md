@@ -144,8 +144,10 @@ same pair form. Reference:
 - After changing a figure or a README, run `python3 tools/mobile_pictures.py` (offers the phone twin through
   `<picture>` and writes the folded figure description), then `python3 -m unittest discover -s tests` must pass.
 - Knowledge views (ADR-0006, knowledge standard `asrp-knowledge/1.4` in ASRP_All_Memory `rules/`): after a
-  study's `knowledge/` changed (submodule bump) or the hub's own `knowledge/` changed, run (public studies checked out)
+  study's `knowledge/` changed (submodule bump) or the hub's own `knowledge/` changed, run
   `python3 tools/build_knowledge_views.py`, then `--check` must pass. Never edit `docs/knowledge/` by hand.
+  The public studies must be checked out for the views and the graph, otherwise the build stops with exit code 2 and
+  prints the command; `hyperbolic-saccharomyces` is 2.4 GB and `hyperbolic-blood-plasma` 948 MB (only `knowledge/` is read).
   Visibility is one flag, `.asrp/knowledge-views.yaml` → `hub_public`; it is `true` (ADR-0007 D9) and must stay
   `true` in every commit: a non-public study is then a name-only stub. Hub claims with a member in a non-public study
   go to the closed module (`private/knowledge/claims.yaml`), not to `knowledge/claims.yaml`. Full texts in

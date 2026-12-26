@@ -22,6 +22,10 @@ python3 tools/build_knowledge_graph.py --check  # код 1, если summary.jso
 python3 tools/build_knowledge_graph.py --kumu   # ещё и knowledge_kumu.json (схема Kumu) в папке сборки
 ```
 
+Публичные исследования должны быть выгружены (`git submodule update --init --checkout --filter=blob:none -- studies/<slug>`);
+если хотя бы одного нет, сборка и `--check` останавливаются с кодом 2 и печатают команду. Два из них большие:
+`hyperbolic-saccharomyces` — 2,4 ГБ и `hyperbolic-blood-plasma` — 948 МБ. Читаются только их папки `knowledge/`.
+
 В git лежит только `summary.json` (счётчики и SHA-256 данных, шаблона и библиотек), поэтому `--check` доказывает,
 что закоммиченные уголки дают тот же граф. Библиотеки в [`libs/`](libs/) лежат один раз, без изменений; их
 MIT-уведомления — в [`libs/THIRD_PARTY_LICENSES.md`](libs/THIRD_PARTY_LICENSES.md).
