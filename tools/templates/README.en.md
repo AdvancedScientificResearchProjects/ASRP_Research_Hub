@@ -117,8 +117,8 @@ ASRP_Research_Hub/
 └── tools/                    generators: build_pages.py, build_visuals.py, check_links.py …
 ```
 
-Every page under `docs/` and this README are generated from `metadata.yaml` by `tools/build_pages.py`; never edit
-them by hand. Agents start at [`AGENTS.md`](AGENTS.md).
+The index, study, family, publication, patent and channel pages under `docs/` and this README are generated from `metadata.yaml` by `tools/build_pages.py`; never edit
+them by hand. The history pages and `docs/agents/` are written by hand. Agents start at [`AGENTS.md`](AGENTS.md).
 
 ## Security
 

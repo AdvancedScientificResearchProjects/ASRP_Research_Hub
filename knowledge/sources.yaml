@@ -4047,7 +4047,7 @@ sources:
   authors:
   - Hameroff S
   - Penrose R
-  year: 2013
+  year: 2014
   venue: Physics of Life Reviews 11:39-78
   ids:
     doi: 10.1016/j.plrev.2013.08.002
@@ -6055,8 +6055,8 @@ sources:
     openalex: W4297790529
   peer_review: 'no'
   publisher_affiliation: independent
-  retracted: unknown
-  access: open
+  retracted: 'yes'   # withdrawn by OSF on 2023-12-18
+  access: closed
   license: CC-BY-SA
   file: null
   sha256: null

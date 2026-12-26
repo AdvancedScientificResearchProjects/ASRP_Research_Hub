@@ -1034,7 +1034,7 @@ def study_card(d: dict, s: dict, lang: str, w: int) -> str:
             (t["patent_app"](s["patent"]) + ". " if s.get("patent") else "") +
             f'{t["card_out"]}: ' + ("; ".join(f'{_label(o, lang)} ({t["kind_short"][o["kind"]]}, '
                                              f'{o["year"] or "—"})' for o in outs) or t["card_none"]) +
-            (f'. {t["card_ev"]}: {ev_counts(ev)}' if ev else ""))
+            (f' {t["card_ev"]}: {ev_counts(ev)}.' if ev else ""))
     return cv.svg(y, f'{name} — {t["study_k"].lower()}', desc)
 
 

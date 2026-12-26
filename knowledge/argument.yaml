@@ -2,12 +2,12 @@ standard: asrp-knowledge/1.0
 corner: research-hub
 thesis:
   id: t-hub-reports
-  claim_en: The hub's reports are ASRP's own publications that state the Banchenko programme's claims; they are mostly self-published
-    and self-cited, the literature they cite is mostly adjacent rather than a direct test, and the data they show do not lift
-    any claim above E1.
-  claim_ru: Отчёты хаба — собственные публикации ASRP, излагающие утверждения программы Банченко; они в основном изданы и
-    цитируются самими авторами, литература, на которую они ссылаются, в основном смежная, а не прямая проверка, а показанные
-    данные не поднимают ни одно утверждение выше E1.
+  claim_en: 'The hub''s reports are ASRP''s own publications that state the Banchenko programme''s claims; they share authors with the programme
+    and are not independent validation, the literature they cite is mostly adjacent rather than a direct test, and the data they show do not lift any
+    claim above E1. Of the 11 works in the hub registry as of 24 December 2026, 3 are self-published by ASRP and 6 appeared with outside publishers.'
+  claim_ru: 'Отчёты хаба — собственные публикации ASRP, излагающие утверждения программы Банченко; у них общие с программой авторы, и независимой
+    проверкой они не служат, литература, на которую они ссылаются, в основном смежная, а не прямая проверка, а показанные данные не поднимают ни
+    одно утверждение выше E1. Из 11 работ, указанных в реестре хаба на 24 декабря 2026 года, 3 изданы самой ASRP, 6 вышли у внешних издателей.'
   source_locator: README.md:144
   context:
     for:

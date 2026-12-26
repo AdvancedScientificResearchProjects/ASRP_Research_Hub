@@ -10,7 +10,7 @@
 
 The **Dream research** family groups 1 ASRP study.
 
-Lucid-dream induction, mnemonic dream synchronization, and the economics of transcendental-state markets — the author's proposed input to GFS/GMS; no results claimed. These are small studies and conceptual papers by the authors; none has been independently replicated.
+Lucid-dream induction, mnemonic dream synchronization, and the economics of transcendental-state markets — the author's proposed input to GFS/GMS. The results reported rest mostly on the participants' own reports. These are small studies and conceptual papers by the authors; none has been independently replicated.
 
 <picture><source media="(max-width: 600px)" srcset="../assets/visuals/family-dream-research-mobile.en.svg"><img src="../assets/visuals/family-dream-research.en.svg" width="100%" alt="Dream research"></picture>
 

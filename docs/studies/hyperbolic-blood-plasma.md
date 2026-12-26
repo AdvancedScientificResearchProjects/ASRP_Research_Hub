@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-Blood plasma — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_BloodPlasma\_Study. Patent application KZ 2025/1095.1 — not granted. Linked outputs: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (own imprint, 2026); Fractal Biomedical Hyperbolic Field System — KZ 2025/1095.1 (patent application, 2025)
+Blood plasma — Hyperbolic Field. PUBLIC; Available; ASRP\_Hyperbolic\_Field\_BloodPlasma\_Study. Patent application KZ 2025/1095.1 — not granted. Linked outputs: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (own imprint, 2026); Fractal Biomedical Hyperbolic Field System — KZ 2025/1095.1 (patent application, 2025) Knowledge corner: E0 87 · E1 204 · E2 0 · E3 0 · E4 0.
 
 </details>
 
@@ -45,7 +45,7 @@ An exploratory laboratory pilot, not a clinical study, in which plasma from 7 do
 
 ## Knowledge views
 
-No findings recorded yet.
+Findings, contradictions and evidence levels across studies: [Knowledge views](../knowledge/README.md).
 
 ## Other studies in this family
 

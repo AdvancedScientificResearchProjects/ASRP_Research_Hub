@@ -94,13 +94,13 @@ L = {
         study_word="study", studies_word="studies", planned="Planned, no repository yet",
         pubs_by_year="By year", caveats_title="Caveats (label, don't assert)",
         provenance=("**DOI provenance note.** This registry has a documented history of misattributed DOIs; "
-                    "`10.17605/OSF.IO/P9KHU` is an OSF project DOI, not the GMS/GFS paper (`10.33140/JIBF.03.01.03`); "
+                    "`10.17605/OSF.IO/P9KHU` is an OSF registration DOI, not the GMS/GFS paper (`10.33140/JIBF.03.01.03`); "
                     "`10.33425/2690-8077.1119` belongs to the Forecasting paper, not to Inspira-X."),
         pat_note=("These are patent applications, not granted patents, and a patent application is not scientific "
                   "validation of the described effect. Stages and the full registry (7 filings in 6 families): "
                   "[ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub)."),
         grounds="Linked study (applicant's statement)", application="Application", pat_status="Note", link="Repository", stream_status="Status",
-        sitemap_lead="Every page of the hub, generated from [`metadata.yaml`]({}).",
+        sitemap_lead="Map of the hub, generated from [`metadata.yaml`]({}). The history pages and the guides are written by hand.",
         agents="Guides for agents and maintainers", reading="Reading the registry", maintaining="Working with the registry",
         phone="Checking on a phone", machine="Machine-readable", sections="Sections",
         hub_link="ASRP Research Hub",
@@ -153,13 +153,13 @@ L = {
         study_word="исследование", studies_word="исследований", planned="Запланировано, репозитория пока нет",
         pubs_by_year="По годам", caveats_title="Оговорки (помечать, а не утверждать)",
         provenance=("**О происхождении DOI.** У реестра задокументирована история ошибочно приписанных DOI; "
-                    "`10.17605/OSF.IO/P9KHU` — DOI проекта OSF, а не статьи GMS/GFS (`10.33140/JIBF.03.01.03`); "
+                    "`10.17605/OSF.IO/P9KHU` — DOI регистрации OSF, а не статьи GMS/GFS (`10.33140/JIBF.03.01.03`); "
                     "`10.33425/2690-8077.1119` относится к статье о прогнозировании, а не к Inspira-X."),
         pat_note=("Это патентные заявки, а не выданные патенты; патентная заявка не является научным подтверждением "
                   "описанного эффекта. Стадии и полный реестр (7 заявок по 6 изобретениям): "
                   "[ASRP_Patents_Hub](https://github.com/AdvancedScientificResearchProjects/ASRP_Patents_Hub)."),
         grounds="Связанное исследование (по заявлению заявителя)", application="Заявка", pat_status="Примечание", link="Репозиторий", stream_status="Статус",
-        sitemap_lead="Все страницы хаба, сгенерированные из [`metadata.yaml`]({}).",
+        sitemap_lead="Карта хаба, сгенерированная из [`metadata.yaml`]({}). Страницы истории и руководства написаны вручную.",
         agents="Руководства для агентов и сопровождающих", reading="Как читать реестр", maintaining="Как работать с реестром",
         phone="Проверка на телефоне", machine="Машиночитаемо", sections="Разделы",
         hub_link="Научный хаб ASRP",

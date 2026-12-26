@@ -223,7 +223,8 @@ def v_contradictions(h: Hub):
 
 
 WORDS = {False: {'proven': 'documented'},
-         True: {'proven': 'задокументировано', 'stated': 'заявлено', 'open': 'открыто', 'refuted': 'опровергнуто'}}  # readers do not see `proven`
+         True: {'proven': 'задокументировано', 'stated': 'заявлено', 'open': 'открыто', 'refuted': 'опровергнуто',
+                'failed-check': 'не прошёл проверку', 'missing': 'отсутствует', 'private': 'закрыто'}}  # readers do not see `proven`
 
 
 def v_blast(h: Hub):
@@ -511,8 +512,20 @@ def render_feed(old_feed: str, changes: list[tuple], today: dt.date) -> str:
 
 # ---------------------------------------------------------------- io
 
+def not_fetched(meta: dict, root: Path = ROOT) -> list[str]:
+    """Public studies whose submodule folder is empty: their findings cannot be read, which is not "no findings"."""
+    return [s["slug"] for s in meta.get("studies", []) if s.get("visibility") == "public"
+            and not any((root / "studies" / s["slug"]).glob("*"))]
+
+
 def load_hub(today: dt.date) -> Hub:
     meta = yaml.safe_load((ROOT / "metadata.yaml").read_text(encoding="utf-8"))
+    empty = not_fetched(meta)
+    if empty:
+        print("not built, public studies are not checked out: " + ", ".join(empty) +
+              "\nrun: git submodule update --init --checkout --filter=blob:none -- " +
+              " ".join(f"studies/{s}" for s in empty) + "   (only their knowledge/ folder is read)", file=sys.stderr)
+        raise SystemExit(2)
     cfg = yaml.safe_load(CONFIG.read_text(encoding="utf-8")) if CONFIG.exists() else {}
     corners = [Corner.load(HUB, ROOT, "private" if not cfg.get("hub_public") else "public")]
     closed = read_yaml(ROOT / "private" / "knowledge" / "claims.yaml")   # closed module (ADR-0007 D9), if checked out

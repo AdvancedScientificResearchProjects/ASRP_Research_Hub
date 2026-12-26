@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-UAP reverse engineering — UAP / cybernetics. PUBLIC; Descriptive results; ASRP\_UAP\_Reverse\_Engineering\_Study. Linked outputs: No linked publications or patent applications yet.
+UAP reverse engineering — UAP / cybernetics. PUBLIC; Descriptive results; ASRP\_UAP\_Reverse\_Engineering\_Study. Linked outputs: No linked publications or patent applications yet. Knowledge corner: E0 216 · E1 312 · E2 6 · E3 0 · E4 0.
 
 </details>
 
@@ -35,7 +35,7 @@ A multi-track research hub (11 tracks) that asks whether an unusual object can b
 
 ## Knowledge views
 
-The study reports descriptive results only; no findings are recorded in the hub yet.
+Findings, contradictions and evidence levels across studies: [Knowledge views](../knowledge/README.md).
 
 ## How to cite this page
 

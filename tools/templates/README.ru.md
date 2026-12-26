@@ -117,7 +117,7 @@ ASRP_Research_Hub/
 └── tools/                    генераторы: build_pages.py, build_visuals.py, check_links.py …
 ```
 
-Каждую страницу в `docs/` и этот README генерирует `tools/build_pages.py` из `metadata.yaml`; вручную их не править.
+Указатели и страницы исследований, семейств, публикаций, патентов и каналов в `docs/`, а также этот README генерирует `tools/build_pages.py` из `metadata.yaml`; вручную их не править. Страницы истории и `docs/agents/` написаны вручную.
 Агенты начинают с [`AGENTS.md`](AGENTS.md).
 
 ## Безопасность

@@ -8,7 +8,7 @@
 
 # Site map
 
-Every page of the hub, generated from [`metadata.yaml`](../metadata.yaml).
+Map of the hub, generated from [`metadata.yaml`](../metadata.yaml). The history pages and the guides are written by hand.
 
 14 studies (5 public, 9 not yet published) · 11 publications · 6 patent applications
 

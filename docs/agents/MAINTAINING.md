@@ -143,8 +143,8 @@ same pair form. Reference:
   `hub.visibility` is `private`, errors once it is `public`).
 - After changing a figure or a README, run `python3 tools/mobile_pictures.py` (offers the phone twin through
   `<picture>` and writes the folded figure description), then `python3 -m unittest discover -s tests` must pass.
-- Knowledge views (ADR-0006, knowledge standard `asrp-knowledge/1.0` in ASRP_All_Memory `rules/`): after a
-  study's `knowledge/` changed (submodule bump) or the hub's own `knowledge/` changed, run
+- Knowledge views (ADR-0006, knowledge standard `asrp-knowledge/1.4` in ASRP_All_Memory `rules/`): after a
+  study's `knowledge/` changed (submodule bump) or the hub's own `knowledge/` changed, run (public studies checked out)
   `python3 tools/build_knowledge_views.py`, then `--check` must pass. Never edit `docs/knowledge/` by hand.
   Visibility is one flag, `.asrp/knowledge-views.yaml` → `hub_public`; it is `true` (ADR-0007 D9) and must stay
   `true` in every commit: a non-public study is then a name-only stub. Hub claims with a member in a non-public study

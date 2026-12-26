@@ -9,7 +9,7 @@
 На странице три отдельные группы:
 
 1. [Пересмотры, записанные в самом исследовании или реестре](#1-записано-в-исследовании-или-реестре).
-2. [Утверждения, которые опровергла проверка в открытой памяти ASRP](#2-опровергнуто-проверкой). Сам источник утверждения при этом может оставаться прежним.
+2. [Утверждения, которые проверка в открытой памяти ASRP опровергла или не подтвердила](#2-опровергнуто-или-не-подтверждено-проверкой). Сам источник утверждения при этом может оставаться прежним.
 3. [Что не пересмотрено](#3-не-пересмотрено), хотя данные слабее формулировки.
 
 Слово «пересмотрели» относится только к первой группе. Ссылки `f:` ведут на факт в памяти. Цитаты из английских источников даны в переводе.
@@ -33,7 +33,7 @@
 
 - **Было.** Исследование ожидало, что на канале 19 клетки будут тоньше, а деление быстрее ([отчёт, строка 19](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L19), [строка 201](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L201)).
 - **Стало, вторая версия отчёта, 09.06.2026.** На этом наборе снимков прогноз «не подтверждён» ([отчёт, строка 13](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L13)).
-- **Почему.** Клетки оказались примерно на 7,6% меньше, но не более вытянутыми.
+- **Почему.** Клетки оказались примерно на 7,6% меньше, но не более вытянутыми; при этом меньше контроля они были на всех каналах, поэтому размер не указывает именно на канал 19.
 
 ### Дрожжи: регистрация до сбора данных
 
@@ -75,20 +75,20 @@
 - **Идентификаторы, 24.12.2026.** `jgt3h` теперь описан как страница проекта, а не регистрация ([строка 9](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/14b87692f8901f6ffeda93c9ac70379be228727e/CHANGELOG.md?plain=1#L9)) [f:osf.prereg-jgt3h-2026-04-22](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22). P9KHU больше не выдаётся за DOI статьи о GMS/GFS ([строка 10](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/14b87692f8901f6ffeda93c9ac70379be228727e/CHANGELOG.md?plain=1#L10)); [примечание об этом](publications/README.ru.md) есть и в этом хабе [f:pub-gms-gfs-whitepaper.p9khu-not-article-doi](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.p9khu-not-article-doi).
 - **Плазма крови, 24.12.2026.** На странице достижений теперь сказано, что исследование не измеряло свёртывание напрямую и что эффект не подтверждён ([строка 23](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/14b87692f8901f6ffeda93c9ac70379be228727e/docs/TRACK_RECORD.md?plain=1#L23)). В истории изменений отмечены похожие исправления ещё на двух страницах ([строка 17](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/14b87692f8901f6ffeda93c9ac70379be228727e/CHANGELOG.md?plain=1#L17)).
 
-## 2. Опровергнуто проверкой
+## 2. Опровергнуто или не подтверждено проверкой
 
 Это итоги проверок для памяти ASRP. Исправлений от самих авторов или издателей не найдено.
 
-- **Синхронизация снов «подтвердилась»** (пресса, 05.09.2023). В статье 2024 года нет группы сравнения и названо другое объяснение [f:public-claims.dream-sync-confirmed-2023](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023). См. [досье](families/dream-synchronisation-dossier.ru.md).
-- **GFS выиграла хакатон Theta EuroCon 2025**. На странице по ссылке награды нет [f:theta-hackathon-berlin.c12-win](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.c12-win).
+- **Не подтверждено: синхронизация снов «подтвердилась»** (пресса, 05.10.2023). В статье 2024 года нет группы сравнения и названо другое объяснение; в памяти это утверждение открыто, а не опровергнуто [f:public-claims.dream-sync-confirmed-2023](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023). См. [досье](families/dream-synchronisation-dossier.ru.md).
+- **Не подтверждено: GFS выиграла хакатон Theta EuroCon 2025**. На странице по ссылке 11.08.2026 награды не было, списка победителей не найдено: не документированы ни победа, ни её отсутствие [f:theta-hackathon-berlin.c12-win](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.c12-win).
 - **Inspira-X «клинически валидирован»**. Статья этого не подтверждает [f:pub-inspira-x-validation.c18-validated](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-validated).
 - **QTDSA — «биохрональная сенсорная линия»**. Репозиторий описывает метрологическую концепцию [f:qtdsa.c24-biochronal](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/qtdsa.md#qtdsa.c24-biochronal).
-- **На кристалл отреагировали 18 человек из 20** (школьная статья, 29.09.2025). В исходной работе у 11 показатель вырос, у 7 снизился, у 2 не изменился [f:crystals-chakras-article-2025.lai-2012-checked-against-primary](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary).
+- **Дельта- и альфа-волны усилились у 18 человек из 20, касавшихся кристалла** (школьная статья, 29.09.2025). В исходной работе у 11 показатель вырос, у 7 снизился, у 2 не изменился [f:crystals-chakras-article-2025.lai-2012-checked-against-primary](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary).
 - **`m9h6g` — протокол DAAT**. Идентификатор ведёт на учётную запись пользователя [f:hyperbolic-daat-crystal.osf-m9h6g](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g).
 
 ## 3. Не пересмотрено
 
-- **Публикации в прессе от 05.09.2023 и 25.03.2024** по-прежнему сообщают, что синхронизация снов подтвердилась.
+- **Публикации в прессе от 05.10.2023 и 25.03.2024** по-прежнему сообщают, что синхронизация снов подтвердилась.
 - **Статья 2026 года о гиперболическом поле** называет свой сигнал «воспроизводимым, но предварительным… не доказательством» [f:pub-chrono-regulatory.self-verdict-not-proof](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.self-verdict-not-proof). На главной странице плазмы теперь сказано, что отчёты слово «воспроизводимый» не подтверждают, на странице дрожжей — «ещё нет». Статья не изменилась.
 - **Статья 2024 года о синхронизации снов** сообщает о снижении числа осознанных снов на 33% ([с. 9](../reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf#page=9)). По её же числам, 62 и 48, выходит около 23%. Опубликованной поправки не найдено.
 - **Страница экосистемы** по-прежнему пишет, что внешняя теория трёхмерного времени даёт «строгую физическую основу» гипотезе ASRP ([строка 179, на английском](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/14b87692f8901f6ffeda93c9ac70379be228727e/whitepaper/README.md?plain=1#L179)). Другая страница того же проекта помечает эту связь как непроверенную ([строка 134, на английском](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/14b87692f8901f6ffeda93c9ac70379be228727e/docs/PATHS_TO_MONEY_RESEARCH.md?plain=1#L134)).

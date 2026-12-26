@@ -68,7 +68,7 @@ clone.
 ## Privacy
 
 Private studies stay private. The hub's own visibility and classification are in `metadata.yaml` and
-[`.asrp/project.yaml`](../../.asrp/project.yaml) (the hub is going public soon, so don't assume either way). Do not copy
+[`.asrp/project.yaml`](../../.asrp/project.yaml) (the hub is public: anyone can read what is committed here). Do not copy
 content of private studies into anything meant for outside use. Author lists in `reports/<slug>/metadata.yaml` are public bylines;
 never add or repeat contact or other personal data (see [`SECURITY.md`](../../SECURITY.md)).
 The knowledge views are built with `hub_public: true`: a non-public study appears there by name only. Its findings

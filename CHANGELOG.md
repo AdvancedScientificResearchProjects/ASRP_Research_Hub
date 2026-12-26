@@ -16,6 +16,13 @@ All notable changes to this repository. Format: [Keep a Changelog](https://keepa
   (ADR-0018 of ASRP_All_Memory). Invisible claim marks in the README templates; pins in `knowledge/claims.yaml`.
 
 ### Changed
+- Knowledge views, the graph summary and the evidence figure rebuilt with the five public studies checked out: 6 knowledge
+  corners and 1663 findings instead of 1 and 344. The builder now stops when a public study is not checked out.
+- `knowledge/claims.yaml`, `knowledge/argument.yaml`: four statements narrowed to what their sources show (above-chance
+  model verdicts, blinded panels, percipient sessions, who published the reports).
+- History pages: two claims moved from "refuted" to "not confirmed", as in ASRP's memory; the first press piece on dream
+  synchronisation is dated 2023-10-05, as on the publisher's page; earlier records from 2020, 2023 and 2024 added.
+- OSF `P9KHU` is called a registration, not a project. The Hameroff and Penrose review is dated 2014.
 - The asrp.science journal is shown as public: `journal/documents` now points to the public repository
   `ASRP_ASRP.science_Documents`, no longer to a private one.
 - `knowledge/claims.yaml`: four relations corrected and two links removed after review; the claim that blinded LLM panels
