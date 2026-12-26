@@ -35,10 +35,10 @@ claims:
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701
 - id: c-blind-llm-panels-near-chance-on-field-images
-  claim_en: Blinded LLM panels asked to tell hyperbolic-field-treated images from control perform at or near chance; the few
-    above-chance results are single runs or single frames.
-  claim_ru: Слепые панели LLM, различающие изображения под гиперболическим полем и контроль, дают результат на уровне случая;
-    редкие результаты выше случая - единичные прогоны или один кадр.
+  claim_en: 'Blinded LLM panels asked to tell hyperbolic-field-treated images from control mostly perform at or near chance. The above-chance results are single runs, single frames, or the batch series of the blood-plasma report (3
+    runs per provider: channel 19 was picked in 7 of 15 verdicts by GPT-5 and in 8 of 15 by Perplexity, against a 33% baseline); that report calls its sample too small for significance testing, and channel 19 was always sample B.'
+  claim_ru: 'Слепые панели LLM, различающие изображения под гиперболическим полем и контроль, в основном дают результат на уровне случая или близко к нему. Результаты выше случая — это единичные прогоны, один кадр либо пакетная серия из отчёта
+    по плазме крови (по 3 прогона на модель: канал 19 выбран в 7 из 15 вердиктов у GPT-5 и в 8 из 15 у Perplexity при базовом уровне 33 %); сам отчёт считает выборку слишком малой для проверки значимости, а канал 19 всегда был образцом B.'
   members:
   - finding: hyperbolic-agricultural:f-pattern-embedding-llm-panel-chance-classification
     pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:0f28374e072b6e1b9c8430abcf3773ad224de6fbe2f8b05e0922016cc74689ed', ru: 'h1:b0efc3d51bbcf47b5fe6eb6871d2ff32b3f3c385b833a3f65f07f9559ec8e82e'}}
@@ -69,12 +69,12 @@ claims:
     pin: {commit: 10d22dda71232189de264dcbea95cd10fd34852f, sha: {en: 'h1:f4b049c73be50b688a386e26afc6c3188c63670daa77c17a5fdb4ee5beee6a37', ru: 'h1:54410d788dcd957ed38362eb5c8f94c9184a6de2b3015f82da96df4ef02b4cd4'}}
     relation: qualifies
     note_en: Blind LLM ranks CH17 highest, CH21 lowest.
-  notes_en: 'Tension inside the agricultural corner: chance-level panels against 10/10. The yeast ordering is a different task
-    (density scoring) and narrows the scope.'
+  - {finding: 'hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-batch-blinded-gpt5-perplexity', relation: qualifies, pin: {commit: fb44dbf2790c47bddb3e294a04c39bee4a693795, sha: {en: 'h1:e468b8cff07a0d657259e6753c21b0649cb4d6cefff68a9a5eb68a1f06f16979', ru: 'h1:897944c1127188ed07436e0d085b0e36e979345671ec014b939507cb68715696'}}}
+  notes_en: 'Tension inside the agricultural corner: chance-level panels against 10/10. The yeast ordering is a different task (density scoring) and narrows the scope.'
   verification:
     semantic: pass
-    verified_by: agent:opus:evidence_reviewer
-    verified_at: '2026-12-24'
+    verified_by: agent:opus:hub-review-2026-12-26
+    verified_at: '2026-12-26'
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701
 - id: c-unblinded-llm-image-analysis-label-primed
@@ -166,10 +166,10 @@ claims:
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701
 - id: c-percipient-sessions-lack-blinding-and-baseline
-  claim_en: Percipient (ECP) sessions in ASRP studies are single, partly unblinded sessions with post-hoc scoring and no chance
-    baseline, so they can only generate hypotheses.
-  claim_ru: Сессии с перципиентами (ECP) в исследованиях ASRP - единичные, частично не слепые, со скорингом после раскрытия
-    и без базовой вероятности, поэтому годятся лишь для генерации гипотез.
+  claim_en: 'The percipient (ECP) sessions of the UAP study (2026-04-04: blinding compromised for two of three percipients, scoring after disclosure, no chance baseline) and of the plant study (2026-06-30: blind, but codes assigned afterwards by the
+    researcher and no objective metric) can only generate hypotheses. Not covered: the blind survey in ASRP article 003 (DOI 10.66082/asrp-2026-003), which had an objective key and came out at chance level (6 of 10 correct, one percipient, p ≈ 0.38).'
+  claim_ru: 'Сеансы с перципиентами (ECP) в исследовании UAP (2026-04-04: ослепление нарушено у двух из трёх перципиентов, скоринг после раскрытия, базовая вероятность не вычислена) и в исследовании растений (2026-06-30: слепой, но коды присвоены исследователем
+    постфактум и объективной метрики нет) годятся лишь для генерации гипотез. Не охвачен слепой опрос из статьи ASRP 003 (DOI 10.66082/asrp-2026-003): у него был объективный ключ, а результат оказался на уровне случайности (6 верных из 10, один перципиент, p ≈ 0,38).'
   members:
   - finding: uap-reverse-engineering:f-track1-experiment-ecp-blinding-compromised
     pin: {commit: bf271b6600b7005ef95388654e1e7f97787829ec, sha: {en: 'h1:48fcbe3888028fd8d6e390c6543556e54e63ada89007b0dc8562c8d495177f10', ru: 'h1:08b3fa39dc8b31ec8029409acb1c7a676723d0a813cb87d149e07d12ba62138f'}}
@@ -186,8 +186,8 @@ claims:
     note_en: n=3 trays, researcher-assigned post-hoc codes.
   verification:
     semantic: pass
-    verified_by: agent:opus:run-research-hub-0702
-    verified_at: '2026-12-07'
+    verified_by: agent:opus:hub-review-2026-12-26
+    verified_at: '2026-12-26'
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701
 - id: c-nominal-p-values-in-pilots-are-uncorrected-or-descriptive
@@ -222,43 +222,43 @@ claims:
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701
 - id: c-blinded-llm-scoring-position-and-orientation-confound
-  claim_en: Above-chance verdicts of a blinded vision-LLM on treated versus control images show a field effect.
-  claim_ru: Выше-случайные вердикты слепой vision-LLM по снимкам обработанных и контрольных образцов показывают действие поля.
+  claim_en: 'Above-chance verdicts of a blinded vision-LLM on treated versus control images do not by themselves show a field effect: with a fixed letter map, a single model family or a single frame, other explanations remain open.'
+  claim_ru: 'Вердикты слепой vision-LLM выше случайного по снимкам обработанных и контрольных образцов сами по себе не показывают действия поля: при постоянной разметке буквами, единственном семействе моделей или единственном кадре остаются возможны другие объяснения.'
   members:
   - finding: hyperbolic-blood-plasma:f-blinded-llm-and-cv-ml-position-confounded-with-channel
     pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:178647cee78ac67820120c41d8c4d27525b06494d8025e16c5d94490b2cb90d7', ru: 'h1:c7eaf8f96593fa7bc421115281e5aed2f835bdcbefd3c96e24a3d371df52c688'}}
-    relation: undermines
+    relation: supports
     note_en: Channel 19 is always letter B, so position preference looks like recognition.
     note_ru: Канал 19 всегда обозначен буквой B, поэтому предпочтение позиции выглядит как распознавание.
   - finding: hyperbolic-blood-plasma:f-claimed-vs-shown-and-ecosystem-audit-gemini-11-of-19-position
     pin: {commit: f7f96163b682e171cc10a21cbc4ba3d10eac67b7, sha: {en: 'h1:74e0a5882d4db10e1095d9d5aef2fef1fff0385479982ed7562a84658a5e1ea5', ru: 'h1:cd68d84f9e1092611954d03f4b611ebdbc714531d870258d12badfc3cacb53ce'}}
-    relation: undermines
+    relation: supports
   - finding: hyperbolic-agricultural:f-radish-blind-llm-flip-verdict-mirrors
     pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:ae99d279fb2c895581c471d55449035935ff29689fba80ff6ec733276d6e797b', ru: 'h1:a6cee74b8d59f817856899c4339bdbd60a37fd6d6008b7efe5acd8a1fe1024c0'}}
     relation: qualifies
     note_en: Mirroring the frame mirrored the verdict, guarding against pure position bias; but one frame, one model.
-    note_ru: Зеркальное отражение кадра зеркально поменяло вердикт, что защищает от чистого эффекта позиции; но один кадр
-      и одна модель.
+    note_ru: Зеркальное отражение кадра зеркально поменяло вердикт, что защищает от чистого эффекта позиции; но один кадр и одна модель.
   - finding: hyperbolic-agricultural:f-radish-blind-llm-ten-of-ten
     pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:1bbf2b0c171f14fbfc22d46fe46ac95fafb8af5a9b5fabd69618693e6cc4ab23', ru: 'h1:1f127fc27d44f3a9869461425a8dac3a3b9e077d49d693b154c0ee86ca7abb36'}}
-    relation: supports
+    relation: qualifies
   - finding: hyperbolic-agricultural:f-radish-blind-llm-single-model-family
     pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:2a534a7f404fbe560fccd75903ef705f70339b39a2b46d389f0a26baf3924adb', ru: 'h1:c52a5759b1bd93c969ec7399f944ced30b68c90e227c8c627f783cd0279de5b8'}}
-    relation: qualifies
+    relation: supports
   - finding: hyperbolic-agricultural:f-radish-blind-llm-single-frame-no-replication
     pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:40c1ee5bd46e57df23dd7a6ebefd5a554d3907525d6ab722f56b6af7661a3e33', ru: 'h1:25b3ba64be94b1e20a6052ccf67c915f8e08f8d6f7d3df3ae29553198d29df40'}}
-    relation: undermines
+    relation: supports
   - finding: hyperbolic-agricultural:f-pattern-embedding-llm-panel-chance-classification
     pin: {commit: 718ce29fc26c38e98df707507907eb771175a7af, sha: {en: 'h1:0f28374e072b6e1b9c8430abcf3773ad224de6fbe2f8b05e0922016cc74689ed', ru: 'h1:b0efc3d51bbcf47b5fe6eb6871d2ff32b3f3c385b833a3f65f07f9559ec8e82e'}}
-    relation: undermines
+    relation: supports
+    note_en: 'Indirect support only: this panel scored 51%, at chance level, so it gives no above-chance verdict to explain.'
+    note_ru: 'Только косвенная поддержка: эта панель дала 51 %, на уровне случая, то есть вердикта выше случая здесь нет.'
   - finding: hyperbolic-saccharomyces:f-p1-thesis-readme-blinding-at-scoring-only
     pin: {commit: 10d22dda71232189de264dcbea95cd10fd34852f, sha: {en: 'h1:a0ccc4bde93375333cb2d7c157491c2b00d20642f55a618816d84211444be935', ru: 'h1:7a66a18112f70dc5fd35a05858b77e266682604904c42749dc4c95650b35f49e'}}
-    relation: undermines
-  notes_en: 'Same method weakness in three corners: fixed letter map, single model family, blinding at scoring only; one study
-    tests orientation, another does not.'
+    relation: supports
+  notes_en: 'Same method weakness in three corners: fixed letter map, single model family, blinding at scoring only; one study tests orientation, another does not.'
   verification:
     semantic: pass
-    verified_by: agent:opus:evidence_reviewer
-    verified_at: '2026-12-24'
+    verified_by: agent:opus:hub-review-2026-12-26
+    verified_at: '2026-12-26'
   as_of: '2026-12-07'
   origin: agent:2026-12-07:run-research-hub-0701

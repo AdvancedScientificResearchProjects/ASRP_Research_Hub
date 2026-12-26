@@ -52,7 +52,13 @@
 
 </details>
 
-<!-- figure-slot: evidence-strip — no docs/assets/visuals/evidence-strip.ru.svg yet; page figures are written by tools/build_hub_figures.py -->
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/evidence-strip-mobile.ru.svg"><img src="docs/assets/visuals/evidence-strip.ru.svg" width="100%" alt="Сила доказательств: выводы публичных исследований по уровню доказательности"></picture>
+
+<details><summary>Описание рисунка</summary>
+
+1319 выводов в 5 уголках знаний по уровню доказательности. Все уголки: E0 403 · E1 898 · E2 18 · E3 0 · E4 0. Сельское хозяйство: E0 22 · E1 183 · E2 8 · E3 0 · E4 0 (213 выводов); Плазма крови: E0 87 · E1 204 · E2 0 · E3 0 · E4 0 (291 вывод); Дрожжи (S. cerevisiae): E0 61 · E1 167 · E2 4 · E3 0 · E4 0 (232 вывода); Реверс-инжиниринг UAP: E0 216 · E1 312 · E2 6 · E3 0 · E4 0 (534 вывода); Массив сенсоров QTDSA: E0 17 · E1 32 · E2 0 · E3 0 · E4 0 (49 выводов). Число выводов по уровню подтверждения, записанному для них (ADR-0006). Это карта того, насколько сильно что-то показано, а не вердикт об истинности.
+
+</details>
 
 ## Обзор
 
@@ -152,7 +158,7 @@ ASRP_Research_Hub/
 └── tools/                    генераторы: build_pages.py, build_visuals.py, check_links.py …
 ```
 
-Каждую страницу в `docs/` и этот README генерирует `tools/build_pages.py` из `metadata.yaml`; вручную их не править.
+Указатели и страницы исследований, семейств, публикаций, патентов и каналов в `docs/`, а также этот README генерирует `tools/build_pages.py` из `metadata.yaml`; вручную их не править. Страницы истории и `docs/agents/` написаны вручную.
 Агенты начинают с [`AGENTS.md`](AGENTS.md).
 
 ## Безопасность

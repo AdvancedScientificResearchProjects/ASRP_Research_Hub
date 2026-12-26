@@ -43,7 +43,7 @@ mechanics for such states between market participants split across four regions.
 > дохода**. Цифры рыночной капитализации относятся к концептуальной модели статьи, а не к реальному рынку.
 
 > **DOI provenance note / О происхождении DOI:** DOI `10.17605/OSF.IO/P9KHU` was wrongly attached to
-> this paper — it is an OSF *project* DOI, not the paper DOI; the real paper DOI is
+> this paper — it is an OSF *registration* DOI, not the paper DOI; the real paper DOI is
 > `10.33140/JIBF.03.01.03` (see the root README "DOI provenance note" / см. корневой README,
-> «О происхождении DOI»). / DOI `10.17605/OSF.IO/P9KHU` ошибочно приписывался этой статье — это OSF-*проект*-DOI,
+> «О происхождении DOI»). / DOI `10.17605/OSF.IO/P9KHU` ошибочно приписывался этой статье — это DOI *регистрации* OSF,
 > а не DOI статьи; реальный DOI статьи — `10.33140/JIBF.03.01.03`.

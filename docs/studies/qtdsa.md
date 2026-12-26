@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-QTDSA sensor array — Quantum sensors. PUBLIC; Available; ASRP\_Quantum-Grade\_Time\_Deviation\_Sensor\_Array-QTDSA. Linked outputs: No linked publications or patent applications yet.
+QTDSA sensor array — Quantum sensors. PUBLIC; Available; ASRP\_Quantum-Grade\_Time\_Deviation\_Sensor\_Array-QTDSA. Linked outputs: No linked publications or patent applications yet. Knowledge corner: E0 17 · E1 32 · E2 0 · E3 0 · E4 0.
 
 </details>
 
@@ -35,7 +35,7 @@ The study proposes a multi-channel system for measuring time and frequency devia
 
 ## Knowledge views
 
-No findings recorded yet.
+Findings, contradictions and evidence levels across studies: [Knowledge views](../knowledge/README.md).
 
 ## How to cite this page
 

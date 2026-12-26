@@ -14,7 +14,7 @@
 
 <details><summary>Figure description</summary>
 
-Agricultural — Hyperbolic Field. PUBLIC; Planned, no results; ASRP\_Hyperbolic\_Field\_Agricultural\_Study. Patent application KZ 2025/1095.1 — not granted. Linked outputs: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (own imprint, 2026); Fractal Biomedical Hyperbolic Field System — KZ 2025/1095.1 (patent application, 2025)
+Agricultural — Hyperbolic Field. PUBLIC; Planned, no results; ASRP\_Hyperbolic\_Field\_Agricultural\_Study. Patent application KZ 2025/1095.1 — not granted. Linked outputs: Chrono-regulatory effects of the hyperbolic field in blood plasma, yeast and plants (own imprint, 2026); Fractal Biomedical Hyperbolic Field System — KZ 2025/1095.1 (patent application, 2025). Knowledge corner: E0 22 · E1 183 · E2 8 · E3 0 · E4 0.
 
 </details>
 
@@ -45,7 +45,7 @@ The study describes a planned randomized trial of hyperbolic-field exposure on s
 
 ## Knowledge views
 
-Planned: no findings recorded yet.
+Findings, contradictions and evidence levels across studies: [Knowledge views](../knowledge/README.md).
 
 ## Other studies in this family
 

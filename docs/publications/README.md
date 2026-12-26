@@ -51,7 +51,7 @@
 - ⚠ [Forecasting via Banchenko-Technology](forecasting-banchenko-technology.md): The paper compares its concept with BlackRock's Aladdin; BlackRock is not involved.
 - ⚠ [Banchenko-Market funding (blockchain/NFT)](banchenko-market-nft-funding.md): Proposed NFT-funding business model; PDF not yet stored in this repo.
 
-**DOI provenance note.** This registry has a documented history of misattributed DOIs; `10.17605/OSF.IO/P9KHU` is an OSF project DOI, not the GMS/GFS paper (`10.33140/JIBF.03.01.03`); `10.33425/2690-8077.1119` belongs to the Forecasting paper, not to Inspira-X.
+**DOI provenance note.** This registry has a documented history of misattributed DOIs; `10.17605/OSF.IO/P9KHU` is an OSF registration DOI, not the GMS/GFS paper (`10.33140/JIBF.03.01.03`); `10.33425/2690-8077.1119` belongs to the Forecasting paper, not to Inspira-X.
 
 ---
 

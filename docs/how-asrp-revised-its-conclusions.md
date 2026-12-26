@@ -9,7 +9,7 @@ Cases where an ASRP statement was later weakened, corrected or refuted, with bot
 The page keeps three groups apart:
 
 1. [Revisions recorded by the study or the registry itself](#1-recorded-by-the-study-or-the-registry).
-2. [Claims refuted by a check in ASRP's public memory](#2-refuted-by-a-check). There the source of the claim may still stand unchanged.
+2. [Claims that a check in ASRP's public memory refuted or could not confirm](#2-refuted-or-not-confirmed-by-a-check). There the source of the claim may still stand unchanged.
 3. [Statements that have not been revised](#3-not-revised), although the evidence is weaker than the wording.
 
 "Revised" is used only in the first group. Links with `f:` lead to a fact in the memory.
@@ -33,7 +33,7 @@ The page keeps three groups apart:
 
 - **Before.** The study expected thinner cells and faster division under channel 19 ([report, line 19](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L19), [line 201](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L201)).
 - **After, report version 2, 2026-06-09.** The prediction is "not supported" on this set of images ([report, line 13](https://github.com/AdvancedScientificResearchProjects/ASRP_Hyperbolic_Field_SaccharomycesCerevisiae_Study/blob/d7cd2d8ade18187a49da26687b39bf7fcefedbc0/reports/2026-06-09_density-analysis/report_en.md?plain=1#L13)).
-- **Why.** The cells were about 7.6% smaller but not more elongated.
+- **Why.** The cells were about 7.6% smaller but not more elongated, and cells were smaller than control under every channel, so size does not point to channel 19.
 
 ### Yeast: registration before the data
 
@@ -75,20 +75,20 @@ The page keeps three groups apart:
 - **Identifiers, 2026-12-24.** `jgt3h` is now described as a project page and not a registration ([line 9](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/14b87692f8901f6ffeda93c9ac70379be228727e/CHANGELOG.md?plain=1#L9)) [f:osf.prereg-jgt3h-2026-04-22](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/osf.md#osf.prereg-jgt3h-2026-04-22). P9KHU is no longer given as the DOI of the GMS/GFS article ([line 10](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/14b87692f8901f6ffeda93c9ac70379be228727e/CHANGELOG.md?plain=1#L10)); this hub carries a [note on it](publications/README.md) as well [f:pub-gms-gfs-whitepaper.p9khu-not-article-doi](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-gms-gfs-whitepaper.md#pub-gms-gfs-whitepaper.p9khu-not-article-doi).
 - **Blood plasma, 2026-12-24.** The track-record page now says that the study did not measure clotting directly and that the effect is not confirmed ([line 23](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/14b87692f8901f6ffeda93c9ac70379be228727e/docs/TRACK_RECORD.md?plain=1#L23)). The changelog records similar corrections on two more pages ([line 17](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/14b87692f8901f6ffeda93c9ac70379be228727e/CHANGELOG.md?plain=1#L17)).
 
-## 2. Refuted by a check
+## 2. Refuted or not confirmed by a check
 
 These are results of checks made for ASRP's memory. No correction by the original author or publisher was found.
 
-- **Dream synchronisation "confirmed"** (press, 2023-09-05). The article of 2024 has no comparison group and names another explanation [f:public-claims.dream-sync-confirmed-2023](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023). See the [dossier](families/dream-synchronisation-dossier.md).
-- **GFS won the Theta EuroCon 2025 hackathon**. The linked page shows no award [f:theta-hackathon-berlin.c12-win](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.c12-win).
+- **Not confirmed: dream synchronisation "confirmed"** (press, 2023-10-05). The article of 2024 has no comparison group and names another explanation; the memory keeps the claim as open, not as refuted [f:public-claims.dream-sync-confirmed-2023](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/public-claims.md#public-claims.dream-sync-confirmed-2023). See the [dossier](families/dream-synchronisation-dossier.md).
+- **Not confirmed: GFS won the Theta EuroCon 2025 hackathon**. The linked page showed no award on 2026-08-11, and no list of winners was found, so neither a win nor its absence is documented [f:theta-hackathon-berlin.c12-win](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/theta-hackathon-berlin.md#theta-hackathon-berlin.c12-win).
 - **Inspira-X is "clinically validated"**. The article does not support this [f:pub-inspira-x-validation.c18-validated](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-inspira-x-validation.md#pub-inspira-x-validation.c18-validated).
 - **QTDSA is a "biochronal sensor line"**. The repository describes a metrology concept [f:qtdsa.c24-biochronal](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/qtdsa.md#qtdsa.c24-biochronal).
-- **18 of 20 people reacted to a crystal** (school article, 2025-09-29). The original paper reports 11 up, 7 down and 2 unchanged [f:crystals-chakras-article-2025.lai-2012-checked-against-primary](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary).
+- **Delta and alpha waves rose in 18 of 20 people who touched a crystal** (school article, 2025-09-29). The original paper reports 11 up, 7 down and 2 unchanged [f:crystals-chakras-article-2025.lai-2012-checked-against-primary](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/crystals-chakras-article-2025.md#crystals-chakras-article-2025.lai-2012-checked-against-primary).
 - **`m9h6g` is the DAAT protocol**. The identifier leads to a user account [f:hyperbolic-daat-crystal.osf-m9h6g](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/hyperbolic-daat-crystal.md#hyperbolic-daat-crystal.osf-m9h6g).
 
 ## 3. Not revised
 
-- **Press pieces of 2023-09-05 and 2024-03-25** still say that dream synchronisation was confirmed.
+- **Press pieces of 2023-10-05 and 2024-03-25** still say that dream synchronisation was confirmed.
 - **The hyperbolic-field article of 2026** calls its signal "reproducible but preliminary… not proof" [f:pub-chrono-regulatory.self-verdict-not-proof](https://github.com/AdvancedScientificResearchProjects/ASRP_All_Memory/blob/main/docs/facts/pub-chrono-regulatory.md#pub-chrono-regulatory.self-verdict-not-proof). The front page of the plasma study now says that its reports do not support the word "reproducible", and that of the yeast study says "not yet". The article has not been changed.
 - **The dream-synchronisation article of 2024** prints a fall of 33% in lucid dreams ([p. 9](../reports/banchenko-dream-synchronization/banchenko-dream-synchronization.pdf#page=9)). Its own counts, 62 and 48, give about 23%. No erratum was found.
 - **An ecosystem page** still says that an outside theory of three-dimensional time gives "a rigorous physical backbone" to an ASRP hypothesis ([line 179](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/14b87692f8901f6ffeda93c9ac70379be228727e/whitepaper/README.md?plain=1#L179)). Another page of the same project marks this link as "NOT VERIFIED" ([line 134](https://github.com/AdvancedScientificResearchProjects/ASRP_Ecosystem_Marketing/blob/14b87692f8901f6ffeda93c9ac70379be228727e/docs/PATHS_TO_MONEY_RESEARCH.md?plain=1#L134)).
