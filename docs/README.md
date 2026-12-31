@@ -12,6 +12,7 @@ Map of the hub, generated from [`metadata.yaml`](../metadata.yaml). The history 
 
 14 studies (5 public, 9 not yet published) · 11 publications · 6 patent applications
 
+- **[ASRP research programme](RESEARCH_PROGRAMME.md)**
 - <img src="assets/visuals/icons/studies.svg" width="20" height="20" alt=""> **[Studies](studies/README.md)** (14)
   - [Hyperbolic Field — Agricultural](studies/hyperbolic-agricultural.md)
   - [Hyperbolic Field — Blood Plasma](studies/hyperbolic-blood-plasma.md)

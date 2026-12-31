@@ -13,6 +13,21 @@ KINDS = {"journal-article", "proposal", "self-published", "technical-report", "p
 
 
 class RegistryTest(unittest.TestCase):
+    def test_programme_areas_are_bilingual_and_reference_registry_entries(self):
+        programme = META["hub"]["research_programme"]
+        areas = programme["areas"]
+        self.assertEqual(len(areas), 6)
+        self.assertEqual(len({a["id"] for a in areas}), len(areas))
+        targets = {"studies/" + s["slug"] for s in META["studies"] if s["visibility"] == "public"}
+        targets.update("publications/" + p["id"] for p in META["publications"])
+        for lang in ("en", "ru"):
+            for key in ("title", "overview", "mission"):
+                self.assertTrue(programme[f"{key}_{lang}"].strip())
+            for area in areas:
+                self.assertIn(area["reference"], targets)
+                for key in ("title", "scope", "label", "example"):
+                    self.assertTrue(area[f"{key}_{lang}"].strip(), area["id"])
+
     def test_ids_are_unique(self):
         for key, field in (("families", "id"), ("studies", "slug"), ("publications", "id"), ("patents", "id")):
             ids = [x[field] for x in META[key]]

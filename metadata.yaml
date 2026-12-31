@@ -16,6 +16,107 @@ hub:
   version: 1.0
   organization: Advanced Scientific Research Projects LLC
   organization_alternate: ASRP
+  research_programme:
+    source: "Advanced Scientific Research Projects · LinkedIn · Overview"
+    title_en: "ASRP research programme"
+    title_ru: "Научная программа ASRP"
+    mission_en: "Our mission is to bring disciplines together in a unified framework for understanding the evolution of consciousness, matter and the Universe."
+    mission_ru: "Наша миссия — объединить разрозненные дисциплины в единую картину эволюции сознания, материи и Вселенной."
+    overview_en: >-
+      Advanced Scientific Research Projects is part of the international ASRP holding, an independent research alliance based in St. Petersburg, Florida.
+      We work across disciplines to develop technologies, models and systems that could extend human perception and our ability to interact with the underlying structure of reality.
+    overview_ru: >-
+      Компания Advanced Scientific Research Projects входит в международный холдинг ASRP — независимый научно-исследовательский альянс с центром в Сент-Питерсберге (Флорида, США).
+      На стыке дисциплин мы разрабатываем технологии, модели и системы, чтобы расширить границы человеческого восприятия и возможности взаимодействия с глубинной структурой реальности.
+    areas:
+      - id: fundamental-science
+        title_en: "Fundamental science and field theory"
+        title_ru: "Фундаментальная наука и теория поля"
+        scope_en: >-
+          How does the geometry of spacetime relate to the structure of matter?
+          Our interests include hyperbolic fields and curved spacetime, quantum gravity, supersymmetry, multiverse theories and cosmology.
+          We also consider post-nonclassical epistemology and hypotheses about the structure of matter at pre-conscious levels.
+        scope_ru: >-
+          Как связаны геометрия пространства-времени и структура материи?
+          Нас интересуют гиперболические поля и геометрия искривлённого пространства-времени, квантовая гравитация, суперсимметрия, теории мультивселенной и космология.
+          Отдельное место занимают постнеклассическая эпистемология и гипотезы о структуре материи на досознательных уровнях.
+        reference: publications/chrono-regulatory-hyperbolic-field
+        label_en: "Report on hyperbolic fields"
+        label_ru: "Отчёт о гиперболических полях"
+        example_en: "We describe exploratory observations on plasma, yeast and plants. The observations do not establish the proposed physical mechanism."
+        example_ru: "Мы описали поисковые наблюдения на плазме, дрожжах и растениях. По этим наблюдениям установить предполагаемый физический механизм нельзя."
+      - id: consciousness
+        title_en: "Consciousness technologies and cognitive interfaces"
+        title_ru: "Технологии сознания и когнитивные интерфейсы"
+        scope_en: >-
+          What can a neural recording tell us about a person's subjective experience?
+          This question connects neuroscience and brain–computer interfaces (BCI) with research on consciousness, memory and cognitive architectures.
+          Our programme also encompasses educational metasystems, hypotheses about information fields, languages for describing reality, and symbolic and metaphysical interfaces.
+        scope_ru: >-
+          Что можно узнать о субъективном опыте человека по записи активности мозга?
+          Этот вопрос связывает нейронауки и BCI (нейроинтерфейсы) с исследованиями сознания, памяти и когнитивных архитектур.
+          В круг наших интересов входят также образовательные метасистемы, гипотезы об информационных полях, языки описания реальности, символические и метафизические интерфейсы.
+        reference: publications/bci-systems-and-neural-interfaces-review
+        label_en: "Technical review of BCI systems"
+        label_ru: "Технический обзор BCI"
+        example_en: "We review existing neural interfaces. Whether one person’s subjective state could be conveyed to another remains a separate hypothesis."
+        example_ru: "Мы рассмотрели существующие нейроинтерфейсы. Возможность передать субъективное состояние от одного человека другому остаётся отдельной гипотезой."
+      - id: artificial-intelligence
+        title_en: "Artificial intelligence and machine lifeforms"
+        title_ru: "Искусственный интеллект и машинные формы жизни"
+        scope_en: >-
+          How do a system’s physical form and its environment shape what it can learn?
+          Our interests include hybrid neural networks, the possibility of algorithmic self-awareness, morphological intelligence, robotics, AI ethics and learning in unstable environments.
+        scope_ru: >-
+          Как физическое устройство системы и свойства среды влияют на её способность учиться?
+          Мы рассматриваем гибридные нейронные сети, вопрос о возможности самосознания у алгоритмов, морфологический интеллект, робототехнику, этику ИИ и обучение в нестабильной среде.
+        reference: studies/hyperbolic-blood-plasma
+        label_en: "Computer vision in the plasma study"
+        label_ru: "Компьютерное зрение в исследовании плазмы"
+        example_en: "We used vision models to compare photographs of samples. The study evaluated visible differences. It did not measure clotting parameters."
+        example_ru: "Мы использовали модели компьютерного зрения для сравнения фотографий образцов. Оценивали видимые различия. Параметры свёртывания в этой работе не измеряли."
+      - id: bioengineering
+        title_en: "Genetics, bioengineering and biomimetics"
+        title_ru: "Генетика, биоинженерия и биомиметика"
+        scope_en: >-
+          How do living systems respond to changes in their environment?
+          Our programme covers epigenetics, proposed mechanisms of DNA communication and neocoding, bioenergetics, water structuring, and biomimetic and synthetic lifeforms.
+        scope_ru: >-
+          Как живые системы реагируют на изменения среды?
+          Нас интересуют эпигенетика, гипотезы о коммуникации ДНК и неокодировании, биоэнергетика, структурирование воды, биомиметические и синтетические формы жизни.
+        reference: studies/hyperbolic-agricultural
+        label_en: "Seed germination and plant growth"
+        label_ru: "Всхожесть семян и рост растений"
+        example_en: "We have published preliminary observations and a design for a randomised trial. There are no results from that trial yet."
+        example_ru: "Мы опубликовали предварительные наблюдения и план рандомизированного испытания. Результатов этого испытания пока нет."
+      - id: cyber-physical
+        title_en: "Cyber-physical systems and engineering of the future"
+        title_ru: "Киберфизические системы и инженерия будущего"
+        scope_en: >-
+          What can we reconstruct about an unfamiliar object from the available measurements and records?
+          Our interests range from full-stack development and embedded systems to reverse engineering of unidentified anomalous phenomena (UAP), cybersecurity in multi-agent environments, aerospace interfaces and the possibility of controlling gravitational fields.
+        scope_ru: >-
+          Что можно узнать об устройстве неизвестного объекта по результатам измерений и свидетельствам очевидцев?
+          В это направление входят разработка полного стека программного обеспечения и встраиваемых систем, обратное проектирование в исследованиях неопознанных аномальных явлений (UAP), кибербезопасность многоагентных сред, аэрокосмические интерфейсы и вопрос о возможности управления гравитационными полями.
+        reference: studies/uap-reverse-engineering
+        label_en: "UAP research"
+        label_ru: "Исследование UAP"
+        example_en: "We compare witness accounts, computer vision data and archival records. In the single experimental session, blinding failed for two of the three participants. The findings are descriptive."
+        example_ru: "Мы сопоставляем свидетельства, данные машинного зрения и архивные материалы. В единственной экспериментальной сессии для двух из трёх участников не удалось соблюсти условия слепого эксперимента. Результаты носят описательный характер."
+      - id: energy-quantum
+        title_en: "Energy and quantum technologies"
+        title_ru: "Энергетика и квантовые технологии"
+        scope_en: >-
+          How can we distinguish a change in a measured signal from instability in the instrument itself?
+          Our interests include quantum computing, synchronisation and decoherence, resonance structures, hypothetical energy interfaces of consciousness and topological quantum systems.
+        scope_ru: >-
+          Как отличить изменение измеряемого сигнала от нестабильности самого прибора?
+          Нас интересуют квантовые вычисления, синхронизация и декогеренция, резонансные структуры, гипотетические энергетические интерфейсы сознания и топологические квантовые системы.
+        reference: studies/qtdsa
+        label_en: "QTDSA time deviation sensor array"
+        label_ru: "Массив датчиков отклонения времени QTDSA"
+        example_en: "The design compares time and frequency across different oscillators. We have published the specification and roadmap. The instrument has yet to be built."
+        example_ru: "Проект предусматривает сравнение показаний времени и частоты у разных генераторов. Мы опубликовали спецификацию и план работ. Прибор пока не создан."
   author_orcid:                # public ORCID iDs of publication authors (sameAs on their Person nodes in registry.jsonld)
     Denis Banchenko: 0000-0002-1286-2981
     Mykhailo Kapustin: 0009-0004-6680-7349

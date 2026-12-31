@@ -3,6 +3,7 @@
 
 Writes:
 
+    docs/RESEARCH_PROGRAMME(.ru).md             scientific scope and links to selected registry entries
     docs/README(.ru).md                         site map
     docs/studies/README(.ru).md                 all studies (by family; status, visibility, A-Z views)
     docs/studies/<slug>(.ru).md                 one page per study (a private study gets a stub page)
@@ -643,11 +644,34 @@ def streams_page(m, root, lang):
     return p.path, o
 
 
+def programme(m, root, lang):
+    """Research interests are editorial context, independent of registry families and counts."""
+    p = Page(root, "docs/RESEARCH_PROGRAMME", lang)
+    data = m["meta"]["hub"]["research_programme"]
+    title = data["title_" + lang]
+    intro = {
+        "ru": "Шесть направлений программы определяют круг наших научных интересов. Они пересекаются. Например, в исследовании плазмы мы применили компьютерное зрение к задаче из физики и биологии. В [реестре](studies/README.ru.md) мы группируем исследования по [семействам](families/README.ru.md) и отдельно указываем стадию каждой работы.",
+        "en": "Our six research areas overlap. In the plasma study, for example, we used computer vision to investigate a question at the intersection of physics and biology. In the [registry](studies/README.md) we group studies into [families](families/README.md) and record the status of each study separately.",
+    }
+    out = p.head([("README", p.t["hub"])], title)
+    out += [data["overview_" + lang], "", "**" + data["mission_" + lang] + "**", "", intro[lang], ""]
+    for area in data["areas"]:
+        example = p.link("docs/" + area["reference"], area["label_" + lang])
+        out += ["## " + area["title_" + lang], "", area["scope_" + lang], "",
+                "**" + example + ".** " + area["example_" + lang], ""]
+    attribution = ("Научная программа изложена по материалам профиля ASRP в LinkedIn. Стадии работ указаны по данным хаба."
+                   if lang == "ru" else "The programme is based on ASRP’s LinkedIn overview. Study status comes from the hub records.")
+    out += ["_" + attribution + "_"]
+    return p.path, out + p.foot(up=("docs/studies/README", p.t["studies"]))
+
+
 def sitemap(m, root, lang):
     p = Page(root, "docs/README", lang)
     t = p.t
     o = p.head([("README", t["hub"])], t["docs"])
     o += [t["sitemap_lead"].format(rel(p.path, "metadata.yaml")), "", counts(m, lang), ""]
+    title = m["meta"]["hub"]["research_programme"]["title_" + lang]
+    o += ["- **" + p.link("docs/RESEARCH_PROGRAMME", title) + "**"]
     ic = {stem: p.icon(icon) + " " for stem, _, icon in SECTIONS}
     o += [f"- {ic['docs/studies/README']}**{p.link('docs/studies/README', t['studies'])}** ({len(m['studies'])})"]
     o += ["  - " + p.link("docs/studies/" + s["slug"], s["title_" + lang]) for f in m["families"] for s in f["studies"]]
@@ -683,7 +707,10 @@ def landing(m, root, lang):
         more = f" … ({len(f['studies'])})" if len(f["studies"]) > 8 else ""
         glance.append(f"- **{p.link('docs/families/' + f['id'], fam_name(f, lang))}** — {names}{more}")
     hub = m["meta"]["hub"]
+    programme_data = hub["research_programme"]
     vals = {
+        "MISSION": programme_data["mission_" + lang],
+        "PROGRAMME": p.link("docs/RESEARCH_PROGRAMME", programme_data["title_" + lang]),
         "N": len(S), "NPUB": npub, "NPRIV": len(S) - npub, "NPUBS": len(m["pubs"]), "NPAT": len(m["patents"]),
         "NFAM": len(m["families"]), "NJOURNAL": sum(q.get("kind") == "self-published" for q in m["pubs"]), "GEN": GEN, "GLANCE": "\n".join(glance), "COUNTS": counts(m, lang),
         "LATEST": "\n".join(f"- {pub_line(p, q)}" for q in m["pubs"][:5]),
@@ -784,7 +811,7 @@ def render(root: Path, m: dict) -> dict[str, str]:
         for q, (a, b) in zip(m["pubs"], chain(m["pubs"])):
             put(pub_page(m, root, q, lang, a and (f"docs/publications/{a['id']}", a[f"title_{lang}"]),
                          b and (f"docs/publications/{b['id']}", b[f"title_{lang}"])))
-        for fn in (studies_index, families_index, pubs_index, patents_page, streams_page, sitemap):
+        for fn in (studies_index, families_index, pubs_index, patents_page, streams_page, programme, sitemap):
             put(fn(m, root, lang))
         if (TEMPLATES / f"README.{lang}.md").exists():
             put(landing(m, root, lang))

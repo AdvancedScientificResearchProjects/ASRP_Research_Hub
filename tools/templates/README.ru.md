@@ -4,6 +4,10 @@
 
 {{GEN}}
 
+{{MISSION}}
+
+**{{PROGRAMME}}** · Шесть направлений и примеры работ из реестра.
+
 **Научный хаб ASRP — реестр исследований ПНИР (Перспективные научно-исследовательские разработки, ASRP).**<!-- /claim:s-hub-definition-registry --><!-- claim:s-hub-14-studies-5-public-8-families -->
 В нём исследований: {{N}} (с публичным репозиторием: {{NPUB}}, ещё не опубликованы: {{NPRIV}}), семейств: {{NFAM}},<!-- /claim:s-hub-14-studies-5-public-8-families --><!-- claim:s-hub-11-publications-6-applications -->
 публикаций и отчётов: {{NPUBS}}, патентных заявок: {{NPAT}}<!-- /claim:s-hub-11-publications-6-applications -->; у каждого исследования, семейства и публикации своя

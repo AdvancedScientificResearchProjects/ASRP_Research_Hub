@@ -4,6 +4,10 @@
 
 {{GEN}}
 
+{{MISSION}}
+
+**{{PROGRAMME}}** · Six areas of research with examples from the registry.
+
 **ASRP Research Hub is the registry of research by Advanced Scientific Research Projects (ASRP).**<!-- /claim:s-hub-definition-registry --><!-- claim:s-hub-14-studies-5-public-8-families -->
 It lists {{N}} studies ({{NPUB}} with a public repository, {{NPRIV}} not yet published) in {{NFAM}} families,<!-- /claim:s-hub-14-studies-5-public-8-families --><!-- claim:s-hub-11-publications-6-applications -->
 {{NPUBS}} publications and reports, and {{NPAT}} patent applications<!-- /claim:s-hub-11-publications-6-applications -->, with one page per study, family and
