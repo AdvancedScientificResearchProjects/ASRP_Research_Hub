@@ -391,7 +391,7 @@
 <text x='918.7' y='394.5' font-size='19.5' font-weight='600' fill='#eef3ff' text-anchor='middle'>Публикации</text>
 <circle cx='652' cy='446.5' r='2' fill='#ddfaff'/>
 <use xlink:href='#fl' fill='#ddfaff' transform='translate(652 446.5) scale(.70)'/>
-<text x='669' y='452.5' font-size='16.7' font-weight='500' fill='#b4cce8' text-anchor='start'>Протоколы, данные и выводы</text>
+<text x='669' y='452.5' font-size='16.7' font-weight='500' fill='#b4cce8' text-anchor='start'>Результаты предварительные</text>
 </g>
 <rect x='.75' y='.75' width='1198.5' height='558.5' rx='17.5' fill='none' stroke='#7dd3fc' stroke-opacity='.3'/>
 </svg>

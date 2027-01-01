@@ -10,14 +10,10 @@ The registry covers {{N}} studies in {{NFAM}} families. {{NPUB}} studies have pu
 
 [Study records](docs/studies/README.md) · [Publications and reports](docs/publications/README.md) · [National applications](docs/patents/README.md)
 
-<details><summary>Access, publication and scope of the findings</summary>
-
 <!-- claim:s-hub-holds-no-study-code -->The hub holds no study code; each study lives in its own repository.<!-- /claim:s-hub-holds-no-study-code -->
 
 All results are preliminary:<!-- /claim:s-hub-results-preliminary --> <!-- claim:s-journal-own-imprint-no-peer-review -->the asrp.science journal is ASRP's own imprint and peer review is not described<!-- /claim:s-journal-own-imprint-no-peer-review -->,<!-- claim:s-patents-applications-not-grants -->
 the register lists applications only, with no grant documented<!-- /claim:s-patents-applications-not-grants -->, and <!-- claim:s-no-clinical-validation-exists -->no clinical validation exists<!-- /claim:s-no-clinical-validation-exists -->.
-
-</details>
 
 <div align="center">
 <a href="docs/studies/README.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A seedling beside a scale and two schematic microscope views. No experimental results are depicted."></picture></a>

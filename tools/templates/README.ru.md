@@ -10,14 +10,10 @@
 
 [Карточки исследований](docs/studies/README.ru.md) · [Статьи и отчёты](docs/publications/README.ru.md) · [Национальные заявки](docs/patents/README.ru.md)
 
-<details><summary>Доступ к материалам и границы выводов</summary>
-
 <!-- claim:s-hub-holds-no-study-code -->Кода исследований в хабе нет: каждое исследование живёт в своём репозитории.<!-- /claim:s-hub-holds-no-study-code -->
 
 Все результаты предварительные:<!-- /claim:s-hub-results-preliminary --> <!-- claim:s-journal-own-imprint-no-peer-review -->журнал asrp.science — собственный импринт ASRP, рецензирование не описано<!-- /claim:s-journal-own-imprint-no-peer-review -->;<!-- claim:s-patents-applications-not-grants -->
 в реестре перечислены заявки, сведений о выдаче патентов нет<!-- /claim:s-patents-applications-not-grants -->; <!-- claim:s-no-clinical-validation-exists -->клинической валидации нет<!-- /claim:s-no-clinical-validation-exists -->.
-
-</details>
 
 <div align="center">
 <a href="docs/studies/README.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Рядом с ростком размещена измерительная шкала. Два увеличенных поля зрения условно показывают образцы без числовых результатов."></picture></a>
