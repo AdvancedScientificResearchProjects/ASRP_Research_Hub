@@ -50,7 +50,7 @@ How can we distinguish a change in a measured signal from instability in the ins
 
 **[QTDSA time deviation sensor array](studies/qtdsa.md).** The design compares time and frequency across different oscillators. We have published the specification and roadmap. The instrument has yet to be built.
 
-_The programme is based on ASRP’s LinkedIn overview. Study status comes from the hub records._
+_The programme is based on ASRP’s LinkedIn overview. We checked the status of each example against the hub records on 2027-01-01._
 
 ---
 

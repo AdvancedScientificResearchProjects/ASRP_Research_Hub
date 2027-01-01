@@ -659,8 +659,9 @@ def programme(m, root, lang):
         example = p.link("docs/" + area["reference"], area["label_" + lang])
         out += ["## " + area["title_" + lang], "", area["scope_" + lang], "",
                 "**" + example + ".** " + area["example_" + lang], ""]
-    attribution = ("Научная программа изложена по материалам профиля ASRP в LinkedIn. Стадии работ указаны по данным хаба."
-                   if lang == "ru" else "The programme is based on ASRP’s LinkedIn overview. Study status comes from the hub records.")
+    checked = data["checked"]
+    attribution = (f"Программа изложена по материалам профиля ASRP в LinkedIn. Стадии работ сверены с карточками хаба {checked}."
+                   if lang == "ru" else f"The programme is based on ASRP’s LinkedIn overview. We checked the status of each example against the hub records on {checked}.")
     out += ["_" + attribution + "_"]
     return p.path, out + p.foot(up=("docs/studies/README", p.t["studies"]))
 

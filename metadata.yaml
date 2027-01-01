@@ -17,6 +17,7 @@ hub:
   organization: Advanced Scientific Research Projects LLC
   organization_alternate: ASRP
   research_programme:
+    checked: "2027-01-01"
     source: "Advanced Scientific Research Projects · LinkedIn · Overview"
     title_en: "ASRP research programme"
     title_ru: "Научная программа ASRP"
