@@ -12,6 +12,7 @@
 
 Исследований: 14 (публичных: 5, ещё не опубликованы: 9) · публикаций: 11 · патентных заявок: 6
 
+- **[Научная программа ASRP](RESEARCH_PROGRAMME.ru.md)**
 - <img src="assets/visuals/icons/studies.svg" width="20" height="20" alt=""> **[Исследования](studies/README.ru.md)** (14)
   - [Hyperbolic Field — сельскохозяйственное](studies/hyperbolic-agricultural.ru.md)
   - [Hyperbolic Field — плазма крови](studies/hyperbolic-blood-plasma.ru.md)
