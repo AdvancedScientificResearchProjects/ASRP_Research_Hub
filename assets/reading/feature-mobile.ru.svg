@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="364" viewBox="0 0 450 364" role="img" aria-labelledby="t d">
+<title id="t">От наблюдения к испытанию</title>
+<desc id="d">По сельскохозяйственным культурам есть пилотные наблюдения и план испытания. Изучить план исследования</desc>
+<defs>
+<radialGradient id="space" cx="0.2" cy="0.35" r="0.9">
+<stop stop-color="#22275f"/>
+<stop offset=".52" stop-color="#09142e"/>
+<stop offset="1" stop-color="#070b1c"/>
+</radialGradient>
+<linearGradient id="glass" x2="1" y2=".7">
+<stop stop-color="#235f86"/>
+<stop offset=".52" stop-color="#101940"/>
+<stop offset="1" stop-color="#433677"/>
+</linearGradient>
+<linearGradient id="ink">
+<stop stop-color="#99eaff"/>
+<stop offset="1" stop-color="#e6c3ff"/>
+</linearGradient>
+<pattern id="mesh" width="36" height="36" patternUnits="userSpaceOnUse">
+<path d="M0 36V0H36" fill="none" stroke="#a7dcff" stroke-opacity=".06"/>
+</pattern>
+</defs>
+<rect x="1" y="1" width="448" height="362" fill="url(#space)" stroke="#44618b" rx="18"/>
+<rect x="1" y="1" width="448" height="362" fill="url(#mesh)" stroke="none" rx="18"/>
+<g font-family="Arial, Helvetica, sans-serif" stroke-linecap="round" stroke-linejoin="round">
+<g transform="translate(63 0) scale(.85)">
+<g opacity=".48">
+<circle cx="213" cy="206" r="1" fill="#91bcff" stroke="none"/>
+<circle cx="36" cy="78" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="264" cy="115" r="1" fill="#91bcff" stroke="none"/>
+<circle cx="260" cy="103" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="127" cy="141" r="0.6" fill="#91bcff" stroke="none"/>
+<circle cx="160" cy="47" r="0.6" fill="#91bcff" stroke="none"/>
+<circle cx="332" cy="76" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="324" cy="49" r="1" fill="#91bcff" stroke="none"/>
+<circle cx="66" cy="198" r="0.6" fill="#91bcff" stroke="none"/>
+<circle cx="366" cy="96" r="1" fill="#91bcff" stroke="none"/>
+<circle cx="302" cy="37" r="1" fill="#91bcff" stroke="none"/>
+<circle cx="238" cy="92" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="343" cy="64" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="260" cy="125" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="149" cy="27" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="23" cy="35" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="220" cy="193" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="336" cy="12" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="268" cy="97" r="0.6" fill="#91bcff" stroke="none"/>
+<circle cx="182" cy="192" r="0.6" fill="#91bcff" stroke="none"/>
+<circle cx="113" cy="157" r="0.6" fill="#91bcff" stroke="none"/>
+<circle cx="138" cy="48" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="245" cy="35" r="0.6" fill="#91bcff" stroke="none"/>
+<circle cx="179" cy="142" r="1" fill="#91bcff" stroke="none"/>
+<circle cx="71" cy="89" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="165" cy="192" r="0.6" fill="#91bcff" stroke="none"/>
+<circle cx="296" cy="97" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="120" cy="166" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="316" cy="85" r="1" fill="#91bcff" stroke="none"/>
+<circle cx="62" cy="164" r="1" fill="#91bcff" stroke="none"/>
+<circle cx="178" cy="159" r="0.6" fill="#91bcff" stroke="none"/>
+<circle cx="164" cy="59" r="0.6" fill="#91bcff" stroke="none"/>
+<circle cx="111" cy="20" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="352" cy="78" r="1" fill="#91bcff" stroke="none"/>
+<circle cx="51" cy="34" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="82" cy="50" r="0.6" fill="#91bcff" stroke="none"/>
+<circle cx="57" cy="191" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="365" cy="112" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="284" cy="82" r="1.3" fill="#91bcff" stroke="none"/>
+<circle cx="136" cy="67" r="1.3" fill="#91bcff" stroke="none"/>
+</g>
+<path d="M25 140 164 100 355 139 202 195 Z" stroke="#bc9bff" stroke-width="2" fill="url(#glass)" />
+<path d="M25 140v9l177 55 153 -56v-9 M202 195v9" stroke="#82efff" stroke-width="2" fill="none" />
+<path d="M55 149.2l145 -47" stroke="#578abb" stroke-width="1" fill="none" />
+<path d="M85 158.4l145 -47" stroke="#578abb" stroke-width="1" fill="none" />
+<path d="M115 167.6l145 -47" stroke="#578abb" stroke-width="1" fill="none" />
+<path d="M145 176.8l145 -47" stroke="#578abb" stroke-width="1" fill="none" />
+<path d="M175 186.0l145 -47" stroke="#578abb" stroke-width="1" fill="none" />
+<path d="M60 130l185 50" stroke="#578abb" stroke-width="1" fill="none" />
+<path d="M95 120l185 50" stroke="#578abb" stroke-width="1" fill="none" />
+<path d="M130 110l185 50" stroke="#578abb" stroke-width="1" fill="none" />
+<path d="M181 165Q177 146 189 134T190 65 M188 134Q196 145 211 158 M189 138L162 150 M187 128Q186 157 195 172" stroke="#ffce82" stroke-width="2" fill="none" />
+<path d="M186 124Q166 102 137 100T95 68Q156 57 186 124 M193 88Q198 31 276 23Q267 77 193 88Z" stroke="#69ffd8" stroke-width="2" fill="url(#glass)" />
+<path d="M105 74Q154 80 184 119 M195 85L263 31 M220 65L222 45 M219 67L242 65 M146 90L122 93" stroke="#7effd7" stroke-width="1.5" fill="none" />
+<path d="M78 99V42h40M73 48h10 M292 34h24v62h-19 M259 113H101" stroke="#82efff" stroke-width="1.3" fill="none" class="ray"/>
+<circle cx="189" cy="134" r="5" fill="#ffce82" stroke="none"/>
+</g>
+<text x="23" y="218" font-size="24" font-weight="700" fill="url(#ink)">От наблюдения к испытанию</text>
+<text x="23" y="254" font-size="17" font-weight="400" fill="#deecff">По сельскохозяйственным культурам есть</text>
+<text x="23" y="278" font-size="17" font-weight="400" fill="#deecff">пилотные наблюдения и план испытания.</text>
+<text x="23" y="326" font-size="17" font-weight="700" fill="#82efff">Изучить план исследования</text>
+<path d="M394 320h26m-8 -8 8 8 -8 8" stroke="#82efff" stroke-width="2" fill="none" />
+</g>
+</svg>

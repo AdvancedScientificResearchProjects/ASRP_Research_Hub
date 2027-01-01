@@ -5,16 +5,21 @@
 {{GEN}}
 
 **Научный хаб ASRP — реестр исследований ПНИР (Перспективные научно-исследовательские разработки, ASRP).**<!-- /claim:s-hub-definition-registry --><!-- claim:s-hub-14-studies-5-public-8-families -->
-В нём исследований: {{N}} (с публичным репозиторием: {{NPUB}}, ещё не опубликованы: {{NPRIV}}), семейств: {{NFAM}},<!-- /claim:s-hub-14-studies-5-public-8-families --><!-- claim:s-hub-11-publications-6-applications -->
-публикаций и отчётов: {{NPUBS}}, патентных заявок: {{NPAT}}<!-- /claim:s-hub-11-publications-6-applications -->; у каждого исследования, семейства и публикации своя
-страница. <!-- claim:s-hub-holds-no-study-code -->Кода исследований в хабе нет: каждое исследование живёт в своём репозитории.<!-- /claim:s-hub-holds-no-study-code -->
+В реестре {{N}} исследований, объединённых в {{NFAM}} семейств. Открытых репозиториев с материалами исследований — {{NPUB}}. Для остальных работ ({{NPRIV}}) доступны карточки с описанием и статусом.<!-- /claim:s-hub-14-studies-5-public-8-families -->
+<!-- claim:s-hub-11-publications-6-applications -->В разделе публикаций собраны статьи и отчёты ({{NPUBS}}). В разделе заявок учтены национальные подачи в Казахстане ({{NPAT}}).<!-- /claim:s-hub-11-publications-6-applications -->
+
+[Карточки исследований](docs/studies/README.ru.md) · [Статьи и отчёты](docs/publications/README.ru.md) · [Национальные заявки](docs/patents/README.ru.md)
+
+<!-- claim:s-hub-holds-no-study-code -->Кода исследований в хабе нет: каждое исследование живёт в своём репозитории.<!-- /claim:s-hub-holds-no-study-code -->
 
 Все результаты предварительные:<!-- /claim:s-hub-results-preliminary --> <!-- claim:s-journal-own-imprint-no-peer-review -->журнал asrp.science — собственный импринт ASRP, рецензирование не описано<!-- /claim:s-journal-own-imprint-no-peer-review -->;<!-- claim:s-patents-applications-not-grants -->
-патенты — заявки, а не выданные патенты<!-- /claim:s-patents-applications-not-grants -->; <!-- claim:s-no-clinical-validation-exists -->клинической валидации нет<!-- /claim:s-no-clinical-validation-exists -->.
+в реестре перечислены заявки, сведений о выдаче патентов нет<!-- /claim:s-patents-applications-not-grants -->; <!-- claim:s-no-clinical-validation-exists -->клинической валидации нет<!-- /claim:s-no-clinical-validation-exists -->.
 
 <div align="center">
-{{HERO}}
+<a href="docs/studies/README.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Рядом с ростком размещена измерительная шкала. Два увеличенных поля зрения условно показывают образцы без числовых результатов."></picture></a>
 </div>
+
+**Публикации и планы исследований учитываются отдельно.** В [статье об Inspira-X](docs/publications/inspira-x-clinical-validation.ru.md) описан пилот без контрольной группы. В [карточке исследования](docs/studies/inspira-x.ru.md) указан план дальнейшей работы. В [отчёте 003](docs/publications/chrono-regulatory-hyperbolic-field.ru.md) приведены предварительные наблюдения за растениями. Результатов [рандомизированного испытания](docs/studies/hyperbolic-agricultural.ru.md) пока нет.
 
 <!-- asrp.memory:passport -->
 > **Паспорт:** `ASRP_Research_Hub` · статус `{{HUB_STATUS}}` · видимость репозитория `{{HUB_VISIBILITY}}` · машиночитаемо: [`metadata.yaml`](metadata.yaml) · [`docs/data/registry.jsonld`](docs/data/registry.jsonld)
@@ -48,6 +53,12 @@
 местах: GitHub-репозитории исследований, ResearchGate (пока не подключён) и журнал asrp.science (DOI-префикс `10.66082`).<!-- /claim:s-hub-three-places-researchgate-unlinked -->
 Хаб связывает их и использует DOI как ключ. Подробно: [Где публикуются исследования ASRP](docs/streams/README.ru.md).
 
+<details><summary>Как исследования распределены по семействам?</summary>
+
+{{HERO}}
+
+</details>
+
 ## Семейства исследований
 
 <a id="семейство-hyperbolic-field"></a><a id="линия-исследований-сновидений-банченко"></a><a id="gms--гсп"></a><a id="inspira-x"></a><a id="asrpdrift-ядро-нейроинтеграции"></a><a id="другие-исследования"></a><a id="запланировано-репозитория-пока-нет"></a>
@@ -62,6 +73,8 @@
 
 Полный реестр со страницей каждого исследования — **[Исследования](docs/studies/README.ru.md)**. Исследование,
 репозиторий которого ещё не опубликован, сохраняет свою страницу; нет только ссылки на репозиторий.
+
+<a href="docs/studies/hyperbolic-agricultural.ru.md"><picture><source media="(max-width: 600px)" srcset="assets/reading/feature-mobile.ru.svg"><img src="assets/reading/feature.ru.svg" width="100%" alt="От наблюдения к испытанию. По сельскохозяйственным культурам есть пилотные наблюдения и план испытания. Изучить план исследования."></picture></a>
 
 ## Реестр публикаций и отчётов
 
