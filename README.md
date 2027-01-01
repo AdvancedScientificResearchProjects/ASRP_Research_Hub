@@ -20,13 +20,7 @@ the register lists applications only, with no grant documented<!-- /claim:s-pate
 </details>
 
 <div align="center">
-<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP Research Hub: 14 studies in 8 families (5 public), 11 publications and 6 patent applications"></picture>
-
-<details><summary>Figure description</summary>
-
-ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of ASRP research, linked across three publishing channels. 14 studies in 8 families: Hyperbolic Field: 6 studies (3 public); UAP / cybernetics: 1 study (public); Quantum sensors: 1 study (public); Art &amp; consciousness: 1 study (private); GMS / GFS: 2 studies (private); Respiratory analysis: 1 study (private); Dream research: 1 study (private); Neurointegration: 1 study (private). Each study is a node (public: filled cyan; private: dashed ring, not yet published), grouped by family; around it, the publications and patent applications linked to it in metadata.yaml: 4 journal articles (external DOI); 2 proposals/whitepapers (journal DOI, not research articles); 1 preprint (not peer-reviewed); 3 self-published on asrp.science (ASRP's own imprint); 1 technical report (no DOI); 6 patent applications (filings, not granted); 3 linked to no study or family orbit the hub. Three publishing-channel badges sit on the hub: 1 GitHub studies (active), 2 ResearchGate (not linked yet), 3 asrp.science (active). 5 public; 9 private · not yet published; 11 publications; 6 patent applications.
-
-</details>
+<a href="docs/studies/README.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A seedling beside a scale and two schematic microscope views. No experimental results are depicted."></picture></a>
 </div>
 
 **A published pilot and a planned study can share a project name.** The [Inspira-X article](docs/publications/inspira-x-clinical-validation.md) describes a single group without a control group. The [study record](docs/studies/inspira-x.md) covers planned research. Likewise, the plant observations in [report 003](docs/publications/chrono-regulatory-hyperbolic-field.md) are preliminary. The [randomised agricultural trial](docs/studies/hyperbolic-agricultural.md) has no results yet.
@@ -74,6 +68,18 @@ Which study families produced which kinds of output. Hyperbolic Field → own im
 This repository is a **registry hub**, not a content store. <!-- claim:s-hub-three-places-researchgate-unlinked -->The same body of ASRP work is published in three
 places: GitHub study repositories, ResearchGate (not linked yet) and the asrp.science journal (DOI prefix `10.66082`).<!-- /claim:s-hub-three-places-researchgate-unlinked -->
 The hub links them and uses the DOI as the key. Details: [Where published](docs/streams/README.md).
+
+<details><summary>How are studies grouped by family?</summary>
+
+<picture><source media="(max-width: 600px)" srcset="docs/assets/visuals/hero-banner-mobile.en.svg"><img src="docs/assets/visuals/hero-banner.en.svg" width="100%" alt="ASRP Research Hub: 14 studies in 8 families (5 public), 11 publications and 6 patent applications"></picture>
+
+<details><summary>Figure description</summary>
+
+ADVANCED SCIENTIFIC RESEARCH PROJECTS · ASRP. ASRP Research Hub. One body of ASRP research, linked across three publishing channels. 14 studies in 8 families: Hyperbolic Field: 6 studies (3 public); UAP / cybernetics: 1 study (public); Quantum sensors: 1 study (public); Art &amp; consciousness: 1 study (private); GMS / GFS: 2 studies (private); Respiratory analysis: 1 study (private); Dream research: 1 study (private); Neurointegration: 1 study (private). Each study is a node (public: filled cyan; private: dashed ring, not yet published), grouped by family; around it, the publications and patent applications linked to it in metadata.yaml: 4 journal articles (external DOI); 2 proposals/whitepapers (journal DOI, not research articles); 1 preprint (not peer-reviewed); 3 self-published on asrp.science (ASRP's own imprint); 1 technical report (no DOI); 6 patent applications (filings, not granted); 3 linked to no study or family orbit the hub. Three publishing-channel badges sit on the hub: 1 GitHub studies (active), 2 ResearchGate (not linked yet), 3 asrp.science (active). 5 public; 9 private · not yet published; 11 publications; 6 patent applications.
+
+</details>
+
+</details>
 
 ## Study families
 

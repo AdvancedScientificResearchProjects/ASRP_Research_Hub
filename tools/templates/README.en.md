@@ -20,7 +20,7 @@ the register lists applications only, with no grant documented<!-- /claim:s-pate
 </details>
 
 <div align="center">
-{{HERO}}
+<a href="docs/studies/README.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.en.svg"><img src="guide/covers/cover.en.svg" width="100%" alt="A seedling beside a scale and two schematic microscope views. No experimental results are depicted."></picture></a>
 </div>
 
 **A published pilot and a planned study can share a project name.** The [Inspira-X article](docs/publications/inspira-x-clinical-validation.md) describes a single group without a control group. The [study record](docs/studies/inspira-x.md) covers planned research. Likewise, the plant observations in [report 003](docs/publications/chrono-regulatory-hyperbolic-field.md) are preliminary. The [randomised agricultural trial](docs/studies/hyperbolic-agricultural.md) has no results yet.
@@ -56,6 +56,12 @@ the register lists applications only, with no grant documented<!-- /claim:s-pate
 This repository is a **registry hub**, not a content store. <!-- claim:s-hub-three-places-researchgate-unlinked -->The same body of ASRP work is published in three
 places: GitHub study repositories, ResearchGate (not linked yet) and the asrp.science journal (DOI prefix `10.66082`).<!-- /claim:s-hub-three-places-researchgate-unlinked -->
 The hub links them and uses the DOI as the key. Details: [Where published](docs/streams/README.md).
+
+<details><summary>How are studies grouped by family?</summary>
+
+{{HERO}}
+
+</details>
 
 ## Study families
 

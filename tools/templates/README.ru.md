@@ -20,7 +20,7 @@
 </details>
 
 <div align="center">
-{{HERO}}
+<a href="docs/studies/README.ru.md"><picture><source media="(max-width: 600px)" srcset="guide/covers/cover-mobile.ru.svg"><img src="guide/covers/cover.ru.svg" width="100%" alt="Рядом с ростком размещена измерительная шкала. Два увеличенных поля зрения условно показывают образцы без числовых результатов."></picture></a>
 </div>
 
 **Публикации и планы исследований учитываются отдельно.** В [статье об Inspira-X](docs/publications/inspira-x-clinical-validation.ru.md) описан пилот без контрольной группы. В [карточке исследования](docs/studies/inspira-x.ru.md) указан план дальнейшей работы. В [отчёте 003](docs/publications/chrono-regulatory-hyperbolic-field.ru.md) приведены предварительные наблюдения за растениями. Результатов [рандомизированного испытания](docs/studies/hyperbolic-agricultural.ru.md) пока нет.
@@ -56,6 +56,12 @@
 Этот репозиторий — **хаб-реестр**, а не хранилище содержимого. <!-- claim:s-hub-three-places-researchgate-unlinked -->Одна и та же совокупность работ ASRP публикуется в трёх
 местах: GitHub-репозитории исследований, ResearchGate (пока не подключён) и журнал asrp.science (DOI-префикс `10.66082`).<!-- /claim:s-hub-three-places-researchgate-unlinked -->
 Хаб связывает их и использует DOI как ключ. Подробно: [Где публикуются исследования ASRP](docs/streams/README.ru.md).
+
+<details><summary>Как исследования распределены по семействам?</summary>
+
+{{HERO}}
+
+</details>
 
 ## Семейства исследований
 
